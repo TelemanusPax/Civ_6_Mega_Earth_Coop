@@ -6,6 +6,9 @@ A scenario is the launcher ticket (see mods/MegaEarthLobby/UI/Test.lua) plus:
   "Test"          settings for test/MegaEarthTest (leave out to run without the test mod)
   "AppOptions", "GraphicsOptions", "UserOptions"
                   lines to change in the game's option files for this run
+  "UserOptionsFile"
+                  a file that takes the place of UserOptions.txt for this run (as on a PC where the
+                  game never ran: a missing file can be given as an empty one)
   "Exe"           "dx11" or "dx12"
   "Args"          command line switches for the game
   "Patch"         false to leave the engine limits alone (only DirectX 11 is patched)
@@ -197,9 +200,12 @@ def main():
     exe = EXES[scenario.pop("Exe", "dx11")]
     extra_args = scenario.pop("Args", [])
     patch = scenario.pop("Patch", exe == EXES["dx11"])
+    user_options_file = scenario.pop("UserOptionsFile", None)
 
     install(scenario, test)
     backup_options()
+    if user_options_file:
+        shutil.copyfile(user_options_file, os.path.join(USER_DIR, "UserOptions.txt"))
     for filename, changes in options.items():
         if changes:
             set_options(filename, changes)

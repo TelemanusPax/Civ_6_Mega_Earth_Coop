@@ -42,7 +42,13 @@ namespace MegaEarthCoop
             var text = File.Exists(GameInstall.UserOptions) ? File.ReadAllText(GameInstall.UserOptions) : "";
             var match = Line.Match(text);
             if (match.Success) text = text.Substring(0, match.Index) + "LobbyZone " + value + text.Substring(match.Index + match.Length);
-            else text += "\n[Multiplayer]\nLobbyZone " + value + "\n"; // the game has not been started on this PC yet
+            else
+            {
+                // The game has not been started on this PC yet. A file without the game's version line counts as
+                // outdated, and the game would replace it with its defaults before reading the zone.
+                if (text.Trim().Length == 0) text = ";Altering this number will cause the app to overwrite this file with defaults\nVersion 1\n";
+                text += "\n[Multiplayer]\nLobbyZone " + value + "\n";
+            }
             Directory.CreateDirectory(Path.GetDirectoryName(GameInstall.UserOptions));
             File.WriteAllText(GameInstall.UserOptions, text, new UTF8Encoding(false));
             return match.Groups["value"].Value;
