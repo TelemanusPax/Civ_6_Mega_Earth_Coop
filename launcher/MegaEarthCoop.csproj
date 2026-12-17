@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <!-- Part of Windows 10 and 11, so players have nothing to install. -->
+    <TargetFramework>net48</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>MegaEarthCoop</AssemblyName>
+    <RootNamespace>MegaEarthCoop</RootNamespace>
+    <DebugType>embedded</DebugType>
+    <!-- Error messages name the source files without the path of the PC that built the program. -->
+    <PathMap>$(MSBuildProjectDirectory)=launcher</PathMap>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="engine\CivilizationVI.txt" LogicalName="engine.txt" />
+    <Reference Include="System.IO.Compression" />
+  </ItemGroup>
+
+</Project>

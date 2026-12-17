@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="ccdef404-cd68-48a8-bfd2-8a677593149b" version="1">
+  <Properties>
+    <Name>Mega Earth Co-op: Map</Name>
+    <Teaser>Giant 230x116 Earth with True Start Locations</Teaser>
+    <Description>The YnAMP - Largest Earth map, ported to the current version of Civilization VI with Gathering Storm. Original map by Gedemon, map data by Genghis Kai.</Description>
+    <Authors>Mega Earth Co-op, Gedemon, Genghis Kai</Authors>
+    <CompatibleVersions>2.0</CompatibleVersions>
+    <AffectsSavedGames>1</AffectsSavedGames>
+  </Properties>
+  <Dependencies>
+    <Mod id="4873eb62-8ccc-4574-b784-dda455e74e68" title="Expansion: Gathering Storm" />
+  </Dependencies>
+  <FrontEndActions>
+    <UpdateDatabase id="MegaEarthMap_Config">
+      <File>Config/Config.sql</File>
+    </UpdateDatabase>
+    <UpdateText id="MegaEarthMap_FrontEndText">
+      <File>Text/Text.sql</File>
+    </UpdateText>
+  </FrontEndActions>
+  <InGameActions>
+    <UpdateDatabase id="MegaEarthMap_Gameplay">
+      <File>Data/Gameplay.sql</File>
+    </UpdateDatabase>
+    <UpdateText id="MegaEarthMap_InGameText">
+      <File>Text/Text.sql</File>
+    </UpdateText>
+  </InGameActions>
+  <Files>
+    <File>Config/Config.sql</File>
+    <File>Data/Gameplay.sql</File>
+    <File>Maps/MegaEarth.Civ6Map</File>
+    <File>Maps/MegaEarth.lua</File>
+    <File>Text/Text.sql</File>
+  </Files>
+</Mod>

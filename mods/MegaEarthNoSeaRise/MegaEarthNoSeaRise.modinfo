@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="d09f0bda-1794-45a1-8f1f-32d011e16961" version="1">
+  <Properties>
+    <Name>Mega Earth Co-op: No Sea Level Rise</Name>
+    <Teaser>Climate change never floods the coasts</Teaser>
+    <Description>The sea level stays the same for the whole game, so no coastal tile is ever flooded or lost. The rest of climate change still happens: polar ice melts, and storms, river floods and droughts get worse.</Description>
+    <Authors>Mega Earth Co-op</Authors>
+    <CompatibleVersions>2.0</CompatibleVersions>
+    <AffectsSavedGames>1</AffectsSavedGames>
+  </Properties>
+  <Dependencies>
+    <Mod id="4873eb62-8ccc-4574-b784-dda455e74e68" title="Expansion: Gathering Storm" />
+  </Dependencies>
+  <InGameActions>
+    <UpdateDatabase id="MegaEarthNoSeaRise_Data">
+      <Properties><LoadOrder>1000</LoadOrder></Properties>
+      <File>SeaLevel.sql</File>
+    </UpdateDatabase>
+    <UpdateText id="MegaEarthNoSeaRise_Text">
+      <Properties><LoadOrder>1000</LoadOrder></Properties>
+      <File>Text.sql</File>
+    </UpdateText>
+  </InGameActions>
+  <Files>
+    <File>SeaLevel.sql</File>
+    <File>Text.sql</File>
+  </Files>
+</Mod>

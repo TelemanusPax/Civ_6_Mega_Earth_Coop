@@ -1,0 +1,1 @@
+MegaEarthTestConfig = { AutoplayTurns = 0 };

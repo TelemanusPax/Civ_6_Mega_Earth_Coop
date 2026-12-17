@@ -1,0 +1,237 @@
+# Places in CivilizationVI.exe (DirectX 11) that the launcher changes in memory while the game starts.
+# docs/engine-limits.md explains why. All numbers are hexadecimal; addresses count from the start of the program.
+#
+#   number  <address> <old> <new>                             a constant
+#   ref     <address> <array> <offset> <from> <divide by>     a distance to one of the arrays that move
+#   copy    <address> <length>                                a function that gets a changed copy ...
+#   copyref / copycall                                        ... with these distances and calls adjusted ...
+#   caller  <address>                                         ... and is used by these callers
+
+version 1.0.12.74 (1331792)
+timestamp 6AF3BD12
+base 140000000
+capacity 10000
+
+# The next free number of the resource list. The change is only safe while nothing is in the list yet.
+next 23B8D00
+
+array counters 23B8D80 4
+array entries 23D9E40 28
+array descriptions 251A280 48
+
+# Flag bit that overlaps the block number
+number AB633D 1000 0
+number AB650E 1000 0
+
+# Block number mask
+number AB6390 FFF 1FFF
+number AB6561 FFF 1FFF
+number AB47FF FFF 1FFF
+number AB5062 FFF 1FFF
+number AB5325 FFF 1FFF
+number AB6273 FFF 1FFF
+
+# List limit
+number 940B4E 8000 10000
+number 95EBAB 8000 10000
+
+# Size of the cleared entries
+number 93FF95 140000 280000
+number 95D5DA 140000 280000
+
+# Size of the cleared counters
+number 93FFEB 20000 40000
+number 95D5FC 20000 40000
+
+# Everything that reads or writes the three arrays
+ref 93FFD1 entries 0 23B8D00 1
+ref 93FFE3 counters 0 23B8D00 1
+ref 94052F counters 0 23B8D00 1
+ref 940537 counters 0 23B8D00 1
+ref 940C24 counters 0 23B8D00 1
+ref 9426DB entries 8 23B8D00 1
+ref 9426E7 entries 8 23B8D00 1
+ref 942957 descriptions 0 0 1
+ref 942975 descriptions 0 0 1
+ref 94298B entries 0 0 1
+ref 942997 entries 0 0 1
+ref 942EE6 descriptions 28 0 1
+ref 942EF2 descriptions 28 0 1
+ref 945795 descriptions 0 23B8D00 40
+ref 945831 entries 1C 23B8D00 1
+ref 94583E entries 18 23B8D00 1
+ref 945847 entries 1A 23B8D00 1
+ref 945853 entries 20 23B8D00 1
+ref 945863 entries 1E 23B8D00 1
+ref 94586C entries 22 23B8D00 1
+ref 945874 entries 8 23B8D00 1
+ref 94587C entries 0 23B8D00 1
+ref 945884 entries 10 23B8D00 1
+ref 945AB2 entries 0 0 1
+ref 945ABC descriptions 0 0 1
+ref 945AC3 entries 0 0 1
+ref 945ACA descriptions 0 0 1
+ref 946740 descriptions 0 23B8D00 1
+ref 9467E6 entries 18 23B8D00 1
+ref 9467F4 entries 1A 23B8D00 1
+ref 9467FD entries 1C 23B8D00 1
+ref 946809 entries 20 23B8D00 1
+ref 94681A entries 1E 23B8D00 1
+ref 946828 entries 22 23B8D00 1
+ref 946878 entries 8 23B8D00 1
+ref 946928 entries 0 23B8D00 1
+ref 94696E entries 10 23B8D00 1
+ref 946E04 entries 0 23B8D00 1
+ref 946E10 entries 10 23B8D00 1
+ref 946E17 descriptions 0 23B8D00 40
+ref 946E1F entries 8 23B8D00 1
+ref 9472CB entries 0 23B8D00 1
+ref 9472DB entries 10 23B8D00 1
+ref 9472E5 entries 8 23B8D00 1
+ref 9472F0 descriptions 0 23B8D00 1
+ref 9473D3 descriptions 10 23B8D00 1
+ref 9473E3 descriptions 18 23B8D00 1
+ref 9473EE descriptions 1C 23B8D00 1
+ref 9473FD descriptions 4 23B8D00 1
+ref 947409 descriptions 8 23B8D00 1
+ref 947415 descriptions 3 23B8D00 1
+ref 94741E descriptions 20 23B8D00 1
+ref 94742A descriptions 0 23B8D00 1
+ref 94743F descriptions 28 23B8D00 1
+ref 947615 entries 0 23B8D00 1
+ref 947622 descriptions 28 23B8D00 1
+ref 947BC1 entries 0 23B8D00 1
+ref 947BC8 descriptions 0 23B8D00 40
+ref 947BD0 entries 8 23B8D00 1
+ref 9488B6 entries 0 23B8D00 1
+ref 9488BD descriptions 0 23B8D00 40
+ref 9488CD entries 10 23B8D00 1
+ref 9488D9 entries 8 23B8D00 1
+ref 948B6A descriptions 0 0 1
+ref 948B82 entries 0 0 1
+ref 948B92 entries 8 0 1
+ref 948B9D entries 10 0 1
+ref 949453 entries 0 0 1
+ref 949493 entries 10 0 1
+ref 9497A4 descriptions 28 0 1
+ref 94A3B9 entries 0 0 1
+ref 94A43D entries 10 0 1
+ref 94A49E entries 8 0 1
+ref 94DB44 entries 0 23B8D00 1
+ref 94DB7D descriptions 28 23B8D00 1
+ref 94DB8F descriptions 1C 23B8D00 1
+ref 94DBAA descriptions 30 23B8D00 1
+ref 94DBB4 descriptions 28 23B8D00 1
+ref 94DBC5 descriptions 1C 23B8D00 1
+ref 94DC12 counters 0 23B8D00 1
+ref 94DC3B descriptions 0 23B8D00 8
+ref 951900 descriptions 28 951904 1
+ref 9519AA descriptions 28 23B8D00 1
+ref 951AA5 descriptions 1C 23B8D00 1
+ref 951AAF descriptions 20 23B8D00 1
+ref 951AC4 descriptions A 23B8D00 1
+ref 951AD0 descriptions 8 23B8D00 1
+ref 951ADB descriptions 4 23B8D00 1
+ref 951B40 descriptions 0 951B44 1
+ref 954BC6 counters 0 23B8D00 1
+ref 95529D entries 0 23B8D00 1
+ref 9552B0 entries 0 23B8D00 1
+ref 9552B8 entries 10 23B8D00 1
+ref 9552CB entries 10 23B8D00 1
+ref 9552D3 entries 8 23B8D00 1
+ref 9552E6 entries 8 23B8D00 1
+ref 9552FA descriptions 28 23B8D00 1
+ref 95530D descriptions 28 23B8D00 1
+ref 95568C entries 0 23B8D00 1
+ref 95569F entries 0 23B8D00 1
+ref 9556A7 entries 10 23B8D00 1
+ref 9556BA entries 10 23B8D00 1
+ref 9556C9 descriptions 28 23B8D00 1
+ref 9556DB descriptions 28 23B8D00 1
+ref 9556E3 entries 8 23B8D00 1
+ref 9556F6 entries 8 23B8D00 1
+ref 9557EA descriptions 4 23B8D00 1
+ref 9557F5 descriptions 8 23B8D00 1
+ref 955804 descriptions 3 23B8D00 1
+ref 955816 descriptions 1C 23B8D00 1
+ref 955821 descriptions 1 23B8D00 1
+ref 955830 descriptions 2 23B8D00 1
+ref 955881 entries 0 23B8D00 1
+ref 955894 entries 0 23B8D00 1
+ref 95589C entries 10 23B8D00 1
+ref 9558AF entries 10 23B8D00 1
+ref 9558B7 descriptions 28 23B8D00 1
+ref 9558CA descriptions 28 23B8D00 1
+ref 9558D2 entries 8 23B8D00 1
+ref 9558E5 entries 8 23B8D00 1
+ref 9558EE descriptions C 23B8D00 1
+ref 9558FA descriptions 20 23B8D00 1
+ref 9559EB entries 0 23B8D00 1
+ref 9559FE entries 0 23B8D00 1
+ref 955A06 entries 10 23B8D00 1
+ref 955A19 entries 10 23B8D00 1
+ref 955A2D descriptions 28 23B8D00 1
+ref 955A40 descriptions 28 23B8D00 1
+ref 955A48 entries 8 23B8D00 1
+ref 955A5B entries 8 23B8D00 1
+ref 955B14 descriptions 4 23B8D00 1
+ref 955B23 descriptions 8 23B8D00 1
+ref 955B36 descriptions 3 23B8D00 1
+ref 955B4B descriptions 1C 23B8D00 1
+ref 955B5A descriptions 3 23B8D00 1
+ref 955B62 descriptions 28 23B8D00 1
+ref 955C90 entries 0 23B8D00 1
+ref 955CA3 entries 0 23B8D00 1
+ref 955CAB entries 10 23B8D00 1
+ref 955CBE entries 10 23B8D00 1
+ref 955CC6 descriptions 28 23B8D00 1
+ref 955CD9 descriptions 28 23B8D00 1
+ref 955CE1 entries 8 23B8D00 1
+ref 955CF4 entries 8 23B8D00 1
+ref 955CFD descriptions 40 23B8D00 1
+ref 955DAB entries 0 23B8D00 1
+ref 955DBE entries 0 23B8D00 1
+ref 955DC6 entries 10 23B8D00 1
+ref 955DD9 entries 10 23B8D00 1
+ref 955DED descriptions 28 23B8D00 1
+ref 955E00 descriptions 28 23B8D00 1
+ref 955E08 entries 8 23B8D00 1
+ref 955E1B entries 8 23B8D00 1
+ref 955E24 descriptions 40 23B8D00 1
+ref 955EDB entries 0 23B8D00 1
+ref 955EEE entries 0 23B8D00 1
+ref 955EF6 entries 10 23B8D00 1
+ref 955F09 entries 10 23B8D00 1
+ref 955F18 descriptions 28 23B8D00 1
+ref 955F2A descriptions 28 23B8D00 1
+ref 955F32 entries 8 23B8D00 1
+ref 955F45 entries 8 23B8D00 1
+ref 958031 descriptions 28 0 1
+ref 958081 descriptions 28 0 1
+ref 95A0D9 entries 8 23B8D00 1
+ref 95A0E5 entries 8 23B8D00 1
+ref 95B9ED entries 8 0 1
+ref 95B9F9 entries 18 0 1
+ref 95BA06 entries 1A 0 1
+ref 95BA13 entries 20 0 1
+ref 95BA20 entries 1E 0 1
+ref 95BA85 entries 10 0 1
+ref 95BCDB entries 0 95BCDF 1
+ref 95CBB7 counters 0 0 1
+ref 95CDC7 counters 0 0 1
+ref 95CDD1 counters 0 0 1
+ref 95D5E8 entries 0 95D5EC 1
+ref 95D5F6 counters 0 95D5FA 1
+ref 95EBD2 counters 0 23B8D00 1
+ref 95F7B5 descriptions 28 95F7B9 1
+ref 95F9A0 descriptions 0 0 1
+ref 95FD58 descriptions 18 23B8D00 1
+ref 95FD68 descriptions 28 23B8D00 1
+
+# Releasing a resource. The original function also serves another list, so it stays as it is.
+copy 956800 C7
+copyref 956845 counters 0 23B8D00 1
+copyref 95684E counters 0 23B8D00 1
+copycall 95688E 958340
+caller 947721
+caller 956B51

@@ -1,0 +1,12 @@
+# Generated on each PC from the game's own files; never commit Firaxis code.
+mods/MegaEarthLobby/UI/StagingRoom.lua
+__pycache__/
+*.pyc
+/build/
+/dist/
+/.settings-backup/
+/.settings-backup.tmp/
+/.settings-original/
+mods/MegaEarthUnits/ArtDefs/
+launcher/bin/
+launcher/obj/

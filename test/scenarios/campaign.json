@@ -1,0 +1,16 @@
+{
+ "Mode": "HOST",
+ "LobbyMode": "STANDARD_LAN",
+ "Room": "test",
+ "Zone": 77777,
+ "Version": "test",
+ "Humans": 2,
+ "SameTeam": true,
+ "AICount": 25,
+ "AIDifficulty": "DIFFICULTY_PRINCE",
+ "Options": [["GameSpeeds", "GAMESPEED_MEGATEST"], ["CityStateCount", 20]],
+ "Mods": ["43728256-df3a-42b6-b3f7-dd453395704b"],
+ "Test": {"AutoplayTurns": 4},
+ "AppOptions": {"PlayIntroVideo": 0, "EnableAudio": 0, "EnableBugCollection": 0},
+ "UserOptions": {"LobbyZone": 77777}
+}

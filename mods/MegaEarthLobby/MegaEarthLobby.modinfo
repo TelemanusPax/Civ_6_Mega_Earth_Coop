@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="7ab2c11d-f99a-451f-8e1b-f7ece91df41c" version="1">
+  <Properties>
+    <Name>Mega Earth Co-op: Lobby</Name>
+    <Teaser>More AI slots in multiplayer and automatic lobby setup</Teaser>
+    <Description>Raises the multiplayer lobby limit of 12 players and lets the Mega Earth launcher set up the lobby. Main menu only: it changes nothing inside a running game.</Description>
+    <Authors>Mega Earth Co-op</Authors>
+    <CompatibleVersions>2.0</CompatibleVersions>
+    <AffectsSavedGames>0</AffectsSavedGames>
+  </Properties>
+  <FrontEndActions>
+    <ImportFiles id="MegaEarthLobby_Screens">
+      <Properties>
+        <LoadOrder>500</LoadOrder>
+      </Properties>
+      <File>UI/MegaEarthLineup.lua</File>
+      <File>UI/MegaEarthSetup.lua</File>
+      <File>UI/MegaEarthTicket.lua</File>
+      <File>UI/StagingRoom.lua</File>
+      <File>UI/Test.lua</File>
+      <File>UI/Test.xml</File>
+    </ImportFiles>
+  </FrontEndActions>
+  <Files>
+    <File>UI/MegaEarthLineup.lua</File>
+    <File>UI/MegaEarthSetup.lua</File>
+    <File>UI/MegaEarthTicket.lua</File>
+    <File>UI/StagingRoom.lua</File>
+    <File>UI/Test.lua</File>
+    <File>UI/Test.xml</File>
+  </Files>
+</Mod>

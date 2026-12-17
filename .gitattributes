@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.Civ6Map binary
+*.exe binary
+*.png binary

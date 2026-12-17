@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="54f26ee2-26f6-479c-85f3-7f7199ca254b" version="1">
+  <Properties>
+    <Name>Mega Earth Co-op: Rules</Name>
+    <Teaser>The rules of six Workshop mods, rebuilt for multiplayer with Gathering Storm</Teaser>
+    <Description>Longer eras, faster units, no strategic resource upkeep, no loyalty, removable districts and an optional last era. Each rule has a switch in the advanced game setup. Based on Extended Eras (p0kiehl, Zee), More Movement (p0kiehl), Remove Maintenance Costs (thecheat789), Disable Loyalty (T1meLord), Removable Districts (TC, qqqbbb) and Real Era Stop (Infixo).</Description>
+    <Authors>Mega Earth Co-op</Authors>
+    <CompatibleVersions>2.0</CompatibleVersions>
+    <AffectsSavedGames>1</AffectsSavedGames>
+  </Properties>
+  <Dependencies>
+    <Mod id="4873eb62-8ccc-4574-b784-dda455e74e68" title="Expansion: Gathering Storm" />
+  </Dependencies>
+  <References>
+    <Mod id="ccdef404-cd68-48a8-bfd2-8a677593149b" title="Mega Earth Co-op: Map" />
+  </References>
+  <ActionCriteria>
+    <Criteria id="Eras">
+      <ConfigurationValueMatches>
+        <Group>Game</Group>
+        <ConfigurationId>MEGAEARTH_ERAS</ConfigurationId>
+        <Value>1</Value>
+      </ConfigurationValueMatches>
+    </Criteria>
+    <Criteria id="Movement">
+      <ConfigurationValueMatches>
+        <Group>Game</Group>
+        <ConfigurationId>MEGAEARTH_MOVEMENT</ConfigurationId>
+        <Value>1</Value>
+      </ConfigurationValueMatches>
+    </Criteria>
+    <Criteria id="Upkeep">
+      <ConfigurationValueMatches>
+        <Group>Game</Group>
+        <ConfigurationId>MEGAEARTH_UPKEEP</ConfigurationId>
+        <Value>1</Value>
+      </ConfigurationValueMatches>
+    </Criteria>
+    <Criteria id="Loyalty">
+      <ConfigurationValueMatches>
+        <Group>Game</Group>
+        <ConfigurationId>MEGAEARTH_LOYALTY</ConfigurationId>
+        <Value>1</Value>
+      </ConfigurationValueMatches>
+    </Criteria>
+    <Criteria id="Districts">
+      <ConfigurationValueMatches>
+        <Group>Game</Group>
+        <ConfigurationId>MEGAEARTH_DISTRICTS</ConfigurationId>
+        <Value>1</Value>
+      </ConfigurationValueMatches>
+    </Criteria>
+    <Criteria id="LastEraClassical">
+      <ConfigurationValueMatches>
+        <Group>Game</Group>
+        <ConfigurationId>MEGAEARTH_LAST_ERA</ConfigurationId>
+        <Value>2</Value>
+      </ConfigurationValueMatches>
+    </Criteria>
+    <Criteria id="LastEraMedieval">
+      <ConfigurationValueMatches>
+        <Group>Game</Group>
+        <ConfigurationId>MEGAEARTH_LAST_ERA</ConfigurationId>
+        <Value>3</Value>
+      </ConfigurationValueMatches>
+    </Criteria>
+    <Criteria id="LastEraRenaissance">
+      <ConfigurationValueMatches>
+        <Group>Game</Group>
+        <ConfigurationId>MEGAEARTH_LAST_ERA</ConfigurationId>
+        <Value>4</Value>
+      </ConfigurationValueMatches>
+    </Criteria>
+    <Criteria id="LastEraIndustrial">
+      <ConfigurationValueMatches>
+        <Group>Game</Group>
+        <ConfigurationId>MEGAEARTH_LAST_ERA</ConfigurationId>
+        <Value>5</Value>
+      </ConfigurationValueMatches>
+    </Criteria>
+    <Criteria id="LastEraModern">
+      <ConfigurationValueMatches>
+        <Group>Game</Group>
+        <ConfigurationId>MEGAEARTH_LAST_ERA</ConfigurationId>
+        <Value>6</Value>
+      </ConfigurationValueMatches>
+    </Criteria>
+    <Criteria id="LastEraAtomic">
+      <ConfigurationValueMatches>
+        <Group>Game</Group>
+        <ConfigurationId>MEGAEARTH_LAST_ERA</ConfigurationId>
+        <Value>7</Value>
+      </ConfigurationValueMatches>
+    </Criteria>
+    <Criteria id="LastEraInformation">
+      <ConfigurationValueMatches>
+        <Group>Game</Group>
+        <ConfigurationId>MEGAEARTH_LAST_ERA</ConfigurationId>
+        <Value>8</Value>
+      </ConfigurationValueMatches>
+    </Criteria>
+  </ActionCriteria>
+  <FrontEndActions>
+    <UpdateDatabase id="MegaEarthRules_Options">
+      <File>Config/Options.sql</File>
+    </UpdateDatabase>
+    <UpdateText id="MegaEarthRules_OptionsText">
+      <File>Text/Options.sql</File>
+    </UpdateText>
+  </FrontEndActions>
+  <InGameActions>
+    <UpdateDatabase id="MegaEarthRules_Eras" criteria="Eras">
+      <Properties><LoadOrder>1000</LoadOrder></Properties>
+      <File>Data/Eras.sql</File>
+    </UpdateDatabase>
+    <UpdateDatabase id="MegaEarthRules_Movement" criteria="Movement">
+      <Properties><LoadOrder>1000</LoadOrder></Properties>
+      <File>Data/Movement.sql</File>
+    </UpdateDatabase>
+    <UpdateDatabase id="MegaEarthRules_Upkeep" criteria="Upkeep">
+      <Properties><LoadOrder>1000</LoadOrder></Properties>
+      <File>Data/Upkeep.sql</File>
+    </UpdateDatabase>
+    <UpdateDatabase id="MegaEarthRules_Loyalty" criteria="Loyalty">
+      <Properties><LoadOrder>1000</LoadOrder></Properties>
+      <File>Data/Loyalty.sql</File>
+    </UpdateDatabase>
+    <UpdateDatabase id="MegaEarthRules_Districts" criteria="Districts">
+      <Properties><LoadOrder>1010</LoadOrder></Properties>
+      <File>Data/Districts.sql</File>
+    </UpdateDatabase>
+    <UpdateDatabase id="MegaEarthRules_LastEraClassical" criteria="LastEraClassical">
+      <Properties><LoadOrder>20000</LoadOrder></Properties>
+      <File>Data/LastEra/Classical.sql</File>
+      <File>Data/LastEra/Stop.sql</File>
+    </UpdateDatabase>
+    <UpdateDatabase id="MegaEarthRules_LastEraMedieval" criteria="LastEraMedieval">
+      <Properties><LoadOrder>20000</LoadOrder></Properties>
+      <File>Data/LastEra/Medieval.sql</File>
+      <File>Data/LastEra/Stop.sql</File>
+    </UpdateDatabase>
+    <UpdateDatabase id="MegaEarthRules_LastEraRenaissance" criteria="LastEraRenaissance">
+      <Properties><LoadOrder>20000</LoadOrder></Properties>
+      <File>Data/LastEra/Renaissance.sql</File>
+      <File>Data/LastEra/Stop.sql</File>
+    </UpdateDatabase>
+    <UpdateDatabase id="MegaEarthRules_LastEraIndustrial" criteria="LastEraIndustrial">
+      <Properties><LoadOrder>20000</LoadOrder></Properties>
+      <File>Data/LastEra/Industrial.sql</File>
+      <File>Data/LastEra/Stop.sql</File>
+    </UpdateDatabase>
+    <UpdateDatabase id="MegaEarthRules_LastEraModern" criteria="LastEraModern">
+      <Properties><LoadOrder>20000</LoadOrder></Properties>
+      <File>Data/LastEra/Modern.sql</File>
+      <File>Data/LastEra/Stop.sql</File>
+    </UpdateDatabase>
+    <UpdateDatabase id="MegaEarthRules_LastEraAtomic" criteria="LastEraAtomic">
+      <Properties><LoadOrder>20000</LoadOrder></Properties>
+      <File>Data/LastEra/Atomic.sql</File>
+      <File>Data/LastEra/Stop.sql</File>
+    </UpdateDatabase>
+    <UpdateDatabase id="MegaEarthRules_LastEraInformation" criteria="LastEraInformation">
+      <Properties><LoadOrder>20000</LoadOrder></Properties>
+      <File>Data/LastEra/Information.sql</File>
+      <File>Data/LastEra/Stop.sql</File>
+    </UpdateDatabase>
+    <UpdateText id="MegaEarthRules_ErasText" criteria="Eras">
+      <Properties><LoadOrder>1000</LoadOrder></Properties>
+      <File>Text/Eras.sql</File>
+    </UpdateText>
+    <UpdateText id="MegaEarthRules_DistrictsText" criteria="Districts">
+      <Properties><LoadOrder>1000</LoadOrder></Properties>
+      <File>Text/Districts.sql</File>
+    </UpdateText>
+    <UpdateIcons id="MegaEarthRules_DistrictIcons" criteria="Districts">
+      <Properties><LoadOrder>1000</LoadOrder></Properties>
+      <File>Icons/MegaEarthDistrictIcons.xml</File>
+    </UpdateIcons>
+    <AddGameplayScripts id="MegaEarthRules_DistrictScript" criteria="Districts">
+      <File>Scripts/RemoveDistrictGameplay.lua</File>
+    </AddGameplayScripts>
+    <AddUserInterfaces id="MegaEarthRules_DistrictUI" criteria="Districts">
+      <Properties><Context>InGame</Context></Properties>
+      <File>UI/RemoveDistrict.xml</File>
+    </AddUserInterfaces>
+  </InGameActions>
+  <Files>
+    <File>Config/Options.sql</File>
+    <File>Data/Districts.sql</File>
+    <File>Data/Eras.sql</File>
+    <File>Data/LastEra/Atomic.sql</File>
+    <File>Data/LastEra/Classical.sql</File>
+    <File>Data/LastEra/Industrial.sql</File>
+    <File>Data/LastEra/Information.sql</File>
+    <File>Data/LastEra/Medieval.sql</File>
+    <File>Data/LastEra/Modern.sql</File>
+    <File>Data/LastEra/Renaissance.sql</File>
+    <File>Data/LastEra/Stop.sql</File>
+    <File>Data/Loyalty.sql</File>
+    <File>Data/Movement.sql</File>
+    <File>Data/Upkeep.sql</File>
+    <File>Icons/MegaEarthDistrictIcons.xml</File>
+    <File>Scripts/RemoveDistrictGameplay.lua</File>
+    <File>Text/Districts.sql</File>
+    <File>Text/Eras.sql</File>
+    <File>Text/Options.sql</File>
+    <File>UI/RemoveDistrict.lua</File>
+    <File>UI/RemoveDistrict.xml</File>
+  </Files>
+</Mod>

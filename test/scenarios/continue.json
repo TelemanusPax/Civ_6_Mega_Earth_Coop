@@ -1,0 +1,11 @@
+{
+ "Mode": "HOST",
+ "LobbyMode": "STANDARD_LAN",
+ "Room": "test",
+ "Zone": 77777,
+ "Version": "test",
+ "SavedGame": "MegaEarthTest C100",
+ "Test": {"AutoplayTurns": 0},
+ "AppOptions": {"PlayIntroVideo": 0, "EnableAudio": 0, "EnableBugCollection": 0},
+ "UserOptions": {"LobbyZone": 77777}
+}

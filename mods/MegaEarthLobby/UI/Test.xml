@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Mega Earth Co-op: one line on the main menu that says what the autopilot (Test.lua) is doing. -->
+<Context Name="Test">
+	<Grid ID="Status" Anchor="C,B" Offset="0,40" Size="auto,auto" AutoSizePadding="60,24" Style="DropShadow2" Color="0,0,0,200" Hidden="1">
+		<Label ID="StatusText" Anchor="C,C" Style="FontNormal20" WrapWidth="760" Align="C" />
+	</Grid>
+</Context>

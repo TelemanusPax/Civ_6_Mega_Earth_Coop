@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="288c0f4d-91a3-48ae-8a5d-1e67a227cc61" version="1">
+  <Properties>
+    <Name>Mega Earth Co-op: Smooth Turns</Name>
+    <Teaser>Shorter waits for the AI turns on the giant map</Teaser>
+    <Description>While the computer players take their turns, units on screen move and fight in quick mode, so the AI turns do not wait for animations. Each player's own settings are back for their own turn.</Description>
+    <Authors>Mega Earth Co-op</Authors>
+    <CompatibleVersions>2.0</CompatibleVersions>
+    <AffectsSavedGames>1</AffectsSavedGames>
+  </Properties>
+  <InGameActions>
+    <AddUserInterfaces id="MegaEarthSmoothTurns_QuickAITurns">
+      <Properties><Context>InGame</Context></Properties>
+      <File>UI/QuickAITurns.xml</File>
+    </AddUserInterfaces>
+    <ImportFiles id="MegaEarthSmoothTurns_Import">
+      <File>UI/QuickAITurns.lua</File>
+    </ImportFiles>
+  </InGameActions>
+  <Files>
+    <File>UI/QuickAITurns.lua</File>
+    <File>UI/QuickAITurns.xml</File>
+  </Files>
+</Mod>

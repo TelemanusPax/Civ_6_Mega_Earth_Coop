@@ -1,0 +1,233 @@
+# Unit sizes and formations, based on the R.E.D. Modpack by Gedemon, with its Rise and Fall version
+# by GeloDGreat and its Gathering Storm version by Gedemon.
+#
+# The launcher applies this table to the game's own art files and writes ArtDefs/Units.artdef from
+# them on each PC. So everything that is not in this table stays exactly as it is in the installed
+# version of the game, and no file of the game has to be in this repository.
+#
+# formation <name> [like <existing formation>] <value>=<number> ...
+# unit <unit> <formation> <figure>*<how many>@<size> ...
+
+formation Warrior SpacingX=9 SpacingY=7
+formation Scattered SpacingX=12 SpacingY=8 StaggerIncrement=1 MemberRandomness=0.175 FirstRowWidth=4
+formation Horsemen SpacingX=12 FirstRowWidth=3
+formation Naval SpacingX=12 Layout=Block
+formation Redcoat SpacingX=9.5 SpacingY=9.5 StaggerIncrement=-1 FirstRowWidth=7
+formation Slinger SpacingX=7 SpacingY=6 PerRowIncrement=0 StaggerIncrement=1 MemberRandomness=0.5 FirstRowWidth=5
+formation ModernArmor SpacingX=25 SpacingY=25 YOffsetIsCurved=true MemberRandomness=0.75 FirstRowWidth=3 ArcSize=200
+formation Infantry SpacingX=10 SpacingY=11 YOffsetIncrement=0 StaggerIncrement=0 MemberRandomness=0.75 FirstRowWidth=5
+formation Swordsman SpacingX=10 SpacingY=7 YOffsetIncrement=5 StaggerIncrement=5
+formation Artillery SpacingX=18 SpacingY=10 StaggerIncrement=-1 MemberRandomness=0.25 FirstRowWidth=3
+formation Catapult SpacingX=15 StaggerIncrement=-1 FirstRowWidth=3
+formation MachineGun SpacingX=23 SpacingY=15 YOffsetIncrement=5 YOffsetIsCurved=true StaggerIncrement=-1 MemberRandomness=0.35 FirstRowWidth=3
+formation Pikeman SpacingX=8.75 SpacingY=9.75 StaggerIncrement=-1 FirstRowWidth=8
+formation Galley SpacingX=24 StaggerIncrement=1 MemberRandomness=3 FirstRowWidth=3 FacingBlend=0.1 ArcSize=200
+formation Helicopter like Warrior SpacingX=37 SpacingY=38 YOffsetIncrement=0 YOffsetIsCurved=true StaggerIncrement=1 MemberRandomness=0.15 ArcSize=200
+formation InLine like Warrior SpacingX=5 SpacingY=28 YOffsetIncrement=0 YOffsetIsCurved=true StaggerIncrement=0 MemberRandomness=0.15
+formation Legion like Warrior SpacingX=7.5 SpacingY=7.5 YOffsetIncrement=0 StaggerIncrement=0 FirstRowWidth=4
+formation HeavyCavalry like Warrior SpacingX=24 SpacingY=15 PerRowIncrement=2 YOffsetIncrement=20 YOffsetIsCurved=true StaggerIncrement=1 MemberRandomness=3 FirstRowWidth=3 Layout=RowArc FacingBlend=0.1 ArcSize=200 CanMirrorFrontToBack=false
+
+unit UNIT_GURU                            Scattered           Guru*4@0.5
+unit UNIT_WARRIOR_MONK                    Warrior             WarriorMonk*4@0.5
+unit UNIT_WARRIOR                         Warrior             Warrior*12@0.5
+unit UNIT_LINE_INFANTRY                   Redcoat             LineInfantry*13@0.5
+unit UNIT_TREBUCHET                       Catapult            Trebuchet*3@0.5 CatapultDefender*2@0.5
+unit UNIT_MAN_AT_ARMS                     Warrior             ManAtArms*12@0.5
+unit UNIT_SCOUT                           Infantry            Scout*1@0.5 ScoutDog*1@0.5 Scout*2@0.5
+unit UNIT_SETTLER                         Settler             Settler*1@0.5 Donkey*1@0.5 SettlerBuilder*2@0.5
+unit UNIT_SLINGER                         Slinger             Slinger*10@0.5
+unit UNIT_ARCHER                          Archer              Archer*12@0.5
+unit UNIT_BUILDER                         Builder             Builder_Ancient01*1@0.5 Builder_Ancient02*1@0.5 Builder_Ancient03*1@0.5 Builder_Ancient04*1@0.5
+unit UNIT_SPEARMAN                        Scattered           Spearman*13@0.5
+unit UNIT_SWORDSMAN                       Swordsman           Swordsman*12@0.5
+unit UNIT_HORSEMAN                        Horsemen            Horseman*6@0.5
+unit UNIT_HEAVY_CHARIOT                   HeavyCavalry        HeavyChariot*3@0.5
+unit UNIT_ENGLISH_REDCOAT                 Redcoat             Redcoat*13@0.5
+unit UNIT_CARAVEL                         Galley              Caravel*3@0.5
+unit UNIT_QUADRIREME                      Naval               Quadrireme*1@0.9
+unit UNIT_ROMAN_LEGION                    Legion              RomanLegion*16@0.5
+unit UNIT_AT_CREW                         Archer              AT_Crew*4@0.5
+unit UNIT_TANK                            HeavyCavalry        Tank*3@0.75
+unit UNIT_CROSSBOWMAN                     Archer              Crossbowman*12@0.5
+unit UNIT_INFANTRY                        Infantry            Infantry*15@0.5
+unit UNIT_PIKEMAN                         Pikeman             Pikeman*15@0.5
+unit UNIT_SCYTHIAN_HORSE_ARCHER           Horsemen            SakaHorseArcher*6@0.5
+unit UNIT_SPANISH_CONQUISTADOR            Warrior             SpanishConquistador*10@0.5
+unit UNIT_AZTEC_EAGLE_WARRIOR             Warrior             EagleWarrior*12@0.5
+unit UNIT_BATTLESHIP                      Naval               Battleship*1@1.35
+unit UNIT_SIEGE_TOWER                     Warrior             SiegeTower*1@0.5
+unit UNIT_ROCKET_ARTILLERY                HeavyCavalry        RocketArtillery*2@0.65
+unit UNIT_MODERN_ARMOR                    ModernArmor         ModernArmor*2@0.75
+unit UNIT_MACHINE_GUN                     MachineGun          MachineGun*5@0.5
+unit UNIT_ARTILLERY                       Artillery           Artillery*3@0.5 ArtilleryDefender*2@0.5
+unit UNIT_MUSKETMAN                       Swordsman           Musketman*10@0.5
+unit UNIT_BIPLANE                         ModernArmor         Biplane*1@0.8
+unit UNIT_JAPANESE_SAMURAI                Archer              JapaneseSamurai*12@0.5
+unit UNIT_FRIGATE                         Galley              Frigate*2@0.56
+unit UNIT_MISSIONARY                      Warrior             Missionary*4@0.5
+unit UNIT_BATTERING_RAM                   Catapult            BatteringRam*1@0.5
+unit UNIT_BOMBER                          ModernArmor         Bomber*1@1.3
+unit UNIT_BARBARIAN_HORSEMAN              Horsemen            HorsemanBarbarian*6@0.5
+unit UNIT_BARBARIAN_HORSE_ARCHER          Horsemen            HorseArcher*6@0.5
+unit UNIT_MECHANIZED_INFANTRY             HeavyCavalry        MechanizedInfantryVehicle*3@0.75
+unit UNIT_ANTIAIR_GUN                     Scattered           AntiAir*3@0.5
+unit UNIT_MOBILE_SAM                      HeavyCavalry        SAM*2@0.75
+unit UNIT_CATAPULT                        Catapult            Catapult*3@0.5 CatapultDefender*2@0.5
+unit UNIT_FIGHTER                         ModernArmor         Fighter*1@1.6
+unit UNIT_GREEK_HOPLITE                   Legion              Hoplite*16@0.5
+unit UNIT_NORWEGIAN_BERSERKER             Swordsman           NorwegianBerzerker*12@0.5
+unit UNIT_TRADER                          InLine              Trader*1@0.5
+unit UNIT_PRIVATEER                       Naval               Privateer*1@0.58
+unit UNIT_ENGLISH_SEADOG                  Naval               EnglishSeadog*1@0.58
+unit UNIT_CAVALRY                         Horsemen            Cavalry*6@0.5
+unit UNIT_GREAT_ARTIST                    Scattered           Missionary*1@0.5
+unit UNIT_GREAT_ENGINEER                  Scattered           Missionary*1@0.5
+unit UNIT_GREAT_GENERAL                   Scattered           GreatGeneral_Classical_Male*1@0.5
+unit UNIT_GREAT_MERCHANT                  Scattered           Missionary*1@0.5
+unit UNIT_GREAT_PROPHET                   Scattered           GreatProphet*1@0.5
+unit UNIT_GREAT_ENGINEER_MALE_MODERN      Scattered           Great_Engineer_Male_Modern*1@0.5
+unit UNIT_AMERICAN_ROUGH_RIDER            Horsemen            RoughRider*6@0.5
+unit UNIT_DESTROYER                       Naval               Destroyer*1@0.95
+unit UNIT_RANGER                          Warrior             Ranger*1@0.5 ScoutDog*1@0.5 Ranger*3@0.5
+unit UNIT_ARCHAEOLOGIST                   Archer              Archaeologist*1@0.5
+unit UNIT_FIELD_CANNON                    Catapult            FieldCannon*3@0.5
+unit UNIT_RUSSIAN_COSSACK                 Horsemen            Cossack*6@0.5
+unit UNIT_KNIGHT                          Horsemen            Knight*6@0.5
+unit UNIT_HELICOPTER                      Helicopter          Helicopter*3@0.65
+unit UNIT_IRONCLAD                        Naval               Ironclad*1@0.75
+unit UNIT_AIRCRAFT_CARRIER                Naval               AircraftCarrier*1@1.25
+unit UNIT_MISSILE_CRUISER                 SingleUnitCentered  MissileCruiser*1@1.5
+unit UNIT_FRENCH_GARDE_IMPERIALE          Redcoat             FrenchGardeImperiale*13@0.5
+unit UNIT_AMERICAN_P51                    ModernArmor         P51Mustang*1@1.4
+unit UNIT_JET_FIGHTER                     ModernArmor         JetFighter*1@1
+unit UNIT_JET_BOMBER                      ModernArmor         JetBomber*1@1.35
+unit UNIT_KONGO_SHIELD_BEARER             Warrior             Ngao_Mbeda*12@0.5
+unit UNIT_APOSTLE                         Warrior             Apostle*4@0.5
+unit UNIT_INQUISITOR                      Warrior             Inquisitor*4@0.5
+unit UNIT_CHINESE_CROUCHING_TIGER         Slinger             CrouchingTiger*9@0.5
+unit UNIT_EGYPTIAN_CHARIOT_ARCHER         HeavyCavalry        MaryannuChariot*3@0.5
+unit UNIT_SPY_FEMALE                      SingleUnitCentered  Spy_Medieval_Female*1@0.5
+unit UNIT_GERMAN_UBOAT                    Naval               UBoat*1@0.45
+unit UNIT_SUBMARINE                       Naval               Submarine*1@0.45
+unit UNIT_NUCLEAR_SUBMARINE               Naval               NuclearSubmarine*1@0.85
+unit UNIT_BUILDER_MEDIEVAL                Builder             Builder_Medieval01*1@0.5 Builder_Medieval02*1@0.5 Builder_Medieval03*1@0.5 Builder_Medieval04*1@0.5
+unit UNIT_BUILDER_INDUSTRIAL              Builder             Builder_Industrial01*1@0.5 Builder_Industrial02*1@0.5 Builder_Industrial03*1@0.5 Builder_Industrial04*1@0.5
+unit UNIT_BUILDER_MODERN                  Builder             Builder_Modern01*1@0.5 Builder_Modern02*1@0.5 Builder_Modern03*1@0.5 Builder_Modern04*1@0.5
+unit UNIT_ARABIAN_MAMLUK                  Horsemen            Mamluk*6@0.5
+unit UNIT_NORWEGIAN_LONGSHIP              Galley              VikingLongship*2@0.86
+unit UNIT_TRADER_MODERN                   InLine              TraderModern*2@0.7
+unit UNIT_BOMBARD                         Catapult            Bombard*3@0.5 BombardDefender*2@0.5
+unit UNIT_INDIAN_VARU                     Scattered           Varu*4@0.5
+unit UNIT_NATURALIST                      Archer              Naturalist*1@0.5
+unit UNIT_MEDIC                           Archer              Medic_Industrial*1@0.5
+unit UNIT_MEDIC_MODERN                    Archer              Medic_Modern*1@0.5
+unit UNIT_GREAT_GENERAL_MODERN            Scattered           GreatGeneral_Modern_Male*1@0.5
+unit UNIT_SUMERIAN_WAR_CART               HeavyCavalry        WarCart*3@0.5
+unit UNIT_MILITARY_ENGINEER               Builder             CombatEngineer_Ancient01*1@0.5 CombatEngineer_Ancient02*1@0.5 CombatEngineer_Ancient03*1@0.5 CombatEngineer_Ancient04*1@0.5
+unit UNIT_MILITARY_ENGINEER_INDUSTRIAL    Builder             CombatEngineer_Industrial01*1@0.5 CombatEngineer_Industrial02*1@0.5 CombatEngineer_Industrial03*1@0.5 CombatEngineer_Industrial04*1@0.5
+unit UNIT_MILITARY_ENGINEER_MODERN        Builder             CombatEngineer_Modern01*1@0.5 CombatEngineer_Modern02*1@0.5 CombatEngineer_Modern03*1@0.5 CombatEngineer_Modern04*1@0.5
+unit UNIT_MODERN_AT                       Archer              AT_Crew_Modern*4@0.5
+unit UNIT_BRAZILIAN_MINAS_GERAES          Naval               MinasGaraes*1@1.25
+unit UNIT_GREAT_ENGINEER_FEMALE_MODERN    Scattered           Great_Engineer_Female_Modern*1@0.5
+unit UNIT_GREAT_ENGINEER_MALE             Scattered           Great_Engineer_Male_Renaissance*1@0.5
+unit UNIT_GREAT_ENGINEER_FEMALE           Scattered           Great_Engineer_Female_Renaissance*1@0.5
+unit UNIT_GREAT_ARTIST_MALE               Scattered           Great_Painter_Male_Renaissance*1@0.5
+unit UNIT_GREAT_ARTIST_FEMALE             Scattered           Great_Painter_Female_Renaissance*1@0.5
+unit UNIT_GREAT_MERCHANT_MALE             Scattered           Great_Merchant_Male_Medieval*1@0.5
+unit UNIT_GREAT_MERCHANT_FEMALE           Scattered           Great_Merchant_Female_Medieval*1@0.5
+unit UNIT_GREAT_MERCHANT_MALE_MODERN      Scattered           Great_Merchant_Male_Modern*1@0.5
+unit UNIT_GREAT_MERCHANT_FEMALE_MODERN    Scattered           Great_Merchant_Female_Modern*1@0.5
+unit UNIT_GREAT_MUSICIAN_MALE             Scattered           Great_Musician_Male_Renaissance*1@0.5
+unit UNIT_GREAT_MUSICIAN_FEMALE           Scattered           Great_Musician_Female_Renaissance*1@0.5
+unit UNIT_GREAT_MUSICIAN_MALE_INDUSTRIAL  Scattered           Great_Musician_Male_Industrial*1@0.5
+unit UNIT_GREAT_MUSICIAN_FEMALE_INDUSTRIAL Scattered           Great_Musician_Female_Industrial*1@0.5
+unit UNIT_GREAT_SCIENTIST_MALE            Scattered           Great_Scientist_Male_Classical*1@0.5
+unit UNIT_GREAT_SCIENTIST_FEMALE          Scattered           Great_Scientist_Female_Classical*1@0.5
+unit UNIT_GREAT_SCIENTIST_MALE_MODERN     Scattered           Great_Scientist_Male_Modern*1@0.5
+unit UNIT_GREAT_SCIENTIST_FEMALE_MODERN   Scattered           Great_Scientist_Female_Modern*1@0.5
+unit UNIT_GREAT_WRITER_MALE               Scattered           Great_Writer_Male_Medieval*1@0.5
+unit UNIT_GREAT_WRITER_FEMALE             Scattered           Great_Writer_Female_Medieval*1@0.5
+unit UNIT_GREAT_WRITER_MALE_MODERN        Scattered           Great_Writer_Male_Modern*1@0.5
+unit UNIT_GREAT_WRITER_FEMALE_MODERN      Scattered           Great_Writer_Female_Modern*1@0.5
+unit UNIT_SPY_FEMALE_MODERN               SingleUnitCentered  Spy_Modern_Female*1@0.5
+unit UNIT_SETTLER_MODERN                  InLine              Settler_Modern*2@0.7
+unit UNIT_ANCIENTEMBARK                   Naval               AncientEmbark*1@1
+unit UNIT_MODERNEMBARK                    Naval               ModernEmbark*1@1
+unit UNIT_GREAT_GENERAL_FEMALE            Scattered           GreatGeneral_Classical_Female*1@0.5
+unit UNIT_GREAT_GENERAL_FEMALE_MODERN     Scattered           GreatGeneral_Modern_Female*1@0.5
+unit UNIT_SPY                             SingleUnitCentered  Spy_Medieval*1@0.5
+unit UNIT_SPY_MODERN                      SingleUnitCentered  Spy_Modern*1@0.5
+unit UNIT_SCOTTISH_HIGHLANDER             Scattered           Highlander*12@0.5
+unit UNIT_DRONE                           Scattered           Drone*2@0.6
+unit UNIT_DE_ZEVEN_PROVINCIEN             Galley              DeZevenProvincien*3@0.56
+unit UNIT_ZULU_IMPI                       Scattered           Impi*12@0.5
+unit UNIT_SPEC_OPS                        Archer              SpecOpsSpotter*4@0.5 SpecOpsShooter*4@0.5
+unit UNIT_MONGOLIAN_KESHIG                Horsemen            Keshig*6@0.5
+unit UNIT_PIKE_AND_SHOT                   Scattered           PikeandShotPike*4@0.5 PikeandShotPikeDiesLast*4@0.5 PikeandShotMusket*4@0.5
+unit UNIT_KOREAN_HWACHA                   Hwacha              Hwacha*3@0.5 HwachaDefender*6@0.5
+unit UNIT_SUPPLY_CONVOY                   Horsemen            SupplyConvoy*3@0.5
+unit UNIT_MAPUCHE_MALON_RAIDER            Horsemen            MalonRaider*6@0.5
+unit UNIT_CREE_OKIHTCITAW                 Archer              Okihtcitaw*12@0.5
+unit UNIT_GEORGIAN_KHEVSURETI             Swordsman           Khevsureti*12@0.5
+unit UNIT_GIANT_DEATH_ROBOT               Artillery           GDR*1@0.6
+unit UNIT_FAMILY                          Settler             Settler*2@0.5 SettlerBuilder*2@0.5
+unit UNIT_HUNTER                          Scattered           Scout*4@0.5
+unit UNIT_CANADA_MOUNTIE                  Horsemen            Mountie*6@0.5
+unit UNIT_SWEDEN_CAROLEAN                 Redcoat             Carolean*8@0.5
+unit UNIT_SULEIMAN_JANISSARY              Archer              Janissary_XP2*10@0.5
+unit UNIT_INCA_WARAKAQ                    Slinger             WarakAq*6@0.5
+unit UNIT_MALI_MANDEKALU_CAVALRY          Horsemen            Mandekalu*6@0.5
+unit UNIT_OTTOMAN_BARBARY_CORSAIR         Naval               Barbary_Corsair*1@0.58
+unit UNIT_PHOENICIA_BIREME                Naval               Bireme*2@0.635
+unit UNIT_MAORI_TOA                       Warrior             Toa*12@0.5
+unit UNIT_CUIRASSIER                      Horsemen            Cuirassier*6@0.5
+unit UNIT_HUNGARY_BLACK_ARMY              Horsemen            BlackArmy*6@0.5
+unit UNIT_ROCK_BAND                       SingleUnitCentered  RockBand_Truck*2@0.5
+unit UNIT_HUNGARY_HUSZAR                  Horsemen            Huszar*6@0.5
+unit UNIT_COURSER                         Horsemen            Courser*6@0.5
+unit UNIT_SKIRMISHER                      Swordsman           Skirmisher*6@0.5
+unit UNIT_MODERNEMBARK_ROCKBAND           Naval               ModernEmbarkRockband*2@0.6
+
+# Units that the R.E.D. mods never covered, in the same style
+unit UNIT_WARRIOR_CITY_DEFENDER            Warrior             WarriorCityDefender*12@0.5
+unit UNIT_SWORDSMAN_CITY_DEFENDER          Swordsman           SwordsmanCityDefender*12@0.5
+unit UNIT_MUSKETMAN_CITY_DEFENDER          Swordsman           MusketmanCityDefender*10@0.5
+unit UNIT_INFANTRY_CITY_DEFENDER           Infantry            InfantryCityDefender*15@0.5
+unit UNIT_MECHANIZED_INFANTRY_CITY_DEFENDER HeavyCavalry       MechanizedInfantryVehicleCityDefender*3@0.75
+unit UNIT_BABYLONIAN_SABUM_KIBITTUM        Scattered           SabumKibittum*13@0.5
+unit UNIT_PERSIAN_IMMORTAL                 Archer              Immortal*12@0.5
+unit UNIT_MACEDONIAN_HYPASPIST             Legion              Hypaspist*16@0.5
+unit UNIT_MACEDONIAN_HETAIROI              Horsemen            Hetairoi*6@0.5
+unit UNIT_NUBIAN_PITATI                    Archer              Bedjawi*12@0.5
+unit UNIT_GAUL_GAESATAE                    Scattered           Gaesatae*12@0.5
+unit UNIT_MAYAN_HULCHE                     Slinger             Hulche*10@0.5
+unit UNIT_BYZANTINE_TAGMA                  Horsemen            Tagma*6@0.5
+unit UNIT_BYZANTINE_DROMON                 Naval               Dromon*2@0.85
+unit UNIT_KHMER_DOMREY                     Catapult            Domrey*3@0.5 CatapultDefender*2@0.5
+unit UNIT_VIETNAMESE_VOI_CHIEN             Scattered           VoiChien*4@0.5
+unit UNIT_PORTUGUESE_NAU                   Galley              Nau*3@0.4
+unit UNIT_POLISH_HUSSAR                    Horsemen            PolishHussar*6@0.5
+unit UNIT_ETHIOPIAN_OROMO_CAVALRY          Horsemen            OromoCavalry*6@0.5
+unit UNIT_COLOMBIAN_LLANERO                Horsemen            Llanero*6@0.5
+unit UNIT_COMANDANTE_GENERAL               Scattered           ComandanteGeneral*1@0.5
+unit UNIT_DIGGER                           Infantry            Digger*15@0.5
+unit UNIT_LAHORE_NIHANG                    Archer              Nihang_Composite*12@0.5
+unit UNIT_PRIEST                           Scattered           Priest*4@0.5
+unit UNIT_HIGH_PRIESTESS                   Scattered           HighPriestess*1@0.5
+unit UNIT_MEDJAY                           Swordsman           Medjay*12@0.5
+unit UNIT_SOOTHSAYER                       Catapult            Soothsayer*1@0.5 Soothsayer_Follower*2@0.5
+unit UNIT_CULTIST                          Swordsman           Cultist*4@0.5
+unit UNIT_VAMPIRE                          Swordsman           Vampire*1@0.6
+unit UNIT_MODE_ZOMBIE                      Zombie              Zombies*8@0.5
+unit UNIT_QUESTING_KNIGHT                  Horsemen            QuestingKnight*1@0.6
+unit UNIT_HERO_ARTHUR                     Horsemen            Arthur*1@0.6
+unit UNIT_HERO_ANANSI                     Slinger             Anansi*1@0.6
+unit UNIT_HERO_BEOWULF                    Warrior             Beowulf*1@0.6
+unit UNIT_HERO_HERCULES                   Warrior             Hercules*1@0.6
+unit UNIT_HERO_HIMIKO                     Scattered           Himiko*1@0.6
+unit UNIT_HERO_HIPPOLYTA                  Scattered           Hippolyta*1@0.6
+unit UNIT_HERO_HUNAHPU                    Warrior             Hunahpu*1@0.6
+unit UNIT_HERO_MULAN                      Swordsman           Mulan*1@0.6
+unit UNIT_HERO_MAUI                       Warrior             Maui*1@0.6
+unit UNIT_HERO_WUKONG                     Warrior             SunWukong*1@0.6
+unit UNIT_HERO_OYA                        Swordsman           Oya*1@0.6

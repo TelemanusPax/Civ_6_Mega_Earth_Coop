@@ -1,0 +1,1 @@
+MegaEarthCommand = nil;

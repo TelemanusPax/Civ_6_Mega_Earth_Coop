@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="ac8f42cc-cb86-442f-9860-951a2cb970da" version="1">
+  <Properties>
+    <Name>Mega Earth Co-op: Units</Name>
+    <Teaser>Smaller figures and larger formations</Teaser>
+    <Description>Units are shown as larger groups of smaller figures. This changes only how units look. Based on the R.E.D. Modpack by Gedemon, with its versions for Rise and Fall (GeloDGreat, Gedemon) and Gathering Storm (Gedemon).</Description>
+    <Authors>Mega Earth Co-op</Authors>
+    <CompatibleVersions>2.0</CompatibleVersions>
+    <AffectsSavedGames>1</AffectsSavedGames>
+  </Properties>
+  <InGameActions>
+    <UpdateArt id="MegaEarthUnits_Art">
+      <Properties><LoadOrder>999999</LoadOrder></Properties>
+      <File>MegaEarthUnits.dep</File>
+    </UpdateArt>
+  </InGameActions>
+  <Files>
+    <File>MegaEarthUnits.dep</File>
+  </Files>
+</Mod>

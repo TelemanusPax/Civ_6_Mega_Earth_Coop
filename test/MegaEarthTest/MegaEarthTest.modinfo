@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="43728256-df3a-42b6-b3f7-dd453395704b" version="1">
+  <Properties>
+    <Name>Mega Earth Co-op: TEST ONLY</Name>
+    <Teaser>5x game speed, AI autoplay and logging for automated tests</Teaser>
+    <Description>Used by the automated tests in this repository. Not part of the play pack.</Description>
+    <Authors>Mega Earth Co-op</Authors>
+    <CompatibleVersions>2.0</CompatibleVersions>
+    <AffectsSavedGames>1</AffectsSavedGames>
+  </Properties>
+  <FrontEndActions>
+    <UpdateDatabase id="MegaEarthTest_Config">
+      <File>Data/Config.sql</File>
+    </UpdateDatabase>
+    <UpdateText id="MegaEarthTest_FrontEndText">
+      <File>Data/Text.sql</File>
+    </UpdateText>
+    <ImportFiles id="MegaEarthTest_FrontEndImport">
+      <File>UI/MegaEarthCommand.lua</File>
+      <File>UI/MegaEarthCommandPoll.lua</File>
+    </ImportFiles>
+  </FrontEndActions>
+  <InGameActions>
+    <UpdateDatabase id="MegaEarthTest_Gameplay">
+      <File>Data/Gameplay.sql</File>
+    </UpdateDatabase>
+    <UpdateText id="MegaEarthTest_InGameText">
+      <File>Data/Text.sql</File>
+    </UpdateText>
+    <ImportFiles id="MegaEarthTest_Import">
+      <File>UI/MegaEarthCommand.lua</File>
+      <File>UI/MegaEarthCommandPoll.lua</File>
+      <File>UI/MegaEarthTestConfig.lua</File>
+    </ImportFiles>
+    <AddGameplayScripts id="MegaEarthTest_Scripts">
+      <File>Scripts/MegaEarthTestGameplay.lua</File>
+    </AddGameplayScripts>
+    <AddUserInterfaces id="MegaEarthTest_UI">
+      <Properties>
+        <Context>InGame</Context>
+      </Properties>
+      <File>UI/MegaEarthTest.xml</File>
+    </AddUserInterfaces>
+  </InGameActions>
+  <Files>
+    <File>Scripts/MegaEarthTestGameplay.lua</File>
+    <File>Data/Config.sql</File>
+    <File>Data/Gameplay.sql</File>
+    <File>Data/Text.sql</File>
+    <File>UI/MegaEarthCommand.lua</File>
+    <File>UI/MegaEarthCommandPoll.lua</File>
+    <File>UI/MegaEarthTest.lua</File>
+    <File>UI/MegaEarthTest.xml</File>
+    <File>UI/MegaEarthTestConfig.lua</File>
+  </Files>
+</Mod>
