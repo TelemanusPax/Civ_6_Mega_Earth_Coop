@@ -13,13 +13,14 @@ namespace MegaEarthCoop
     {
         private const string NewGame = "New game";
         private const int Space = 20;
+        private static readonly string[] Eras = { "Ancient", "Classical", "Medieval", "Renaissance", "Industrial", "Modern", "Atomic", "Information" };
 
         private readonly Settings settings = Settings.Load();
         private readonly RadioButton host, join;
         private readonly TextBox room;
         private readonly Control hostSettings, newGameSettings;
-        private readonly ComboBox savedGame, difficulty, speed, lastEra;
-        private readonly NumericUpDown aiPlayers, cityStates;
+        private readonly ComboBox savedGame, difficulty, speed, startEra, lastEra;
+        private readonly NumericUpDown cityStates;
         private readonly CheckBox sameTeam, noTurnLimit, longEras, fastMovement, noUpkeep, noLoyalty, removableDistricts;
         private readonly Button start;
         private readonly Label status;
@@ -46,14 +47,14 @@ namespace MegaEarthCoop
             room = new TextBox { Text = settings.Room, MaxLength = 30, Width = 220 };
 
             savedGame = List(320, "", new[] { Item(NewGame, "") });
-            aiPlayers = Number(settings.AIPlayers, 0, 36);
             cityStates = Number(settings.CityStates, 0, 24);
             difficulty = List(160, settings.AIDifficulty, new[] { "Settler", "Chieftain", "Warlord", "Prince", "King", "Emperor", "Immortal", "Deity" }
                 .Select(name => Item(name, "DIFFICULTY_" + name.ToUpperInvariant())));
             speed = List(160, settings.GameSpeed, new[] { "Online", "Quick", "Standard", "Epic", "Marathon" }
                 .Select(name => Item(name, "GAMESPEED_" + name.ToUpperInvariant())));
+            startEra = List(160, settings.StartEra, Eras.Select(name => Item(name, "ERA_" + name.ToUpperInvariant())));
             lastEra = List(160, settings.LastEra.ToString(), new[] { Item("No limit", "0") }
-                .Concat(new[] { "Classical", "Medieval", "Renaissance", "Industrial", "Modern", "Atomic", "Information" }.Select((name, i) => Item(name, (i + 2).ToString()))));
+                .Concat(Eras.Skip(1).Select((name, i) => Item(name, (i + 2).ToString()))));
             sameTeam = Switch("You and your friend in one team", settings.SameTeam);
             noTurnLimit = Switch("No turn limit", settings.NoTurnLimit);
             longEras = Switch("Longer eras", settings.LongEras);
@@ -63,9 +64,10 @@ namespace MegaEarthCoop
             removableDistricts = Switch("Districts can be removed", settings.RemovableDistricts);
 
             newGameSettings = Table(
-                Row("AI players", aiPlayers, Note("City-states"), cityStates),
-                Row("AI difficulty", difficulty, Note("Game speed"), speed),
-                Row("Last era", lastEra, noTurnLimit),
+                Row("Civilizations", Note("31 in every game. To play one of them, choose Swap on its row in the lobby.")),
+                Row("AI difficulty", difficulty, Note("City-states", 80), cityStates),
+                Row("Game speed", speed, noTurnLimit),
+                Row("Start era", startEra, Note("Last era", 80), lastEra),
                 Row("Teams", sameTeam),
                 Row("Rules", longEras, fastMovement, noUpkeep),
                 Row("", noLoyalty, removableDistricts));
@@ -80,6 +82,16 @@ namespace MegaEarthCoop
 
             host.CheckedChanged += (sender, e) => ShowSettings();
             savedGame.SelectedIndexChanged += (sender, e) => ShowSettings();
+            // The last era cannot come before the start era: changing one moves the other along.
+            // Both lists hold the eras in order, the last era from Classical on, after "No limit".
+            startEra.SelectedIndexChanged += (sender, e) =>
+            {
+                if (lastEra.SelectedIndex > 0 && lastEra.SelectedIndex < startEra.SelectedIndex) lastEra.SelectedIndex = startEra.SelectedIndex;
+            };
+            lastEra.SelectedIndexChanged += (sender, e) =>
+            {
+                if (lastEra.SelectedIndex > 0 && lastEra.SelectedIndex < startEra.SelectedIndex) startEra.SelectedIndex = lastEra.SelectedIndex;
+            };
             start.Click += OnStart;
             Shown += (sender, e) => Prepare(packFolder);
             FormClosing += OnClosing;
@@ -203,10 +215,10 @@ namespace MegaEarthCoop
             settings.Join = join.Checked;
             settings.Room = room.Text = CleanRoom(room.Text);
             settings.SavedGame = Value(savedGame);
-            settings.AIPlayers = (int)aiPlayers.Value;
             settings.CityStates = (int)cityStates.Value;
             settings.AIDifficulty = Value(difficulty);
             settings.GameSpeed = Value(speed);
+            settings.StartEra = Value(startEra);
             settings.LastEra = int.Parse(Value(lastEra));
             settings.SameTeam = sameTeam.Checked;
             settings.NoTurnLimit = noTurnLimit.Checked;
@@ -302,6 +314,8 @@ namespace MegaEarthCoop
         private static CheckBox Switch(string text, bool isOn) { return new CheckBox { Text = text, Checked = isOn, AutoSize = true }; }
 
         private static Label Note(string text) { return new Label { Text = text, AutoSize = true, Anchor = AnchorStyles.Left }; }
+
+        private static Label Note(string text, int width) { return new Label { Text = text, Width = width, Anchor = AnchorStyles.Left }; }
 
         private static Control Row(string label, params Control[] controls)
         {

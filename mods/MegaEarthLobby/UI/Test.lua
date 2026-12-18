@@ -10,8 +10,8 @@
 --	  HOST  opens a lobby with all settings and AI players, or loads a saved game
 --	  JOIN  looks for the host's lobby until it finds it, and joins
 --	The players only pick a civilization and press Ready. While the lobby is open,
---	MegaEarthLineup.lua keeps the AI players out of their way. MegaEarthSetup.lua holds what
---	every game has in common, the ticket holds the choices made in the launcher:
+--	MegaEarthLineup.lua keeps all civilizations of the line-up in the game. MegaEarthSetup.lua
+--	holds what every game has in common, the ticket holds the choices made in the launcher:
 --	  Id, Created      a new id and the time of every start; a ticket is used once
 --	  Mode             "HOST", "JOIN" or "NONE"
 --	  Room             the name both players entered in the launcher
@@ -22,7 +22,7 @@
 --	  SavedGame        name of the save to continue. Everything below is then ignored.
 --	  Humans           player slots including the host
 --	  SameTeam         puts the players in one team
---	  AICount, AIDifficulty
+--	  AIDifficulty     for the AI players, who play the rest of the line-up
 --	  Options          { option, value } pairs of the game setup
 --	 For tests (tools/dev_run.py):
 --	  LobbyMode        "STANDARD_LAN" instead of the internet
@@ -284,13 +284,14 @@ function GetGameName()
 end
 
 -- ===========================================================================
---	One slot for the host, open slots for friends, AI players in all the others.
+--	One slot for the host, open slots for friends, and AI players for the rest of the line-up.
+--	The first leaders of the line-up stay free: the players get them in the lobby.
 -- ===========================================================================
 function SetupPlayers()
 	local humans = m_ticket.Humans or 2;
 	local maximum = MapConfiguration.GetMaxMajorPlayers();
-	local ais = ChooseLeaders(math.min(m_ticket.AICount or 0, maximum - humans));
-	local total = humans + #ais;
+	local lineup = GetLineup(0);		-- before the lobby is open, every leader counts as owned
+	local total = math.min(math.max(#lineup, humans), maximum);
 
 	GameConfiguration.SetParticipatingPlayerCount(total + GameConfiguration.GetHiddenPlayerCount());
 	for playerID = 0, total - 1 do
@@ -305,13 +306,13 @@ function SetupPlayers()
 	RebuildPlayerParameters(true);
 	GameSetup_RefreshParameters();
 
-	for index, leader in ipairs(ais) do
-		SetPlayerOption(humans + index - 1, "PlayerLeader", leader);
+	for playerID = humans, total - 1 do
+		SetPlayerOption(playerID, "PlayerLeader", lineup[playerID + 1]);
 		if m_ticket.AIDifficulty ~= nil then
-			SetPlayerOption(humans + index - 1, "PlayerDifficulty", m_ticket.AIDifficulty);
+			SetPlayerOption(playerID, "PlayerDifficulty", m_ticket.AIDifficulty);
 		end
 	end
-	Log("Players: " .. humans .. " human, " .. #ais .. " AI, the map allows " .. maximum);
+	Log("Players: " .. humans .. " human, " .. (total - humans) .. " AI, line-up of " .. #lineup .. ", the map allows " .. maximum);
 end
 
 -- ===========================================================================

@@ -1,6 +1,6 @@
 -- ===========================================================================
 --	Mega Earth Co-op: what every game has in common
---	The host's own choices (game speed, number of AI players ...) come from the launcher.
+--	The host's own choices (game speed, start era ...) come from the launcher.
 -- ===========================================================================
 MegaEarthSetup = {
 	Ruleset = "RULESET_EXPANSION_2",
@@ -16,58 +16,62 @@ MegaEarthSetup = {
 	Options = {
 		{ "Map", "{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map" },
 		{ "MapSize", "MAPSIZE_MEGAEARTH" },
-		-- With these checks on, players could not pick a civilization that an AI player has.
-		-- MegaEarthLineup.lua moves the AI player aside instead.
+		-- With these checks on, the line-up could not have two French leaders, and players could
+		-- not pick a civilization that an AI player has. MegaEarthLineup.lua swaps them instead.
 		{ "NoDupeCivilizations", false },
 		{ "NoDupeLeaders", false },
 	},
 
-	-- AI players, most wanted first. The game uses as many as the host asked for. Leaders the host
-	-- does not own and civilizations picked by a player are skipped, and the next one moves up.
-	AI = {
-		-- The first 25 cover the whole world.
+	-- The civilizations of every game, in the order of the lobby. You and your friend start with
+	-- the first two; "Swap" on another row in the lobby takes over that one (MegaEarthLineup.lua).
+	Lineup = {
 		"LEADER_T_ROOSEVELT",			-- America
-		"LEADER_VICTORIA",				-- England
-		"LEADER_CATHERINE_DE_MEDICI",	-- France
-		"LEADER_BARBAROSSA",			-- Germany
-		"LEADER_PHILIP_II",				-- Spain
-		"LEADER_TRAJAN",				-- Rome
-		"LEADER_PERICLES",				-- Greece
-		"LEADER_PETER_GREAT",			-- Russia
-		"LEADER_CLEOPATRA",				-- Egypt
 		"LEADER_SALADIN",				-- Arabia
-		"LEADER_SULEIMAN",				-- Ottomans
-		"LEADER_GANDHI",				-- India
+		"LEADER_JOHN_CURTIN",			-- Australia
+		"LEADER_MONTEZUMA",				-- Aztecs
+		"LEADER_PEDRO",					-- Brazil
 		"LEADER_QIN",					-- China
+		"LEADER_POUNDMAKER",			-- Cree
+		"LEADER_CLEOPATRA",				-- Egypt
+		"LEADER_ELEANOR_ENGLAND",		-- England
+		"LEADER_CATHERINE_DE_MEDICI",	-- France
+		"LEADER_ELEANOR_FRANCE",		-- France
+		"LEADER_BARBAROSSA",			-- Germany
+		"LEADER_MATTHIAS_CORVINUS",		-- Hungary
+		"LEADER_PACHACUTI",				-- Inca
+		"LEADER_CHANDRAGUPTA",			-- India
 		"LEADER_HOJO",					-- Japan
-		"LEADER_GENGHIS_KHAN",			-- Mongolia
+		"LEADER_MVEMBA",				-- Kongo
 		"LEADER_SEONDEOK",				-- Korea
 		"LEADER_MANSA_MUSA",			-- Mali
-		"LEADER_MVEMBA",				-- Kongo
-		"LEADER_SHAKA",					-- Zulu
-		"LEADER_MONTEZUMA",				-- Aztecs
-		"LEADER_PACHACUTI",				-- Inca
-		"LEADER_PEDRO",					-- Brazil
-		"LEADER_POUNDMAKER",			-- Cree
-		"LEADER_JOHN_CURTIN",			-- Australia
 		"LEADER_KUPE",					-- Maori
-		-- Spare players, also used when the host wants more than 25.
+		"LEADER_LAUTARO",				-- Mapuche
+		"LEADER_GENGHIS_KHAN",			-- Mongolia
+		"LEADER_HARDRADA",				-- Norway
+		"LEADER_SULEIMAN",				-- Ottomans
+		"LEADER_DIDO",					-- Phoenicia
+		"LEADER_TRAJAN",				-- Rome
+		"LEADER_PETER_GREAT",			-- Russia
+		"LEADER_TOMYRIS",				-- Scythia
+		"LEADER_PHILIP_II",				-- Spain
+		"LEADER_GILGAMESH",				-- Sumeria
+		"LEADER_SHAKA",					-- Zulu
+	},
+
+	-- Only for a host who does not own a leader of the line-up: another leader of the same
+	-- civilization takes its place, or else the first of these with a civilization of its own.
+	Substitutes = {
+		"LEADER_PERICLES",				-- Greece
 		"LEADER_CYRUS",					-- Persia
 		"LEADER_GITARJA",				-- Indonesia
 		"LEADER_MENELIK",				-- Ethiopia
-		"LEADER_HARDRADA",				-- Norway
-		"LEADER_LAUTARO",				-- Mapuche
-		"LEADER_TOMYRIS",				-- Scythia
-		"LEADER_GILGAMESH",				-- Sumeria
 		"LEADER_WILHELMINA",			-- Netherlands
 		"LEADER_LAURIER",				-- Canada
 		"LEADER_JAYAVARMAN",			-- Khmer
 		"LEADER_KRISTINA",				-- Sweden
-		"LEADER_DIDO",					-- Phoenicia
 		"LEADER_TAMAR",					-- Georgia
 		"LEADER_JADWIGA",				-- Poland
 		"LEADER_JOAO_III",				-- Portugal
-		"LEADER_MATTHIAS_CORVINUS",		-- Hungary
 		"LEADER_SIMON_BOLIVAR",			-- Gran Colombia
 		"LEADER_LADY_SIX_SKY",			-- Maya
 		"LEADER_LADY_TRIEU",			-- Vietnam

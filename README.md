@@ -1,7 +1,8 @@
 # Mega Earth Co-op
 
 A co-op campaign for **Civilization VI: Gathering Storm** on the largest Earth map there is: 230 x 116 tiles,
-25 or more AI civilizations that all start where they belong on the globe, and 20 city-states.
+31 civilizations that all start where they belong on the globe, and 20 city-states. You and your friend play two
+of the civilizations, AI players all the others.
 
 The launcher does everything: it downloads and installs the mods, starts the game and opens a lobby with all
 settings and AI players, or finds your friend's lobby and joins it. You choose your civilizations and press Ready.
@@ -16,8 +17,9 @@ the minimum and 32 GB is better. Close other games first.
    start it. Windows may warn about an unknown publisher, because the program is not signed: *More info*, *Run anyway*.
 2. One of you chooses **Host**, the other **Join**. Use the same room name, then press **Start Civilization VI**.
 3. Only the very first time, the game shows a legal notice. Click *Continue*.
-4. The lobby opens by itself. Choose your civilizations and press Ready. An AI player that has your civilization
-   takes another one.
+4. The lobby opens by itself, with all 31 civilizations. You start as America and your friend as Arabia. To play
+   another civilization, click its row and choose **Swap**: you take over its slot and the AI player takes over
+   yours. Then press Ready.
 5. Loading takes 6 to 9 minutes. The game can look frozen during that time, so just let it work.
 
 **Always start through the launcher**, both of you, also to continue a game. The map is too big for the game as it
@@ -32,14 +34,37 @@ is, and the launcher raises two limits while the game starts. Started from Steam
 
 | Setting | Default | |
 |---|---|---|
-| AI players | 25 | Up to 36. Only leaders that the host owns are used. |
 | City-states | 20 | Up to 24 |
 | AI difficulty | Prince | For the AI players. You choose your own difficulty in the lobby. |
 | Game speed | Standard | |
-| Last era | No limit | Technologies and civics after this era do not exist. |
+| Start era | Ancient | Everybody starts in this era, with the units, technologies and civics the game gives for it. |
+| Last era | No limit | Technologies and civics after this era do not exist. It cannot be before the start era. |
 | Turn limit | On | After turn 500 (Standard speed) the best score wins. You can play on after that. |
 | One team | On | You share technologies, visibility and victory. |
 | Rules | On | See below. Every rule can be switched off. |
+
+### The civilizations
+
+Every game has the same 31, each at its place on the globe:
+
+America (Teddy Roosevelt), Arabia (Saladin), Australia (John Curtin), Aztecs (Montezuma), Brazil (Pedro II),
+China (Qin Shi Huang), Cree (Poundmaker), Egypt (Cleopatra), England (Eleanor of Aquitaine), France (Catherine de
+Medici), France (Eleanor of Aquitaine), Germany (Frederick Barbarossa), Hungary (Matthias Corvinus), Inca (Pachacuti),
+India (Chandragupta), Japan (Hojo Tokimune), Kongo (Mvemba a Nzinga), Korea (Seondeok), Mali (Mansa Musa),
+Māori (Kupe), Mapuche (Lautaro), Mongolia (Genghis Khan), Norway (Harald Hardrada), Ottomans (Suleiman),
+Phoenicia (Dido), Rome (Trajan), Russia (Peter the Great), Scythia (Tomyris), Spain (Philip II), Sumeria (Gilgamesh),
+Zulu (Shaka).
+
+* **Swap** in the lobby is the way to play one of them. Picking a leader in your own list works as well: the AI
+  player who had it takes over your old one.
+* You can also pick a civilization from outside the list. The one you had then goes to an extra AI player, so all
+  31 stay in the game. An AI player of the list cannot be removed: it comes back.
+* If the host does not own a leader of the list, another leader of the same civilization takes its place, or else
+  a civilization from a short list of substitutes (Greece, Persia, Indonesia ...).
+* Where two of them would start too close, a start moved by a tile or a few: the Ottomans start in Constantinople,
+  Japan in Kamakura and Hungary at Buda and Pest, and Catherine and the two Eleanors a tile away from Paris,
+  Bordeaux and Oxford. All 31 start at least 8 tiles apart.
+* The list is in [mods/MegaEarthLobby/UI/MegaEarthSetup.lua](mods/MegaEarthLobby/UI/MegaEarthSetup.lua).
 
 ## What is in it
 
@@ -53,7 +78,7 @@ closes, so your other Civilization VI games stay as they are.
 | [No sea level rise](mods/MegaEarthNoSeaRise) | The coasts never change. The rest of the climate system (storms, floods, droughts, melting ice) stays. |
 | [Units](mods/MegaEarthUnits) | More and smaller figures per unit, so that units fit the scale of the map. |
 | [Smooth Turns](mods/MegaEarthSmoothTurns) | While the AI players take their turns, units move and fight in quick mode, so the turns do not wait for hundreds of animations. Your own turn keeps your own settings. See [docs/late-game-speed.md](docs/late-game-speed.md). |
-| [Lobby](mods/MegaEarthLobby) | Raises the lobby's limit of 12 players and sets everything up. |
+| [Lobby](mods/MegaEarthLobby) | Raises the lobby's limit of 12 players, sets everything up and keeps all 31 civilizations in the game. |
 
 ### Credits
 

@@ -3,7 +3,7 @@
 INSERT INTO Maps (Domain, File, Name, Description, Image, StaticMap, RequiresUniqueLeaders, SortIndex)
 VALUES ('Maps:Expansion2Maps', '{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 'LOC_MEGAEARTH_MAP_NAME', 'LOC_MEGAEARTH_MAP_DESCRIPTION', 'Map_TrueStartHugeMap', 1, 0, 1);
 INSERT INTO MapSizes (Domain, MapSizeType, Name, Description, MinPlayers, MaxPlayers, DefaultPlayers, MinCityStates, MaxCityStates, DefaultCityStates, SortIndex)
-VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 'MAPSIZE_MEGAEARTH', 'LOC_MAPSIZE_MEGAEARTH_NAME', 'LOC_MAPSIZE_MEGAEARTH_DESCRIPTION', 2, 38, 27, 0, 24, 20, 10);
+VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 'MAPSIZE_MEGAEARTH', 'LOC_MAPSIZE_MEGAEARTH_NAME', 'LOC_MAPSIZE_MEGAEARTH_DESCRIPTION', 2, 38, 31, 0, 24, 20, 10);
 INSERT INTO MapDomainOverrides (Map, ParameterId, Domain) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 'MapSize', '{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map');
 -- Resources and start positions are part of the map itself.
 INSERT INTO ParameterDependencies (ParameterId, ConfigurationGroup, ConfigurationId, Operator, ConfigurationValue) VALUES ('Resources', 'Map', 'MAP_SCRIPT', 'NotEquals', '{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map');
@@ -145,16 +145,16 @@ INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-4
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 10853, 'LEADER', 'LEADER_AMANITORE'); -- Meroe (original)
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 18418, 'LEADER', 'LEADER_AMBIORIX'); -- Bibracte
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 20497, 'LEADER', 'LEADER_BARBAROSSA'); -- Berlin (original)
-INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 17060, 'LEADER', 'LEADER_BASIL'); -- Constantinople
-INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 19337, 'LEADER', 'LEADER_CATHERINE_DE_MEDICI'); -- Paris (original)
+INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 16604, 'LEADER', 'LEADER_BASIL'); -- Nicaea (Constantinople is the Ottoman start)
+INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 19338, 'LEADER', 'LEADER_CATHERINE_DE_MEDICI'); -- Paris (original, one tile east)
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 18874, 'LEADER', 'LEADER_CATHERINE_DE_MEDICI_ALT'); -- Loire valley
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 14344, 'LEADER', 'LEADER_CHANDRAGUPTA'); -- Pataliputra
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 14068, 'LEADER', 'LEADER_CLEOPATRA'); -- Alexandria (original)
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 13610, 'LEADER', 'LEADER_CLEOPATRA_ALT'); -- Memphis
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 15012, 'LEADER', 'LEADER_CYRUS'); -- Persepolis
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 15227, 'LEADER', 'LEADER_DIDO'); -- Tyre
-INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 21173, 'LEADER', 'LEADER_ELEANOR_ENGLAND'); -- Oxford
-INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 18182, 'LEADER', 'LEADER_ELEANOR_FRANCE'); -- Bordeaux
+INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 21404, 'LEADER', 'LEADER_ELEANOR_ENGLAND'); -- Oxford, one tile north-east
+INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 18181, 'LEADER', 'LEADER_ELEANOR_FRANCE'); -- Bordeaux, on the Gironde
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 20481, 'LEADER', 'LEADER_ELIZABETH'); -- Plymouth
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 15030, 'LEADER', 'LEADER_GANDHI'); -- Delhi (original)
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 20801, 'LEADER', 'LEADER_GENGHIS_KHAN'); -- Karakorum
@@ -164,7 +164,7 @@ INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-4
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 15232, 'LEADER', 'LEADER_HAMMURABI'); -- Babylon
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 23027, 'LEADER', 'LEADER_HARALD_ALT'); -- Oslo
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 24176, 'LEADER', 'LEADER_HARDRADA'); -- Nidaros (original)
-INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 16917, 'LEADER', 'LEADER_HOJO'); -- Kyoto (original)
+INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 16921, 'LEADER', 'LEADER_HOJO'); -- Kamakura, seat of the Hojo regents
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 20503, 'LEADER', 'LEADER_JADWIGA'); -- Warsaw (original)
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 11832, 'LEADER', 'LEADER_JAYAVARMAN'); -- Angkor
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 15875, 'LEADER', 'LEADER_JOAO_III'); -- Lisbon (original)
@@ -180,7 +180,7 @@ INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-4
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 3194, 'LEADER', 'LEADER_LAUTARO'); -- Araucania
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 19345, 'LEADER', 'LEADER_LUDWIG'); -- Munich
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 12207, 'LEADER', 'LEADER_MANSA_MUSA'); -- Timbuktu
-INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 18891, 'LEADER', 'LEADER_MATTHIAS_CORVINUS'); -- Buda
+INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 18662, 'LEADER', 'LEADER_MATTHIAS_CORVINUS'); -- Buda and Pest, on the Danube
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 9936, 'LEADER', 'LEADER_MENELIK'); -- Addis Ababa
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 14214, 'LEADER', 'LEADER_MONTEZUMA'); -- Tenochtitlan (original)
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 7848, 'LEADER', 'LEADER_MVEMBA'); -- Mbanza Kongo (original)
@@ -202,12 +202,12 @@ INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-4
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 17139, 'LEADER', 'LEADER_SEONDEOK'); -- Gyeongju
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 3259, 'LEADER', 'LEADER_SHAKA'); -- Ulundi
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 11473, 'LEADER', 'LEADER_SIMON_BOLIVAR'); -- Bogota
-INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 16604, 'LEADER', 'LEADER_SULEIMAN'); -- Bursa
+INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 17060, 'LEADER', 'LEADER_SULEIMAN'); -- Constantinople, Suleiman's capital
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 15914, 'LEADER', 'LEADER_SULEIMAN_ALT'); -- Western Anatolia
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 10820, 'LEADER', 'LEADER_SUNDIATA_KEITA'); -- Niani
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 17534, 'LEADER', 'LEADER_TAMAR'); -- Georgia
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 17062, 'LEADER', 'LEADER_THEODORA'); -- Chalcedon
-INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 17382, 'LEADER', 'LEADER_TOKUGAWA'); -- Edo
+INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 17842, 'LEADER', 'LEADER_TOKUGAWA'); -- Nikko (Edo is next to Kamakura)
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 20072, 'LEADER', 'LEADER_TOMYRIS'); -- Scythia (original)
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 16816, 'LEADER', 'LEADER_TRAJAN'); -- Rome (original)
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 18606, 'LEADER', 'LEADER_T_ROOSEVELT'); -- Washington (original)
@@ -223,7 +223,7 @@ INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-4
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 22087, 'LEADER', 'LEADER_MINOR_CIV_ARMAGH'); -- Armagh
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 3599, 'LEADER', 'LEADER_MINOR_CIV_AUCKLAND'); -- Auckland
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 12057, 'LEADER', 'LEADER_MINOR_CIV_AYUTTHAYA'); -- Ayutthaya
-INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 14772, 'LEADER', 'LEADER_MINOR_CIV_BABYLON'); -- Babylon
+INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 14771, 'LEADER', 'LEADER_MINOR_CIV_BABYLON'); -- Babylon, clear of Uruk
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 17733, 'LEADER', 'LEADER_MINOR_CIV_BOLOGNA'); -- Bologna
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 20030, 'LEADER', 'LEADER_MINOR_CIV_BRUSSELS'); -- Brussels (original, one tile east)
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 2969, 'LEADER', 'LEADER_MINOR_CIV_BUENOS_AIRES'); -- Buenos Aires (original)
@@ -244,7 +244,7 @@ INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-4
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 9513, 'LEADER', 'LEADER_MINOR_CIV_KANDY'); -- Kandy (original)
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 10137, 'LEADER', 'LEADER_MINOR_CIV_KUMASI'); -- Kumasi (original)
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 15255, 'LEADER', 'LEADER_MINOR_CIV_LAHORE'); -- Lahore
-INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 13760, 'LEADER', 'LEADER_MINOR_CIV_LA_VENTA'); -- La Venta (original, one tile north-west)
+INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 13989, 'LEADER', 'LEADER_MINOR_CIV_LA_VENTA'); -- La Venta, clear of Palenque
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 16105, 'LEADER', 'LEADER_MINOR_CIV_LISBON'); -- Lisbon (original, one tile north)
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 15133, 'LEADER', 'LEADER_MINOR_CIV_MEXICO_CITY'); -- North of the Valley of Mexico
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 14562, 'LEADER', 'LEADER_MINOR_CIV_MOHENJO_DARO'); -- Mohenjo-daro (original)
@@ -254,13 +254,13 @@ INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-4
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 6643, 'LEADER', 'LEADER_MINOR_CIV_NAZCA'); -- Nazca
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 10609, 'LEADER', 'LEADER_MINOR_CIV_NGAZARGAMU'); -- Lake Chad
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 13301, 'LEADER', 'LEADER_MINOR_CIV_PALENQUE'); -- Palenque
-INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 17749, 'LEADER', 'LEADER_MINOR_CIV_PRESLAV'); -- Preslav (original)
+INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 17977, 'LEADER', 'LEADER_MINOR_CIV_PRESLAV'); -- Preslav, clear of Constantinople
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 5009, 'LEADER', 'LEADER_MINOR_CIV_RAPA_NUI'); -- Easter Island
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 17320, 'LEADER', 'LEADER_MINOR_CIV_SAMARKAND'); -- Samarkand
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 9073, 'LEADER', 'LEADER_MINOR_CIV_SINGAPORE'); -- Singapore
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 10144, 'LEADER', 'LEADER_MINOR_CIV_TARUGA'); -- Central Nigeria
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 14519, 'LEADER', 'LEADER_MINOR_CIV_VALLETTA'); -- Malta (original, one tile east)
-INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 17275, 'LEADER', 'LEADER_MINOR_CIV_VATICAN_CITY'); -- Papal States
+INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 17967, 'LEADER', 'LEADER_MINOR_CIV_VATICAN_CITY'); -- Papal States, Ancona (clear of Rome)
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 21197, 'LEADER', 'LEADER_MINOR_CIV_VILNIUS'); -- Vilnius (original)
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 20960, 'LEADER', 'LEADER_MINOR_CIV_WOLIN'); -- Wolin
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 16616, 'LEADER', 'LEADER_MINOR_CIV_YEREVAN'); -- Yerevan (original, one tile east)

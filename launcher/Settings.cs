@@ -12,11 +12,11 @@ namespace MegaEarthCoop
 
         // For hosting
         public string SavedGame = ""; // continue this game; empty for a new one
-        public int AIPlayers = 25;
         public int CityStates = 20;
         public string AIDifficulty = "DIFFICULTY_PRINCE";
         public string GameSpeed = "GAMESPEED_STANDARD";
-        public int LastEra = 0;
+        public string StartEra = "ERA_ANCIENT";
+        public int LastEra = 0; // chronological number of the era (Classical 2 ... Information 8), 0 for no limit
         public bool SameTeam = true, NoTurnLimit = false;
         public bool LongEras = true, FastMovement = true, NoUpkeep = true, NoLoyalty = true, RemovableDistricts = true;
 

@@ -12,8 +12,20 @@ from minilua import Lua, Table, table_from, to_text
 UI = pathlib.Path(__file__).resolve().parent.parent / "mods" / "MegaEarthLobby" / "UI"
 TAKEN, OPEN, COMPUTER, CLOSED = "taken", "open", "computer", "closed"
 INVALID_LOBBY = -1
-SECOND_LEADERS = {"LEADER_CHANDRAGUPTA": "LEADER_GANDHI", "LEADER_GORGO": "LEADER_PERICLES"}  # same civilization
+SAME_CIVILIZATION = {"LEADER_GANDHI": "LEADER_CHANDRAGUPTA", "LEADER_VICTORIA": "LEADER_ELEANOR_ENGLAND",
+                     "LEADER_ELEANOR_FRANCE": "LEADER_CATHERINE_DE_MEDICI", "LEADER_GORGO": "LEADER_PERICLES"}
 SCREENS = ["MainMenu", "JoiningRoom", "MainMenu/StagingRoom", "MainMenu/LoadGameMenu"]
+
+
+def read_setup():
+    lua = Lua()
+    lua.run_file(str(UI / "MegaEarthSetup.lua"))
+    setup = lua.globals["MegaEarthSetup"]
+    return setup.get("Lineup").items_list(), setup.get("Substitutes").items_list()
+
+
+LINEUP, SUBSTITUTES = read_setup()
+EVERYONE = LINEUP + SUBSTITUTES + [leader for leader in SAME_CIVILIZATION if leader not in LINEUP + SUBSTITUTES]
 
 
 class Event:
@@ -56,6 +68,7 @@ class Slot(Methods):
     def SetReady(self, ready): self.ready = ready
     def SetValue(self, key, value): self.values[key] = value
     def IsHumanRequired(self): return self.values.get("HUMAN_REQUIRED", False)
+    def GetHandicapTypeID(self): return self.values.get("HANDICAP_TYPE_ID", hash("DIFFICULTY_PRINCE"))
 
 
 class Control(Methods):
@@ -101,13 +114,9 @@ class Game:
         self.log, self.memory, self.options, self.lobbies, self.saves = [], {}, {}, [], []
         self.slots = {i: Slot() for i in range(62)}
         self.screens = {name: Control(hidden=name != "MainMenu") for name in SCREENS}
-        self.session, self.player, self.pregame, self.steam, self.zone = False, player, True, steam, 77
+        self.session, self.player, self.host, self.pregame, self.steam, self.zone = False, player, 0, True, steam, 77
         self.joined, self.hosted, self.loaded, self.refreshed = [], 0, None, 0
-        setup = Lua()
-        setup.run_file(str(UI / "MegaEarthSetup.lua"))
-        self.priority = setup.globals["MegaEarthSetup"].get("AI").items_list()
-        self.civilizations = {leader: leader.replace("LEADER", "CIVILIZATION") for leader in self.priority}
-        self.civilizations.update({a: self.civilizations[b] for a, b in SECOND_LEADERS.items()})
+        self.civilizations = {leader: SAME_CIVILIZATION.get(leader, leader).replace("LEADER", "CIVILIZATION") for leader in EVERYONE}
         self.owned = set(self.civilizations) if owned is None else set(owned)
         self.load()
 
@@ -123,6 +132,34 @@ class Game:
 
     def ai_leaders(self):
         return [slot.leader for slot in self.slots.values() if slot.status == COMPUTER]
+
+    def in_game(self):
+        return [slot.leader for slot in self.slots.values() if slot.status in (TAKEN, COMPUTER)]
+
+    def slot_of(self, leader):
+        return next(i for i, slot in self.slots.items() if slot.leader == leader and slot.status in (TAKEN, COMPUTER))
+
+    def swap(self, target, player=None):
+        """The Swap of the lobby, as the game does it: the slots keep leader, team and difficulty."""
+        player = self.player if player is None else player
+        self.slots[player].status, self.slots[target].status = self.slots[target].status, self.slots[player].status
+        if player == self.host:
+            self.host = target
+        if player == self.player:
+            self.player = target
+
+    def check_complete(self, lineup=LINEUP):
+        """Every leader of the line-up is in the game once, apart from the ones kept for empty player slots."""
+        leaders = self.in_game()
+        missing = [leader for leader in lineup if leader not in leaders]
+        empty = len([slot for slot in self.slots.values() if slot.status == OPEN])
+        assert len(missing) == empty and all(leaders.count(leader) == 1 for leader in lineup if leader in leaders), (missing, leaders)
+
+    def comes_to_rest(self):
+        self.run(5)
+        changes = len(self.log)
+        self.run(10)
+        assert len(self.log) == changes, "the line-up does not come to rest: " + str(self.log[changes:])
 
     def status(self):
         return None if self.controls["Status"].hidden else self.controls["StatusText"].text
@@ -145,8 +182,8 @@ class Game:
             "GetGameState": lambda: "pregame" if self.pregame else "loaded"})
         network = Table({
             "IsInternetLobbyServiceAvailable": lambda: self.steam, "IsInSession": lambda: self.session,
-            "GetLocalPlayerID": lambda: self.player if self.session else -1, "IsGameHost": lambda: self.player == 0,
-            "GetGameHostPlayerID": lambda: 0, "BroadcastPlayerInfo": lambda _player=None: None, "HostGame": self.host_game,
+            "GetLocalPlayerID": lambda: self.player if self.session else -1, "IsGameHost": lambda: self.player == self.host,
+            "GetGameHostPlayerID": lambda: self.host, "BroadcastPlayerInfo": lambda _player=None: None, "HostGame": self.host_game,
             "LeaveGame": lambda: None, "JoinGame": lambda server: self.joined.append(server) or True,
             "LoadGame": lambda file, _server: setattr(self, "loaded", file.get("Name"))})
         matchmaking = Table({
@@ -195,6 +232,8 @@ class Game:
         def change(name, value):
             if name == "PlayerLeader":
                 self.slots[player].leader = value
+            elif name == "PlayerDifficulty":
+                self.slots[player].values["HANDICAP_TYPE_ID"] = hash(value)
             else:
                 self.slots[player].values[name] = value
         return Parameters({"PlayerLeader": ["RANDOM"] + list(self.civilizations), "PlayerDifficulty": ["DIFFICULTY_PRINCE", "DIFFICULTY_KING"]}, change)
@@ -214,7 +253,7 @@ class Game:
 
 
 def hosted(**options):
-    game = Game(**{"Mode": "HOST", "Humans": 2, "AICount": 25, "AIDifficulty": "DIFFICULTY_PRINCE", "SameTeam": True,
+    game = Game(**{"Mode": "HOST", "Humans": 2, "AIDifficulty": "DIFFICULTY_KING", "SameTeam": True,
                    "Options": [["GameSpeeds", "GAMESPEED_EPIC"]], **options})
     game.run(5)
     assert game.hosted == 1, game.log
@@ -227,61 +266,125 @@ def hosted(**options):
 
 def check_hosting():
     game = hosted()
+    king = hash("DIFFICULTY_KING")
     assert game.options["GameSpeeds"] == "GAMESPEED_EPIC" and game.options["MapSize"] == "MAPSIZE_MEGAEARTH"
-    assert game.options["GAME_NAME"] == "Mega Earth Co-op ab12 [Mega-Earth]" and game.options["players"] == 2 + 25 + 2
+    assert game.options["GAME_NAME"] == "Mega Earth Co-op ab12 [Mega-Earth]" and game.options["players"] == 31 + 2
     assert len(game.options["mods"]) == 6 and "dlc" in game.options["mods"]
-    assert [s.status for s in game.slots.values()][:28] == [TAKEN, OPEN] + [COMPUTER] * 25 + [CLOSED]
-    assert game.ai_leaders().count("RANDOM") == 0 and len(set(game.ai_leaders())) == 25
-    assert all(s.values["PlayerDifficulty"] == "DIFFICULTY_PRINCE" for s in game.slots.values() if s.status == COMPUTER)
+    assert [s.status for s in game.slots.values()][:32] == [TAKEN, OPEN] + [COMPUTER] * 29 + [CLOSED]
+    assert [game.slots[i].leader for i in [0] + list(range(2, 31))] == LINEUP[:1] + LINEUP[2:], "the lobby lists the line-up in order"
+    assert all(s.GetHandicapTypeID() == king for s in game.slots.values() if s.status == COMPUTER)
     assert game.slots[1].IsHumanRequired() and game.slots[0].team == 0 and game.status() is None
-    assert game.slots[0].leader in game.civilizations and not game.said("ERROR")
+    assert game.said("Line-up of 31 leaders") and not game.said("ERROR")
+    game.check_complete()
+    game.comes_to_rest()
 
 
-def check_ai_makes_room():
+def check_swapping():
     game = hosted()
-    game.slots[0].leader = "LEADER_HOJO"
+    king, prince = hash("DIFFICULTY_KING"), hash("DIFFICULTY_PRINCE")
+    japan = game.slot_of("LEADER_HOJO")
+    game.swap(japan)  # the host takes over Japan
     game.run(1)
-    assert "LEADER_HOJO" not in game.ai_leaders() and len(set(game.ai_leaders())) == 25
-    game.slots[0].leader = "LEADER_CHANDRAGUPTA"  # another leader of the same civilization counts as well
+    assert game.player == japan and game.slots[japan].leader == "LEADER_HOJO" and game.slots[japan].status == TAKEN
+    assert game.slots[japan].team == 0 and game.slots[japan].GetHandicapTypeID() == prince, "the player keeps team and difficulty"
+    assert game.slots[0].status == COMPUTER and game.slots[0].leader == LINEUP[0], "the AI player takes over America"
+    assert game.slots[0].team == -1 and game.slots[0].GetHandicapTypeID() == king, "and keeps its own team and difficulty"
+    game.check_complete()
+
+    game.slots[1].status, game.slots[1].leader, game.slots[1].team = TAKEN, LINEUP[1], 0  # the friend joins
+    kupe = game.slot_of("LEADER_KUPE")
+    game.swap(kupe, player=1)  # and swaps to the Maori
     game.run(1)
-    assert "LEADER_HOJO" in game.ai_leaders() and "LEADER_GANDHI" not in game.ai_leaders()
-    game.slots[1].status, game.slots[1].leader = TAKEN, "LEADER_QIN"  # the friend joins and picks
+    assert game.slots[kupe].leader == "LEADER_KUPE" and game.slots[kupe].status == TAKEN
+    assert game.slots[1].status == COMPUTER and game.slots[1].leader == LINEUP[1] and game.slots[1].team == -1
+    game.check_complete()
+    game.comes_to_rest()
+
+
+def check_picking_a_leader():
+    game = hosted()
+    japan = game.slot_of("LEADER_HOJO")
+    game.slots[0].leader = "LEADER_HOJO"  # the host picks Japan in the leader list
     game.run(1)
-    assert "LEADER_QIN" not in game.ai_leaders() and len(set(game.ai_leaders())) == 25
-    game.slots[0].leader = game.ai_leaders()[-1]
+    assert game.slots[japan].leader == LINEUP[0], "the AI player of Japan takes over America"
+    game.check_complete()
+
+    game.slots[0].leader = "LEADER_VICTORIA"  # a civilization from outside the line-up
     game.run(1)
-    assert game.slots[0].leader not in game.ai_leaders() and "LEADER_GANDHI" in game.ai_leaders()
-    game.run(10)
-    changes = len(game.log)
-    game.run(10)
-    assert len(game.log) == changes, "the line-up does not come to rest"
-    picked = {game.civilizations[game.slots[i].leader] for i in (0, 1)}
-    for leader, player in zip(game.priority, range(2, 27)):
-        if game.civilizations[leader] not in picked:
-            assert game.slots[player].leader == leader, "an AI player did not get its own civilization back"
+    spare = game.slot_of("LEADER_HOJO")
+    assert spare == 31 and game.slots[spare].team == -1 and game.slots[spare].GetHandicapTypeID() == hash("DIFFICULTY_KING")
+    game.check_complete()
+
+    game.slots[0].leader = "LEADER_QIN"  # back to the line-up: one AI player is not needed any more
+    game.run(1)
+    assert len(game.ai_leaders()) == 29 and game.said("is not needed, slot closed")
+    game.check_complete()
+
+    game.slots[0].leader = "RANDOM"  # any civilization of the line-up that an AI player has
+    game.run(1)
+    assert game.slots[0].leader in LINEUP and game.slots[0].leader != "LEADER_QIN" and "LEADER_QIN" in game.ai_leaders()
+    game.check_complete()
+    game.comes_to_rest()
 
 
 def check_only_owned_leaders():
-    game = Game(player=0)
-    owned = [leader for leader in game.civilizations if leader not in ("LEADER_T_ROOSEVELT", "LEADER_KUPE", "LEADER_GANDHI")]
-    game = hosted(owned=owned)
-    assert len(game.ai_leaders()) == 25 and set(game.ai_leaders()) <= set(owned), game.ai_leaders()
-    game = hosted(owned=game.priority[:20])
-    assert len(game.ai_leaders()) == 19 and game.slots[0].leader not in game.ai_leaders() and game.said("slot closed")
+    not_owned = {"LEADER_T_ROOSEVELT", "LEADER_KUPE", "LEADER_ELEANOR_ENGLAND"}
+    game = hosted(owned=set(EVERYONE) - not_owned)
+    lineup = ["LEADER_PERICLES"] + [{"LEADER_KUPE": "LEADER_CYRUS", "LEADER_ELEANOR_ENGLAND": "LEADER_VICTORIA"}.get(l, l) for l in LINEUP[1:]]
+    assert not set(game.in_game()) & not_owned and game.said("the host does not own"), game.in_game()
+    game.check_complete(lineup)  # another leader of England, and substitutes for America and the Maori
+    game.comes_to_rest()
+
+    game = hosted(owned=LINEUP[:20])  # nothing left for the others
+    assert len(game.ai_leaders()) == 18 and game.said("not needed, slot closed")
+    game.check_complete(LINEUP[:20])
 
 
 def check_changes_by_hand():
     game = hosted()
-    game.slots[5].leader = "RANDOM"
-    game.slots[6].status = CLOSED
-    game.slots[1].status = COMPUTER
-    game.slots[1].leader = "RANDOM"
+    game.slots[5].leader = "RANDOM"  # an AI player changed to "Random"
+    game.slots[6].status = CLOSED  # an AI player removed
+    game.slots[1].status, game.slots[1].leader = COMPUTER, "RANDOM"  # the friend's slot given to an AI player
     game.run(1)
-    assert "RANDOM" not in game.ai_leaders() and game.slots[6].status == CLOSED and not game.slots[1].IsHumanRequired()
+    assert [game.slots[i].leader for i in (1, 5, 6)] == LINEUP[1:2] + LINEUP[5:7] and game.slots[6].status == COMPUTER
+    assert not game.slots[1].IsHumanRequired() and game.slots[1].team == -1
+    game.check_complete()
     game.slots[0].team = 3  # the team stays as the player sets it
-    game.slots[1].status = CLOSED  # and so does the friend's slot
     game.run(1)
-    assert game.slots[0].team == 3 and game.slots[1].status == CLOSED
+    assert game.slots[0].team == 3
+    game.comes_to_rest()
+
+
+def joined(owned=None):
+    """A guest in the host's lobby, with the AI players of the line-up."""
+    room = {"serverID": 9, "serverName": "Mega Earth Co-op ab12 [mega-earth]", "GameVersion": "1.0.12", "Initialized": 4}
+    game = Game(Mode="JOIN", player=1, owned=owned)
+    game.lobbies = [room]
+    game.run(10)
+    assert game.joined == [9]
+    game.slots[0].status, game.slots[0].leader, game.slots[0].team = TAKEN, LINEUP[0], 0
+    game.slots[1].status = TAKEN
+    for i in range(2, 31):
+        game.slots[i].status, game.slots[i].leader = COMPUTER, LINEUP[i]
+    game.load()
+    game.open_lobby()
+    game.run(8)
+    assert game.said("LOBBY OPEN as guest, slot 1") and game.slots[1].team == 0 and game.slots[1].leader == LINEUP[1]
+    return game
+
+
+def check_guest_swaps():
+    game = joined()
+    japan = game.slot_of("LEADER_HOJO")
+    game.swap(japan)
+    game.run(1)
+    assert game.player == japan and game.slots[japan].leader == "LEADER_HOJO" and game.slots[japan].team == 0
+
+    game = joined(owned=set(EVERYONE) - {"LEADER_KUPE"})
+    kupe = game.slot_of("LEADER_KUPE")
+    game.swap(kupe)  # a civilization this player does not own
+    game.run(1)
+    assert game.slots[kupe].leader == LINEUP[1] and game.said("You do not own LEADER_KUPE"), "back to the civilization they had"
 
 
 def check_joining():
@@ -300,7 +403,7 @@ def check_joining():
     game.load()
     game.open_lobby()
     game.run(8)
-    assert game.said("LOBBY OPEN as guest, slot 1") and game.slots[1].team == 0 and game.slots[1].leader in game.owned
+    assert game.said("LOBBY OPEN as guest, slot 1") and game.slots[1].team == 0 and game.slots[1].leader == LINEUP[0]
     game.session = False
     game.run(2)
     game.load()

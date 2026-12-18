@@ -23,8 +23,9 @@ MAP_SIZE = "MAPSIZE_MEGAEARTH"
 MAP_FILE_ID = "6b7f2d0e-5f0a-4e43-9d5c-0d8a3a0f1c23"
 
 # The engine has 64 player slots; two are reserved (Free Cities and Barbarians), so major
-# civilizations plus city-states must stay at or below 62.
-MAX_MAJORS, DEFAULT_MAJORS = 38, 27
+# civilizations plus city-states must stay at or below 62. The default is the line-up of the lobby
+# (mods/MegaEarthLobby/UI/MegaEarthSetup.lua); it also sets how much CO2 warms the climate.
+MAX_MAJORS, DEFAULT_MAJORS = 38, 31
 MAX_CITY_STATES, DEFAULT_CITY_STATES = 24, 20
 
 
