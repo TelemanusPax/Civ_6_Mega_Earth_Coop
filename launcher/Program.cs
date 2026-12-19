@@ -43,6 +43,21 @@ namespace MegaEarthCoop
                     using (var game = Process.GetProcessById(int.Parse(args[1], CultureInfo.InvariantCulture)))
                         Console.WriteLine(EnginePatch.Apply(game, TimeSpan.FromSeconds(60)));
                 }
+                else if (args[0] == "--patch-running" && args.Length == 2)
+                {
+                    using (var game = Process.GetProcessById(int.Parse(args[1], CultureInfo.InvariantCulture)))
+                    {
+                        var patches = RunningPatch.For(game);
+                        while (!game.WaitForExit(1000))
+                        {
+                            foreach (var patch in patches)
+                            {
+                                var line = patch.Update();
+                                if (line != null) Console.WriteLine(line);
+                            }
+                        }
+                    }
+                }
                 else if (args[0] == "--install" && args.Length == 3)
                 {
                     ModInstaller.Install(args[1], GameInstall.Find(), args[2]);
@@ -52,7 +67,7 @@ namespace MegaEarthCoop
                 {
                     Console.WriteLine("Removed " + ModInstaller.Remove(args[1]) + " mods from " + args[1]);
                 }
-                else throw new ArgumentException("Usage: --patch <process id> | --install <folder with the mods> <Mods folder> | --remove <Mods folder> | --pack <folder with the mods>");
+                else throw new ArgumentException("Usage: --patch <process id> | --patch-running <process id> | --install <folder with the mods> <Mods folder> | --remove <Mods folder> | --pack <folder with the mods>");
                 return 0;
             }
             catch (Exception error)

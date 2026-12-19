@@ -9,6 +9,10 @@ INSERT OR REPLACE INTO LocalizedText (Language, Tag, Text) VALUES
 ('en_US', 'LOC_MEGAEARTH_LOYALTY_DESCRIPTION',   'Cities never rebel because of loyalty, so you can settle anywhere on Earth. Based on Disable Loyalty by T1meLord.'),
 ('en_US', 'LOC_MEGAEARTH_DISTRICTS_NAME',        'Removable districts'),
 ('en_US', 'LOC_MEGAEARTH_DISTRICTS_DESCRIPTION', 'Cities can run a project that removes one of their districts. Based on Removable Districts by TC and qqqbbb.'),
+('en_US', 'LOC_MEGAEARTH_BUILDERS_NAME',         'Triple builder charges'),
+('en_US', 'LOC_MEGAEARTH_BUILDERS_DESCRIPTION',  'Every Builder has three times its normal charges, bonuses included: 9 instead of 3, 15 instead of 5. Other units with charges stay as they are.'),
+('en_US', 'LOC_MEGAEARTH_RESOURCE_DISTRICTS_NAME', 'Districts on strategic resources'),
+('en_US', 'LOC_MEGAEARTH_RESOURCE_DISTRICTS_DESCRIPTION', 'Districts can be placed on strategic resources, on land and water. The finished district supplies the resource as its usual improvement would.'),
 ('en_US', 'LOC_MEGAEARTH_LAST_ERA_NAME',         'Last era'),
 ('en_US', 'LOC_MEGAEARTH_LAST_ERA_DESCRIPTION',  'Technology, culture and the world stop in this era: nothing from later eras exists in the game. Do not combine it with the Tech and Civic Shuffle mode. Based on Real Era Stop by Infixo.'),
 ('en_US', 'LOC_MEGAEARTH_LAST_ERA_NONE',         'No limit');

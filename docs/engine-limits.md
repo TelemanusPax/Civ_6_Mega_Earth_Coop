@@ -6,6 +6,9 @@ program is unpacked and before anything is drawn. `launcher/engine/CivilizationV
 
 Both limits only concern drawing. They play no part in the rules, so they cannot make two PCs disagree about the game.
 
+While the game runs, the launcher changes two more sets of places, see
+[Changes while the game runs](#4-changes-while-the-game-runs).
+
 ## 1. Terrain heights: the endless loading screen
 
 The terrain is stored in blocks, and the function that looks up the height at a position finds the block by a number
@@ -36,6 +39,27 @@ The game merges the figures of a unit by entry name. An entry with a new name is
 replacing them, which once turned Line Infantry's 13 figures into 4 + 13 = 17 and crashed the game at the first Line
 Infantry. So the unit art keeps the game's entry names and marks each figure list as a replacement.
 
+## 4. Changes while the game runs
+
+The computer players' turns and the rule for districts on strategic resources need changes in the code of the
+running game (`launcher/RunningPatch.cs`). The game's files stay as they are.
+
+| Table | Program | What it is for |
+|---|---|---|
+| `launcher/engine/GameCore.txt` | the rules, `GameCore_XP2_FinalRelease.dll`, loaded again for every match | less computing per turn, districts on strategic resources |
+| `launcher/engine/Display.txt` | `CivilizationVI.exe` | showing the computer players' moves faster |
+
+The sources are in `tools/engine/rules` and `tools/engine/display`, each with a comment that explains it.
+`python tools/build_engine_patches.py` turns them into the two tables. How much time they save is in
+[late-game-speed.md](late-game-speed.md).
+
+Some of the code keeps notes: in 1 MB of memory that the launcher adds to the game, and per thread in bytes that Windows
+leaves to programs (`TEB.UserReserved`). The notes are only valid within one search, one AI's diplomacy or one turn start,
+and are numbered so that old ones are never used.
+
+The district rule is part of the rules: every PC in the game needs it, or the PCs disagree about what is allowed. All
+players therefore have to start the game with the launcher, and with the same version of it.
+
 ## Safety
 
 * The launcher compares every place with the table first. If a single one differs, for example after a game update, it
@@ -46,4 +70,5 @@ Infantry. So the unit art keeps the game's entry names and marks each figure lis
 ## After a game update
 
 The addresses have to be found again: dump the program from memory while the old table no longer fits, search for the same
-instructions, and write a new table. The comments in `CivilizationVI.txt` describe the format.
+instructions, and write a new table. The comments in `CivilizationVI.txt` describe the format. The addresses in
+`tools/engine` have to be found again too, then run `python tools/build_engine_patches.py`.

@@ -11,6 +11,9 @@
 --	  - every leader of the line-up is in the game once. A leader that nobody has goes to an AI
 --	    player whose leader is not needed, or to an AI player in a new slot when a player picked a
 --	    civilization from outside the line-up. AI players that are not needed leave again.
+--	  - no civilization is in the game twice. If a player picks another leader of a civilization
+--	    of the line-up (Victoria for England), the AI player of that civilization leaves. If both
+--	    players pick the same civilization, the host keeps it and the friend gets another one.
 --	  - a leader the host does not own is replaced by another leader of the same civilization,
 --	    or by the first free one of MegaEarthSetup.Substitutes
 --	  - after a swap, team and difficulty go with the player and with the AI player. The game
@@ -20,6 +23,7 @@
 --	  - an empty player slot blocks the start, so the host cannot start alone by accident
 -- ===========================================================================
 local PLAYER_DOMAIN = "Players:Expansion2_Players";
+local MAP_FILE = "{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map";
 local TEAM_OF_THE_PLAYERS = 0;
 
 local m_leaders = nil;			-- leader type -> { Civilization, Name }
@@ -35,7 +39,9 @@ local m_slotsOpened = false;
 function GetLeaders()
 	if m_leaders == nil then
 		m_leaders = {};
-		local rows = DB.ConfigurationQuery("SELECT LeaderType, LeaderName, CivilizationType FROM Players WHERE Domain = ?", PLAYER_DOMAIN);
+		-- Only leaders with a start position on the map: that leaves out Eleanor as leader of France.
+		local rows = DB.ConfigurationQuery("SELECT LeaderType, LeaderName, CivilizationType FROM Players WHERE Domain = ?"
+			.. " AND LeaderType IN (SELECT LeaderType FROM MapLeaders WHERE Map = ?)", PLAYER_DOMAIN, MAP_FILE);
 		for _, row in ipairs(rows or {}) do
 			m_leaders[row.LeaderType] = { Civilization = row.CivilizationType, Name = row.LeaderName };
 		end
@@ -230,17 +236,31 @@ function KeepOwnLeader()
 		return;
 	end
 	local leader = config:GetLeaderTypeName();
+	local reason = "Your leader was random";
 	if IsOwned(playerID, leader) then
-		return;
+		if not IsHostCivilization(leader) then
+			return;
+		end
+		reason = "The host has the civilization of " .. leader;
+	elseif GetCivilization(leader) ~= nil then
+		reason = "You do not own " .. leader;
 	end
 	local chosen = ChooseOwnLeader(playerID, leader);
 	if chosen ~= nil then
-		Log((GetCivilization(leader) and ("You do not own " .. leader) or "Your leader was random") .. ", now " .. chosen);
+		Log(reason .. ", now " .. chosen);
 		SetLeaderInLobby(playerID, chosen);
 	end
 end
 
+-- True if the host, as another player, already plays this leader's civilization.
+function IsHostCivilization( leader )
+	local host = PlayerConfigurations[Network.GetGameHostPlayerID()];
+	return not Network.IsGameHost() and host ~= nil and host:GetSlotStatus() == SlotStatus.SS_TAKEN
+		and GetCivilization(leader) ~= nil and GetCivilization(host:GetLeaderTypeName()) == GetCivilization(leader);
+end
+
 function ChooseOwnLeader( playerID, leader )
+	local function CanPlay( other ) return IsOwned(playerID, other) and not IsHostCivilization(other); end
 	local holders = {};		-- leader -> slot status of the other players that have it
 	for otherID, slot in pairs(ReadSlots()) do
 		if otherID ~= playerID and (slot.Status == SlotStatus.SS_TAKEN or slot.Status == SlotStatus.SS_COMPUTER) and slot.Leader ~= nil then
@@ -251,14 +271,14 @@ function ChooseOwnLeader( playerID, leader )
 	if before and GetCivilization(before.Leader) ~= nil then
 		if GetCivilization(leader) ~= nil then
 			-- swapped into a civilization this player does not own: back to the one they had
-			if IsOwned(playerID, before.Leader) and holders[before.Leader] ~= SlotStatus.SS_TAKEN then
+			if CanPlay(before.Leader) and holders[before.Leader] ~= SlotStatus.SS_TAKEN then
 				return before.Leader;
 			end
 		else
 			-- "Random" picked in the list: any of the line-up that an AI player has
 			local choices = {};
 			for _, other in ipairs(MegaEarthSetup.Lineup) do
-				if holders[other] == SlotStatus.SS_COMPUTER and IsOwned(playerID, other) then
+				if holders[other] == SlotStatus.SS_COMPUTER and CanPlay(other) then
 					table.insert(choices, other);
 				end
 			end
@@ -269,13 +289,13 @@ function ChooseOwnLeader( playerID, leader )
 	end
 	for _, wanted in ipairs({ "nobody", SlotStatus.SS_COMPUTER }) do
 		for _, other in ipairs(MegaEarthSetup.Lineup) do
-			if (holders[other] or "nobody") == wanted and IsOwned(playerID, other) then
+			if (holders[other] or "nobody") == wanted and CanPlay(other) then
 				return other;
 			end
 		end
 	end
 	for _, other in ipairs(GetOwnedLeaders(playerID)) do
-		if holders[other] == nil then
+		if holders[other] == nil and CanPlay(other) then
 			return other;
 		end
 	end
@@ -361,7 +381,7 @@ function KeepPlayerSlots( humans )
 end
 
 -- ===========================================================================
---	Every leader of the line-up is in the game once, with a player or with an AI player.
+--	Every civilization of the line-up is in the game once, with a player or with an AI player.
 -- ===========================================================================
 function KeepAILeaders( ticket )
 	local lineup = GetLineup(Network.GetLocalPlayerID());
@@ -369,14 +389,14 @@ function KeepAILeaders( ticket )
 	local wanted = {};
 	for _, leader in ipairs(lineup) do wanted[leader] = true; end
 
-	-- The players' leaders, and how many players still need one: "Random" or an empty slot.
+	-- The players' civilizations, and how many players still need one: "Random" or an empty slot.
 	local players, waiting, ais = {}, 0, {};
 	for _, playerID in ipairs(GetSlotIDs()) do
 		local config = PlayerConfigurations[playerID];
 		local status = config:GetSlotStatus();
 		local leader = config:GetLeaderTypeName();
 		if status == SlotStatus.SS_TAKEN and GetCivilization(leader) ~= nil then
-			players[leader] = true;
+			players[GetCivilization(leader)] = true;
 		elseif IsPlayerSlot(status) then
 			waiting = waiting + 1;
 		elseif status == SlotStatus.SS_COMPUTER then
@@ -388,7 +408,7 @@ function KeepAILeaders( ticket )
 	local held, free = {}, {};
 	for _, playerID in ipairs(ais) do
 		local leader = PlayerConfigurations[playerID]:GetLeaderTypeName();
-		if wanted[leader] and not players[leader] and not held[leader] then
+		if wanted[leader] and not players[GetCivilization(leader)] and not held[leader] then
 			held[leader] = true;
 		else
 			table.insert(free, playerID);
@@ -398,7 +418,7 @@ function KeepAILeaders( ticket )
 	-- Leaders that nobody has. Some stay free for the players who need one, the same as before.
 	local missing, reserved, count = {}, {}, 0;
 	for _, leader in ipairs(lineup) do
-		if not players[leader] and not held[leader] then
+		if not players[GetCivilization(leader)] and not held[leader] then
 			table.insert(missing, leader);
 		end
 	end

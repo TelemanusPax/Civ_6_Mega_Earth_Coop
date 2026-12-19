@@ -3,7 +3,7 @@
   <Properties>
     <Name>Mega Earth Co-op: Rules</Name>
     <Teaser>The rules of six Workshop mods, rebuilt for multiplayer with Gathering Storm</Teaser>
-    <Description>Longer eras, faster units, no strategic resource upkeep, no loyalty, removable districts and an optional last era. Each rule has a switch in the advanced game setup. Based on Extended Eras (p0kiehl, Zee), More Movement (p0kiehl), Remove Maintenance Costs (thecheat789), Disable Loyalty (T1meLord), Removable Districts (TC, qqqbbb) and Real Era Stop (Infixo).</Description>
+    <Description>Longer eras, faster units, no strategic resource upkeep, no loyalty, removable districts, triple builder charges, districts on strategic resources and an optional last era. Each rule has a switch in the advanced game setup. Based on Extended Eras (p0kiehl, Zee), More Movement (p0kiehl), Remove Maintenance Costs (thecheat789), Disable Loyalty (T1meLord), Removable Districts (TC, qqqbbb) and Real Era Stop (Infixo).</Description>
     <Authors>Mega Earth Co-op</Authors>
     <CompatibleVersions>2.0</CompatibleVersions>
     <AffectsSavedGames>1</AffectsSavedGames>
@@ -47,6 +47,20 @@
       <ConfigurationValueMatches>
         <Group>Game</Group>
         <ConfigurationId>MEGAEARTH_DISTRICTS</ConfigurationId>
+        <Value>1</Value>
+      </ConfigurationValueMatches>
+    </Criteria>
+    <Criteria id="Builders">
+      <ConfigurationValueMatches>
+        <Group>Game</Group>
+        <ConfigurationId>MEGAEARTH_BUILDERS</ConfigurationId>
+        <Value>1</Value>
+      </ConfigurationValueMatches>
+    </Criteria>
+    <Criteria id="ResourceDistricts">
+      <ConfigurationValueMatches>
+        <Group>Game</Group>
+        <ConfigurationId>MEGAEARTH_RESOURCE_DISTRICTS</ConfigurationId>
         <Value>1</Value>
       </ConfigurationValueMatches>
     </Criteria>
@@ -129,6 +143,14 @@
       <Properties><LoadOrder>1010</LoadOrder></Properties>
       <File>Data/Districts.sql</File>
     </UpdateDatabase>
+    <UpdateDatabase id="MegaEarthRules_Builders" criteria="Builders">
+      <Properties><LoadOrder>1000</LoadOrder></Properties>
+      <File>Data/Builders.sql</File>
+    </UpdateDatabase>
+    <UpdateDatabase id="MegaEarthRules_ResourceDistricts" criteria="ResourceDistricts">
+      <Properties><LoadOrder>1000</LoadOrder></Properties>
+      <File>Data/ResourceDistricts.sql</File>
+    </UpdateDatabase>
     <UpdateDatabase id="MegaEarthRules_LastEraClassical" criteria="LastEraClassical">
       <Properties><LoadOrder>20000</LoadOrder></Properties>
       <File>Data/LastEra/Classical.sql</File>
@@ -168,6 +190,10 @@
       <Properties><LoadOrder>1000</LoadOrder></Properties>
       <File>Text/Eras.sql</File>
     </UpdateText>
+    <UpdateText id="MegaEarthRules_BuildersText" criteria="Builders">
+      <Properties><LoadOrder>1000</LoadOrder></Properties>
+      <File>Text/Builders.sql</File>
+    </UpdateText>
     <UpdateText id="MegaEarthRules_DistrictsText" criteria="Districts">
       <Properties><LoadOrder>1000</LoadOrder></Properties>
       <File>Text/Districts.sql</File>
@@ -186,6 +212,7 @@
   </InGameActions>
   <Files>
     <File>Config/Options.sql</File>
+    <File>Data/Builders.sql</File>
     <File>Data/Districts.sql</File>
     <File>Data/Eras.sql</File>
     <File>Data/LastEra/Atomic.sql</File>
@@ -199,8 +226,10 @@
     <File>Data/Loyalty.sql</File>
     <File>Data/Movement.sql</File>
     <File>Data/Upkeep.sql</File>
+    <File>Data/ResourceDistricts.sql</File>
     <File>Icons/MegaEarthDistrictIcons.xml</File>
     <File>Scripts/RemoveDistrictGameplay.lua</File>
+    <File>Text/Builders.sql</File>
     <File>Text/Districts.sql</File>
     <File>Text/Eras.sql</File>
     <File>Text/Options.sql</File>

@@ -2,11 +2,11 @@
 
 INSERT INTO Types (Type, Kind) VALUES ('MAPSIZE_MEGAEARTH', 'KIND_MAPSIZE');
 INSERT INTO Maps (MapSizeType, Name, Description, DefaultPlayers, GridWidth, GridHeight, NumNaturalWonders, PlateValue, Continents)
-VALUES ('MAPSIZE_MEGAEARTH', 'LOC_MAPSIZE_MEGAEARTH_NAME', 'LOC_MAPSIZE_MEGAEARTH_DESCRIPTION', 31, 230, 116, 12, 5, 7);
+VALUES ('MAPSIZE_MEGAEARTH', 'LOC_MAPSIZE_MEGAEARTH_NAME', 'LOC_MAPSIZE_MEGAEARTH_DESCRIPTION', 30, 230, 116, 12, 5, 7);
 INSERT INTO Map_GreatPersonClasses (MapSizeType, GreatPersonClassType, MaxWorldInstances)
 VALUES ('MAPSIZE_MEGAEARTH', 'GREAT_PERSON_CLASS_PROPHET', 12);
 INSERT INTO Maps_XP2 (MapSizeType, CO2For1DegreeTempRise, DesertPlotCountToLabel, MountainPlotCountToLabel, LakePlotCountToLabel, SeaPlotCountToLabel, OceanPlotCountToLabel)
-VALUES ('MAPSIZE_MEGAEARTH', 7750000, 8, 8, 1, 8, 16);
+VALUES ('MAPSIZE_MEGAEARTH', 7500000, 8, 8, 1, 8, 16);
 
 -- True Start Locations (Plot = y * 230 + x).
 INSERT OR REPLACE INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 19286, 'LEADER', 'LEADER_ABRAHAM_LINCOLN'); -- Illinois
@@ -23,7 +23,6 @@ INSERT OR REPLACE INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccde
 INSERT OR REPLACE INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 15012, 'LEADER', 'LEADER_CYRUS'); -- Persepolis
 INSERT OR REPLACE INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 15227, 'LEADER', 'LEADER_DIDO'); -- Tyre
 INSERT OR REPLACE INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 21404, 'LEADER', 'LEADER_ELEANOR_ENGLAND'); -- Oxford, one tile north-east
-INSERT OR REPLACE INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 18181, 'LEADER', 'LEADER_ELEANOR_FRANCE'); -- Bordeaux, on the Gironde
 INSERT OR REPLACE INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 20481, 'LEADER', 'LEADER_ELIZABETH'); -- Plymouth
 INSERT OR REPLACE INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 15030, 'LEADER', 'LEADER_GANDHI'); -- Delhi (original)
 INSERT OR REPLACE INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 20801, 'LEADER', 'LEADER_GENGHIS_KHAN'); -- Karakorum

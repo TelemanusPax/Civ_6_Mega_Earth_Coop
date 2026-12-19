@@ -60,6 +60,14 @@ namespace MegaEarthCoop
             throw new EnginePatchException("There is no free memory near the game's program.");
         }
 
+        /// <summary>Memory anywhere, for code that uses whole addresses.</summary>
+        public ulong Allocate(uint size)
+        {
+            var address = VirtualAllocEx(process, IntPtr.Zero, (IntPtr)size, ReserveAndCommit, ReadWrite);
+            if (address == IntPtr.Zero) throw new Win32Exception();
+            return (ulong)address;
+        }
+
         public void Suspend() { Check(NtSuspendProcess(process)); }
 
         public void Resume() { Check(NtResumeProcess(process)); }

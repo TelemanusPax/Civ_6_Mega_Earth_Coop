@@ -4,9 +4,11 @@ Positions marked "original" come from the YnAMP - Largest Earth mod. The others 
 at the real capital or home region of that leader. Leaders that share a civilization get separate
 tiles, so two of them can be in the same game.
 
-A few starts are moved a few tiles from the real place, so that the 31 civilizations of the line-up
+A few starts are moved a few tiles from the real place, so that the 30 civilizations of the line-up
 (mods/MegaEarthLobby/UI/MegaEarthSetup.lua) are at least 8 tiles apart and no city-state is closer
 than 4 tiles to one of them.
+
+Eleanor of Aquitaine leads England only: build_map.py takes her as leader of France out of the game setup.
 """
 
 MAJORS = {
@@ -18,7 +20,6 @@ MAJORS = {
     "LEADER_ROBERT_THE_BRUCE": (12, 100, "Stirling"),
     "LEADER_CATHERINE_DE_MEDICI": (18, 84, "Paris (original, one tile east)"),
     "LEADER_CATHERINE_DE_MEDICI_ALT": (14, 82, "Loire valley"),
-    "LEADER_ELEANOR_FRANCE": (11, 79, "Bordeaux, on the Gironde"),
     "LEADER_AMBIORIX": (18, 80, "Bibracte"),
     "LEADER_WILHELMINA": (21, 91, "Amsterdam"),
     "LEADER_BARBAROSSA": (27, 89, "Berlin (original)"),

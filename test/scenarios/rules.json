@@ -1,0 +1,6 @@
+{"Mode": "HOST", "LobbyMode": "STANDARD_LAN", "Room": "test", "Zone": 77777, "Version": "test", "Humans": 1, "SameTeam": true,
+ "AIDifficulty": "DIFFICULTY_PRINCE", "AutoReady": true, "Mods": ["43728256-df3a-42b6-b3f7-dd453395704b"],
+ "Options": [["GameSpeeds", "GAMESPEED_STANDARD"], ["CityStateCount", 0], ["GameStartEra", "ERA_INDUSTRIAL"]],
+ "Test": {"AutoplayTurns": 0},
+ "AppOptions": {"PlayIntroVideo": 0, "EnableAudio": 0, "EnableBugCollection": 0},
+ "UserOptions": {"LobbyZone": 77777, "AutoSaveFrequency": 100, "QuickMovement": 0, "QuickCombat": 0}}

@@ -3,7 +3,7 @@
 INSERT INTO Maps (Domain, File, Name, Description, Image, StaticMap, RequiresUniqueLeaders, SortIndex)
 VALUES ('Maps:Expansion2Maps', '{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 'LOC_MEGAEARTH_MAP_NAME', 'LOC_MEGAEARTH_MAP_DESCRIPTION', 'Map_TrueStartHugeMap', 1, 0, 1);
 INSERT INTO MapSizes (Domain, MapSizeType, Name, Description, MinPlayers, MaxPlayers, DefaultPlayers, MinCityStates, MaxCityStates, DefaultCityStates, SortIndex)
-VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 'MAPSIZE_MEGAEARTH', 'LOC_MAPSIZE_MEGAEARTH_NAME', 'LOC_MAPSIZE_MEGAEARTH_DESCRIPTION', 2, 38, 31, 0, 24, 20, 10);
+VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 'MAPSIZE_MEGAEARTH', 'LOC_MAPSIZE_MEGAEARTH_NAME', 'LOC_MAPSIZE_MEGAEARTH_DESCRIPTION', 2, 38, 30, 0, 24, 20, 10);
 INSERT INTO MapDomainOverrides (Map, ParameterId, Domain) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 'MapSize', '{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map');
 -- Resources and start positions are part of the map itself.
 INSERT INTO ParameterDependencies (ParameterId, ConfigurationGroup, ConfigurationId, Operator, ConfigurationValue) VALUES ('Resources', 'Map', 'MAP_SCRIPT', 'NotEquals', '{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map');
@@ -27,7 +27,6 @@ INSERT INTO MapLeaders (Map, LeaderType) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677
 INSERT INTO MapLeaders (Map, LeaderType) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 'LEADER_CYRUS');
 INSERT INTO MapLeaders (Map, LeaderType) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 'LEADER_DIDO');
 INSERT INTO MapLeaders (Map, LeaderType) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 'LEADER_ELEANOR_ENGLAND');
-INSERT INTO MapLeaders (Map, LeaderType) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 'LEADER_ELEANOR_FRANCE');
 INSERT INTO MapLeaders (Map, LeaderType) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 'LEADER_ELIZABETH');
 INSERT INTO MapLeaders (Map, LeaderType) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 'LEADER_GANDHI');
 INSERT INTO MapLeaders (Map, LeaderType) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 'LEADER_GENGHIS_KHAN');
@@ -154,7 +153,6 @@ INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-4
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 15012, 'LEADER', 'LEADER_CYRUS'); -- Persepolis
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 15227, 'LEADER', 'LEADER_DIDO'); -- Tyre
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 21404, 'LEADER', 'LEADER_ELEANOR_ENGLAND'); -- Oxford, one tile north-east
-INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 18181, 'LEADER', 'LEADER_ELEANOR_FRANCE'); -- Bordeaux, on the Gironde
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 20481, 'LEADER', 'LEADER_ELIZABETH'); -- Plymouth
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 15030, 'LEADER', 'LEADER_GANDHI'); -- Delhi (original)
 INSERT INTO MapStartPositions (Map, Plot, Type, Value) VALUES ('{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map', 20801, 'LEADER', 'LEADER_GENGHIS_KHAN'); -- Karakorum

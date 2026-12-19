@@ -12,6 +12,7 @@ A scenario is the launcher ticket (see mods/MegaEarthLobby/UI/Test.lua) plus:
   "Exe"           "dx11" or "dx12"
   "Args"          command line switches for the game
   "Patch"         false to leave the engine limits alone (only DirectX 11 is patched)
+  "PatchRunning"  false to leave out the shorter AI turns and the districts on strategic resources
 
 Installing the mods and patching the engine is done by the launcher, so build it first:
   dotnet build launcher -c Release -o build/launcher
@@ -200,6 +201,7 @@ def main():
     exe = EXES[scenario.pop("Exe", "dx11")]
     extra_args = scenario.pop("Args", [])
     patch = scenario.pop("Patch", exe == EXES["dx11"])
+    patch_running = scenario.pop("PatchRunning", patch)
     user_options_file = scenario.pop("UserOptionsFile", None)
 
     install(scenario, test)
@@ -213,7 +215,7 @@ def main():
     binary = os.path.join(civenv.game_dir(), "Base", "Binaries", "Win64Steam", exe)
     env = dict(os.environ, SteamAppId=civenv.APP_ID, SteamGameId=civenv.APP_ID)
     try:
-        run_game(binary, extra_args, env, args, patch)
+        run_game(binary, extra_args, env, args, patch, patch_running)
     finally:
         save_logs(time.strftime("%m%d-%H%M%S") + "-" + os.path.splitext(os.path.basename(args.scenario))[0])
         if not args.keep:
@@ -221,13 +223,16 @@ def main():
             launcher("--remove", MODS_DIR)  # the game would switch them on in the player's other games
 
 
-def run_game(binary, extra_args, env, args, patch):
+def run_game(binary, extra_args, env, args, patch, patch_running):
     start = time.time()
     game = subprocess.Popen([binary] + extra_args, cwd=os.path.dirname(binary), env=env)
     print("Started %s, process id %d" % (os.path.basename(binary), game.pid), flush=True)
     if patch and not launcher("--patch", str(game.pid)):
         game.terminate()
         raise SystemExit("The engine patch failed")
+    if patch_running:
+        # Goes on as long as the game runs, like the window of the launcher does for players.
+        subprocess.Popen([LAUNCHER, "--patch-running", str(game.pid)])
 
     followers = [
         Follower("Lua.log", r"MegaEarth|Runtime Error|Syntax Error|ERROR|stack traceback"),

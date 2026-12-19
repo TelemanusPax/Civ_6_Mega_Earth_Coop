@@ -16,8 +16,8 @@ MegaEarthSetup = {
 	Options = {
 		{ "Map", "{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map" },
 		{ "MapSize", "MAPSIZE_MEGAEARTH" },
-		-- With these checks on, the line-up could not have two French leaders, and players could
-		-- not pick a civilization that an AI player has. MegaEarthLineup.lua swaps them instead.
+		-- With these checks on, players could not pick a civilization that an AI player has.
+		-- MegaEarthLineup.lua swaps them instead, and lets no civilization be in the game twice.
 		{ "NoDupeCivilizations", false },
 		{ "NoDupeLeaders", false },
 	},
@@ -35,7 +35,6 @@ MegaEarthSetup = {
 		"LEADER_CLEOPATRA",				-- Egypt
 		"LEADER_ELEANOR_ENGLAND",		-- England
 		"LEADER_CATHERINE_DE_MEDICI",	-- France
-		"LEADER_ELEANOR_FRANCE",		-- France
 		"LEADER_BARBAROSSA",			-- Germany
 		"LEADER_MATTHIAS_CORVINUS",		-- Hungary
 		"LEADER_PACHACUTI",				-- Inca

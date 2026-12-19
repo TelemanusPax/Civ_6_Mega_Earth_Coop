@@ -39,6 +39,8 @@ namespace MegaEarthCoop
                 AddOption(text, "MegaEarthUpkeep", settings.NoUpkeep);
                 AddOption(text, "MegaEarthLoyalty", settings.NoLoyalty);
                 AddOption(text, "MegaEarthDistricts", settings.RemovableDistricts);
+                AddOption(text, "MegaEarthBuilders", settings.TripleBuilders);
+                AddOption(text, "MegaEarthResourceDistricts", settings.ResourceDistricts);
                 text.Append("\t},\n");
             }
             Save(modsFolder, text.Append("};\n").ToString());

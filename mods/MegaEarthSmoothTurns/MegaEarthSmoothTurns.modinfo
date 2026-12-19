@@ -3,7 +3,7 @@
   <Properties>
     <Name>Mega Earth Co-op: Smooth Turns</Name>
     <Teaser>Shorter waits for the AI turns on the giant map</Teaser>
-    <Description>While the computer players take their turns, units on screen move and fight in quick mode, so the AI turns do not wait for animations. Each player's own settings are back for their own turn.</Description>
+    <Description>Quick Movement and Quick Combat are on for every player for the whole game, so the AI turns do not wait for animations. Each player's own settings are back after the game.</Description>
     <Authors>Mega Earth Co-op</Authors>
     <CompatibleVersions>2.0</CompatibleVersions>
     <AffectsSavedGames>1</AffectsSavedGames>

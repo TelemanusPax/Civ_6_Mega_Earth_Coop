@@ -18,6 +18,8 @@
 
   <ItemGroup>
     <EmbeddedResource Include="engine\CivilizationVI.txt" LogicalName="engine.txt" />
+    <EmbeddedResource Include="engine\GameCore.txt" LogicalName="rules.txt" />
+    <EmbeddedResource Include="engine\Display.txt" LogicalName="display.txt" />
     <Reference Include="System.IO.Compression" />
   </ItemGroup>
 

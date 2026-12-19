@@ -50,8 +50,10 @@ namespace MegaEarthCoop
         {
             var log = Path.Combine(GameInstall.Logs, "Lua.log");
             long position = 0;
+            var patches = RunningPatch.For(game);
             while (!game.WaitForExit(1000))
             {
+                foreach (var patch in patches) patch.Update();
                 // The game starts a new log, so one from before its start is from the last time.
                 if (!File.Exists(log) || File.GetLastWriteTime(log) < game.StartTime) continue;
                 using (var file = new FileStream(log, FileMode.Open, FileAccess.Read, FileShare.ReadWrite | FileShare.Delete))
