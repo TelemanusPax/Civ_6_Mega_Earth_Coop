@@ -3,7 +3,7 @@
   <Properties>
     <Name>Mega Earth Co-op: Rules</Name>
     <Teaser>The rules of six Workshop mods, rebuilt for multiplayer with Gathering Storm</Teaser>
-    <Description>Longer eras, faster units, no strategic resource upkeep, no loyalty, removable districts, triple builder charges, districts on strategic resources and an optional last era. Each rule has a switch in the advanced game setup. Based on Extended Eras (p0kiehl, Zee), More Movement (p0kiehl), Remove Maintenance Costs (thecheat789), Disable Loyalty (T1meLord), Removable Districts (TC, qqqbbb) and Real Era Stop (Infixo).</Description>
+    <Description>Longer eras, faster units, no strategic resource upkeep, no loyalty, removable districts, triple builder and engineer charges, districts on strategic resources, resource costs for every military unit, triple amenities, longer range, wider sight and an optional last era. Each rule has a switch in the advanced game setup. Based on Extended Eras (p0kiehl, Zee), More Movement (p0kiehl), Remove Maintenance Costs (thecheat789), Disable Loyalty (T1meLord), Removable Districts (TC, qqqbbb) and Real Era Stop (Infixo).</Description>
     <Authors>Mega Earth Co-op</Authors>
     <CompatibleVersions>2.0</CompatibleVersions>
     <AffectsSavedGames>1</AffectsSavedGames>
@@ -61,6 +61,34 @@
       <ConfigurationValueMatches>
         <Group>Game</Group>
         <ConfigurationId>MEGAEARTH_RESOURCE_DISTRICTS</ConfigurationId>
+        <Value>1</Value>
+      </ConfigurationValueMatches>
+    </Criteria>
+    <Criteria id="UnitCosts">
+      <ConfigurationValueMatches>
+        <Group>Game</Group>
+        <ConfigurationId>MEGAEARTH_UNIT_COSTS</ConfigurationId>
+        <Value>1</Value>
+      </ConfigurationValueMatches>
+    </Criteria>
+    <Criteria id="Amenities">
+      <ConfigurationValueMatches>
+        <Group>Game</Group>
+        <ConfigurationId>MEGAEARTH_AMENITIES</ConfigurationId>
+        <Value>1</Value>
+      </ConfigurationValueMatches>
+    </Criteria>
+    <Criteria id="Range">
+      <ConfigurationValueMatches>
+        <Group>Game</Group>
+        <ConfigurationId>MEGAEARTH_RANGE</ConfigurationId>
+        <Value>1</Value>
+      </ConfigurationValueMatches>
+    </Criteria>
+    <Criteria id="Sight">
+      <ConfigurationValueMatches>
+        <Group>Game</Group>
+        <ConfigurationId>MEGAEARTH_SIGHT</ConfigurationId>
         <Value>1</Value>
       </ConfigurationValueMatches>
     </Criteria>
@@ -151,6 +179,22 @@
       <Properties><LoadOrder>1000</LoadOrder></Properties>
       <File>Data/ResourceDistricts.sql</File>
     </UpdateDatabase>
+    <UpdateDatabase id="MegaEarthRules_UnitCosts" criteria="UnitCosts">
+      <Properties><LoadOrder>1005</LoadOrder></Properties>
+      <File>Data/UnitCosts.sql</File>
+    </UpdateDatabase>
+    <UpdateDatabase id="MegaEarthRules_Amenities" criteria="Amenities">
+      <Properties><LoadOrder>1000</LoadOrder></Properties>
+      <File>Data/Amenities.sql</File>
+    </UpdateDatabase>
+    <UpdateDatabase id="MegaEarthRules_Range" criteria="Range">
+      <Properties><LoadOrder>1000</LoadOrder></Properties>
+      <File>Data/Range.sql</File>
+    </UpdateDatabase>
+    <UpdateDatabase id="MegaEarthRules_Sight" criteria="Sight">
+      <Properties><LoadOrder>1000</LoadOrder></Properties>
+      <File>Data/Sight.sql</File>
+    </UpdateDatabase>
     <UpdateDatabase id="MegaEarthRules_LastEraClassical" criteria="LastEraClassical">
       <Properties><LoadOrder>20000</LoadOrder></Properties>
       <File>Data/LastEra/Classical.sql</File>
@@ -202,6 +246,9 @@
       <Properties><LoadOrder>1000</LoadOrder></Properties>
       <File>Icons/MegaEarthDistrictIcons.xml</File>
     </UpdateIcons>
+    <AddGameplayScripts id="MegaEarthRules_TerritorySight">
+      <File>Scripts/TerritorySight.lua</File>
+    </AddGameplayScripts>
     <AddGameplayScripts id="MegaEarthRules_DistrictScript" criteria="Districts">
       <File>Scripts/RemoveDistrictGameplay.lua</File>
     </AddGameplayScripts>
@@ -227,8 +274,13 @@
     <File>Data/Movement.sql</File>
     <File>Data/Upkeep.sql</File>
     <File>Data/ResourceDistricts.sql</File>
+    <File>Data/UnitCosts.sql</File>
+    <File>Data/Amenities.sql</File>
+    <File>Data/Range.sql</File>
+    <File>Data/Sight.sql</File>
     <File>Icons/MegaEarthDistrictIcons.xml</File>
     <File>Scripts/RemoveDistrictGameplay.lua</File>
+    <File>Scripts/TerritorySight.lua</File>
     <File>Text/Builders.sql</File>
     <File>Text/Districts.sql</File>
     <File>Text/Eras.sql</File>

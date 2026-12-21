@@ -41,12 +41,12 @@ Infantry. So the unit art keeps the game's entry names and marks each figure lis
 
 ## 4. Changes while the game runs
 
-The computer players' turns and the rule for districts on strategic resources need changes in the code of the
+The computer players' turns, the rule for districts on strategic resources and the sight of territory need changes in the code of the
 running game (`launcher/RunningPatch.cs`). The game's files stay as they are.
 
 | Table | Program | What it is for |
 |---|---|---|
-| `launcher/engine/GameCore.txt` | the rules, `GameCore_XP2_FinalRelease.dll`, loaded again for every match | less computing per turn, districts on strategic resources |
+| `launcher/engine/GameCore.txt` | the rules, `GameCore_XP2_FinalRelease.dll`, loaded again for every match | less computing per turn, districts on strategic resources, sight of territory |
 | `launcher/engine/Display.txt` | `CivilizationVI.exe` | showing the computer players' moves faster |
 
 The sources are in `tools/engine/rules` and `tools/engine/display`, each with a comment that explains it.
@@ -57,7 +57,22 @@ Some of the code keeps notes: in 1 MB of memory that the launcher adds to the ga
 leaves to programs (`TEB.UserReserved`). The notes are only valid within one search, one AI's diplomacy or one turn start,
 and are numbered so that old ones are never used.
 
-The district rule is part of the rules: every PC in the game needs it, or the PCs disagree about what is allowed. All
+The free room inside the rules program is used up, so larger code goes into that memory as well ("far" code, a `data`
+line in the table): the place in the program jumps there through an address the launcher keeps in the free room.
+`tools/engine/rules/territory_sight.s` (the second ring of sight around territory) works this way. Its layout:
+
+| Offset | What |
+|---|---|
+| +0x00 to +0x10 | numbers of the current search, diplomacy, trade round, and the rules thread |
+| +0x18 | where the rules program is loaded, written by the launcher for every match |
+| +0x28 | the territory sight switch, off at the start of every match, set by `Scripts/TerritorySight.lua` |
+| +0x1000 to +0xBFFFF | notes of the AI changes |
+| +0xC0000 | far code |
+
+The memory may hold code (the launcher asks Windows for memory it may run). In the tables, 8 bytes that end in five
+`5A` stand for an address in it: the first three bytes are the offset.
+
+The district and sight rules are part of the rules: every PC in the game needs them, or the PCs disagree about what is allowed. All
 players therefore have to start the game with the launcher, and with the same version of it.
 
 ## Safety

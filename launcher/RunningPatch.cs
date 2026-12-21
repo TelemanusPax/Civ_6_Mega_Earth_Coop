@@ -18,10 +18,12 @@ namespace MegaEarthCoop
     {
         private readonly string moduleName;
 
-        // Some of the code uses memory of its own. These bytes are where its address goes.
-        private static readonly byte[] MemoryMark = Enumerable.Repeat((byte)0x5A, 8).ToArray();
+        // Some of the code uses memory of its own. Its address goes where 8 bytes end in five 5Ah: the first three are
+        // added to it. Code too big for the program's free room is kept there too ("data" lines).
         private const uint MemorySize = 0x100000;
         private const uint RulesThreadAt = 0x10;
+        private const uint ModuleStartAt = 0x18; // the code there needs to know where the program is
+        private const uint SightSwitchAt = 0x28; // tools/engine/rules/territory_sight.s
 
         private struct Change
         {
@@ -32,6 +34,7 @@ namespace MegaEarthCoop
 
         private readonly Process game;
         private readonly List<Change> changes = new List<Change>();
+        private readonly List<Change> code = new List<Change>(); // At is a place in the memory
         private uint timestamp;
         private ulong added; // memory for the code, the same one for every match
         private uint rulesThread; // the last one that the code noted there
@@ -60,6 +63,8 @@ namespace MegaEarthCoop
                     if (part[0] == "timestamp") timestamp = uint.Parse(part[1], NumberStyles.HexNumber, CultureInfo.InvariantCulture);
                     else if (part[0] == "change")
                         changes.Add(Parse(part));
+                    else if (part[0] == "data")
+                        code.Add(Parse(new[] { part[0], part[1], "", part[2] }));
                 }
             }
         }
@@ -89,7 +94,14 @@ namespace MegaEarthCoop
                 if (!memory.TryRead(start + BitConverter.ToUInt32(header, 0) + 8, header)) return null;
                 if (BitConverter.ToUInt32(header, 0) != timestamp)
                     throw new EnginePatchException("This version of the game is not supported. Look for a new version of the launcher.");
-                if (added == 0 && changes.Any(change => change.IsAddress.Contains(true))) added = memory.Allocate(MemorySize);
+                if (added == 0 && (code.Count > 0 || changes.Any(change => change.IsAddress.Contains(true)))) added = memory.Allocate(MemorySize);
+                if (added != 0)
+                {
+                    // Each match loads the program anew, maybe somewhere else, and starts with the switch off.
+                    memory.Write(added + ModuleStartAt, BitConverter.GetBytes(start));
+                    memory.Write(added + SightSwitchAt, new byte[1]);
+                    foreach (var part in code) memory.Write(added + part.At, WithAddress(part));
+                }
                 memory.Suspend();
                 try
                 {
@@ -131,7 +143,7 @@ namespace MegaEarthCoop
             };
             change.IsAddress = new bool[change.New.Length];
             for (int i = 0; i + 8 <= change.New.Length; i++)
-                if (change.New.Skip(i).Take(8).SequenceEqual(MemoryMark))
+                if (!change.IsAddress[i] && Enumerable.Range(i + 3, 5).All(j => change.New[j] == 0x5A))
                     for (int j = 0; j < 8; j++) change.IsAddress[i + j] = true;
             return change;
         }
@@ -139,8 +151,13 @@ namespace MegaEarthCoop
         private byte[] WithAddress(Change change)
         {
             var bytes = (byte[])change.New.Clone();
-            for (int i = 0; i < bytes.Length; i++)
-                if (change.IsAddress[i] && (i == 0 || !change.IsAddress[i - 1])) BitConverter.GetBytes(added).CopyTo(bytes, i);
+            for (int i = 0; i + 8 <= bytes.Length; i++)
+                if (change.IsAddress[i])
+                {
+                    ulong offset = bytes[i] | (ulong)bytes[i + 1] << 8 | (ulong)bytes[i + 2] << 16;
+                    BitConverter.GetBytes(added + offset).CopyTo(bytes, i);
+                    i += 7;
+                }
             return bytes;
         }
 

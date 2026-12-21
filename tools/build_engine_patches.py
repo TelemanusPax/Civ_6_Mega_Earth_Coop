@@ -4,12 +4,17 @@
 
 Needs the LLVM tools that come with Visual Studio, and the game. Each tools/engine/*/*.s has one line that says where
 the code is entered, and the code itself, or only bytes to replace. Numbers in braces are addresses in the original program,
-DATA is the address of 100000h bytes of memory that the launcher adds (zeros at first).
+DATA is the address of 100000h bytes of memory that the launcher adds (zeros at first); DATA+n works too.
 
   at <address> <original bytes>      a jump to the new code replaces these whole instructions
   call <address> <function>          this call goes to the new code instead of the function
   also at ..., also call ...         another way into the same file's code, for the lines that follow
   bytes <address> <old> <new>        nothing but other bytes
+
+A file with the line "far" has its code in the launcher's memory, from DATA+C0000h on, for code too big for the free room
+in the program. There the code cannot use numbers in braces: the launcher puts the program's start at DATA+18h.
+  farcall <address> <original bytes> these whole instructions (6 bytes or more) become a call to the code, through one
+                                     address in the free room; the code finds out where it came from by the return address
 """
 import argparse
 import glob
@@ -23,7 +28,8 @@ import tempfile
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LLVM = "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/Llvm/x64/bin/"
 GAME = "C:/Program Files (x86)/Steam/steamapps/common/Sid Meier's Civilization VI"
-DATA = 0x5A5A5A5A5A5A5A5A  # in the code, the launcher puts the address of the memory it gives to the game here
+DATA = 0x5A5A5A5A5A000000  # in the code, the launcher puts the address of the memory it gives to the game here (+ the low 3 bytes)
+FAR = 0xC0000  # where code of "far" files goes in that memory
 
 # Output, folder of the sources, program, unused zeros at the end of the program's code, what it is
 PROGRAMS = (
@@ -72,9 +78,30 @@ def build(name, program, room, room_end, about):
     lines = ["# Changes to %s in memory. Made by" % about,
              "# tools/build_engine_patches.py from tools/engine/%s/*.s, where each one is explained." % name,
              "#   change <address> <old bytes> <new bytes>", "", "timestamp %X" % program.timestamp]
+    far = FAR
     for path in sorted(glob.glob(os.path.join(ROOT, "tools/engine", name, "*.s"))):
         text = open(path, encoding="utf-8").read()
         changes = []
+        if re.search(r"^far$", text, re.M):
+            sites = [(int(a, 16), bytes.fromhex(b)) for a, b in re.findall(r"^farcall ([0-9A-F]+) ([0-9A-F]+)", text, re.M)]
+            code_text = re.sub(r"^(far|farcall .*)$", "", text, flags=re.M)
+            if "{" in code_text or not sites:
+                raise ValueError("%s: far code has no farcall or uses numbers in braces" % path)
+            code, _ = assemble(code_text, 0)
+            slot = room
+            changes.append((slot, bytes(8), struct.pack("<Q", DATA + far)))
+            for site, old in sites:
+                if len(old) < 6:
+                    raise ValueError("%s: farcall %X replaces less than 6 bytes" % (path, site))
+                changes.append((site, old, (b"\xFF\x15" + struct.pack("<i", slot - site - 6)).ljust(len(old), b"\x90")))
+            room += 8
+            if room > room_end or any(program.read(at, len(old)) != old or len(old) != len(new) for at, old, new in changes):
+                raise ValueError("%s does not fit this version of the game" % path)
+            lines += ["", "# " + os.path.basename(path)]
+            lines += ["change %X %s %s" % (at, old.hex().upper(), new.hex().upper()) for at, old, new in changes]
+            lines += ["data %X %s" % (far, code.hex().upper())]
+            far = (far + len(code) + 15) & ~15
+            continue
         for site, old, new in re.findall(r"^bytes ([0-9A-F]+) ([0-9A-F]+) ([0-9A-F]+)$", text, re.M):
             changes.append((int(site, 16), bytes.fromhex(old), bytes.fromhex(new)))
         # A source can have several entries, each with the code that follows it.

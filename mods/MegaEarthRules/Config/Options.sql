@@ -7,6 +7,10 @@ INSERT INTO Parameters (Key1, Key2, ParameterId, Name, Description, Domain, Defa
 ('Ruleset', 'RULESET_EXPANSION_2', 'MegaEarthDistricts', 'LOC_MEGAEARTH_DISTRICTS_NAME', 'LOC_MEGAEARTH_DISTRICTS_DESCRIPTION', 'bool', 1, 'Game', 'MEGAEARTH_DISTRICTS', 'AdvancedOptions', 1040),
 ('Ruleset', 'RULESET_EXPANSION_2', 'MegaEarthBuilders',  'LOC_MEGAEARTH_BUILDERS_NAME',  'LOC_MEGAEARTH_BUILDERS_DESCRIPTION',  'bool', 1, 'Game', 'MEGAEARTH_BUILDERS',  'AdvancedOptions', 1042),
 ('Ruleset', 'RULESET_EXPANSION_2', 'MegaEarthResourceDistricts', 'LOC_MEGAEARTH_RESOURCE_DISTRICTS_NAME', 'LOC_MEGAEARTH_RESOURCE_DISTRICTS_DESCRIPTION', 'bool', 1, 'Game', 'MEGAEARTH_RESOURCE_DISTRICTS', 'AdvancedOptions', 1044),
+('Ruleset', 'RULESET_EXPANSION_2', 'MegaEarthUnitCosts', 'LOC_MEGAEARTH_UNIT_COSTS_NAME', 'LOC_MEGAEARTH_UNIT_COSTS_DESCRIPTION', 'bool', 1, 'Game', 'MEGAEARTH_UNIT_COSTS', 'AdvancedOptions', 1045),
+('Ruleset', 'RULESET_EXPANSION_2', 'MegaEarthAmenities', 'LOC_MEGAEARTH_AMENITIES_NAME', 'LOC_MEGAEARTH_AMENITIES_DESCRIPTION', 'bool', 1, 'Game', 'MEGAEARTH_AMENITIES', 'AdvancedOptions', 1046),
+('Ruleset', 'RULESET_EXPANSION_2', 'MegaEarthRange',     'LOC_MEGAEARTH_RANGE_NAME',     'LOC_MEGAEARTH_RANGE_DESCRIPTION',     'bool', 1, 'Game', 'MEGAEARTH_RANGE',     'AdvancedOptions', 1047),
+('Ruleset', 'RULESET_EXPANSION_2', 'MegaEarthSight',     'LOC_MEGAEARTH_SIGHT_NAME',     'LOC_MEGAEARTH_SIGHT_DESCRIPTION',     'bool', 1, 'Game', 'MEGAEARTH_SIGHT',     'AdvancedOptions', 1048),
 ('Ruleset', 'RULESET_EXPANSION_2', 'MegaEarthLastEra',   'LOC_MEGAEARTH_LAST_ERA_NAME',  'LOC_MEGAEARTH_LAST_ERA_DESCRIPTION',  'MegaEarthLastEras', 0, 'Game', 'MEGAEARTH_LAST_ERA', 'AdvancedOptions', 1050);
 
 INSERT INTO DomainValues (Domain, Value, Name, Description, SortIndex) VALUES

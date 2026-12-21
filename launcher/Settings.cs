@@ -20,6 +20,7 @@ namespace MegaEarthCoop
         public bool SameTeam = true, NoTurnLimit = false;
         public bool LongEras = true, FastMovement = true, NoUpkeep = true, NoLoyalty = true, RemovableDistricts = true;
         public bool TripleBuilders = true, ResourceDistricts = true;
+        public bool UnitCosts = true, TripleAmenities = true, LongerRange = true, WiderSight = true;
 
         // The player's own LobbyZone option while ours is in place, see LobbyZone.cs. Null if nothing is replaced.
         public string ReplacedLobbyZone;

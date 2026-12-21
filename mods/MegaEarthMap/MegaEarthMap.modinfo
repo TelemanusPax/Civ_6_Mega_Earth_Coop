@@ -18,6 +18,10 @@
     <UpdateText id="MegaEarthMap_FrontEndText">
       <File>Text/Text.sql</File>
     </UpdateText>
+    <UpdateColors id="MegaEarthMap_FrontEndColors">
+      <Properties><LoadOrder>1000</LoadOrder></Properties>
+      <File>Colors/MegaEarthColors.xml</File>
+    </UpdateColors>
   </FrontEndActions>
   <InGameActions>
     <UpdateDatabase id="MegaEarthMap_Gameplay">
@@ -26,8 +30,13 @@
     <UpdateText id="MegaEarthMap_InGameText">
       <File>Text/Text.sql</File>
     </UpdateText>
+    <UpdateColors id="MegaEarthMap_InGameColors">
+      <Properties><LoadOrder>1000</LoadOrder></Properties>
+      <File>Colors/MegaEarthColors.xml</File>
+    </UpdateColors>
   </InGameActions>
   <Files>
+    <File>Colors/MegaEarthColors.xml</File>
     <File>Config/Config.sql</File>
     <File>Data/Gameplay.sql</File>
     <File>Maps/MegaEarth.Civ6Map</File>

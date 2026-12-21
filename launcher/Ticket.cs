@@ -41,6 +41,10 @@ namespace MegaEarthCoop
                 AddOption(text, "MegaEarthDistricts", settings.RemovableDistricts);
                 AddOption(text, "MegaEarthBuilders", settings.TripleBuilders);
                 AddOption(text, "MegaEarthResourceDistricts", settings.ResourceDistricts);
+                AddOption(text, "MegaEarthUnitCosts", settings.UnitCosts);
+                AddOption(text, "MegaEarthAmenities", settings.TripleAmenities);
+                AddOption(text, "MegaEarthRange", settings.LongerRange);
+                AddOption(text, "MegaEarthSight", settings.WiderSight);
                 text.Append("\t},\n");
             }
             Save(modsFolder, text.Append("};\n").ToString());

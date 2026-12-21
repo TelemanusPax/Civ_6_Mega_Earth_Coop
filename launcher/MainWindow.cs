@@ -21,7 +21,8 @@ namespace MegaEarthCoop
         private readonly Control hostSettings, newGameSettings;
         private readonly ComboBox savedGame, difficulty, speed, startEra, lastEra;
         private readonly NumericUpDown cityStates;
-        private readonly CheckBox sameTeam, noTurnLimit, longEras, fastMovement, noUpkeep, noLoyalty, removableDistricts, tripleBuilders, resourceDistricts;
+        private readonly CheckBox sameTeam, noTurnLimit, longEras, fastMovement, noUpkeep, noLoyalty, removableDistricts, tripleBuilders, resourceDistricts,
+            unitCosts, tripleAmenities, longerRange, widerSight;
         private readonly Button start;
         private readonly Label status;
 
@@ -62,18 +63,24 @@ namespace MegaEarthCoop
             noUpkeep = Switch("No upkeep costs", settings.NoUpkeep);
             noLoyalty = Switch("No loyalty", settings.NoLoyalty);
             removableDistricts = Switch("Districts can be removed", settings.RemovableDistricts);
-            tripleBuilders = Switch("Triple builder charges", settings.TripleBuilders);
+            tripleBuilders = Switch("Triple builder and engineer charges", settings.TripleBuilders);
             resourceDistricts = Switch("Districts on strategic resources", settings.ResourceDistricts);
+            unitCosts = Switch("Every military unit costs resources", settings.UnitCosts);
+            tripleAmenities = Switch("Triple amenities", settings.TripleAmenities);
+            longerRange = Switch("Ranged units +1 range", settings.LongerRange);
+            widerSight = Switch("Units and territory +1 sight", settings.WiderSight);
 
             newGameSettings = Table(
-                Row("Civilizations", Note("30 in every game. To play one of them, choose Swap on its row in the lobby.")),
+                Row("Civilizations", Note("28 in every game. To play one of them, choose Swap on its row in the lobby.")),
                 Row("AI difficulty", difficulty, Note("City-states", 80), cityStates),
                 Row("Game speed", speed, noTurnLimit),
                 Row("Start era", startEra, Note("Last era", 80), lastEra),
                 Row("Teams", sameTeam),
                 Row("Rules", longEras, fastMovement, noUpkeep),
                 Row("", noLoyalty, removableDistricts),
-                Row("", tripleBuilders, resourceDistricts));
+                Row("", tripleBuilders, resourceDistricts),
+                Row("", unitCosts, tripleAmenities),
+                Row("", longerRange, widerSight));
             hostSettings = Table(Row("Game", savedGame), newGameSettings);
             start = new Button { Text = "Start Civilization VI", AutoSize = true, Padding = new Padding(16, 6, 16, 6), Margin = new Padding(0, 16, 0, 12), Anchor = AnchorStyles.None };
             status = new Label { AutoSize = true, MaximumSize = new Size(640, 0), MinimumSize = new Size(640, 76) };
@@ -231,6 +238,10 @@ namespace MegaEarthCoop
             settings.NoUpkeep = noUpkeep.Checked;
             settings.TripleBuilders = tripleBuilders.Checked;
             settings.ResourceDistricts = resourceDistricts.Checked;
+            settings.UnitCosts = unitCosts.Checked;
+            settings.TripleAmenities = tripleAmenities.Checked;
+            settings.LongerRange = longerRange.Checked;
+            settings.WiderSight = widerSight.Checked;
             settings.NoLoyalty = noLoyalty.Checked;
             settings.RemovableDistricts = removableDistricts.Checked;
             settings.Save();

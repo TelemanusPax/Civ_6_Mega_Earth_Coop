@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/build_colors.py: every leader's fourth color gets a main color no one else has. -->
+<GameInfo>
+	<Colors>
+		<Row Type="COLOR_MEGAEARTH_ABRAHAM_LINCOLN" Color="242,156,36,255"/>
+		<Row Type="COLOR_MEGAEARTH_ALEXANDER" Color="242,36,208,255"/>
+		<Row Type="COLOR_MEGAEARTH_AMANITORE" Color="36,208,242,255"/>
+		<Row Type="COLOR_MEGAEARTH_AMBIORIX" Color="36,242,88,255"/>
+		<Row Type="COLOR_MEGAEARTH_BARBAROSSA" Color="174,242,36,255"/>
+		<Row Type="COLOR_MEGAEARTH_BASIL" Color="242,36,105,255"/>
+		<Row Type="COLOR_MEGAEARTH_CATHERINE_DE_MEDICI" Color="46,126,153,255"/>
+		<Row Type="COLOR_MEGAEARTH_CATHERINE_DE_MEDICI_ALT" Color="26,64,61,255"/>
+		<Row Type="COLOR_MEGAEARTH_CHANDRAGUPTA" Color="53,36,242,255"/>
+		<Row Type="COLOR_MEGAEARTH_CLEOPATRA" Color="174,36,242,255"/>
+		<Row Type="COLOR_MEGAEARTH_CLEOPATRA_ALT" Color="102,33,10,255"/>
+		<Row Type="COLOR_MEGAEARTH_CYRUS" Color="153,46,73,255"/>
+		<Row Type="COLOR_MEGAEARTH_DIDO" Color="36,174,242,255"/>
+		<Row Type="COLOR_MEGAEARTH_ELEANOR_ENGLAND" Color="73,46,153,255"/>
+		<Row Type="COLOR_MEGAEARTH_ELEANOR_FRANCE" Color="88,36,242,255"/>
+		<Row Type="COLOR_MEGAEARTH_ELIZABETH" Color="87,10,102,255"/>
+		<Row Type="COLOR_MEGAEARTH_FREE_CITIES" Color="217,209,119,255"/>
+		<Row Type="COLOR_MEGAEARTH_GANDHI" Color="242,105,36,255"/>
+		<Row Type="COLOR_MEGAEARTH_GENGHIS_KHAN" Color="153,46,153,255"/>
+		<Row Type="COLOR_MEGAEARTH_GILGAMESH" Color="102,87,10,255"/>
+		<Row Type="COLOR_MEGAEARTH_GITARJA" Color="36,139,242,255"/>
+		<Row Type="COLOR_MEGAEARTH_GORGO" Color="10,102,102,255"/>
+		<Row Type="COLOR_MEGAEARTH_HAMMURABI" Color="46,153,91,255"/>
+		<Row Type="COLOR_MEGAEARTH_HARALD_ALT" Color="152,217,119,255"/>
+		<Row Type="COLOR_MEGAEARTH_HARDRADA" Color="36,242,174,255"/>
+		<Row Type="COLOR_MEGAEARTH_HOJO" Color="184,217,119,255"/>
+		<Row Type="COLOR_MEGAEARTH_JADWIGA" Color="71,102,10,255"/>
+		<Row Type="COLOR_MEGAEARTH_JAYAVARMAN" Color="242,71,36,255"/>
+		<Row Type="COLOR_MEGAEARTH_JOAO_III" Color="153,153,46,255"/>
+		<Row Type="COLOR_MEGAEARTH_JOHN_CURTIN" Color="217,119,176,255"/>
+		<Row Type="COLOR_MEGAEARTH_JULIUS_CAESAR" Color="217,119,144,255"/>
+		<Row Type="COLOR_MEGAEARTH_KRISTINA" Color="102,10,56,255"/>
+		<Row Type="COLOR_MEGAEARTH_KUBLAI_KHAN_CHINA" Color="64,26,26,255"/>
+		<Row Type="COLOR_MEGAEARTH_KUBLAI_KHAN_MONGOLIA" Color="64,64,26,255"/>
+		<Row Type="COLOR_MEGAEARTH_KUPE" Color="71,242,36,255"/>
+		<Row Type="COLOR_MEGAEARTH_LADY_SIX_SKY" Color="119,217,176,255"/>
+		<Row Type="COLOR_MEGAEARTH_LADY_TRIEU" Color="217,176,119,255"/>
+		<Row Type="COLOR_MEGAEARTH_LAURIER" Color="153,91,46,255"/>
+		<Row Type="COLOR_MEGAEARTH_LAUTARO" Color="127,119,217,255"/>
+		<Row Type="COLOR_MEGAEARTH_LUDWIG" Color="64,26,64,255"/>
+		<Row Type="COLOR_MEGAEARTH_MANSA_MUSA" Color="122,36,242,255"/>
+		<Row Type="COLOR_MEGAEARTH_MATTHIAS_CORVINUS" Color="122,242,36,255"/>
+		<Row Type="COLOR_MEGAEARTH_MENELIK" Color="36,88,242,255"/>
+		<Row Type="COLOR_MEGAEARTH_MONTEZUMA" Color="242,36,156,255"/>
+		<Row Type="COLOR_MEGAEARTH_MVEMBA" Color="225,242,36,255"/>
+		<Row Type="COLOR_MEGAEARTH_NADER_SHAH" Color="41,102,10,255"/>
+		<Row Type="COLOR_MEGAEARTH_NZINGA_MBANDE" Color="217,144,119,255"/>
+		<Row Type="COLOR_MEGAEARTH_PACHACUTI" Color="64,153,46,255"/>
+		<Row Type="COLOR_MEGAEARTH_PEDRO" Color="46,82,153,255"/>
+		<Row Type="COLOR_MEGAEARTH_PERICLES" Color="108,153,46,255"/>
+		<Row Type="COLOR_MEGAEARTH_PETER_GREAT" Color="10,102,10,255"/>
+		<Row Type="COLOR_MEGAEARTH_PHILIP_II" Color="119,192,217,255"/>
+		<Row Type="COLOR_MEGAEARTH_POUNDMAKER" Color="242,36,53,255"/>
+		<Row Type="COLOR_MEGAEARTH_QIN" Color="36,242,225,255"/>
+		<Row Type="COLOR_MEGAEARTH_QIN_ALT" Color="153,55,46,255"/>
+		<Row Type="COLOR_MEGAEARTH_RAMSES" Color="119,152,217,255"/>
+		<Row Type="COLOR_MEGAEARTH_ROBERT_THE_BRUCE" Color="225,36,242,255"/>
+		<Row Type="COLOR_MEGAEARTH_SALADIN" Color="217,119,217,255"/>
+		<Row Type="COLOR_MEGAEARTH_SALADIN_ALT" Color="102,10,26,255"/>
+		<Row Type="COLOR_MEGAEARTH_SEJONG" Color="160,119,217,255"/>
+		<Row Type="COLOR_MEGAEARTH_SEONDEOK" Color="18,10,102,255"/>
+		<Row Type="COLOR_MEGAEARTH_SHAKA" Color="242,208,36,255"/>
+		<Row Type="COLOR_MEGAEARTH_SIMON_BOLIVAR" Color="26,64,26,255"/>
+		<Row Type="COLOR_MEGAEARTH_SULEIMAN" Color="26,26,64,255"/>
+		<Row Type="COLOR_MEGAEARTH_SULEIMAN_ALT" Color="153,126,46,255"/>
+		<Row Type="COLOR_MEGAEARTH_SUNDIATA_KEITA" Color="46,153,153,255"/>
+		<Row Type="COLOR_MEGAEARTH_TAMAR" Color="117,46,153,255"/>
+		<Row Type="COLOR_MEGAEARTH_THEODORA" Color="46,55,153,255"/>
+		<Row Type="COLOR_MEGAEARTH_TOKUGAWA" Color="119,217,209,255"/>
+		<Row Type="COLOR_MEGAEARTH_TOMYRIS" Color="153,46,117,255"/>
+		<Row Type="COLOR_MEGAEARTH_TRAJAN" Color="36,242,36,255"/>
+		<Row Type="COLOR_MEGAEARTH_T_ROOSEVELT" Color="36,242,139,255"/>
+		<Row Type="COLOR_MEGAEARTH_T_ROOSEVELT_ROUGHRIDER" Color="10,102,71,255"/>
+		<Row Type="COLOR_MEGAEARTH_VICTORIA" Color="119,217,144,255"/>
+		<Row Type="COLOR_MEGAEARTH_VICTORIA_ALT" Color="46,153,64,255"/>
+		<Row Type="COLOR_MEGAEARTH_WILHELMINA" Color="46,153,126,255"/>
+		<Row Type="COLOR_MEGAEARTH_WU_ZETIAN" Color="10,64,102,255"/>
+		<Row Type="COLOR_MEGAEARTH_YONGLE" Color="36,53,242,255"/>
+	</Colors>
+	<PlayerColors>
+		<Update><Where Type="LEADER_ABRAHAM_LINCOLN"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_ABRAHAM_LINCOLN" Alt3SecondaryColor="COLOR_STANDARD_BLUE_DK"/></Update>
+		<Update><Where Type="LEADER_ALEXANDER"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_ALEXANDER" Alt3SecondaryColor="COLOR_STANDARD_WHITE_LT"/></Update>
+		<Update><Where Type="LEADER_AMANITORE"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_AMANITORE" Alt3SecondaryColor="COLOR_STANDARD_WHITE_DK"/></Update>
+		<Update><Where Type="LEADER_AMBIORIX"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_AMBIORIX" Alt3SecondaryColor="COLOR_STANDARD_WHITE_DK"/></Update>
+		<Update><Where Type="LEADER_BARBAROSSA"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_BARBAROSSA" Alt3SecondaryColor="COLOR_STANDARD_WHITE_DK"/></Update>
+		<Update><Where Type="LEADER_BASIL"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_BASIL" Alt3SecondaryColor="COLOR_STANDARD_YELLOW_LT"/></Update>
+		<Update><Where Type="LEADER_CATHERINE_DE_MEDICI"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_CATHERINE_DE_MEDICI" Alt3SecondaryColor="COLOR_STANDARD_YELLOW_LT"/></Update>
+		<Update><Where Type="LEADER_CATHERINE_DE_MEDICI_ALT"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_CATHERINE_DE_MEDICI_ALT" Alt3SecondaryColor="COLOR_STANDARD_WHITE_LT"/></Update>
+		<Update><Where Type="LEADER_CHANDRAGUPTA"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_CHANDRAGUPTA" Alt3SecondaryColor="COLOR_STANDARD_WHITE_LT"/></Update>
+		<Update><Where Type="LEADER_CLEOPATRA"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_CLEOPATRA" Alt3SecondaryColor="COLOR_STANDARD_YELLOW_LT"/></Update>
+		<Update><Where Type="LEADER_CLEOPATRA_ALT"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_CLEOPATRA_ALT" Alt3SecondaryColor="COLOR_STANDARD_WHITE_LT"/></Update>
+		<Update><Where Type="LEADER_CYRUS"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_CYRUS" Alt3SecondaryColor="COLOR_STANDARD_WHITE_LT"/></Update>
+		<Update><Where Type="LEADER_DIDO"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_DIDO" Alt3SecondaryColor="COLOR_STANDARD_WHITE_DK"/></Update>
+		<Update><Where Type="LEADER_ELEANOR_ENGLAND"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_ELEANOR_ENGLAND" Alt3SecondaryColor="COLOR_STANDARD_WHITE_LT"/></Update>
+		<Update><Where Type="LEADER_ELEANOR_FRANCE"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_ELEANOR_FRANCE" Alt3SecondaryColor="COLOR_STANDARD_YELLOW_LT"/></Update>
+		<Update><Where Type="LEADER_ELIZABETH"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_ELIZABETH" Alt3SecondaryColor="COLOR_STANDARD_WHITE_LT"/></Update>
+		<Update><Where Type="LEADER_FREE_CITIES"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_FREE_CITIES" Alt3SecondaryColor="COLOR_STANDARD_RED_MD"/></Update>
+		<Update><Where Type="LEADER_GANDHI"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_GANDHI" Alt3SecondaryColor="COLOR_STANDARD_WHITE_DK"/></Update>
+		<Update><Where Type="LEADER_GENGHIS_KHAN"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_GENGHIS_KHAN" Alt3SecondaryColor="COLOR_STANDARD_WHITE_LT"/></Update>
+		<Update><Where Type="LEADER_GILGAMESH"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_GILGAMESH" Alt3SecondaryColor="COLOR_STANDARD_WHITE_LT"/></Update>
+		<Update><Where Type="LEADER_GITARJA"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_GITARJA" Alt3SecondaryColor="COLOR_STANDARD_WHITE_LT"/></Update>
+		<Update><Where Type="LEADER_GORGO"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_GORGO" Alt3SecondaryColor="COLOR_STANDARD_WHITE_LT"/></Update>
+		<Update><Where Type="LEADER_HAMMURABI"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_HAMMURABI" Alt3SecondaryColor="COLOR_STANDARD_WHITE_LT"/></Update>
+		<Update><Where Type="LEADER_HARALD_ALT"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_HARALD_ALT" Alt3SecondaryColor="COLOR_STANDARD_BLUE_DK"/></Update>
+		<Update><Where Type="LEADER_HARDRADA"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_HARDRADA" Alt3SecondaryColor="COLOR_STANDARD_RED_MD"/></Update>
+		<Update><Where Type="LEADER_HOJO"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_HOJO" Alt3SecondaryColor="COLOR_STANDARD_RED_DK"/></Update>
+		<Update><Where Type="LEADER_JADWIGA"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_JADWIGA" Alt3SecondaryColor="COLOR_STANDARD_WHITE_LT"/></Update>
+		<Update><Where Type="LEADER_JAYAVARMAN"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_JAYAVARMAN" Alt3SecondaryColor="COLOR_STANDARD_WHITE_LT"/></Update>
+		<Update><Where Type="LEADER_JOAO_III"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_JOAO_III" Alt3SecondaryColor="COLOR_STANDARD_BLUE_DK"/></Update>
+		<Update><Where Type="LEADER_JOHN_CURTIN"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_JOHN_CURTIN" Alt3SecondaryColor="COLOR_STANDARD_WHITE_DK"/></Update>
+		<Update><Where Type="LEADER_JULIUS_CAESAR"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_JULIUS_CAESAR" Alt3SecondaryColor="COLOR_STANDARD_WHITE_DK"/></Update>
+		<Update><Where Type="LEADER_KRISTINA"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_KRISTINA" Alt3SecondaryColor="COLOR_STANDARD_YELLOW_MD"/></Update>
+		<Update><Where Type="LEADER_KUBLAI_KHAN_CHINA"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_KUBLAI_KHAN_CHINA" Alt3SecondaryColor="COLOR_STANDARD_WHITE_LT"/></Update>
+		<Update><Where Type="LEADER_KUBLAI_KHAN_MONGOLIA"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_KUBLAI_KHAN_MONGOLIA" Alt3SecondaryColor="COLOR_STANDARD_WHITE_LT"/></Update>
+		<Update><Where Type="LEADER_KUPE"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_KUPE" Alt3SecondaryColor="COLOR_STANDARD_WHITE_DK"/></Update>
+		<Update><Where Type="LEADER_LADY_SIX_SKY"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_LADY_SIX_SKY" Alt3SecondaryColor="COLOR_STANDARD_AQUA_DK"/></Update>
+		<Update><Where Type="LEADER_LADY_TRIEU"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_LADY_TRIEU" Alt3SecondaryColor="COLOR_STANDARD_MAGENTA_DK"/></Update>
+		<Update><Where Type="LEADER_LAURIER"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_LAURIER" Alt3SecondaryColor="COLOR_STANDARD_WHITE_LT"/></Update>
+		<Update><Where Type="LEADER_LAUTARO"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_LAUTARO" Alt3SecondaryColor="COLOR_STANDARD_WHITE_DK"/></Update>
+		<Update><Where Type="LEADER_LUDWIG"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_LUDWIG" Alt3SecondaryColor="COLOR_STANDARD_WHITE_LT"/></Update>
+		<Update><Where Type="LEADER_MANSA_MUSA"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_MANSA_MUSA" Alt3SecondaryColor="COLOR_STANDARD_YELLOW_LT"/></Update>
+		<Update><Where Type="LEADER_MATTHIAS_CORVINUS"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_MATTHIAS_CORVINUS" Alt3SecondaryColor="COLOR_STANDARD_WHITE_DK"/></Update>
+		<Update><Where Type="LEADER_MENELIK"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_MENELIK" Alt3SecondaryColor="COLOR_STANDARD_WHITE_LT"/></Update>
+		<Update><Where Type="LEADER_MONTEZUMA"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_MONTEZUMA" Alt3SecondaryColor="COLOR_STANDARD_WHITE_LT"/></Update>
+		<Update><Where Type="LEADER_MVEMBA"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_MVEMBA" Alt3SecondaryColor="COLOR_STANDARD_RED_MD"/></Update>
+		<Update><Where Type="LEADER_NADER_SHAH"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_NADER_SHAH" Alt3SecondaryColor="COLOR_STANDARD_WHITE_LT"/></Update>
+		<Update><Where Type="LEADER_NZINGA_MBANDE"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_NZINGA_MBANDE" Alt3SecondaryColor="COLOR_STANDARD_ORANGE_DK"/></Update>
+		<Update><Where Type="LEADER_PACHACUTI"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_PACHACUTI" Alt3SecondaryColor="COLOR_STANDARD_WHITE_LT"/></Update>
+		<Update><Where Type="LEADER_PEDRO"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_PEDRO" Alt3SecondaryColor="COLOR_STANDARD_YELLOW_MD"/></Update>
+		<Update><Where Type="LEADER_PERICLES"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_PERICLES" Alt3SecondaryColor="COLOR_STANDARD_WHITE_LT"/></Update>
+		<Update><Where Type="LEADER_PETER_GREAT"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_PETER_GREAT" Alt3SecondaryColor="COLOR_STANDARD_WHITE_LT"/></Update>
+		<Update><Where Type="LEADER_PHILIP_II"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_PHILIP_II" Alt3SecondaryColor="COLOR_STANDARD_WHITE_DK"/></Update>
+		<Update><Where Type="LEADER_POUNDMAKER"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_POUNDMAKER" Alt3SecondaryColor="COLOR_STANDARD_WHITE_LT"/></Update>
+		<Update><Where Type="LEADER_QIN"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_QIN" Alt3SecondaryColor="COLOR_STANDARD_WHITE_DK"/></Update>
+		<Update><Where Type="LEADER_QIN_ALT"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_QIN_ALT" Alt3SecondaryColor="COLOR_STANDARD_WHITE_LT"/></Update>
+		<Update><Where Type="LEADER_RAMSES"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_RAMSES" Alt3SecondaryColor="COLOR_STANDARD_PURPLE_MD"/></Update>
+		<Update><Where Type="LEADER_ROBERT_THE_BRUCE"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_ROBERT_THE_BRUCE" Alt3SecondaryColor="COLOR_STANDARD_WHITE_LT"/></Update>
+		<Update><Where Type="LEADER_SALADIN"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_SALADIN" Alt3SecondaryColor="COLOR_STANDARD_WHITE_DK"/></Update>
+		<Update><Where Type="LEADER_SALADIN_ALT"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_SALADIN_ALT" Alt3SecondaryColor="COLOR_STANDARD_GREEN_LT"/></Update>
+		<Update><Where Type="LEADER_SEJONG"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_SEJONG" Alt3SecondaryColor="COLOR_STANDARD_WHITE_DK"/></Update>
+		<Update><Where Type="LEADER_SEONDEOK"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_SEONDEOK" Alt3SecondaryColor="COLOR_STANDARD_BLUE_LT"/></Update>
+		<Update><Where Type="LEADER_SHAKA"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_SHAKA" Alt3SecondaryColor="COLOR_STANDARD_WHITE_DK"/></Update>
+		<Update><Where Type="LEADER_SIMON_BOLIVAR"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_SIMON_BOLIVAR" Alt3SecondaryColor="COLOR_STANDARD_YELLOW_MD"/></Update>
+		<Update><Where Type="LEADER_SULEIMAN"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_SULEIMAN" Alt3SecondaryColor="COLOR_STANDARD_WHITE_LT"/></Update>
+		<Update><Where Type="LEADER_SULEIMAN_ALT"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_SULEIMAN_ALT" Alt3SecondaryColor="COLOR_STANDARD_WHITE_LT"/></Update>
+		<Update><Where Type="LEADER_SUNDIATA_KEITA"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_SUNDIATA_KEITA" Alt3SecondaryColor="COLOR_STANDARD_WHITE_LT"/></Update>
+		<Update><Where Type="LEADER_TAMAR"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_TAMAR" Alt3SecondaryColor="COLOR_STANDARD_WHITE_LT"/></Update>
+		<Update><Where Type="LEADER_THEODORA"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_THEODORA" Alt3SecondaryColor="COLOR_STANDARD_YELLOW_MD"/></Update>
+		<Update><Where Type="LEADER_TOKUGAWA"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_TOKUGAWA" Alt3SecondaryColor="COLOR_STANDARD_WHITE_DK"/></Update>
+		<Update><Where Type="LEADER_TOMYRIS"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_TOMYRIS" Alt3SecondaryColor="COLOR_STANDARD_WHITE_LT"/></Update>
+		<Update><Where Type="LEADER_TRAJAN"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_TRAJAN" Alt3SecondaryColor="COLOR_STANDARD_WHITE_DK"/></Update>
+		<Update><Where Type="LEADER_T_ROOSEVELT"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_T_ROOSEVELT" Alt3SecondaryColor="COLOR_STANDARD_WHITE_DK"/></Update>
+		<Update><Where Type="LEADER_T_ROOSEVELT_ROUGHRIDER"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_T_ROOSEVELT_ROUGHRIDER" Alt3SecondaryColor="COLOR_STANDARD_WHITE_LT"/></Update>
+		<Update><Where Type="LEADER_VICTORIA"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_VICTORIA" Alt3SecondaryColor="COLOR_STANDARD_WHITE_DK"/></Update>
+		<Update><Where Type="LEADER_VICTORIA_ALT"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_VICTORIA_ALT" Alt3SecondaryColor="COLOR_STANDARD_WHITE_LT"/></Update>
+		<Update><Where Type="LEADER_WILHELMINA"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_WILHELMINA" Alt3SecondaryColor="COLOR_STANDARD_WHITE_LT"/></Update>
+		<Update><Where Type="LEADER_WU_ZETIAN"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_WU_ZETIAN" Alt3SecondaryColor="COLOR_STANDARD_YELLOW_MD"/></Update>
+		<Update><Where Type="LEADER_YONGLE"/><Set Alt3PrimaryColor="COLOR_MEGAEARTH_YONGLE" Alt3SecondaryColor="COLOR_STANDARD_WHITE_LT"/></Update>
+	</PlayerColors>
+</GameInfo>

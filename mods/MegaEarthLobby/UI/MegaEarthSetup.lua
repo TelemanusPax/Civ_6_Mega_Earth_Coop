@@ -48,12 +48,10 @@ MegaEarthSetup = {
 		"LEADER_GENGHIS_KHAN",			-- Mongolia
 		"LEADER_HARDRADA",				-- Norway
 		"LEADER_SULEIMAN",				-- Ottomans
-		"LEADER_DIDO",					-- Phoenicia
 		"LEADER_TRAJAN",				-- Rome
 		"LEADER_PETER_GREAT",			-- Russia
 		"LEADER_TOMYRIS",				-- Scythia
 		"LEADER_PHILIP_II",				-- Spain
-		"LEADER_GILGAMESH",				-- Sumeria
 		"LEADER_SHAKA",					-- Zulu
 	},
 
