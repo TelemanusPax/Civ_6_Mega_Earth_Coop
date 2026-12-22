@@ -51,6 +51,11 @@ namespace MegaEarthCoop
                 try
                 {
                     if (words[0] == "formation") newFormations.Add(Formation(words));
+                    else if (words[0] == "unit" && words.Length > 3 && words[2] == "like")
+                    {
+                        // A unit of the mods, drawn like a unit of the game with figures of its own.
+                        if (units.ContainsKey(words[3])) newUnits.Add(Unit(new[] { words[3] }.Concat(words.Skip(4)).Prepend("unit").ToArray(), words[1]));
+                    }
                     else if (words[0] == "unit") { if (units.ContainsKey(words[1])) newUnits.Add(Unit(words)); }
                     else throw new FormatException("Unknown word " + words[0]);
                 }
@@ -88,9 +93,11 @@ namespace MegaEarthCoop
         public const int MaxFigures = 16;
 
         // unit <unit> <formation> <figure>*<how many>@<size> ...
-        private XElement Unit(string[] words)
+        // unit <new unit> like <unit> <formation> <figure>*<how many>@<size> ...
+        private XElement Unit(string[] words, string newName = null)
         {
             var unit = new XElement(units[words[1]]);
+            if (newName != null) SetText(unit.Element("m_Name"), newName);
             SetText(Value(unit, "Formation").Element("m_ElementName"), words[2]);
 
             var members = unit.Element("m_ChildCollections").Elements("Element").Single(c => Text(c.Element("m_CollectionName")) == "Members");

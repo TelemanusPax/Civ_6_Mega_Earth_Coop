@@ -30,6 +30,16 @@ is, and the launcher raises two limits while the game starts. Started from Steam
 * **Join does not find the room:** check that both of you typed the same room name and that Steam is online.
   The host can also invite you from the lobby (*Friends* tab).
 
+### Controls and music
+
+* **Arrow keys** go through your military units that wait for orders, **Shift + arrow keys** through all of them, also
+  those that sleep, are fortified or heal. This also works while the other players move: you can look, and give orders
+  on your turn. The camera moves with **W, A, S, D** instead of the arrow keys.
+* **Music** in the pause menu (Esc) lists the theme of every civilization in its four versions (Ancient, Medieval,
+  Industrial, Atomic). Tick the ones you like (or a whole civilization at once), then *Play my playlist*. *Play* on a
+  line plays that theme now, *Repeat one* plays it again and again, *Shuffle* mixes the order. *Game music* goes back to
+  the game's own music. Only you hear your playlist; your friend has their own.
+
 ### Settings for the host
 
 | Setting | Default | |
@@ -75,16 +85,17 @@ shorter AI turns apply to every game.
 
 ## What is in it
 
-Everything lives in six small mods. The launcher installs them when it starts the game and removes them when the game
+Everything lives in seven small mods. The launcher installs them when it starts the game and removes them when the game
 closes, so your other Civilization VI games stay as they are.
 
 | Mod | What it does |
 |---|---|
 | [Map](mods/MegaEarthMap) | *YnAMP - Largest Earth*, ported to the current game: same size and terrain, now with rivers, cliffs, continents, 34 natural wonders, 42 volcanoes, all resources, and start positions for 77 leaders and 48 city-states, and a color of its own for every leader, so no banner is drawn without color. |
-| [Rules](mods/MegaEarthRules) | Longer eras, faster units, no upkeep, no loyalty, removable districts, last era, triple builder and engineer charges, districts on strategic resources, a resource cost for every military unit, triple amenities, +1 range for ranged units, +1 sight for units and territory. [docs/rules.md](docs/rules.md) has the details of the last six. |
+| [Rules](mods/MegaEarthRules) | Longer eras, faster units, no upkeep, no loyalty, removable districts, last era, triple builder and engineer charges, districts on strategic resources, a resource cost for every military unit with a militia for those who run out, triple amenities, +1 range for siege units, +1 sight for units and territory. [docs/rules.md](docs/rules.md) has the details of the last six. |
 | [No sea level rise](mods/MegaEarthNoSeaRise) | The coasts never change. The rest of the climate system (storms, floods, droughts, melting ice) stays. |
 | [Units](mods/MegaEarthUnits) | More and smaller figures per unit, so that units fit the scale of the map. |
 | [Smooth Turns](mods/MegaEarthSmoothTurns) | *Quick Movement* and *Quick Combat* are on and locked for every player, so the turns do not wait for hundreds of animations. See [docs/late-game-speed.md](docs/late-game-speed.md). |
+| [Controls](mods/MegaEarthControls) | Arrow keys cycle through your military units, W, A, S, D move the camera, and a music playlist in the pause menu. Only changes what each player sees and hears. |
 | [Lobby](mods/MegaEarthLobby) | Raises the lobby's limit of 12 players, sets everything up and keeps all 28 civilizations in the game. |
 
 ### Credits

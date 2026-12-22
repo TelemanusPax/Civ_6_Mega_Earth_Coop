@@ -34,6 +34,7 @@
     </ImportFiles>
     <AddGameplayScripts id="MegaEarthTest_Scripts">
       <File>Scripts/MegaEarthTestGameplay.lua</File>
+      <File>Scripts/MegaEarthExperiment.lua</File>
     </AddGameplayScripts>
     <AddUserInterfaces id="MegaEarthTest_UI">
       <Properties>
@@ -44,6 +45,7 @@
   </InGameActions>
   <Files>
     <File>Scripts/MegaEarthTestGameplay.lua</File>
+    <File>Scripts/MegaEarthExperiment.lua</File>
     <File>Data/Config.sql</File>
     <File>Data/Gameplay.sql</File>
     <File>Data/Text.sql</File>

@@ -4,7 +4,7 @@
 
 A scenario is the launcher ticket (see mods/MegaEarthLobby/UI/Test.lua) plus:
   "Test"          settings for test/MegaEarthTest (leave out to run without the test mod)
-  "AppOptions", "GraphicsOptions", "UserOptions"
+  "AppOptions", "GraphicsOptions", "UserOptions", "SoundOpts"
                   lines to change in the game's option files for this run
   "UserOptionsFile"
                   a file that takes the place of UserOptions.txt for this run (as on a PC where the
@@ -196,7 +196,7 @@ def main():
     with open(args.scenario, encoding="utf-8") as f:
         scenario = json.load(f)
 
-    options = {name + ".txt": scenario.pop(name, {}) for name in ("AppOptions", "GraphicsOptions", "UserOptions")}
+    options = {name + ".txt": scenario.pop(name, {}) for name in ("AppOptions", "GraphicsOptions", "UserOptions", "SoundOpts")}
     test = scenario.pop("Test", None)
     exe = EXES[scenario.pop("Exe", "dx11")]
     extra_args = scenario.pop("Args", [])

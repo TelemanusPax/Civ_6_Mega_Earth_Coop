@@ -3,7 +3,7 @@
   <Properties>
     <Name>Mega Earth Co-op: Rules</Name>
     <Teaser>The rules of six Workshop mods, rebuilt for multiplayer with Gathering Storm</Teaser>
-    <Description>Longer eras, faster units, no strategic resource upkeep, no loyalty, removable districts, triple builder and engineer charges, districts on strategic resources, resource costs for every military unit, triple amenities, longer range, wider sight and an optional last era. Each rule has a switch in the advanced game setup. Based on Extended Eras (p0kiehl, Zee), More Movement (p0kiehl), Remove Maintenance Costs (thecheat789), Disable Loyalty (T1meLord), Removable Districts (TC, qqqbbb) and Real Era Stop (Infixo).</Description>
+    <Description>Longer eras, faster units, no strategic resource upkeep, no loyalty, removable districts, triple builder and engineer charges, districts on strategic resources, resource costs for every military unit with a militia as the fallback, triple amenities, longer range, wider sight and an optional last era. Each rule has a switch in the advanced game setup. Based on Extended Eras (p0kiehl, Zee), More Movement (p0kiehl), Remove Maintenance Costs (thecheat789), Disable Loyalty (T1meLord), Removable Districts (TC, qqqbbb) and Real Era Stop (Infixo).</Description>
     <Authors>Mega Earth Co-op</Authors>
     <CompatibleVersions>2.0</CompatibleVersions>
     <AffectsSavedGames>1</AffectsSavedGames>
@@ -68,6 +68,18 @@
       <ConfigurationValueMatches>
         <Group>Game</Group>
         <ConfigurationId>MEGAEARTH_UNIT_COSTS</ConfigurationId>
+        <Value>1</Value>
+      </ConfigurationValueMatches>
+    </Criteria>
+    <Criteria id="Militia">
+      <ConfigurationValueMatches>
+        <Group>Game</Group>
+        <ConfigurationId>MEGAEARTH_UNIT_COSTS</ConfigurationId>
+        <Value>1</Value>
+      </ConfigurationValueMatches>
+      <ConfigurationValueMatches>
+        <Group>Game</Group>
+        <ConfigurationId>MEGAEARTH_MILITIA</ConfigurationId>
         <Value>1</Value>
       </ConfigurationValueMatches>
     </Criteria>
@@ -183,6 +195,10 @@
       <Properties><LoadOrder>1005</LoadOrder></Properties>
       <File>Data/UnitCosts.sql</File>
     </UpdateDatabase>
+    <UpdateDatabase id="MegaEarthRules_Militia" criteria="Militia">
+      <Properties><LoadOrder>1006</LoadOrder></Properties>
+      <File>Data/Militia.sql</File>
+    </UpdateDatabase>
     <UpdateDatabase id="MegaEarthRules_Amenities" criteria="Amenities">
       <Properties><LoadOrder>1000</LoadOrder></Properties>
       <File>Data/Amenities.sql</File>
@@ -246,6 +262,34 @@
       <Properties><LoadOrder>1000</LoadOrder></Properties>
       <File>Icons/MegaEarthDistrictIcons.xml</File>
     </UpdateIcons>
+    <UpdateText id="MegaEarthRules_MilitiaText" criteria="Militia">
+      <Properties><LoadOrder>1000</LoadOrder></Properties>
+      <File>Text/Militia.sql</File>
+    </UpdateText>
+    <ImportFiles id="MegaEarthRules_MilitiaIconFiles">
+      <Properties><LoadOrder>1</LoadOrder></Properties>
+      <File>Icons/MegaEarthMilitia_UNITS_22.dds</File>
+      <File>Icons/MegaEarthMilitia_UNITS_256.dds</File>
+      <File>Icons/MegaEarthMilitia_UNITS_32.dds</File>
+      <File>Icons/MegaEarthMilitia_UNITS_38.dds</File>
+      <File>Icons/MegaEarthMilitia_UNITS_50.dds</File>
+      <File>Icons/MegaEarthMilitia_UNITS_80.dds</File>
+      <File>Icons/MegaEarthMilitia_UNITS_FOW_32.dds</File>
+      <File>Icons/MegaEarthMilitia_UNIT_FLAG_BLACK_32.dds</File>
+      <File>Icons/MegaEarthMilitia_UNIT_FLAG_WHITE_22.dds</File>
+      <File>Icons/MegaEarthMilitia_UNIT_FLAG_WHITE_32.dds</File>
+      <File>Icons/MegaEarthMilitia_UNIT_FLAG_WHITE_80.dds</File>
+      <File>Icons/MegaEarthMilitia_UNIT_PORTRAITS_200.dds</File>
+      <File>Icons/MegaEarthMilitia_UNIT_PORTRAITS_256.dds</File>
+      <File>Icons/MegaEarthMilitia_UNIT_PORTRAITS_38.dds</File>
+      <File>Icons/MegaEarthMilitia_UNIT_PORTRAITS_50.dds</File>
+      <File>Icons/MegaEarthMilitia_UNIT_PORTRAITS_70.dds</File>
+      <File>Icons/MegaEarthMilitia_UNIT_PORTRAITS_95.dds</File>
+    </ImportFiles>
+    <UpdateIcons id="MegaEarthRules_MilitiaIcons">
+      <Properties><LoadOrder>1000</LoadOrder></Properties>
+      <File>Icons/MegaEarthMilitiaIcons.xml</File>
+    </UpdateIcons>
     <AddGameplayScripts id="MegaEarthRules_TerritorySight">
       <File>Scripts/TerritorySight.lua</File>
     </AddGameplayScripts>
@@ -278,12 +322,32 @@
     <File>Data/Amenities.sql</File>
     <File>Data/Range.sql</File>
     <File>Data/Sight.sql</File>
+    <File>Data/Militia.sql</File>
     <File>Icons/MegaEarthDistrictIcons.xml</File>
+    <File>Icons/MegaEarthMilitiaIcons.xml</File>
+    <File>Icons/MegaEarthMilitia_UNITS_22.dds</File>
+    <File>Icons/MegaEarthMilitia_UNITS_256.dds</File>
+    <File>Icons/MegaEarthMilitia_UNITS_32.dds</File>
+    <File>Icons/MegaEarthMilitia_UNITS_38.dds</File>
+    <File>Icons/MegaEarthMilitia_UNITS_50.dds</File>
+    <File>Icons/MegaEarthMilitia_UNITS_80.dds</File>
+    <File>Icons/MegaEarthMilitia_UNITS_FOW_32.dds</File>
+    <File>Icons/MegaEarthMilitia_UNIT_FLAG_BLACK_32.dds</File>
+    <File>Icons/MegaEarthMilitia_UNIT_FLAG_WHITE_22.dds</File>
+    <File>Icons/MegaEarthMilitia_UNIT_FLAG_WHITE_32.dds</File>
+    <File>Icons/MegaEarthMilitia_UNIT_FLAG_WHITE_80.dds</File>
+    <File>Icons/MegaEarthMilitia_UNIT_PORTRAITS_200.dds</File>
+    <File>Icons/MegaEarthMilitia_UNIT_PORTRAITS_256.dds</File>
+    <File>Icons/MegaEarthMilitia_UNIT_PORTRAITS_38.dds</File>
+    <File>Icons/MegaEarthMilitia_UNIT_PORTRAITS_50.dds</File>
+    <File>Icons/MegaEarthMilitia_UNIT_PORTRAITS_70.dds</File>
+    <File>Icons/MegaEarthMilitia_UNIT_PORTRAITS_95.dds</File>
     <File>Scripts/RemoveDistrictGameplay.lua</File>
     <File>Scripts/TerritorySight.lua</File>
     <File>Text/Builders.sql</File>
     <File>Text/Districts.sql</File>
     <File>Text/Eras.sql</File>
+    <File>Text/Militia.sql</File>
     <File>Text/Options.sql</File>
     <File>UI/RemoveDistrict.lua</File>
     <File>UI/RemoveDistrict.xml</File>

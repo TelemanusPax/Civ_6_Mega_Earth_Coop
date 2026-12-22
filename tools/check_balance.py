@@ -6,7 +6,8 @@
   of its counterpart, and the resource can be seen by the time the unit can be built
 * amenities from luxuries and from Entertainment Complexes and Water Parks are tripled
 * Builders and Military Engineers have three times their charges
-* ranged units shoot one tile further, aircraft as before; every unit sees one tile further
+* siege units shoot one tile further; ranged units, ships and aircraft as before; every unit sees one tile further
+* each era's militia: unlocked by a civic of its era, between two melee units in strength, no resource, no gold purchase
 * every rule has its switch in the game setup, its text, its file in the mod and its option in the launcher
 
 Needs build/match_gameplay.sqlite, a copy of Cache/DebugGameplay.sqlite made during a match.
@@ -185,24 +186,57 @@ def check_charges():
 
 def check_range_and_sight():
     print("Longer range and wider sight")
-    a, b = units(database()), units(database("Range", "Sight"))
+    base = database()
+    a, b = units(base), units(database("Range", "Sight"))
+    sieges = {r[0] for r in rows(base, "SELECT UnitType FROM Units WHERE PromotionClass = 'PROMOTION_CLASS_SIEGE'")}
+    siege = sieges.__contains__
     longer = 0
     for u in a:
-        ranged = a[u][6] > 0 and (a[u][7] > 0 or a[u][8] > 0) and a[u][9] != "DOMAIN_AIR"
+        ranged = a[u][6] > 0 and a[u][8] > 0 and siege(u)
         check(b[u][6] == a[u][6] + (1 if ranged else 0), u, "range", a[u][6], "->", b[u][6])
         check(b[u][10] == a[u][10] + 1, u, "sight", a[u][10], "->", b[u][10])
         longer += ranged
-    check(b["UNIT_ARCHER"][6] == 3 and b["UNIT_ARTILLERY"][6] == 3 and b["UNIT_BATTLESHIP"][6] == 4 and b["UNIT_BOMBER"][6] == 10,
+    check(b["UNIT_ARCHER"][6] == 2 and b["UNIT_CROSSBOWMAN"][6] == 2 and b["UNIT_ARTILLERY"][6] == 3 and b["UNIT_CATAPULT"][6] == 3
+          and b["UNIT_BATTLESHIP"][6] == 3 and b["UNIT_BOMBER"][6] == 10,
           "examples", b["UNIT_ARCHER"][6], b["UNIT_ARTILLERY"][6], b["UNIT_BATTLESHIP"][6], b["UNIT_BOMBER"][6])
-    print("  %d units shoot one tile further, aircraft unchanged (Bomber %d); %d units see one tile further" % (longer, b["UNIT_BOMBER"][6], len(b)))
+    print("  %d siege units shoot one tile further, ranged units, ships and aircraft unchanged (Bomber %d); %d units see one tile further" % (longer, b["UNIT_BOMBER"][6], len(b)))
+
+
+def check_militia():
+    print("Militia")
+    db = database("UnitCosts", "Militia")
+    civics = dict(rows(db, "SELECT CivicType, EraType FROM Civics"))
+    techs = dict(rows(db, "SELECT TechnologyType, EraType FROM Technologies"))
+    combat = dict(rows(db, "SELECT UnitType, Combat FROM Units"))
+    chain = [("CLASSICAL", "UNIT_WARRIOR", "UNIT_SWORDSMAN"), ("MEDIEVAL", "UNIT_SWORDSMAN", "UNIT_MAN_AT_ARMS"),
+             ("RENAISSANCE", "UNIT_MAN_AT_ARMS", "UNIT_MUSKETMAN"), ("INDUSTRIAL", "UNIT_MUSKETMAN", "UNIT_LINE_INFANTRY"),
+             ("MODERN", "UNIT_LINE_INFANTRY", "UNIT_INFANTRY"), ("INFORMATION", "UNIT_INFANTRY", "UNIT_MECHANIZED_INFANTRY")]
+    for era, previous, model in chain:
+        unit = "UNIT_MEGAEARTH_MILITIA_" + era
+        r = rows(db, "SELECT PrereqTech, PrereqCivic, Cost, Maintenance, PurchaseYield, StrategicResource FROM Units WHERE UnitType = ?", unit)
+        check(bool(r), unit, "missing")
+        if not r:
+            continue
+        tech, civic, cost, upkeep, purchase, resource = r[0]
+        m = rows(db, "SELECT PrereqTech, Cost, Maintenance FROM Units WHERE UnitType = ?", model)[0]
+        check(tech is None and civic in civics, unit, "unlocked by a civic only", tech, civic)
+        check(civics.get(civic) == techs.get(m[0]), unit, "civic of the era of", model, civics.get(civic), techs.get(m[0]))
+        check(combat[previous] < combat[unit] < combat[model], unit, "strength between", previous, model, combat[unit])
+        check(cost == m[1] and upkeep == (m[2] + 1) // 2, unit, "cost and upkeep", cost, upkeep)
+        check(purchase is None and resource is None, unit, "no purchase yield, no resource")
+        check(not rows(db, "SELECT 1 FROM Units_XP2 WHERE UnitType = ? AND ResourceCost > 0", unit), unit, "no resource cost")
+        nobuy = rows(db, "SELECT a.Value FROM ModifierArguments a JOIN GameModifiers g ON 'MEGAEARTH_NOBUY_ALL_' || ? = g.ModifierId "
+                         "WHERE a.ModifierId = 'MEGAEARTH_NOBUY_' || ? AND a.Name = 'Amount'", unit, unit)
+        check(nobuy and int(nobuy[0][0]) <= -99900, unit, "gold price made 1000 times higher for every player", nobuy)
+        print("  %-36s %-26s strength %d, cost %d, upkeep %d" % (unit, civic, combat[unit], cost, upkeep))
 
 
 def check_all_together():
     print("All rules together")
-    db = database("Movement", "Upkeep", "Loyalty", "Eras", "Districts", "Builders", "ResourceDistricts", "UnitCosts", "Amenities", "Range", "Sight")
+    db = database("Movement", "Upkeep", "Loyalty", "Eras", "Districts", "Builders", "ResourceDistricts", "UnitCosts", "Militia", "Amenities", "Range", "Sight")
     check(not rows(db, "PRAGMA foreign_key_check"), "broken links with all rules")
     for era in ("Classical", "Medieval", "Industrial", "Information"):
-        db = database("Upkeep", "UnitCosts", "Amenities", "Range", "Sight", "LastEra/" + era, "LastEra/Stop")
+        db = database("Upkeep", "UnitCosts", "Militia", "Amenities", "Range", "Sight", "LastEra/" + era, "LastEra/Stop")
         check(not rows(db, "PRAGMA foreign_key_check"), "broken links with last era", era)
     print("  no broken links, also with a last era")
 
@@ -219,7 +253,7 @@ def check_switches():
         ticket = f.read()
     for name, config, parameter in (("UnitCosts", "MEGAEARTH_UNIT_COSTS", "MegaEarthUnitCosts"), ("Amenities", "MEGAEARTH_AMENITIES", "MegaEarthAmenities"),
                                     ("Range", "MEGAEARTH_RANGE", "MegaEarthRange"), ("Sight", "MEGAEARTH_SIGHT", "MegaEarthSight"),
-                                    ("Builders", "MEGAEARTH_BUILDERS", "MegaEarthBuilders")):
+                                    ("Builders", "MEGAEARTH_BUILDERS", "MegaEarthBuilders"), ("Militia", "MEGAEARTH_MILITIA", "MegaEarthMilitia")):
         check('<Criteria id="%s">' % name in info and "<ConfigurationId>%s</ConfigurationId>" % config in info, name, "criteria missing")
         check('criteria="%s"' % name in info and "<File>Data/%s.sql</File>" % name in info, name, "action or file missing")
         check(info.count("<File>Data/%s.sql</File>" % name) == 2, name, "file not listed in Files")
@@ -233,7 +267,7 @@ def check_switches():
 
 
 def main():
-    for part in (check_unit_costs, check_amenities, check_charges, check_range_and_sight, check_all_together, check_switches):
+    for part in (check_unit_costs, check_amenities, check_charges, check_range_and_sight, check_militia, check_all_together, check_switches):
         part()
     print("\n%d checks, %d problems" % (checks, len(problems)))
     return 1 if problems else 0

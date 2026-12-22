@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Mega Earth Co-op: the music playlist window (MusicPlaylist.lua). -->
+<Context Name="MegaEarthMusicPlaylist">
+	<Box Size="parent,parent" Color="0,0,0,150" ConsumeMouse="1" />
+	<Grid ID="Window" Size="900,960" Anchor="C,C" Style="DropShadow2" Color="255,255,255,200" ConsumeMouse="1">
+		<Box Color="21,46,75,235" Size="parent-30,parent-30" Anchor="C,C" />
+		<Grid Size="parent-24,parent-24" Anchor="C,C" Style="WindowFrameAlpha">
+			<Container Anchor="C,T" Size="parent,50">
+				<Label Style="ShellHeader" Anchor="C,C" Offset="0,1" String="{LOC_MEGAEARTH_MUSIC_TITLE:upper}" />
+				<Grid Style="Divider3Grid" Size="parent-9,8" Anchor="C,B" Offset="-2,0" />
+			</Container>
+
+			<!-- What plays, and the buttons -->
+			<Label ID="NowPlaying" Anchor="C,T" Offset="0,62" Style="FontFlair16" Color="255,240,210,255" WrapWidth="800" />
+			<Stack Anchor="C,T" Offset="0,92" StackGrowth="Right" Padding="8">
+				<GridButton ID="PlayButton" Style="ButtonControl" Size="200,36" String="LOC_MEGAEARTH_MUSIC_PLAY" ToolTip="LOC_MEGAEARTH_MUSIC_PLAY_TOOLTIP" />
+				<GridButton ID="NextButton" Style="ButtonControl" Size="110,36" String="LOC_MEGAEARTH_MUSIC_NEXT" ToolTip="LOC_MEGAEARTH_MUSIC_NEXT_TOOLTIP" />
+				<GridButton ID="RepeatCheck" Style="CheckBoxControl" Size="150,36" String="LOC_MEGAEARTH_MUSIC_REPEAT" ToolTip="LOC_MEGAEARTH_MUSIC_REPEAT_TOOLTIP" />
+				<GridButton ID="ShuffleCheck" Style="CheckBoxControl" Size="110,36" String="LOC_MEGAEARTH_MUSIC_SHUFFLE" ToolTip="LOC_MEGAEARTH_MUSIC_SHUFFLE_TOOLTIP" />
+			</Stack>
+			<Stack Anchor="C,T" Offset="0,136" StackGrowth="Right" Padding="8">
+				<Label ID="Count" Anchor="L,C" Style="FontNormal14" Color="190,210,230,255" />
+				<GridButton ID="AllOnButton" Style="ButtonControl" Size="110,28" String="LOC_MEGAEARTH_MUSIC_ALL_ON" />
+				<GridButton ID="AllOffButton" Style="ButtonControl" Size="110,28" String="LOC_MEGAEARTH_MUSIC_ALL_OFF" />
+			</Stack>
+			<Grid Style="Divider3Grid" Size="parent-40,8" Anchor="C,T" Offset="0,172" />
+
+			<!-- Civilizations, each with its four theme versions -->
+			<ScrollPanel ID="List" Anchor="C,T" Offset="0,184" Size="parent-60,parent-330" Vertical="1" AutoScrollBar="1">
+				<Stack ID="ListStack" Anchor="L,T" StackGrowth="Bottom" Padding="2" />
+				<ScrollBar Style="Slider_Blue" Anchor="R,C" AnchorSide="O,I" Offset="-2,0" />
+			</ScrollPanel>
+
+			<Label Anchor="C,B" Offset="0,70" Style="FontNormal14" Color="150,170,190,255" WrapWidth="800" String="LOC_MEGAEARTH_MUSIC_HINT" />
+			<GridButton ID="CloseButton" Anchor="C,B" Offset="0,16" Style="MainButton" Size="200,40" String="LOC_MEGAEARTH_MUSIC_CLOSE" />
+		</Grid>
+	</Grid>
+
+	<Instance Name="CivInstance">
+		<Container ID="Root" Size="800,32">
+			<GridButton ID="Check" Anchor="L,C" Style="CheckBoxControl" Size="520,30" />
+		</Container>
+	</Instance>
+	<Instance Name="TrackInstance">
+		<Container ID="Root" Size="800,26">
+			<GridButton ID="Check" Anchor="L,C" Offset="40,0" Style="CheckBoxControl" Size="420,26" />
+			<Label ID="Length" Anchor="L,C" Offset="480,0" Style="FontNormal14" Color="170,190,210,255" />
+			<GridButton ID="PlayNow" Anchor="L,C" Offset="550,0" Style="ButtonControl" Size="90,24" String="LOC_MEGAEARTH_MUSIC_PLAY_NOW" />
+			<Label ID="Playing" Anchor="L,C" Offset="655,0" Style="FontNormal14" Color="255,220,120,255" String="LOC_MEGAEARTH_MUSIC_PLAYING" Hidden="1" />
+		</Container>
+	</Instance>
+</Context>

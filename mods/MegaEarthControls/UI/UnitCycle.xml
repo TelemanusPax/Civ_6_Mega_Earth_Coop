@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Mega Earth Co-op: arrow keys cycle through the military units (UnitCycle.lua). -->
+<Context Name="MegaEarthUnitCycle" ConsumeMouse="0">
+	<Grid ID="Note" Anchor="C,B" Offset="0,240" Size="auto,auto" AutoSizePadding="24,10" Hidden="1" ConsumeMouse="0" Style="DropShadow2" Color="255,255,255,230">
+		<Box ID="NoteBack" Anchor="C,C" Size="100,30" Color="10,12,20,215" />
+		<Label ID="NoteText" Anchor="C,C" Style="FontNormal18" Color="255,250,235,255" FontStyle="Shadow" />
+	</Grid>
+</Context>

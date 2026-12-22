@@ -11,6 +11,7 @@ MegaEarthSetup = {
 		"d09f0bda-1794-45a1-8f1f-32d011e16961",		-- MegaEarthNoSeaRise
 		"ac8f42cc-cb86-442f-9860-951a2cb970da",		-- MegaEarthUnits
 		"288c0f4d-91a3-48ae-8a5d-1e67a227cc61",		-- MegaEarthSmoothTurns
+		"4606bbe6-5750-44d2-95f8-7cd979809e89",		-- MegaEarthControls
 	},
 
 	Options = {

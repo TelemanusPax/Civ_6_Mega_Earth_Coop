@@ -42,6 +42,7 @@ namespace MegaEarthCoop
                 AddOption(text, "MegaEarthBuilders", settings.TripleBuilders);
                 AddOption(text, "MegaEarthResourceDistricts", settings.ResourceDistricts);
                 AddOption(text, "MegaEarthUnitCosts", settings.UnitCosts);
+                AddOption(text, "MegaEarthMilitia", settings.Militia);
                 AddOption(text, "MegaEarthAmenities", settings.TripleAmenities);
                 AddOption(text, "MegaEarthRange", settings.LongerRange);
                 AddOption(text, "MegaEarthSight", settings.WiderSight);

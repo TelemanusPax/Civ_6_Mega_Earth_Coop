@@ -1,4 +1,4 @@
--- Every unit with a ranged or bombard attack shoots one tile further: ranged units, siege units,
--- ranged and raider ships. Aircraft stay as they are.
+-- Siege units (Catapult, Trebuchet, Bombard, Artillery, Rocket Artillery, Domrey) shoot one tile further.
+-- Ranged units, ranged ships and aircraft keep the game's own range (rolled back 2026-12-22: too strong).
 UPDATE Units SET Range = Range + 1
-WHERE Range > 0 AND (RangedCombat > 0 OR Bombard > 0) AND Domain <> 'DOMAIN_AIR';
+WHERE Range > 0 AND Bombard > 0 AND PromotionClass = 'PROMOTION_CLASS_SIEGE';

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="4606bbe6-5750-44d2-95f8-7cd979809e89" version="1">
+  <Properties>
+    <Name>Mega Earth Co-op: Controls</Name>
+    <Teaser>Arrow keys cycle through your military units, and a music playlist</Teaser>
+    <Description>The arrow keys go through your military units that wait for orders; with Shift through all of them, also those that sleep, are fortified or heal. This also works while the other players move. W, A, S, D move the camera instead of the arrow keys. A Music button in the pause menu lists the theme of every civilization in its four era versions: tick the ones to play, play one now, repeat one or shuffle. Only changes what each player sees, hears and does on their own PC.</Description>
+    <Authors>Mega Earth Co-op</Authors>
+    <CompatibleVersions>2.0</CompatibleVersions>
+    <AffectsSavedGames>0</AffectsSavedGames>
+  </Properties>
+  <InGameActions>
+    <UpdateText id="MegaEarthControls_Text">
+      <File>Text/Controls.sql</File>
+    </UpdateText>
+    <AddUserInterfaces id="MegaEarthControls_UnitCycle">
+      <Properties><Context>InGame</Context></Properties>
+      <File>UI/UnitCycle.xml</File>
+    </AddUserInterfaces>
+    <AddUserInterfaces id="MegaEarthControls_Music">
+      <Properties><Context>InGame</Context></Properties>
+      <File>UI/MusicPlayer.xml</File>
+    </AddUserInterfaces>
+    <ImportFiles id="MegaEarthControls_Import">
+      <File>UI/UnitCycle.lua</File>
+      <File>UI/MusicPlayer.lua</File>
+      <File>UI/MusicPlaylist.lua</File>
+      <File>UI/MusicPlaylist.xml</File>
+      <File>UI/MusicLengths.lua</File>
+    </ImportFiles>
+  </InGameActions>
+  <Files>
+    <File>Text/Controls.sql</File>
+    <File>UI/UnitCycle.lua</File>
+    <File>UI/UnitCycle.xml</File>
+    <File>UI/MusicPlayer.lua</File>
+    <File>UI/MusicPlayer.xml</File>
+    <File>UI/MusicPlaylist.lua</File>
+    <File>UI/MusicPlaylist.xml</File>
+    <File>UI/MusicLengths.lua</File>
+  </Files>
+</Mod>

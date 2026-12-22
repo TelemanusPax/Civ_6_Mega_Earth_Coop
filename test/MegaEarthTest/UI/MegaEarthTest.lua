@@ -148,6 +148,49 @@ function OnLoaded()
 	Try("autoplay", StartAutoplay);
 end
 
+
+-- AI experiments (Scripts/MegaEarthExperiment.lua changes the game; this side only watches): every unit an
+-- AI major gets, and every turn what each AI major's cities are working on.
+if CONFIG.Experiment then
+	local loaded = false;
+	local function IsAI( id )
+		local p = Players[id];
+		return p ~= nil and p:IsMajor() and not p:IsHuman();
+	end
+	Events.LoadGameViewStateDone.Add(function() loaded = true; end);
+	Events.UnitAddedToMap.Add(function( playerID, unitID )
+		if not loaded or not IsAI(playerID) then return; end
+		local unit = Players[playerID]:GetUnits():FindID(unitID);
+		if unit == nil then return; end
+		local row = GameInfo.Units[unit:GetType()];
+		print("[EXP] new turn " .. Game.GetCurrentGameTurn() .. " p" .. playerID .. " " .. row.UnitType
+			.. " " .. row.FormationClass .. " level " .. tostring(Try("level", function() return unit:GetExperience():GetLevel(); end)));
+	end);
+	Events.TurnBegin.Add(function()
+		for _, id in ipairs(PlayerManager.GetAliveMajorIDs()) do
+			if IsAI(id) then
+				Try("queue " .. id, function()
+					local counts, names = {}, {};
+					for _, city in Players[id]:GetCities():Members() do
+						local hash = city:GetBuildQueue():GetCurrentProductionTypeHash();
+						local name = "NOTHING";
+						if hash ~= 0 then
+							local row = GameInfo.Units[hash] or GameInfo.Buildings[hash] or GameInfo.Districts[hash] or GameInfo.Projects[hash];
+							name = row and (row.UnitType or row.BuildingType or row.DistrictType or row.ProjectType) or tostring(hash);
+						end
+						if counts[name] == nil then counts[name] = 0; table.insert(names, name); end
+						counts[name] = counts[name] + 1;
+					end
+					table.sort(names);
+					local parts = {};
+					for _, name in ipairs(names) do table.insert(parts, name .. "=" .. counts[name]); end
+					print("[EXP] queue turn " .. Game.GetCurrentGameTurn() .. " p" .. id .. ": " .. table.concat(parts, " "));
+				end);
+			end
+		end
+	end);
+end
+
 Events.LoadGameViewStateDone.Add(OnLoaded);
 Events.TurnBegin.Add(function() Try("turn", ReportTurn); end);
 LuaEvents.AutoPlayEnd.Add(function() Log("AUTOPLAY END"); end);

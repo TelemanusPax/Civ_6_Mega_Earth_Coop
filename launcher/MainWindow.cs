@@ -22,7 +22,7 @@ namespace MegaEarthCoop
         private readonly ComboBox savedGame, difficulty, speed, startEra, lastEra;
         private readonly NumericUpDown cityStates;
         private readonly CheckBox sameTeam, noTurnLimit, longEras, fastMovement, noUpkeep, noLoyalty, removableDistricts, tripleBuilders, resourceDistricts,
-            unitCosts, tripleAmenities, longerRange, widerSight;
+            unitCosts, militia, tripleAmenities, longerRange, widerSight;
         private readonly Button start;
         private readonly Label status;
 
@@ -66,8 +66,11 @@ namespace MegaEarthCoop
             tripleBuilders = Switch("Triple builder and engineer charges", settings.TripleBuilders);
             resourceDistricts = Switch("Districts on strategic resources", settings.ResourceDistricts);
             unitCosts = Switch("Every military unit costs resources", settings.UnitCosts);
+            militia = Switch("Militia when out of resources", settings.Militia);
+            militia.Enabled = unitCosts.Checked;
+            unitCosts.CheckedChanged += (sender, e) => militia.Enabled = unitCosts.Checked;
             tripleAmenities = Switch("Triple amenities", settings.TripleAmenities);
-            longerRange = Switch("Ranged units +1 range", settings.LongerRange);
+            longerRange = Switch("Siege units +1 range", settings.LongerRange);
             widerSight = Switch("Units and territory +1 sight", settings.WiderSight);
 
             newGameSettings = Table(
@@ -79,8 +82,9 @@ namespace MegaEarthCoop
                 Row("Rules", longEras, fastMovement, noUpkeep),
                 Row("", noLoyalty, removableDistricts),
                 Row("", tripleBuilders, resourceDistricts),
-                Row("", unitCosts, tripleAmenities),
-                Row("", longerRange, widerSight));
+                Row("", unitCosts, militia),
+                Row("", tripleAmenities, longerRange),
+                Row("", widerSight));
             hostSettings = Table(Row("Game", savedGame), newGameSettings);
             start = new Button { Text = "Start Civilization VI", AutoSize = true, Padding = new Padding(16, 6, 16, 6), Margin = new Padding(0, 16, 0, 12), Anchor = AnchorStyles.None };
             status = new Label { AutoSize = true, MaximumSize = new Size(640, 0), MinimumSize = new Size(640, 76) };
@@ -239,6 +243,7 @@ namespace MegaEarthCoop
             settings.TripleBuilders = tripleBuilders.Checked;
             settings.ResourceDistricts = resourceDistricts.Checked;
             settings.UnitCosts = unitCosts.Checked;
+            settings.Militia = militia.Checked;
             settings.TripleAmenities = tripleAmenities.Checked;
             settings.LongerRange = longerRange.Checked;
             settings.WiderSight = widerSight.Checked;

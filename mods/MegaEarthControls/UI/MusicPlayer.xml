@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Mega Earth Co-op: music playlist. This context is always there (MusicPlayer.lua plays the music); the
+     window is the MusicPlaylist context, opened from the Music button that MusicPlayer.lua puts in the pause menu. -->
+<Context Name="MegaEarthMusicPlayer" ConsumeMouse="0">
+	<GridButton ID="MusicButton" Anchor="C,T" Style="PauseMenuButton" Size="250,36" String="{LOC_MEGAEARTH_MUSIC_BUTTON:upper}" ToolTip="LOC_MEGAEARTH_MUSIC_BUTTON_TOOLTIP" />
+	<LuaContext ID="MusicPlaylist" FileName="MusicPlaylist" Hidden="1" />
+</Context>

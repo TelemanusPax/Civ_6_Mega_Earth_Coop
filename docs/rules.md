@@ -7,7 +7,7 @@ all are on, and each applies to every player, human or computer, at every diffic
 * [Districts on strategic resources](#districts-on-strategic-resources)
 * [Every military unit costs resources](#every-military-unit-costs-resources)
 * [Triple amenities](#triple-amenities)
-* [Ranged units +1 range](#ranged-units-1-range)
+* [Siege units +1 range](#siege-units-1-range)
 * [Units and territory +1 sight](#units-and-territory-1-sight)
 * [Player colors](#player-colors)
 
@@ -95,6 +95,49 @@ resources to upgrade), and the units that need no resources per turn (Lincoln's,
 list, the purchase list and the tech tree name the new cost, and a city without enough of the resource cannot build or
 buy the unit, exactly as for the units that always needed one.
 
+## Militia when out of resources
+
+Part of the unit cost rule (switch *Militia when out of resources*, on by default, only with *Every military unit costs
+resources*). A civilization at war that has run out of strategic resources used to throw 3-star Scouts at its enemy,
+because the Scout was the only land combat unit it could still build. Now every civilization can raise a **militia**: a
+melee unit that needs no strategic resource, one for each era that has a new melee infantry.
+
+| Unit | Era | Civic | Strength | Production | Upkeep | Between |
+|---|---|---|---|---|---|---|
+| Levy | Classical | Military Training | 25 | 90 | 1 | Warrior 20, Swordsman 35 |
+| Peasant Levy | Medieval | Feudalism | 38 | 160 | 2 | Swordsman 35, Man-at-Arms 45 |
+| Town Militia | Renaissance | Humanism | 48 | 240 | 2 | Man-at-Arms 45, Musketman 55 |
+| Volunteers | Industrial | Nationalism | 58 | 360 | 3 | Musketman 55, Line Infantry 65 |
+| Home Guard | Modern | Mobilization | 68 | 430 | 3 | Line Infantry 65, Infantry 75 |
+| Civil Defense | Information | Globalization | 78 | 650 | 4 | Infantry 75, Mechanized Infantry 85 |
+
+* **Strength** is a third of the way from the melee infantry of the era before to this era's: a little stronger than the
+  old one, much weaker than the new one. Civilization VI has no separate health per unit (every unit has 100 HP), so
+  strength is what makes a militia weaker.
+* **Unlocked in the civics tree** by a civic of the era, of about the same cost as the technology of that era's melee
+  infantry. The civics tree shows the militia's icon under its civic. Civil Defense stays in the Information era, because
+  it is stronger than the Infantry that is the best melee unit of the Atomic era.
+* **Production** (and faith, where the game allows faith for melee units) is what that era's melee infantry costs.
+  **Upkeep** is half its gold upkeep, rounded up. **It cannot be bought with gold**: its gold price is 1000 times the
+  normal one.
+* A militia upgrades only to the next militia, and like every unit can no longer be built once the next one can.
+* No Ancient militia (the Warrior needs nothing already) and none for the Atomic and Future eras (no new melee infantry).
+* Every civilization's own melee figures make up the militia, mixed with older weapons and loosely scattered: a
+  rag-tag version of the era's infantry. Each era has its own icon: two crossed militia weapons in front of a helmet
+  of the era.
+
+**The AI.** The AI sees a militia as an ordinary melee unit, so it takes the better unit whenever it can pay the
+resource, and the militia when it cannot. Scouts stay explorers. Tested on the full map from the Industrial era, 40
+turns, 14 AI civilizations at war with a richer neighbour and their strategic resources taken away every turn:
+
+| | Without militia | With militia |
+|---|---|---|
+| Scouts built by the AIs without resources | 39 | 0 |
+| Militia built by the AIs without resources | | 20 (Town Militia and Volunteers) |
+| Militia built by the AIs with resources | | 0 |
+
+The AIs without resources still built Cuirassiers and Line Infantry with the few resources one turn brings in.
+
 ## Triple amenities
 
 On a map this large a luxury has to serve far more cities, so:
@@ -105,10 +148,11 @@ On a map this large a luxury has to serve far more cities, so:
   Hippodrome, Tlachtli, Thermal Bath) and the bonuses that add to these (Indonesia's on the coast, *Sports Media*, the Great
   People who add to entertainment buildings) are tripled in the same way.
 
-## Ranged units +1 range
+## Siege units +1 range
 
-Every unit with a ranged or bombard attack shoots one tile further: archers, artillery and ranged ships, uniques
-included. Aircraft keep their range, which is how far they can fly.
+Siege units shoot one tile further: Catapult, Trebuchet, Bombard, Artillery, Rocket Artillery and the Khmer Domrey.
+Ranged units (Archer, Crossbowman, Field Cannon, Machine Gun and their uniques), ships and aircraft keep the game's own
+range. Until 2026-12-22 ranged units and ships also had +1; that was too strong and was rolled back.
 
 ## Units and territory +1 sight
 
@@ -118,6 +162,23 @@ included. Aircraft keep their range, which is how far they can fly.
   (`tools/engine/rules/territory_sight.s`) so that the second ring is added and removed in the same way, and the switch
   reaches the engine through a game script (`Scripts/TerritorySight.lua`) when the game loads. **All players have to start
   the game with the launcher.**
+
+## Controls and music (Controls mod)
+
+These change only what each player sees and hears, never the rules, so they have no switch.
+
+* **Arrow keys:** the next or previous of your military units that wait for orders; **Shift + arrow keys:** all your
+  military units, also those that sleep, are fortified, heal or have moved. The camera goes to the unit and a short note
+  says which one (*Unit 3 of 12 ready: Line Infantry, 100 HP*). Right and Down go forward, Left and Up back. While the
+  other players move you can look through your units this way; orders wait for your turn. The camera no longer moves
+  with the arrow keys (use W, A, S, D), and W, A, S, D no longer open the screens they used to (Great Works and others).
+* **Music** (pause menu, under Options): the theme of each civilization in the game's database, in the four versions the
+  game has (Ancient, Medieval, Industrial and Atomic: the game plays these as the eras go by, there are no others).
+  Tick themes or a whole civilization, then *Play my playlist*; *Play* on a line plays that theme at once, *Next* skips,
+  *Repeat one* repeats the theme that plays, *Shuffle* plays the ticked ones in a random order, *Game music* gives the
+  game its own music back. The playlist waits while a leader speaks to you and goes on after. Each player has their
+  own; it is saved with the game (in the player's slot), so it is there again when the game is continued. The music
+  volume in the game's own options applies.
 
 ## Player colors
 

@@ -231,3 +231,14 @@ unit UNIT_HERO_MULAN                      Swordsman           Mulan*1@0.6
 unit UNIT_HERO_MAUI                       Warrior             Maui*1@0.6
 unit UNIT_HERO_WUKONG                     Warrior             SunWukong*1@0.6
 unit UNIT_HERO_OYA                        Swordsman           Oya*1@0.6
+
+# Militia of the rules mod (Data/Militia.sql): a ragged version of the era's melee infantry. Fewer of that
+# era's soldiers, filled up with older weapons and armed townsfolk. Every figure takes the look of the
+# player's culture, as the game's own units do.
+# unit <new unit> like <game unit> <formation> <figure>*<how many>@<size> ...
+unit UNIT_MEGAEARTH_MILITIA_CLASSICAL     like UNIT_SWORDSMAN       Scattered  Swordsman*3@0.5 Warrior*4@0.5 Spearman*2@0.5 Builder_Ancient01*1@0.5 Builder_Ancient03*1@0.5
+unit UNIT_MEGAEARTH_MILITIA_MEDIEVAL      like UNIT_MAN_AT_ARMS     Scattered  ManAtArms*3@0.5 Swordsman*3@0.5 Spearman*3@0.5 Builder_Medieval01*1@0.5 Builder_Medieval02*1@0.5
+unit UNIT_MEGAEARTH_MILITIA_RENAISSANCE   like UNIT_MUSKETMAN       Scattered  Musketman*4@0.5 Pikeman*3@0.5 Spearman*2@0.5 Builder_Medieval03*1@0.5 Builder_Medieval04*1@0.5
+unit UNIT_MEGAEARTH_MILITIA_INDUSTRIAL    like UNIT_LINE_INFANTRY   Scattered  LineInfantry*4@0.5 Musketman*4@0.5 Builder_Industrial01*1@0.5 Builder_Industrial02*1@0.5
+unit UNIT_MEGAEARTH_MILITIA_MODERN        like UNIT_INFANTRY        Scattered  Infantry*5@0.5 LineInfantry*3@0.5 Ranger*1@0.5 Builder_Industrial03*1@0.5 Builder_Industrial04*1@0.5
+unit UNIT_MEGAEARTH_MILITIA_INFORMATION   like UNIT_INFANTRY        Infantry   Infantry*5@0.5 SpecOpsShooter*2@0.5 Ranger*2@0.5 Builder_Modern01*1@0.5 Builder_Modern02*1@0.5
