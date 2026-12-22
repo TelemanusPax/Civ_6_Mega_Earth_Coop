@@ -4,6 +4,9 @@
 --                   of its turns, and is at war with the nearest AI major that keeps its resources
 --   Log = true      prints "[EXP]" lines: each unit an AI major gets (built, bought or upgraded) and, every
 --                   5 turns and at the end, the land army of every AI major by unit type
+--   Fights = true   prints "[EXP] fight" lines: every combat between two land units, with both unit types, the
+--                   damage each had before and after (100 = dead), and the defender's tile (hills, woods, river,
+--                   fortified); tools/exp_report.py sums them up
 include("MegaEarthTestConfig");
 
 local CONFIG = (MegaEarthTestConfig or {}).Experiment;
@@ -104,6 +107,70 @@ local function Report()
 		Out("army turn " .. Game.GetCurrentGameTurn() .. " p" .. id .. (m_starved[id] and " starved" or " rich")
 			.. " cities " .. Players[id]:GetCities():GetCount() .. ": " .. Army(id));
 	end
+end
+
+-- Damage before a fight: the game reports a fight only after it, so the damage of every unit is noted at the
+-- start of each player's turn and after each fight.
+local m_damage = {};
+local function Key( player, id ) return player * 1000000 + id; end
+local function NoteDamage()
+	for _, id in ipairs(PlayerManager.GetAliveIDs()) do
+		for _, unit in Players[id]:GetUnits():Members() do m_damage[Key(id, unit:GetID())] = unit:GetDamage(); end
+	end
+end
+
+local function LandUnit( player, id )
+	if player == nil or player < 0 or id == nil or id < 0 then return nil; end
+	local unit = Players[player]:GetUnits():FindID(id);
+	if unit == nil then return nil; end
+	local row = GameInfo.Units[unit:GetType()];
+	if row.FormationClass ~= "FORMATION_CLASS_LAND_COMBAT" then return nil; end
+	return unit, row;
+end
+
+local function Side( player )
+	if m_starved[player] then return "starved"; end
+	if Players[player]:IsHuman() then return "human"; end
+	if Players[player]:IsMajor() then return "rich"; end
+	return "minor";
+end
+
+local function OnFight( attackerPlayer, attackerId, defenderPlayer, defenderId )
+	local attacker, attackerRow = LandUnit(attackerPlayer, attackerId);
+	local defender, defenderRow = LandUnit(defenderPlayer, defenderId);
+	if attacker == nil or defender == nil then return; end
+	local function After( unit ) return (unit:IsDead() or unit:IsDelayedDeath()) and 100 or unit:GetDamage(); end
+	local a0 = m_damage[Key(attackerPlayer, attackerId)] or 0;
+	local d0 = m_damage[Key(defenderPlayer, defenderId)] or 0;
+	local a1, d1 = After(attacker), After(defender);
+	m_damage[Key(attackerPlayer, attackerId)] = a1;
+	m_damage[Key(defenderPlayer, defenderId)] = d1;
+	-- A unit that died has left the map, so its tile is unknown then.
+	local plot = Map.GetPlot(defender:GetX(), defender:GetY());
+	local tile = {};
+	if plot == nil then
+		table.insert(tile, "unknown");
+	else
+		if plot:IsHills() then table.insert(tile, "hills"); end
+		if plot:GetFeatureType() ~= -1 then table.insert(tile, (GameInfo.Features[plot:GetFeatureType()].FeatureType:gsub("^FEATURE_", ""))); end
+		if plot:IsRiver() then table.insert(tile, "river"); end
+		if plot:IsCity() then table.insert(tile, "city"); end
+		if defender:GetFortifyTurns() > 0 then table.insert(tile, "fortified"); end
+	end
+	-- A ranged attack: the attacker can shoot and took no damage.
+	local ranged = (attackerRow.RangedCombat or 0) > 0 and a1 == a0;
+	Out(string.format("fight turn %d %s p%d %s %d>%d vs %s p%d %s %d>%d %s %s", Game.GetCurrentGameTurn(),
+		Side(attackerPlayer), attackerPlayer, attackerRow.UnitType, a0, a1,
+		Side(defenderPlayer), defenderPlayer, defenderRow.UnitType, d0, d1, ranged and "ranged" or "melee",
+		#tile > 0 and table.concat(tile, ",") or "open"));
+end
+
+if CONFIG.Fights then
+	GameEvents.OnCombatOccurred.Add(function( ... )
+		local ok, message = pcall(OnFight, ...);
+		if not ok then Out("fight log error " .. tostring(message)); end
+	end);
+	GameEvents.PlayerTurnStarted.Add(function() NoteDamage(); end);
 end
 
 local m_ready = false;
