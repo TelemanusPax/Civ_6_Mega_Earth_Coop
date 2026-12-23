@@ -3,3 +3,7 @@ INSERT OR REPLACE INTO LocalizedText (Language, Tag, Text) VALUES ('en_US', 'LOC
 INSERT OR REPLACE INTO LocalizedText (Language, Tag, Text) VALUES ('en_US', 'LOC_MEGAEARTH_MAP_DESCRIPTION', 'The giant YnAMP - Largest Earth map by Gedemon (map data by Genghis Kai), ported to Gathering Storm. Every leader and city-state starts at its real home.');
 INSERT OR REPLACE INTO LocalizedText (Language, Tag, Text) VALUES ('en_US', 'LOC_MAPSIZE_MEGAEARTH_NAME', 'Mega Earth');
 INSERT OR REPLACE INTO LocalizedText (Language, Tag, Text) VALUES ('en_US', 'LOC_MAPSIZE_MEGAEARTH_DESCRIPTION', '230 by 116 tiles. Up to 38 civilizations and 24 city-states.');
+INSERT OR REPLACE INTO LocalizedText (Language, Tag, Text) VALUES ('en_US', 'LOC_MEGAEARTH_XL_MAP_NAME', 'Mega Earth XL (256x128, True Start)');
+INSERT OR REPLACE INTO LocalizedText (Language, Tag, Text) VALUES ('en_US', 'LOC_MEGAEARTH_XL_MAP_DESCRIPTION', 'The giant YnAMP - Largest Earth map by Gedemon (map data by Genghis Kai), stretched continent by continent for the civilizations of 1750-1890. Every one of them starts at its real home.');
+INSERT OR REPLACE INTO LocalizedText (Language, Tag, Text) VALUES ('en_US', 'LOC_MAPSIZE_MEGAEARTH_XL_NAME', 'Mega Earth XL');
+INSERT OR REPLACE INTO LocalizedText (Language, Tag, Text) VALUES ('en_US', 'LOC_MAPSIZE_MEGAEARTH_XL_DESCRIPTION', '256 by 128 tiles. Up to 33 civilizations and 29 city-states.');

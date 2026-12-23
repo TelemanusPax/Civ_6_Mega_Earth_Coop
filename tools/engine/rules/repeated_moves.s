@@ -4,6 +4,12 @@
 # new order throws away the one before, so only the last has an effect once the unit is out of moves. But every one
 # searches a path across the map first, which took up to half of the computing time of a turn.
 #
+# A unit that has made its move this turn and has a little movement left gets the same treatment ("has moved", the byte
+# the game's path search uses itself: +198 of the unit's copy for searches, +BB8 of the unit). Before, each of these
+# orders could take it one more step towards another village, back and forth, and most only searched: a step onto the
+# sea costs more than what is left. That was 5 of 12 seconds of path searches per turn. This is the one change here
+# that the game can tell: such a unit now stays where its first order brought it, with the last order as before.
+#
 # rbp: the order's parameters, r15: the order, r12: the list, r14: the unit
 # An order takes 60h bytes: 0 unit, 8 "nearest unit", 10 command, 38 operation, 58/59 options.
 
@@ -13,7 +19,12 @@ at 4BB1F2 837D28FF0F84C4000000
     jne 9f
     cmp dword ptr [rbp],-1               # ... and nothing else
     jne 9f
-    mov eax,[r14+0x4f0]                  # the unit's moves, 256 is one movement point
+    mov rax,[r14+0xbb8]
+    test rax,rax
+    jz 5f
+    cmp byte ptr [rax+0x198],0           # has moved
+    jne 3f
+5:  mov eax,[r14+0x4f0]                  # the unit's moves, 256 is one movement point
     cmp eax,64                           # less than the cheapest step in the game (railroad)
     jl 3f
     cmp eax,256                          # without a road on its own tile every step costs at least 1 point

@@ -7,7 +7,7 @@
  "Humans": 2,
  "SameTeam": true,
  "AIDifficulty": "DIFFICULTY_PRINCE",
- "Options": [["GameSpeeds", "GAMESPEED_STANDARD"], ["CityStateCount", 20], ["GameStartEra", "ERA_CLASSICAL"]],
+ "Options": [["GameSpeeds", "GAMESPEED_STANDARD"], ["GameStartEra", "ERA_CLASSICAL"]],
  "Mods": ["43728256-df3a-42b6-b3f7-dd453395704b"],
  "Test": {"AutoplayTurns": 0},
  "AppOptions": {"PlayIntroVideo": 0, "EnableAudio": 0, "EnableBugCollection": 0},

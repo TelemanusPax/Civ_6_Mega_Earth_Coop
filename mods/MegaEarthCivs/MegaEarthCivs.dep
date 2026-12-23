@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<AssetObjects..GameDependencyData>
+	<ID>
+		<name text="MegaEarthCivs"/>
+		<id text="b0a7f0b4-6d0c-4a83-9a43-2f6f7a1d9c55"/>
+	</ID>
+	<RequiredGameArtIDs/>
+	<SystemDependencies>
+		<Element>
+			<ConsumerName text="Audio"/>
+			<ArtDefDependencyPaths><Element text="Civilizations.artdef"/><Element text="Cultures.artdef"/><Element text="Leaders.artdef"/></ArtDefDependencyPaths>
+			<LibraryDependencies/>
+			<LoadsLibraries>false</LoadsLibraries>
+		</Element>
+		<Element>
+			<ConsumerName text="Leaders"/>
+			<ArtDefDependencyPaths><Element text="Leaders.artdef"/></ArtDefDependencyPaths>
+			<LibraryDependencies/>
+			<LoadsLibraries>false</LoadsLibraries>
+		</Element>
+		<Element>
+			<ConsumerName text="Civilizations"/>
+			<ArtDefDependencyPaths><Element text="Civilizations.artdef"/></ArtDefDependencyPaths>
+			<LibraryDependencies/>
+			<LoadsLibraries>false</LoadsLibraries>
+		</Element>
+		<Element>
+			<ConsumerName text="Cultures"/>
+			<ArtDefDependencyPaths><Element text="Civilizations.artdef"/><Element text="Cultures.artdef"/></ArtDefDependencyPaths>
+			<LibraryDependencies/>
+			<LoadsLibraries>false</LoadsLibraries>
+		</Element>
+		<Element>
+			<ConsumerName text="Units"/>
+			<ArtDefDependencyPaths><Element text="Cultures.artdef"/></ArtDefDependencyPaths>
+			<LibraryDependencies/>
+			<LoadsLibraries>false</LoadsLibraries>
+		</Element>
+		<Element>
+			<ConsumerName text="Improvements"/>
+			<ArtDefDependencyPaths><Element text="Civilizations.artdef"/><Element text="Cultures.artdef"/></ArtDefDependencyPaths>
+			<LibraryDependencies/>
+			<LoadsLibraries>false</LoadsLibraries>
+		</Element>
+		<Element>
+			<ConsumerName text="Landmarks"/>
+			<ArtDefDependencyPaths><Element text="Civilizations.artdef"/><Element text="Cultures.artdef"/></ArtDefDependencyPaths>
+			<LibraryDependencies/>
+			<LoadsLibraries>false</LoadsLibraries>
+		</Element>
+		<Element>
+			<ConsumerName text="WorldView_Translate"/>
+			<ArtDefDependencyPaths><Element text="Civilizations.artdef"/><Element text="Cultures.artdef"/></ArtDefDependencyPaths>
+			<LibraryDependencies/>
+			<LoadsLibraries>false</LoadsLibraries>
+		</Element>
+		<Element>
+			<ConsumerName text="Features"/>
+			<ArtDefDependencyPaths><Element text="Civilizations.artdef"/><Element text="Cultures.artdef"/></ArtDefDependencyPaths>
+			<LibraryDependencies/>
+			<LoadsLibraries>false</LoadsLibraries>
+		</Element>
+		<Element>
+			<ConsumerName text="StrategicView_Translate"/>
+			<ArtDefDependencyPaths><Element text="Civilizations.artdef"/><Element text="Cultures.artdef"/></ArtDefDependencyPaths>
+			<LibraryDependencies/>
+			<LoadsLibraries>false</LoadsLibraries>
+		</Element>
+		<Element>
+			<ConsumerName text="Farms"/>
+			<ArtDefDependencyPaths><Element text="Civilizations.artdef"/><Element text="Cultures.artdef"/></ArtDefDependencyPaths>
+			<LibraryDependencies/>
+			<LoadsLibraries>false</LoadsLibraries>
+		</Element>
+		<Element>
+			<ConsumerName text="ScriptedArtSelector"/>
+			<ArtDefDependencyPaths><Element text="Civilizations.artdef"/><Element text="Cultures.artdef"/></ArtDefDependencyPaths>
+			<LibraryDependencies/>
+			<LoadsLibraries>false</LoadsLibraries>
+		</Element>
+		<Element>
+			<ConsumerName text="UnitSimulation"/>
+			<ArtDefDependencyPaths><Element text="Civilizations.artdef"/><Element text="Cultures.artdef"/></ArtDefDependencyPaths>
+			<LibraryDependencies/>
+			<LoadsLibraries>false</LoadsLibraries>
+		</Element>
+		<Element>
+			<ConsumerName text="StrategicView_Sprite"/>
+			<ArtDefDependencyPaths><Element text="Civilizations.artdef"/><Element text="Cultures.artdef"/></ArtDefDependencyPaths>
+			<LibraryDependencies/>
+			<LoadsLibraries>false</LoadsLibraries>
+		</Element>
+		<Element>
+			<ConsumerName text="Terrain"/>
+			<ArtDefDependencyPaths><Element text="Civilizations.artdef"/><Element text="Cultures.artdef"/></ArtDefDependencyPaths>
+			<LibraryDependencies/>
+			<LoadsLibraries>false</LoadsLibraries>
+		</Element>
+	</SystemDependencies>
+</AssetObjects..GameDependencyData>

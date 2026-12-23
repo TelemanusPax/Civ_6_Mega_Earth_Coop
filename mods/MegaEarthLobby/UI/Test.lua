@@ -24,6 +24,7 @@
 --	  SameTeam         puts the players in one team
 --	  AIDifficulty     for the AI players, who play the rest of the line-up
 --	  Options          { option, value } pairs of the game setup
+--	  CityStates       another number of city-states than all, for tests
 --	 For tests (tools/dev_run.py):
 --	  LobbyMode        "STANDARD_LAN" instead of the internet
 --	  Mods             ids of further mods
@@ -260,7 +261,8 @@ function Step_Host()
 	RebuildPlayerParameters(true);
 	GameSetup_RefreshParameters();
 
-	for _, options in ipairs({ MegaEarthSetup.Options, m_ticket.Options or {} }) do
+	local cityStates = { { "CityStateCount", m_ticket.CityStates or MegaEarthSetup.CityStates } };
+	for _, options in ipairs({ MegaEarthSetup.Options, m_ticket.Options or {}, cityStates }) do
 		for _, option in ipairs(options) do
 			SetGameOption(option[1], option[2]);
 		end

@@ -1,0 +1,2307 @@
+{
+ "civs": [
+  {
+   "num": 1,
+   "name": "Britain",
+   "tile": [
+    18,
+    110
+   ],
+   "city_tiles": [
+    [
+     18,
+     110
+    ],
+    [
+     25,
+     102
+    ],
+    [
+     15,
+     107
+    ],
+    [
+     11,
+     111
+    ],
+    [
+     15,
+     116
+    ],
+    [
+     29,
+     112
+    ],
+    [
+     15,
+     123
+    ],
+    [
+     8,
+     121
+    ]
+   ],
+   "cities": 8,
+   "tiles": 268,
+   "land": 156,
+   "value": 684,
+   "capital": 124,
+   "strat": {
+    "HORSES": 3,
+    "IRON": 6,
+    "NITER": 1,
+    "COAL": 7,
+    "OIL": 0,
+    "ALUMINUM": 0,
+    "URANIUM": 0
+   },
+   "lux": 8
+  },
+  {
+   "num": 2,
+   "name": "France",
+   "tile": [
+    18,
+    101
+   ],
+   "city_tiles": [
+    [
+     18,
+     101
+    ],
+    [
+     17,
+     97
+    ],
+    [
+     22,
+     96
+    ],
+    [
+     22,
+     92
+    ],
+    [
+     25,
+     108
+    ],
+    [
+     27,
+     116
+    ],
+    [
+     27,
+     121
+    ],
+    [
+     32,
+     124
+    ]
+   ],
+   "cities": 8,
+   "tiles": 217,
+   "land": 124,
+   "value": 602,
+   "capital": 118,
+   "strat": {
+    "HORSES": 3,
+    "IRON": 1,
+    "NITER": 2,
+    "COAL": 0,
+    "OIL": 9,
+    "ALUMINUM": 1,
+    "URANIUM": 1
+   },
+   "lux": 8
+  },
+  {
+   "num": 3,
+   "name": "Spain",
+   "tile": [
+    15,
+    88
+   ],
+   "city_tiles": [
+    [
+     15,
+     88
+    ],
+    [
+     11,
+     89
+    ],
+    [
+     12,
+     83
+    ],
+    [
+     16,
+     78
+    ],
+    [
+     17,
+     92
+    ],
+    [
+     22,
+     82
+    ],
+    [
+     27,
+     82
+    ],
+    [
+     30,
+     78
+    ]
+   ],
+   "cities": 8,
+   "tiles": 245,
+   "land": 182,
+   "value": 769,
+   "capital": 148,
+   "strat": {
+    "HORSES": 5,
+    "IRON": 4,
+    "NITER": 2,
+    "COAL": 2,
+    "OIL": 1,
+    "ALUMINUM": 1,
+    "URANIUM": 1
+   },
+   "lux": 10
+  },
+  {
+   "num": 4,
+   "name": "Prussia",
+   "tile": [
+    34,
+    108
+   ],
+   "city_tiles": [
+    [
+     34,
+     108
+    ],
+    [
+     29,
+     104
+    ],
+    [
+     37,
+     105
+    ],
+    [
+     41,
+     109
+    ],
+    [
+     31,
+     119
+    ],
+    [
+     42,
+     120
+    ],
+    [
+     36,
+     123
+    ],
+    [
+     46,
+     110
+    ]
+   ],
+   "cities": 8,
+   "tiles": 256,
+   "land": 228,
+   "value": 843,
+   "capital": 100,
+   "strat": {
+    "HORSES": 5,
+    "IRON": 2,
+    "NITER": 2,
+    "COAL": 4,
+    "OIL": 0,
+    "ALUMINUM": 0,
+    "URANIUM": 1
+   },
+   "lux": 8
+  },
+  {
+   "num": 5,
+   "name": "Austria-Hungary",
+   "tile": [
+    33,
+    100
+   ],
+   "city_tiles": [
+    [
+     33,
+     100
+    ],
+    [
+     37,
+     99
+    ],
+    [
+     35,
+     95
+    ],
+    [
+     29,
+     96
+    ],
+    [
+     42,
+     103
+    ],
+    [
+     46,
+     100
+    ],
+    [
+     50,
+     99
+    ],
+    [
+     57,
+     97
+    ]
+   ],
+   "cities": 8,
+   "tiles": 236,
+   "land": 204,
+   "value": 755,
+   "capital": 136,
+   "strat": {
+    "HORSES": 7,
+    "IRON": 4,
+    "NITER": 3,
+    "COAL": 1,
+    "OIL": 1,
+    "ALUMINUM": 4,
+    "URANIUM": 1
+   },
+   "lux": 11
+  },
+  {
+   "num": 6,
+   "name": "Russia",
+   "tile": [
+    51,
+    110
+   ],
+   "city_tiles": [
+    [
+     51,
+     110
+    ],
+    [
+     48,
+     105
+    ],
+    [
+     54,
+     104
+    ],
+    [
+     47,
+     116
+    ],
+    [
+     57,
+     110
+    ],
+    [
+     59,
+     104
+    ],
+    [
+     54,
+     116
+    ],
+    [
+     63,
+     110
+    ]
+   ],
+   "cities": 8,
+   "tiles": 278,
+   "land": 274,
+   "value": 865,
+   "capital": 122,
+   "strat": {
+    "HORSES": 12,
+    "IRON": 3,
+    "NITER": 5,
+    "COAL": 4,
+    "OIL": 0,
+    "ALUMINUM": 1,
+    "URANIUM": 1
+   },
+   "lux": 5
+  },
+  {
+   "num": 7,
+   "name": "Ottomans",
+   "tile": [
+    43,
+    91
+   ],
+   "city_tiles": [
+    [
+     43,
+     91
+    ],
+    [
+     39,
+     91
+    ],
+    [
+     42,
+     96
+    ],
+    [
+     52,
+     91
+    ],
+    [
+     40,
+     86
+    ],
+    [
+     35,
+     87
+    ],
+    [
+     45,
+     82
+    ],
+    [
+     59,
+     92
+    ]
+   ],
+   "cities": 8,
+   "tiles": 226,
+   "land": 145,
+   "value": 705,
+   "capital": 117,
+   "strat": {
+    "HORSES": 3,
+    "IRON": 4,
+    "NITER": 3,
+    "COAL": 1,
+    "OIL": 0,
+    "ALUMINUM": 3,
+    "URANIUM": 0
+   },
+   "lux": 12
+  },
+  {
+   "num": 8,
+   "name": "Egypt",
+   "tile": [
+    47,
+    77
+   ],
+   "city_tiles": [
+    [
+     47,
+     77
+    ],
+    [
+     48,
+     73
+    ],
+    [
+     49,
+     88
+    ],
+    [
+     55,
+     86
+    ],
+    [
+     53,
+     80
+    ],
+    [
+     51,
+     67
+    ],
+    [
+     41,
+     77
+    ],
+    [
+     56,
+     75
+    ]
+   ],
+   "cities": 8,
+   "tiles": 273,
+   "land": 229,
+   "value": 808,
+   "capital": 113,
+   "strat": {
+    "HORSES": 6,
+    "IRON": 7,
+    "NITER": 6,
+    "COAL": 2,
+    "OIL": 6,
+    "ALUMINUM": 4,
+    "URANIUM": 2
+   },
+   "lux": 11
+  },
+  {
+   "num": 9,
+   "name": "Sokoto",
+   "tile": [
+    26,
+    61
+   ],
+   "city_tiles": [
+    [
+     26,
+     61
+    ],
+    [
+     27,
+     57
+    ],
+    [
+     22,
+     62
+    ],
+    [
+     33,
+     50
+    ],
+    [
+     34,
+     57
+    ],
+    [
+     31,
+     59
+    ],
+    [
+     20,
+     68
+    ],
+    [
+     14,
+     64
+    ]
+   ],
+   "cities": 8,
+   "tiles": 251,
+   "land": 250,
+   "value": 816,
+   "capital": 99,
+   "strat": {
+    "HORSES": 6,
+    "IRON": 6,
+    "NITER": 4,
+    "COAL": 2,
+    "OIL": 0,
+    "ALUMINUM": 3,
+    "URANIUM": 0
+   },
+   "lux": 9
+  },
+  {
+   "num": 10,
+   "name": "Ashanti",
+   "tile": [
+    18,
+    53
+   ],
+   "city_tiles": [
+    [
+     18,
+     53
+    ],
+    [
+     16,
+     57
+    ],
+    [
+     13,
+     52
+    ],
+    [
+     22,
+     53
+    ],
+    [
+     7,
+     59
+    ],
+    [
+     8,
+     53
+    ],
+    [
+     28,
+     50
+    ],
+    [
+     28,
+     46
+    ]
+   ],
+   "cities": 8,
+   "tiles": 224,
+   "land": 175,
+   "value": 760,
+   "capital": 143,
+   "strat": {
+    "HORSES": 2,
+    "IRON": 0,
+    "NITER": 0,
+    "COAL": 0,
+    "OIL": 7,
+    "ALUMINUM": 11,
+    "URANIUM": 0
+   },
+   "lux": 8
+  },
+  {
+   "num": 11,
+   "name": "Ethiopia",
+   "tile": [
+    57,
+    54
+   ],
+   "city_tiles": [
+    [
+     57,
+     54
+    ],
+    [
+     53,
+     52
+    ],
+    [
+     49,
+     52
+    ],
+    [
+     44,
+     49
+    ],
+    [
+     46,
+     57
+    ],
+    [
+     61,
+     56
+    ],
+    [
+     57,
+     60
+    ],
+    [
+     57,
+     66
+    ]
+   ],
+   "cities": 8,
+   "tiles": 247,
+   "land": 210,
+   "value": 819,
+   "capital": 131,
+   "strat": {
+    "HORSES": 3,
+    "IRON": 1,
+    "NITER": 3,
+    "COAL": 2,
+    "OIL": 2,
+    "ALUMINUM": 0,
+    "URANIUM": 1
+   },
+   "lux": 12
+  },
+  {
+   "num": 12,
+   "name": "Zanzibar",
+   "tile": [
+    57,
+    39
+   ],
+   "city_tiles": [
+    [
+     57,
+     39
+    ],
+    [
+     53,
+     38
+    ],
+    [
+     55,
+     44
+    ],
+    [
+     47,
+     39
+    ],
+    [
+     47,
+     35
+    ],
+    [
+     43,
+     43
+    ],
+    [
+     41,
+     55
+    ],
+    [
+     39,
+     59
+    ]
+   ],
+   "cities": 8,
+   "tiles": 218,
+   "land": 184,
+   "value": 702,
+   "capital": 81,
+   "strat": {
+    "HORSES": 4,
+    "IRON": 4,
+    "NITER": 1,
+    "COAL": 2,
+    "OIL": 3,
+    "ALUMINUM": 0,
+    "URANIUM": 3
+   },
+   "lux": 9
+  },
+  {
+   "num": 13,
+   "name": "Lunda",
+   "tile": [
+    41,
+    40
+   ],
+   "city_tiles": [
+    [
+     41,
+     40
+    ],
+    [
+     41,
+     35
+    ],
+    [
+     37,
+     45
+    ],
+    [
+     37,
+     51
+    ],
+    [
+     35,
+     40
+    ],
+    [
+     31,
+     42
+    ],
+    [
+     35,
+     35
+    ],
+    [
+     30,
+     35
+    ]
+   ],
+   "cities": 8,
+   "tiles": 245,
+   "land": 232,
+   "value": 952,
+   "capital": 158,
+   "strat": {
+    "HORSES": 2,
+    "IRON": 3,
+    "NITER": 3,
+    "COAL": 0,
+    "OIL": 5,
+    "ALUMINUM": 2,
+    "URANIUM": 8
+   },
+   "lux": 5
+  },
+  {
+   "num": 14,
+   "name": "Zulu",
+   "tile": [
+    48,
+    19
+   ],
+   "city_tiles": [
+    [
+     48,
+     19
+    ],
+    [
+     44,
+     16
+    ],
+    [
+     49,
+     25
+    ],
+    [
+     45,
+     29
+    ],
+    [
+     41,
+     28
+    ],
+    [
+     39,
+     13
+    ],
+    [
+     44,
+     11
+    ],
+    [
+     39,
+     19
+    ]
+   ],
+   "cities": 8,
+   "tiles": 251,
+   "land": 220,
+   "value": 866,
+   "capital": 124,
+   "strat": {
+    "HORSES": 5,
+    "IRON": 8,
+    "NITER": 3,
+    "COAL": 8,
+    "OIL": 0,
+    "ALUMINUM": 4,
+    "URANIUM": 1
+   },
+   "lux": 11
+  },
+  {
+   "num": 15,
+   "name": "Merina",
+   "tile": [
+    66,
+    30
+   ],
+   "city_tiles": [
+    [
+     66,
+     30
+    ],
+    [
+     62,
+     28
+    ],
+    [
+     67,
+     34
+    ],
+    [
+     55,
+     32
+    ],
+    [
+     50,
+     32
+    ],
+    [
+     61,
+     22
+    ],
+    [
+     38,
+     32
+    ],
+    [
+     35,
+     27
+    ]
+   ],
+   "cities": 8,
+   "tiles": 234,
+   "land": 162,
+   "value": 649,
+   "capital": 140,
+   "strat": {
+    "HORSES": 3,
+    "IRON": 4,
+    "NITER": 3,
+    "COAL": 5,
+    "OIL": 0,
+    "ALUMINUM": 4,
+    "URANIUM": 1
+   },
+   "lux": 11
+  },
+  {
+   "num": 16,
+   "name": "Persia",
+   "tile": [
+    69,
+    87
+   ],
+   "city_tiles": [
+    [
+     69,
+     87
+    ],
+    [
+     65,
+     88
+    ],
+    [
+     69,
+     83
+    ],
+    [
+     59,
+     85
+    ],
+    [
+     62,
+     81
+    ],
+    [
+     75,
+     88
+    ],
+    [
+     75,
+     97
+    ],
+    [
+     65,
+     101
+    ]
+   ],
+   "cities": 8,
+   "tiles": 262,
+   "land": 245,
+   "value": 760,
+   "capital": 108,
+   "strat": {
+    "HORSES": 4,
+    "IRON": 3,
+    "NITER": 7,
+    "COAL": 0,
+    "OIL": 12,
+    "ALUMINUM": 1,
+    "URANIUM": 2
+   },
+   "lux": 12
+  },
+  {
+   "num": 17,
+   "name": "Durrani Empire",
+   "tile": [
+    80,
+    84
+   ],
+   "city_tiles": [
+    [
+     80,
+     84
+    ],
+    [
+     80,
+     93
+    ],
+    [
+     87,
+     86
+    ],
+    [
+     84,
+     80
+    ],
+    [
+     77,
+     80
+    ],
+    [
+     85,
+     97
+    ],
+    [
+     75,
+     74
+    ],
+    [
+     80,
+     75
+    ]
+   ],
+   "cities": 8,
+   "tiles": 278,
+   "land": 259,
+   "value": 732,
+   "capital": 71,
+   "strat": {
+    "HORSES": 6,
+    "IRON": 3,
+    "NITER": 2,
+    "COAL": 1,
+    "OIL": 0,
+    "ALUMINUM": 0,
+    "URANIUM": 3
+   },
+   "lux": 7
+  },
+  {
+   "num": 18,
+   "name": "Mughal Empire",
+   "tile": [
+    93,
+    84
+   ],
+   "city_tiles": [
+    [
+     93,
+     84
+    ],
+    [
+     97,
+     82
+    ],
+    [
+     95,
+     76
+    ],
+    [
+     90,
+     89
+    ],
+    [
+     91,
+     80
+    ],
+    [
+     96,
+     89
+    ],
+    [
+     86,
+     72
+    ],
+    [
+     103,
+     96
+    ]
+   ],
+   "cities": 8,
+   "tiles": 244,
+   "land": 228,
+   "value": 702,
+   "capital": 130,
+   "strat": {
+    "HORSES": 5,
+    "IRON": 2,
+    "NITER": 2,
+    "COAL": 1,
+    "OIL": 0,
+    "ALUMINUM": 3,
+    "URANIUM": 0
+   },
+   "lux": 7
+  },
+  {
+   "num": 19,
+   "name": "Marathas",
+   "tile": [
+    91,
+    65
+   ],
+   "city_tiles": [
+    [
+     91,
+     65
+    ],
+    [
+     95,
+     65
+    ],
+    [
+     94,
+     71
+    ],
+    [
+     90,
+     71
+    ],
+    [
+     99,
+     69
+    ],
+    [
+     98,
+     61
+    ],
+    [
+     98,
+     53
+    ],
+    [
+     100,
+     49
+    ]
+   ],
+   "cities": 8,
+   "tiles": 241,
+   "land": 165,
+   "value": 830,
+   "capital": 118,
+   "strat": {
+    "HORSES": 3,
+    "IRON": 8,
+    "NITER": 1,
+    "COAL": 3,
+    "OIL": 4,
+    "ALUMINUM": 4,
+    "URANIUM": 2
+   },
+   "lux": 13
+  },
+  {
+   "num": 20,
+   "name": "Bengal",
+   "tile": [
+    105,
+    79
+   ],
+   "city_tiles": [
+    [
+     105,
+     79
+    ],
+    [
+     109,
+     81
+    ],
+    [
+     101,
+     76
+    ],
+    [
+     117,
+     81
+    ],
+    [
+     117,
+     87
+    ],
+    [
+     105,
+     72
+    ],
+    [
+     113,
+     87
+    ],
+    [
+     113,
+     92
+    ]
+   ],
+   "cities": 8,
+   "tiles": 250,
+   "land": 231,
+   "value": 872,
+   "capital": 156,
+   "strat": {
+    "HORSES": 1,
+    "IRON": 10,
+    "NITER": 1,
+    "COAL": 9,
+    "OIL": 0,
+    "ALUMINUM": 3,
+    "URANIUM": 1
+   },
+   "lux": 14
+  },
+  {
+   "num": 21,
+   "name": "Kazakhs",
+   "tile": [
+    81,
+    107
+   ],
+   "city_tiles": [
+    [
+     81,
+     107
+    ],
+    [
+     81,
+     111
+    ],
+    [
+     87,
+     112
+    ],
+    [
+     87,
+     118
+    ],
+    [
+     82,
+     118
+    ],
+    [
+     71,
+     107
+    ],
+    [
+     92,
+     111
+    ],
+    [
+     73,
+     116
+    ]
+   ],
+   "cities": 8,
+   "tiles": 271,
+   "land": 268,
+   "value": 800,
+   "capital": 69,
+   "strat": {
+    "HORSES": 5,
+    "IRON": 12,
+    "NITER": 6,
+    "COAL": 4,
+    "OIL": 5,
+    "ALUMINUM": 0,
+    "URANIUM": 2
+   },
+   "lux": 7
+  },
+  {
+   "num": 22,
+   "name": "Qing",
+   "tile": [
+    129,
+    95
+   ],
+   "city_tiles": [
+    [
+     129,
+     95
+    ],
+    [
+     131,
+     90
+    ],
+    [
+     125,
+     99
+    ],
+    [
+     134,
+     84
+    ],
+    [
+     119,
+     97
+    ],
+    [
+     126,
+     88
+    ],
+    [
+     124,
+     92
+    ],
+    [
+     122,
+     103
+    ]
+   ],
+   "cities": 8,
+   "tiles": 262,
+   "land": 256,
+   "value": 953,
+   "capital": 156,
+   "strat": {
+    "HORSES": 11,
+    "IRON": 4,
+    "NITER": 6,
+    "COAL": 11,
+    "OIL": 0,
+    "ALUMINUM": 3,
+    "URANIUM": 1
+   },
+   "lux": 12
+  },
+  {
+   "num": 23,
+   "name": "Joseon",
+   "tile": [
+    140,
+    98
+   ],
+   "city_tiles": [
+    [
+     140,
+     98
+    ],
+    [
+     135,
+     107
+    ],
+    [
+     138,
+     103
+    ],
+    [
+     130,
+     103
+    ],
+    [
+     139,
+     112
+    ],
+    [
+     135,
+     98
+    ],
+    [
+     135,
+     91
+    ],
+    [
+     144,
+     107
+    ]
+   ],
+   "cities": 8,
+   "tiles": 267,
+   "land": 188,
+   "value": 786,
+   "capital": 108,
+   "strat": {
+    "HORSES": 3,
+    "IRON": 8,
+    "NITER": 1,
+    "COAL": 4,
+    "OIL": 4,
+    "ALUMINUM": 0,
+    "URANIUM": 0
+   },
+   "lux": 9
+  },
+  {
+   "num": 24,
+   "name": "Japan",
+   "tile": [
+    152,
+    95
+   ],
+   "city_tiles": [
+    [
+     152,
+     95
+    ],
+    [
+     148,
+     93
+    ],
+    [
+     151,
+     100
+    ],
+    [
+     146,
+     90
+    ],
+    [
+     142,
+     91
+    ],
+    [
+     152,
+     105
+    ],
+    [
+     153,
+     110
+    ],
+    [
+     146,
+     111
+    ]
+   ],
+   "cities": 8,
+   "tiles": 238,
+   "land": 141,
+   "value": 636,
+   "capital": 119,
+   "strat": {
+    "HORSES": 2,
+    "IRON": 3,
+    "NITER": 1,
+    "COAL": 2,
+    "OIL": 0,
+    "ALUMINUM": 0,
+    "URANIUM": 0
+   },
+   "lux": 10
+  },
+  {
+   "num": 25,
+   "name": "Siam",
+   "tile": [
+    118,
+    66
+   ],
+   "city_tiles": [
+    [
+     118,
+     66
+    ],
+    [
+     122,
+     67
+    ],
+    [
+     114,
+     70
+    ],
+    [
+     125,
+     63
+    ],
+    [
+     122,
+     56
+    ],
+    [
+     118,
+     59
+    ],
+    [
+     111,
+     63
+    ],
+    [
+     118,
+     47
+    ]
+   ],
+   "cities": 8,
+   "tiles": 254,
+   "land": 153,
+   "value": 755,
+   "capital": 118,
+   "strat": {
+    "HORSES": 2,
+    "IRON": 3,
+    "NITER": 2,
+    "COAL": 5,
+    "OIL": 0,
+    "ALUMINUM": 5,
+    "URANIUM": 0
+   },
+   "lux": 12
+  },
+  {
+   "num": 26,
+   "name": "Vietnam",
+   "tile": [
+    126,
+    71
+   ],
+   "city_tiles": [
+    [
+     126,
+     71
+    ],
+    [
+     120,
+     74
+    ],
+    [
+     122,
+     80
+    ],
+    [
+     128,
+     80
+    ],
+    [
+     132,
+     80
+    ],
+    [
+     137,
+     78
+    ],
+    [
+     127,
+     84
+    ],
+    [
+     120,
+     91
+    ]
+   ],
+   "cities": 8,
+   "tiles": 231,
+   "land": 177,
+   "value": 833,
+   "capital": 94,
+   "strat": {
+    "HORSES": 2,
+    "IRON": 6,
+    "NITER": 4,
+    "COAL": 2,
+    "OIL": 0,
+    "ALUMINUM": 4,
+    "URANIUM": 4
+   },
+   "lux": 10
+  },
+  {
+   "num": 27,
+   "name": "Java",
+   "tile": [
+    129,
+    39
+   ],
+   "city_tiles": [
+    [
+     129,
+     39
+    ],
+    [
+     132,
+     47
+    ],
+    [
+     123,
+     45
+    ],
+    [
+     123,
+     51
+    ],
+    [
+     135,
+     38
+    ],
+    [
+     136,
+     52
+    ],
+    [
+     130,
+     51
+    ],
+    [
+     138,
+     45
+    ]
+   ],
+   "cities": 8,
+   "tiles": 277,
+   "land": 149,
+   "value": 863,
+   "capital": 104,
+   "strat": {
+    "HORSES": 3,
+    "IRON": 4,
+    "NITER": 5,
+    "COAL": 4,
+    "OIL": 6,
+    "ALUMINUM": 3,
+    "URANIUM": 0
+   },
+   "lux": 14
+  },
+  {
+   "num": 28,
+   "name": "Maori",
+   "tile": [
+    175,
+    19
+   ],
+   "city_tiles": [
+    [
+     175,
+     19
+    ],
+    [
+     174,
+     15
+    ],
+    [
+     173,
+     9
+    ],
+    [
+     165,
+     19
+    ],
+    [
+     156,
+     17
+    ],
+    [
+     163,
+     26
+    ],
+    [
+     160,
+     31
+    ],
+    [
+     169,
+     30
+    ]
+   ],
+   "cities": 8,
+   "tiles": 271,
+   "land": 142,
+   "value": 695,
+   "capital": 78,
+   "strat": {
+    "HORSES": 1,
+    "IRON": 2,
+    "NITER": 0,
+    "COAL": 5,
+    "OIL": 1,
+    "ALUMINUM": 0,
+    "URANIUM": 0
+   },
+   "lux": 9
+  },
+  {
+   "num": 29,
+   "name": "Tlingit",
+   "tile": [
+    186,
+    119
+   ],
+   "city_tiles": [
+    [
+     186,
+     119
+    ],
+    [
+     191,
+     118
+    ],
+    [
+     193,
+     113
+    ],
+    [
+     184,
+     123
+    ],
+    [
+     196,
+     122
+    ],
+    [
+     193,
+     102
+    ],
+    [
+     190,
+     125
+    ],
+    [
+     191,
+     109
+    ]
+   ],
+   "cities": 8,
+   "tiles": 264,
+   "land": 213,
+   "value": 811,
+   "capital": 90,
+   "strat": {
+    "HORSES": 1,
+    "IRON": 2,
+    "NITER": 2,
+    "COAL": 1,
+    "OIL": 1,
+    "ALUMINUM": 0,
+    "URANIUM": 0
+   },
+   "lux": 7
+  },
+  {
+   "num": 30,
+   "name": "Lakota",
+   "tile": [
+    210,
+    107
+   ],
+   "city_tiles": [
+    [
+     210,
+     107
+    ],
+    [
+     211,
+     103
+    ],
+    [
+     203,
+     110
+    ],
+    [
+     216,
+     107
+    ],
+    [
+     206,
+     116
+    ],
+    [
+     218,
+     113
+    ],
+    [
+     200,
+     115
+    ],
+    [
+     217,
+     120
+    ]
+   ],
+   "cities": 8,
+   "tiles": 274,
+   "land": 269,
+   "value": 939,
+   "capital": 128,
+   "strat": {
+    "HORSES": 10,
+    "IRON": 7,
+    "NITER": 5,
+    "COAL": 5,
+    "OIL": 0,
+    "ALUMINUM": 1,
+    "URANIUM": 2
+   },
+   "lux": 5
+  },
+  {
+   "num": 31,
+   "name": "Comanche",
+   "tile": [
+    207,
+    98
+   ],
+   "city_tiles": [
+    [
+     207,
+     98
+    ],
+    [
+     209,
+     94
+    ],
+    [
+     213,
+     98
+    ],
+    [
+     217,
+     97
+    ],
+    [
+     206,
+     104
+    ],
+    [
+     199,
+     103
+    ],
+    [
+     194,
+     97
+    ],
+    [
+     214,
+     91
+    ]
+   ],
+   "cities": 8,
+   "tiles": 255,
+   "land": 234,
+   "value": 836,
+   "capital": 117,
+   "strat": {
+    "HORSES": 5,
+    "IRON": 4,
+    "NITER": 5,
+    "COAL": 6,
+    "OIL": 9,
+    "ALUMINUM": 3,
+    "URANIUM": 3
+   },
+   "lux": 9
+  },
+  {
+   "num": 32,
+   "name": "United States",
+   "tile": [
+    234,
+    106
+   ],
+   "city_tiles": [
+    [
+     234,
+     106
+    ],
+    [
+     236,
+     110
+    ],
+    [
+     230,
+     101
+    ],
+    [
+     223,
+     106
+    ],
+    [
+     228,
+     108
+    ],
+    [
+     236,
+     117
+    ],
+    [
+     228,
+     94
+    ],
+    [
+     227,
+     115
+    ]
+   ],
+   "cities": 8,
+   "tiles": 272,
+   "land": 212,
+   "value": 793,
+   "capital": 123,
+   "strat": {
+    "HORSES": 2,
+    "IRON": 3,
+    "NITER": 3,
+    "COAL": 7,
+    "OIL": 0,
+    "ALUMINUM": 0,
+    "URANIUM": 0
+   },
+   "lux": 11
+  },
+  {
+   "num": 33,
+   "name": "Mexico",
+   "tile": [
+    207,
+    82
+   ],
+   "city_tiles": [
+    [
+     207,
+     82
+    ],
+    [
+     206,
+     87
+    ],
+    [
+     210,
+     79
+    ],
+    [
+     215,
+     77
+    ],
+    [
+     200,
+     89
+    ],
+    [
+     214,
+     71
+    ],
+    [
+     216,
+     82
+    ],
+    [
+     224,
+     83
+    ]
+   ],
+   "cities": 8,
+   "tiles": 266,
+   "land": 187,
+   "value": 825,
+   "capital": 127,
+   "strat": {
+    "HORSES": 3,
+    "IRON": 6,
+    "NITER": 4,
+    "COAL": 3,
+    "OIL": 5,
+    "ALUMINUM": 3,
+    "URANIUM": 0
+   },
+   "lux": 20
+  },
+  {
+   "num": 34,
+   "name": "Gran Colombia",
+   "tile": [
+    219,
+    67
+   ],
+   "city_tiles": [
+    [
+     219,
+     67
+    ],
+    [
+     217,
+     63
+    ],
+    [
+     224,
+     68
+    ],
+    [
+     224,
+     62
+    ],
+    [
+     230,
+     67
+    ],
+    [
+     226,
+     57
+    ],
+    [
+     234,
+     60
+    ],
+    [
+     213,
+     59
+    ]
+   ],
+   "cities": 8,
+   "tiles": 266,
+   "land": 253,
+   "value": 994,
+   "capital": 151,
+   "strat": {
+    "HORSES": 5,
+    "IRON": 3,
+    "NITER": 5,
+    "COAL": 5,
+    "OIL": 3,
+    "ALUMINUM": 2,
+    "URANIUM": 1
+   },
+   "lux": 10
+  },
+  {
+   "num": 35,
+   "name": "Peru",
+   "tile": [
+    215,
+    45
+   ],
+   "city_tiles": [
+    [
+     215,
+     45
+    ],
+    [
+     222,
+     51
+    ],
+    [
+     218,
+     54
+    ],
+    [
+     220,
+     41
+    ],
+    [
+     229,
+     52
+    ],
+    [
+     232,
+     45
+    ],
+    [
+     227,
+     45
+    ],
+    [
+     212,
+     51
+    ]
+   ],
+   "cities": 8,
+   "tiles": 287,
+   "land": 254,
+   "value": 969,
+   "capital": 89,
+   "strat": {
+    "HORSES": 5,
+    "IRON": 1,
+    "NITER": 2,
+    "COAL": 1,
+    "OIL": 1,
+    "ALUMINUM": 2,
+    "URANIUM": 1
+   },
+   "lux": 12
+  },
+  {
+   "num": 36,
+   "name": "Brazil",
+   "tile": [
+    244,
+    34
+   ],
+   "city_tiles": [
+    [
+     244,
+     34
+    ],
+    [
+     240,
+     34
+    ],
+    [
+     240,
+     40
+    ],
+    [
+     244,
+     44
+    ],
+    [
+     234,
+     37
+    ],
+    [
+     237,
+     48
+    ],
+    [
+     248,
+     50
+    ],
+    [
+     249,
+     40
+    ]
+   ],
+   "cities": 8,
+   "tiles": 275,
+   "land": 249,
+   "value": 1088,
+   "capital": 102,
+   "strat": {
+    "HORSES": 3,
+    "IRON": 12,
+    "NITER": 5,
+    "COAL": 0,
+    "OIL": 4,
+    "ALUMINUM": 0,
+    "URANIUM": 4
+   },
+   "lux": 11
+  },
+  {
+   "num": 37,
+   "name": "Mapuche",
+   "tile": [
+    221,
+    16
+   ],
+   "city_tiles": [
+    [
+     221,
+     16
+    ],
+    [
+     224,
+     20
+    ],
+    [
+     225,
+     14
+    ],
+    [
+     224,
+     9
+    ],
+    [
+     229,
+     22
+    ],
+    [
+     223,
+     27
+    ],
+    [
+     234,
+     26
+    ],
+    [
+     226,
+     34
+    ]
+   ],
+   "cities": 8,
+   "tiles": 265,
+   "land": 224,
+   "value": 946,
+   "capital": 84,
+   "strat": {
+    "HORSES": 17,
+    "IRON": 2,
+    "NITER": 4,
+    "COAL": 5,
+    "OIL": 0,
+    "ALUMINUM": 1,
+    "URANIUM": 5
+   },
+   "lux": 9
+  }
+ ],
+ "city_states": [
+  {
+   "city": "Stockholm",
+   "culture": "Sweden",
+   "tile": [
+    37,
+    116
+   ]
+  },
+  {
+   "city": "Rome",
+   "culture": "Italy",
+   "tile": [
+    30,
+    90
+   ]
+  },
+  {
+   "city": "Gunib",
+   "culture": "Caucasian Imamate",
+   "tile": [
+    62,
+    93
+   ]
+  },
+  {
+   "city": "Marrakesh",
+   "culture": "Morocco",
+   "tile": [
+    10,
+    75
+   ]
+  },
+  {
+   "city": "Omdurman",
+   "culture": "Mahdist Sudan",
+   "tile": [
+    52,
+    60
+   ]
+  },
+  {
+   "city": "Bissandugu",
+   "culture": "Wassoulou",
+   "tile": [
+    12,
+    57
+   ]
+  },
+  {
+   "city": "Mengo",
+   "culture": "Buganda",
+   "tile": [
+    49,
+    45
+   ]
+  },
+  {
+   "city": "Pretoria",
+   "culture": "Boer republics",
+   "tile": [
+    44,
+    23
+   ]
+  },
+  {
+   "city": "Muscat",
+   "culture": "Oman",
+   "tile": [
+    73,
+    67
+   ]
+  },
+  {
+   "city": "Kathmandu",
+   "culture": "Gorkha Nepal",
+   "tile": [
+    102,
+    84
+   ]
+  },
+  {
+   "city": "Lhasa",
+   "culture": "Tibet",
+   "tile": [
+    108,
+    88
+   ]
+  },
+  {
+   "city": "Srirangapatna",
+   "culture": "Mysore",
+   "tile": [
+    94,
+    57
+   ]
+  },
+  {
+   "city": "Ava",
+   "culture": "Burma",
+   "tile": [
+    113,
+    76
+   ]
+  },
+  {
+   "city": "Kutaraja",
+   "culture": "Aceh",
+   "tile": [
+    116,
+    53
+   ]
+  },
+  {
+   "city": "Manila",
+   "culture": "Philippines",
+   "tile": [
+    139,
+    65
+   ]
+  },
+  {
+   "city": "Shuri",
+   "culture": "Ryukyu",
+   "tile": [
+    142,
+    81
+   ]
+  },
+  {
+   "city": "Anadyr",
+   "culture": "Chukchi",
+   "tile": [
+    170,
+    126
+   ]
+  },
+  {
+   "city": "Honolulu",
+   "culture": "Hawaii",
+   "tile": [
+    179,
+    82
+   ]
+  },
+  {
+   "city": "Sydney",
+   "culture": "New South Wales",
+   "tile": [
+    162,
+    15
+   ]
+  },
+  {
+   "city": "Ottawa",
+   "culture": "Canada",
+   "tile": [
+    233,
+    112
+   ]
+  },
+  {
+   "city": "Red River",
+   "culture": "Métis",
+   "tile": [
+    212,
+    115
+   ]
+  },
+  {
+   "city": "New Echota",
+   "culture": "Cherokee",
+   "tile": [
+    223,
+    99
+   ]
+  },
+  {
+   "city": "Cap-Haïtien",
+   "culture": "Haiti",
+   "tile": [
+    230,
+    81
+   ]
+  },
+  {
+   "city": "Asunción",
+   "culture": "Paraguay",
+   "tile": [
+    231,
+    31
+   ]
+  }
+ ]
+}

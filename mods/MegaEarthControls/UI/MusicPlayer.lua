@@ -62,6 +62,16 @@ local function BuildTracks()
 			end
 		end
 	end
+	-- The civilizations of MegaEarthCivs borrow the theme of one of the game's. It is in the list once, under the game's name.
+	local inGame = {};
+	for civilizationType, group in pairs(byCivilization) do
+		if not civilizationType:find("^CIVILIZATION_ME_") then
+			for _, switch in ipairs(group.Themes) do inGame[switch] = true; end
+		end
+	end
+	for civilizationType, group in pairs(byCivilization) do
+		if civilizationType:find("^CIVILIZATION_ME_") and inGame[group.Themes[1]] then byCivilization[civilizationType] = nil; end
+	end
 	for _, group in pairs(byCivilization) do
 		-- Leaders of the Leader Pass have a sound id of their own but no music of their own: they play their
 		-- civilization's theme. Keep the ids that have their own music in the sound banks (MusicLengths), as

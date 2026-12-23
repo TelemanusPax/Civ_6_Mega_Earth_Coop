@@ -20,7 +20,6 @@ namespace MegaEarthCoop
         private readonly TextBox room;
         private readonly Control hostSettings, newGameSettings;
         private readonly ComboBox savedGame, difficulty, speed, startEra, lastEra;
-        private readonly NumericUpDown cityStates;
         private readonly CheckBox sameTeam, noTurnLimit, longEras, fastMovement, noUpkeep, noLoyalty, removableDistricts, tripleBuilders, resourceDistricts,
             unitCosts, militia, tripleAmenities, longerRange, widerSight;
         private readonly Button start;
@@ -48,7 +47,6 @@ namespace MegaEarthCoop
             room = new TextBox { Text = settings.Room, MaxLength = 30, Width = 220 };
 
             savedGame = List(320, "", new[] { Item(NewGame, "") });
-            cityStates = Number(settings.CityStates, 0, 24);
             difficulty = List(160, settings.AIDifficulty, new[] { "Settler", "Chieftain", "Warlord", "Prince", "King", "Emperor", "Immortal", "Deity" }
                 .Select(name => Item(name, "DIFFICULTY_" + name.ToUpperInvariant())));
             speed = List(160, settings.GameSpeed, new[] { "Online", "Quick", "Standard", "Epic", "Marathon" }
@@ -74,8 +72,8 @@ namespace MegaEarthCoop
             widerSight = Switch("Units and territory +1 sight", settings.WiderSight);
 
             newGameSettings = Table(
-                Row("Civilizations", Note("28 in every game. To play one of them, choose Swap on its row in the lobby.")),
-                Row("AI difficulty", difficulty, Note("City-states", 80), cityStates),
+                Row("Civilizations", Note("33 and 29 city-states in every game. To play one of them, choose Swap on its row in the lobby.")),
+                Row("AI difficulty", difficulty),
                 Row("Game speed", speed, noTurnLimit),
                 Row("Start era", startEra, Note("Last era", 80), lastEra),
                 Row("Teams", sameTeam),
@@ -230,7 +228,6 @@ namespace MegaEarthCoop
             settings.Join = join.Checked;
             settings.Room = room.Text = CleanRoom(room.Text);
             settings.SavedGame = Value(savedGame);
-            settings.CityStates = (int)cityStates.Value;
             settings.AIDifficulty = Value(difficulty);
             settings.GameSpeed = Value(speed);
             settings.StartEra = Value(startEra);
@@ -326,11 +323,6 @@ namespace MegaEarthCoop
             };
             button.Checked = isChosen;
             return button;
-        }
-
-        private static NumericUpDown Number(int value, int minimum, int maximum)
-        {
-            return new NumericUpDown { Minimum = minimum, Maximum = maximum, Value = Math.Min(Math.Max(value, minimum), maximum), Width = 160 };
         }
 
         private static CheckBox Switch(string text, bool isOn) { return new CheckBox { Text = text, Checked = isOn, AutoSize = true }; }

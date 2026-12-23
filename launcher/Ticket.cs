@@ -30,7 +30,6 @@ namespace MegaEarthCoop
                 Add(text, "AIDifficulty", settings.AIDifficulty);
                 text.Append("\tOptions = {\n");
                 AddOption(text, "GameSpeeds", settings.GameSpeed);
-                AddOption(text, "CityStateCount", settings.CityStates);
                 AddOption(text, "TurnLimit", settings.NoTurnLimit ? "TURNLIMIT_NONE" : "TURNLIMIT_GAMESPEED");
                 AddOption(text, "GameStartEra", settings.StartEra);
                 AddOption(text, "MegaEarthLastEra", settings.LastEra);

@@ -1,7 +1,7 @@
 # Mega Earth Co-op
 
-A co-op campaign for **Civilization VI: Gathering Storm** on the largest Earth map there is: 230 x 116 tiles,
-28 civilizations that all start where they belong on the globe, and 20 city-states. You and your friend play two
+A co-op campaign for **Civilization VI: Gathering Storm** on the largest Earth map there is: 256 x 128 tiles,
+33 civilizations of the years 1750 to 1890 that all start where they belong on the globe, and 29 city-states. You and your friend play two
 of the civilizations, AI players all the others.
 
 The launcher does everything: it downloads and installs the mods, starts the game and opens a lobby with all
@@ -17,7 +17,7 @@ the minimum and 32 GB is better. Close other games first.
    start it. Windows may warn about an unknown publisher, because the program is not signed: *More info*, *Run anyway*.
 2. One of you chooses **Host**, the other **Join**. Use the same room name, then press **Start Civilization VI**.
 3. Only the very first time, the game shows a legal notice. Click *Continue*.
-4. The lobby opens by itself, with all 28 civilizations. You start as America and your friend as Arabia. To play
+4. The lobby opens by itself, with all 33 civilizations. You start as Britain and your friend as France. To play
    another civilization, click its row and choose **Swap**: you take over its slot and the AI player takes over
    yours. Then press Ready.
 5. Loading takes 6 to 9 minutes. The game can look frozen during that time, so just let it work.
@@ -44,7 +44,6 @@ is, and the launcher raises two limits while the game starts. Started from Steam
 
 | Setting | Default | |
 |---|---|---|
-| City-states | 20 | Up to 24 |
 | AI difficulty | Prince | For the AI players. You choose your own difficulty in the lobby. |
 | Game speed | Standard | |
 | Start era | Ancient | Everybody starts in this era, with the units, technologies and civics the game gives for it. |
@@ -55,48 +54,51 @@ is, and the launcher raises two limits while the game starts. Started from Steam
 
 ### The civilizations
 
-Every game has the same 28, each at its place on the globe:
+Every game has the same 33, each at its place on the globe, and the same 29 city-states:
 
-America (Teddy Roosevelt), Arabia (Saladin), Australia (John Curtin), Aztecs (Montezuma), Brazil (Pedro II),
-China (Qin Shi Huang), Cree (Poundmaker), Egypt (Cleopatra), England (Eleanor of Aquitaine), France (Catherine de
-Medici), Germany (Frederick Barbarossa), Hungary (Matthias Corvinus), Inca (Pachacuti),
-India (Chandragupta), Japan (Hojo Tokimune), Kongo (Mvemba a Nzinga), Korea (Seondeok), Mali (Mansa Musa),
-Māori (Kupe), Mapuche (Lautaro), Mongolia (Genghis Khan), Norway (Harald Hardrada), Ottomans (Suleiman),
-Rome (Trajan), Russia (Peter the Great), Scythia (Tomyris), Spain (Philip II), Zulu (Shaka). Phoenicia and Sumeria
-are left out so the Middle East is less crowded; you can still pick them in the lobby.
+* **Europe:** Britain (Victoria), France (Napoleon), Spain (Charles III), Prussia (Frederick the Great), Austria-Hungary
+  (Franz Joseph I), Russia (Catherine the Great)
+* **Africa and the Middle East:** Ottomans (Mahmud II), Sokoto (Usman dan Fodio), Ashanti (Osei Bonsu), Ethiopia (Menelik II),
+  Zanzibar (Said bin Sultan), Lunda (Nawej II), Zulu (Shaka), Persia (Naser al-Din Shah)
+* **Asia:** Durrani (Ahmad Shah), Mughals (Shah Alam II), Marathas (Mahadji Shinde), Bengal (Siraj ud-Daulah), Kazakhs
+  (Ablai Khan), Qing (Qianlong), Japan (Meiji), Vietnam (Gia Long), Java (Diponegoro)
+* **Pacific:** Māori (Tāwhiao)
+* **Americas:** Tlingit (K'alyaan), Lakota (Sitting Bull), Comanche (Quanah Parker), United States (George Washington), Mexico
+  (Benito Juárez), Gran Colombia (Simón Bolívar), Peru (Andrés de Santa Cruz), Brazil (Pedro II), Mapuche (Calfucurá)
+
+They have a painting, colors, a symbol, cities and one of the game's building styles, and are otherwise plain: no abilities
+and no units of their own yet. No other pack than the two expansions is needed for them.
 
 * **Swap** in the lobby is the way to play one of them. Picking a leader in your own list works as well: the AI
   player who had it takes over your old one.
-* You can also pick a civilization from outside the list. The one you had then goes to an extra AI player, so all
-  28 stay in the game. An AI player of the list cannot be removed: it comes back.
-* If the host does not own a leader of the list, another leader of the same civilization takes its place, or else
-  a civilization from a short list of substitutes (Greece, Persia, Indonesia ...).
-* Where two of them would start too close, a start moved by a tile or a few: the Ottomans start in Constantinople,
-  Japan in Kamakura and Hungary at Buda and Pest, and Catherine and Eleanor a tile away from Paris and
-  Oxford. All 28 start at least 8 tiles apart.
-* The list is in [mods/MegaEarthLobby/UI/MegaEarthSetup.lua](mods/MegaEarthLobby/UI/MegaEarthSetup.lua).
+* Only these 33 can be played on this map: with the city-states they fill all 62 places the game has.
+* The host can remove an AI civilization from the lobby. It then stays out of that game; everybody else and all 29
+  city-states still appear.
+* The list is in [tools/civs/roster.py](tools/civs/roster.py), the order of the lobby in
+  [mods/MegaEarthLobby/UI/MegaEarthSetup.lua](mods/MegaEarthLobby/UI/MegaEarthSetup.lua).
 
 ### Getting an update
 
 Close the game and the launcher on both PCs and start the launcher again. It downloads the newest mods and replaces
-itself. Both of you need the same version, so do this before you play together. New rules (the line-up, builder charges,
+itself. Both of you need the same version, so do this before you play together. New rules (the map, the line-up, builder charges,
 districts on strategic resources, unit costs, amenities, range and sight) apply to games started after the update; a game saved before keeps its rules. The
-shorter AI turns apply to every game.
+shorter AI turns apply to every game. The old, smaller map is still there for games saved on it.
 
 ## What is in it
 
-Everything lives in seven small mods. The launcher installs them when it starts the game and removes them when the game
+Everything lives in eight mods. The launcher installs them when it starts the game and removes them when the game
 closes, so your other Civilization VI games stay as they are.
 
 | Mod | What it does |
 |---|---|
-| [Map](mods/MegaEarthMap) | *YnAMP - Largest Earth*, ported to the current game: same size and terrain, now with rivers, cliffs, continents, 34 natural wonders, 42 volcanoes, all resources, and start positions for 77 leaders and 48 city-states, and a color of its own for every leader, so no banner is drawn without color. |
+| [Map](mods/MegaEarthMap) | *YnAMP - Largest Earth*, ported to the current game and made larger: 256 x 128 tiles, with rivers, cliffs, continents, 34 natural wonders, 42 volcanoes, all resources, and start positions for every civilization and city-state, and a color of its own for every leader, so no banner is drawn without color. |
+| [Civilizations](mods/MegaEarthCivs) | The 33 civilizations and 29 city-states, with paintings instead of 3D leaders. All pictures are in the public domain or CC0 ([tools/civs/SOURCES.json](tools/civs/SOURCES.json)) or made for this mod. |
 | [Rules](mods/MegaEarthRules) | Longer eras, faster units, no upkeep, no loyalty, removable districts, last era, triple builder and engineer charges, districts on strategic resources, a resource cost for every military unit with a militia for those who run out, triple amenities, +1 range for siege units, +1 sight for units and territory. [docs/rules.md](docs/rules.md) has the details of the last six. |
 | [No sea level rise](mods/MegaEarthNoSeaRise) | The coasts never change. The rest of the climate system (storms, floods, droughts, melting ice) stays. |
 | [Units](mods/MegaEarthUnits) | More and smaller figures per unit, so that units fit the scale of the map. |
 | [Smooth Turns](mods/MegaEarthSmoothTurns) | *Quick Movement* and *Quick Combat* are on and locked for every player, so the turns do not wait for hundreds of animations. See [docs/late-game-speed.md](docs/late-game-speed.md). |
 | [Controls](mods/MegaEarthControls) | Arrow keys cycle through your military units, W, A, S, D move the camera, and a music playlist in the pause menu. Only changes what each player sees and hears. |
-| [Lobby](mods/MegaEarthLobby) | Raises the lobby's limit of 12 players, sets everything up and keeps all 28 civilizations in the game. |
+| [Lobby](mods/MegaEarthLobby) | Raises the lobby's limit of 12 players, sets everything up and keeps all 33 civilizations in the game. |
 
 ### Credits
 
@@ -119,7 +121,7 @@ Civilization VI belongs to Firaxis Games and 2K. No file of the game is in this 
 
 ## What the launcher changes on your PC
 
-* While the game runs, six `MegaEarth...` folders are in `Documents\My Games\Sid Meier's Civilization VI\Mods`.
+* While the game runs, `MegaEarth...` folders are in `Documents\My Games\Sid Meier's Civilization VI\Mods`.
   The game would use every mod in that folder in all your games, so the launcher removes them again when the game closes.
 * It keeps its settings and the last download in `%LOCALAPPDATA%\MegaEarthCoop`.
 * While the game runs, it sets the game's option `LobbyZone` to a number made from the room name. That is why the two
@@ -133,7 +135,7 @@ Civilization VI belongs to Firaxis Games and 2K. No file of the game is in this 
 
 ```
 launcher/   the launcher (C#, .NET Framework 4.8, part of Windows)
-mods/       the six mods
+mods/       the mods
 tools/      builds the map, checks mods and launcher, runs automated tests in the game (Python 3.11)
 test/       a test-only mod (5x speed, AI plays everything) and test scenarios
 docs/       background

@@ -12,7 +12,6 @@ namespace MegaEarthCoop
 
         // For hosting
         public string SavedGame = ""; // continue this game; empty for a new one
-        public int CityStates = 20;
         public string AIDifficulty = "DIFFICULTY_PRINCE";
         public string GameSpeed = "GAMESPEED_STANDARD";
         public string StartEra = "ERA_ANCIENT";

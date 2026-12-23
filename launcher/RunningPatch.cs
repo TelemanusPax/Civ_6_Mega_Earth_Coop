@@ -19,17 +19,21 @@ namespace MegaEarthCoop
         private readonly string moduleName;
 
         // Some of the code uses memory of its own. Its address goes where 8 bytes end in five 5Ah: the first three are
-        // added to it. Code too big for the program's free room is kept there too ("data" lines).
-        private const uint MemorySize = 0x100000;
+        // added to it. Most code is kept there too, as the program has little free room ("data" lines). Five 5Bh stand for
+        // the program's own address.
+        private const uint MemorySize = 0x400000;
         private const uint RulesThreadAt = 0x10;
         private const uint ModuleStartAt = 0x18; // the code there needs to know where the program is
         private const uint SightSwitchAt = 0x28; // tools/engine/rules/territory_sight.s
+        private const uint NotedPlayersAt = 0x100; // tools/engine/rules/city_news.s: what is still to be copied
+        private const uint NotedRecordsAt = 0x200;
+        private const uint NotedAt = 0x148;
 
         private struct Change
         {
             public uint At;
             public byte[] Old, New;
-            public bool[] IsAddress; // these bytes of New are the address of the memory
+            public bool[] IsAddress; // these bytes of New are the address of the memory or of the program
         }
 
         private readonly Process game;
@@ -97,10 +101,13 @@ namespace MegaEarthCoop
                 if (added == 0 && (code.Count > 0 || changes.Any(change => change.IsAddress.Contains(true)))) added = memory.Allocate(MemorySize);
                 if (added != 0)
                 {
-                    // Each match loads the program anew, maybe somewhere else, and starts with the switch off.
+                    // Each match loads the program anew, maybe somewhere else, and starts with the switch off and nothing noted.
                     memory.Write(added + ModuleStartAt, BitConverter.GetBytes(start));
                     memory.Write(added + SightSwitchAt, new byte[1]);
-                    foreach (var part in code) memory.Write(added + part.At, WithAddress(part));
+                    memory.Write(added + NotedPlayersAt, new byte[0x40]); memory.Write(added + NotedPlayersAt + 0x80, new byte[0x40]);
+                    memory.Write(added + NotedRecordsAt, new byte[0x80]);
+                    memory.Write(added + NotedAt, new byte[0x18]);
+                    foreach (var part in code) memory.Write(added + part.At, WithAddress(part, start));
                 }
                 memory.Suspend();
                 try
@@ -108,7 +115,7 @@ namespace MegaEarthCoop
                     var wrong = changes.FindIndex(change => !Holds(memory, start, change, change.Old));
                     if (wrong >= 0)
                         throw new EnginePatchException(moduleName + " is not as expected at " + changes[wrong].At.ToString("X") + ".");
-                    foreach (var change in changes) memory.Write(start + change.At, WithAddress(change));
+                    foreach (var change in changes) memory.Write(start + change.At, WithAddress(change, start));
                 }
                 finally
                 {
@@ -128,9 +135,7 @@ namespace MegaEarthCoop
             uint thread = BitConverter.ToUInt32(id, 0);
             if (thread == 0 || thread == rulesThread) return null;
             rulesThread = thread;
-            return RulesThread.KeepOnOneCore(thread)
-                ? "Keeping the rules thread " + thread + " on one core"
-                : "The rules thread stays on all cores";
+            return RulesThread.Place(game, thread);
         }
 
         private static Change Parse(string[] part)
@@ -143,19 +148,20 @@ namespace MegaEarthCoop
             };
             change.IsAddress = new bool[change.New.Length];
             for (int i = 0; i + 8 <= change.New.Length; i++)
-                if (!change.IsAddress[i] && Enumerable.Range(i + 3, 5).All(j => change.New[j] == 0x5A))
+                if (!change.IsAddress[i] && change.New[i + 7] >= 0x5A && change.New[i + 7] <= 0x5B
+                    && Enumerable.Range(i + 3, 5).All(j => change.New[j] == change.New[i + 7]))
                     for (int j = 0; j < 8; j++) change.IsAddress[i + j] = true;
             return change;
         }
 
-        private byte[] WithAddress(Change change)
+        private byte[] WithAddress(Change change, ulong start)
         {
             var bytes = (byte[])change.New.Clone();
             for (int i = 0; i + 8 <= bytes.Length; i++)
                 if (change.IsAddress[i])
                 {
                     ulong offset = bytes[i] | (ulong)bytes[i + 1] << 8 | (ulong)bytes[i + 2] << 16;
-                    BitConverter.GetBytes(added + offset).CopyTo(bytes, i);
+                    BitConverter.GetBytes((change.New[i + 7] == 0x5A ? added : start) + offset).CopyTo(bytes, i);
                     i += 7;
                 }
             return bytes;

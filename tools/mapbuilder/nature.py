@@ -186,9 +186,9 @@ def wonder_tiles(grid, feature, tile, d, count):
     return tiles
 
 
-def place_wonders(plots, grid, rules):
-    taken, occupied, notes = start_tiles(), {}, []
-    for feature, (x, y, d, terrain, _place) in WONDERS.items():
+def place_wonders(plots, grid, rules, wonders=None, taken=None):
+    taken, occupied, notes = start_tiles() if taken is None else taken, {}, []
+    for feature, (x, y, d, terrain, _place) in (wonders or WONDERS).items():
         if feature not in rules.wonders:
             raise RuntimeError("%s is not in the game" % feature)
         tiles = wonder_tiles(grid, feature, (x, y), d, rules.wonders[feature])
@@ -216,8 +216,8 @@ def place_wonders(plots, grid, rules):
     return notes
 
 
-def place_volcanoes(plots, grid, rules, projection):
-    taken, placed = start_tiles(), []
+def place_volcanoes(plots, grid, rules, projection, taken=None):
+    taken, placed = start_tiles() if taken is None else taken, []
     for name, lat, lon in VOLCANOES:
         x, y = projection.tile(grid, lat, lon)
         near = [t for t in grid.within(x, y, 4)
@@ -241,8 +241,8 @@ def place_volcanoes(plots, grid, rules, projection):
     return placed
 
 
-def place_hot_springs(plots, grid, rules, projection):
-    taken, placed = start_tiles(), []
+def place_hot_springs(plots, grid, rules, projection, taken=None):
+    taken, placed = start_tiles() if taken is None else taken, []
     for name, lat, lon, count in HOT_SPRINGS:
         x, y = projection.tile(grid, lat, lon)
         options = [t for t in grid.within(x, y, 4)
@@ -279,9 +279,9 @@ def place_reefs(plots, grid, projection, rng):
     return placed
 
 
-def place_floodplains(plots, grid, rng, shortest=7, smallest=3, largest=10):
+def place_floodplains(plots, grid, rng, shortest=7, smallest=3, largest=10, taken=None):
     """Puts floodplains along the lower course of every longer river, as the game's own maps do."""
-    taken = start_tiles()
+    taken = start_tiles() if taken is None else taken
     report = []
     for group in rivers.systems(plots, grid):
         if len(group) < shortest:
@@ -330,14 +330,15 @@ def _distance_to_mouth(group):
     return length
 
 
-def apply(plots, grid, rules, projection=None, seed=20261216):
+def apply(plots, grid, rules, projection=None, seed=20261216, wonders=None, taken=None):
+    """`wonders` and `taken` (the start tiles) are those of the first map unless another map passes its own."""
     projection = projection or geo.Projection()
     rng = random.Random(seed)
     report = {"ocean_to_coast": fix_coasts(plots, grid), "features_fixed": fix_features(plots, grid, rules)}
-    report["wonder_notes"] = place_wonders(plots, grid, rules)
-    report["volcanoes"] = place_volcanoes(plots, grid, rules, projection)
-    report["hot_springs"] = place_hot_springs(plots, grid, rules, projection)
+    report["wonder_notes"] = place_wonders(plots, grid, rules, wonders, taken)
+    report["volcanoes"] = place_volcanoes(plots, grid, rules, projection, taken)
+    report["hot_springs"] = place_hot_springs(plots, grid, rules, projection, taken)
     report["reefs"] = place_reefs(plots, grid, projection, rng)
-    report["floodplains"] = place_floodplains(plots, grid, rng)
+    report["floodplains"] = place_floodplains(plots, grid, rng, taken=taken)
     report["ocean_to_coast"] += fix_coasts(plots, grid)
     return report

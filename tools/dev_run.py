@@ -29,10 +29,14 @@ import time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import civenv
 
+sys.stdout.reconfigure(encoding="utf-8", errors="replace")  # city names have letters a Windows console may not know
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 USER_DIR = os.path.join(os.environ["LOCALAPPDATA"], "Firaxis Games", "Sid Meier's Civilization VI")
 EXES = {"dx11": "CivilizationVI.exe", "dx12": "CivilizationVI_DX12.exe"}
-LAUNCHER = os.path.join(ROOT, "build", "launcher", "MegaEarthCoop.exe")
+# MEGAEARTH_BUILD: another folder with a launcher and mods, to measure an older version the same way.
+BUILD = os.environ.get("MEGAEARTH_BUILD")
+LAUNCHER = os.path.join(BUILD or os.path.join(ROOT, "build", "launcher"), "MegaEarthCoop.exe")
+MODS = os.path.join(BUILD or ROOT, "mods")
 
 
 def documents_dir():
@@ -75,7 +79,7 @@ def launcher(*args):
 
 
 def install(scenario, test):
-    if not launcher("--install", os.path.join(ROOT, "mods"), MODS_DIR):
+    if not launcher("--install", MODS, MODS_DIR):
         raise SystemExit("The mods could not be installed")
     lobby = os.path.join(MODS_DIR, "MegaEarthLobby", "UI")
     test_dir = os.path.join(MODS_DIR, "MegaEarthTest")

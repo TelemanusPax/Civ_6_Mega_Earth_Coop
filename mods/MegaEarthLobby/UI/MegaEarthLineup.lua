@@ -11,6 +11,8 @@
 --	  - every leader of the line-up is in the game once. A leader that nobody has goes to an AI
 --	    player whose leader is not needed, or to an AI player in a new slot when a player picked a
 --	    civilization from outside the line-up. AI players that are not needed leave again.
+--	  - an AI player that the host removes (the slot set to "Closed") stays out. If the host opens
+--	    a slot for an AI player again, the first civilization that is not in the game comes back.
 --	  - no civilization is in the game twice. If a player picks another leader of a civilization
 --	    of the line-up (Victoria for England), the AI player of that civilization leaves. If both
 --	    players pick the same civilization, the host keeps it and the friend gets another one.
@@ -23,12 +25,13 @@
 --	  - an empty player slot blocks the start, so the host cannot start alone by accident
 -- ===========================================================================
 local PLAYER_DOMAIN = "Players:Expansion2_Players";
-local MAP_FILE = "{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarth.Civ6Map";
+local MAP_FILE = "{ccdef404-cd68-48a8-bfd2-8a677593149b}Maps/MegaEarthXL.Civ6Map";
 local TEAM_OF_THE_PLAYERS = 0;
 
 local m_leaders = nil;			-- leader type -> { Civilization, Name }
 local m_before = nil;			-- the slots on the last look, see ReadSlots
 local m_localBefore = nil;		-- this player's slot on the last look
+local m_removed = {};			-- leaders of AI players that the host removed
 local m_reserved = {};			-- leaders kept free for players who have none yet
 local m_lineupLogged = false;
 local m_noSlotLogged = {};		-- leaders for whom all slots were full
@@ -166,6 +169,7 @@ function KeepLineup( ticket )
 	KeepTeam(ticket);
 	if Network.IsGameHost() then
 		KeepAISwaps(ticket);
+		KeepRemoved();
 		KeepPlayerSlots(ticket.Humans or 1);
 		KeepAILeaders(ticket);
 	end
@@ -353,6 +357,21 @@ function KeepAISwaps( ticket )
 end
 
 -- ===========================================================================
+--	An AI player that was there on the last look and is gone now: the host removed it.
+-- ===========================================================================
+function KeepRemoved()
+	if m_before == nil then return; end
+	for playerID, slot in pairs(ReadSlots()) do
+		local before = m_before[playerID];
+		if before ~= nil and before.Status == SlotStatus.SS_COMPUTER and slot.Status == SlotStatus.SS_CLOSED
+			and GetCivilization(before.Leader) ~= nil then
+			m_removed[before.Leader] = true;
+			Log("Removed by the host: " .. before.Leader);
+		end
+	end
+end
+
+-- ===========================================================================
 --	The game closes all empty slots when it opens a lobby. This opens the friend's slot again,
 --	once. Every empty slot waits for a player, so the game cannot start without them.
 -- ===========================================================================
@@ -432,8 +451,18 @@ function KeepAILeaders( ticket )
 	end
 	m_reserved = reserved;
 
-	for _, leader in ipairs(missing) do
-		if not reserved[leader] then
+	-- First those that must be there, then the removed ones if the host opened more slots for AI players.
+	local order = {};
+	for _, removed in ipairs({ false, true }) do
+		for _, leader in ipairs(missing) do
+			if not reserved[leader] and (m_removed[leader] or false) == removed then
+				table.insert(order, leader);
+			end
+		end
+	end
+	for _, leader in ipairs(order) do
+		if not m_removed[leader] or #free > 0 then
+			m_removed[leader] = nil;
 			local playerID = table.remove(free, 1) or OpenSlot(ticket);
 			if playerID == nil then
 				if not m_noSlotLogged[leader] then

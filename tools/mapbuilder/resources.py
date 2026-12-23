@@ -196,9 +196,9 @@ class Placer:
                 found[r] += 1
         return found
 
-    def fit_starts(self):
+    def fit_starts(self, majors=None, strategics=START_STRATEGICS):
         report = {}
-        for leader, (x, y, place) in sorted(starts.MAJORS.items()):
+        for leader, (x, y, place) in sorted((majors or starts.MAJORS).items()):
             tile = (x, y)
             if self.plots[tile].is_water:
                 continue  # Kupe settles wherever he lands
@@ -210,7 +210,7 @@ class Placer:
                 if self.place(resource, tile, 1, LUXURY_RANGE - 2, lat, place, inner=1):
                     have[resource] += 1
                     added.append(resource)
-            for resource, reach in START_STRATEGICS:
+            for resource, reach in strategics:
                 if not self.around(tile, reach)[resource] and self.place(resource, tile, 1, reach - 2, 0, place, inner=2):
                     added.append(resource)
             have = self.around(tile, BONUS_RANGE, "RESOURCECLASS_BONUS")

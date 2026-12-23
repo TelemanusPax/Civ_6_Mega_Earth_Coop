@@ -18,6 +18,8 @@
 
 # One player's diplomacy.
 
+far
+
 at 42DC20 488BC4554155
 
     cmp qword ptr gs:[0x110],0
@@ -102,6 +104,16 @@ also at 534200 488BC448894808
     mov rax,rsp                          # the original instructions
     mov [rax+8],rcx
     jmp {534207}
+
+# So does the list of what could be in a deal (58A690). It asks for a player's income for every kind of thing.
+
+also at 58A690 415441564157
+
+    call 5b
+    push r12                             # the original instructions
+    push r14
+    push r15
+    jmp {58A696}
 
 # A city's yield. rsi: the city, rbp: the yield, rbx: where it goes
 
@@ -218,3 +230,97 @@ also at 114D90 44884C2420
     ret
 1:  mov [rsp+0x20],r9b                   # the original instruction
     jmp {114D95}
+
+# A player's gold per turn, before and without costs. rcx: the treasury, rdx: where the answer goes
+# It adds up all cities, or all units, buildings and districts.
+
+also at 343270 40534881EC80000000
+
+    cmp qword ptr gs:[0x120],0
+    je 1f
+    mov r11,rcx
+    call 5b
+    jne 2f
+    mov [rdx],eax
+    mov rax,rdx
+    ret
+2:  push rdx
+    push r11
+    push r10
+    sub rsp,0x20
+    call 1f
+    add rsp,0x20
+    pop r10
+    pop r11
+    pop rdx
+    mov eax,[rdx]
+    call 6b
+    mov rax,rdx
+    ret
+1:  push rbx                             # the original instructions
+    sub rsp,0x80
+    jmp {343279}
+
+also at 3432C0 40534881EC80000000
+
+    cmp qword ptr gs:[0x120],0
+    je 1f
+    lea r11,[rcx+1]                      # not the income
+    call 5b
+    jne 2f
+    mov [rdx],eax
+    mov rax,rdx
+    ret
+2:  push rdx
+    push r11
+    push r10
+    sub rsp,0x20
+    call 1f
+    add rsp,0x20
+    pop r10
+    pop r11
+    pop rdx
+    mov eax,[rdx]
+    call 6b
+    mov rax,rdx
+    ret
+1:  push rbx                             # the original instructions
+    sub rsp,0x80
+    jmp {3432C9}
+
+# The costs once more, as a sum with room for a text (not asked for here). rdx: the sum, 60h bytes
+
+also call 58554F 341EE0
+
+    cmp qword ptr gs:[0x120],0
+    je 1f
+    lea r11,[rcx+1]
+    call 5b
+    jne 2f
+    xorps xmm0,xmm0
+    movups [rdx],xmm0
+    movups [rdx+0x10],xmm0
+    movups [rdx+0x20],xmm0
+    movups [rdx+0x30],xmm0
+    movups [rdx+0x40],xmm0
+    movups [rdx+0x50],xmm0
+    mov [rdx+0x10],eax
+    mov rax,rdx
+    ret
+2:  push rdx
+    push r11
+    push r10
+    sub rsp,0x30
+    call {341EE0}
+    mov rcx,rax
+    lea rdx,[rsp+0x28]
+    call {76460}                         # the sum as a number
+    mov eax,[rsp+0x28]
+    add rsp,0x30
+    pop r10
+    pop r11
+    pop rdx
+    call 6b
+    mov rax,rdx
+    ret
+1:  jmp {341EE0}

@@ -1,0 +1,334 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/build_civs.py from tools/civs/art.py. -->
+<GameInfo>
+	<Colors>
+		<Row Type="COLOR_ME_BRITAIN_0_PRIMARY" Color="181,18,27,255"/>
+		<Row Type="COLOR_ME_BRITAIN_0_SECONDARY" Color="255,255,255,255"/>
+		<Row Type="COLOR_ME_BRITAIN_1_PRIMARY" Color="27,42,92,255"/>
+		<Row Type="COLOR_ME_BRITAIN_1_SECONDARY" Color="232,195,90,255"/>
+		<Row Type="COLOR_ME_BRITAIN_2_PRIMARY" Color="255,255,255,255"/>
+		<Row Type="COLOR_ME_BRITAIN_2_SECONDARY" Color="181,18,27,255"/>
+		<Row Type="COLOR_ME_BRITAIN_3_PRIMARY" Color="232,195,90,255"/>
+		<Row Type="COLOR_ME_BRITAIN_3_SECONDARY" Color="27,42,92,255"/>
+		<Row Type="COLOR_ME_FRANCE_0_PRIMARY" Color="242,242,238,255"/>
+		<Row Type="COLOR_ME_FRANCE_0_SECONDARY" Color="31,79,191,255"/>
+		<Row Type="COLOR_ME_FRANCE_1_PRIMARY" Color="31,79,191,255"/>
+		<Row Type="COLOR_ME_FRANCE_1_SECONDARY" Color="244,211,94,255"/>
+		<Row Type="COLOR_ME_FRANCE_2_PRIMARY" Color="31,79,191,255"/>
+		<Row Type="COLOR_ME_FRANCE_2_SECONDARY" Color="242,242,238,255"/>
+		<Row Type="COLOR_ME_FRANCE_3_PRIMARY" Color="244,211,94,255"/>
+		<Row Type="COLOR_ME_FRANCE_3_SECONDARY" Color="31,79,191,255"/>
+		<Row Type="COLOR_ME_SPAIN_0_PRIMARY" Color="242,179,28,255"/>
+		<Row Type="COLOR_ME_SPAIN_0_SECONDARY" Color="158,27,27,255"/>
+		<Row Type="COLOR_ME_SPAIN_1_PRIMARY" Color="140,28,58,255"/>
+		<Row Type="COLOR_ME_SPAIN_1_SECONDARY" Color="242,193,78,255"/>
+		<Row Type="COLOR_ME_SPAIN_2_PRIMARY" Color="158,27,27,255"/>
+		<Row Type="COLOR_ME_SPAIN_2_SECONDARY" Color="242,179,28,255"/>
+		<Row Type="COLOR_ME_SPAIN_3_PRIMARY" Color="242,193,78,255"/>
+		<Row Type="COLOR_ME_SPAIN_3_SECONDARY" Color="140,28,58,255"/>
+		<Row Type="COLOR_ME_PRUSSIA_0_PRIMARY" Color="23,24,28,255"/>
+		<Row Type="COLOR_ME_PRUSSIA_0_SECONDARY" Color="242,242,242,255"/>
+		<Row Type="COLOR_ME_PRUSSIA_1_PRIMARY" Color="23,57,92,255"/>
+		<Row Type="COLOR_ME_PRUSSIA_1_SECONDARY" Color="217,221,227,255"/>
+		<Row Type="COLOR_ME_PRUSSIA_2_PRIMARY" Color="242,242,242,255"/>
+		<Row Type="COLOR_ME_PRUSSIA_2_SECONDARY" Color="23,24,28,255"/>
+		<Row Type="COLOR_ME_PRUSSIA_3_PRIMARY" Color="217,221,227,255"/>
+		<Row Type="COLOR_ME_PRUSSIA_3_SECONDARY" Color="23,57,92,255"/>
+		<Row Type="COLOR_ME_AUSTRIA_HUNGARY_0_PRIMARY" Color="232,194,26,255"/>
+		<Row Type="COLOR_ME_AUSTRIA_HUNGARY_0_SECONDARY" Color="26,26,26,255"/>
+		<Row Type="COLOR_ME_AUSTRIA_HUNGARY_1_PRIMARY" Color="142,153,166,255"/>
+		<Row Type="COLOR_ME_AUSTRIA_HUNGARY_1_SECONDARY" Color="255,225,74,255"/>
+		<Row Type="COLOR_ME_AUSTRIA_HUNGARY_2_PRIMARY" Color="26,26,26,255"/>
+		<Row Type="COLOR_ME_AUSTRIA_HUNGARY_2_SECONDARY" Color="232,194,26,255"/>
+		<Row Type="COLOR_ME_AUSTRIA_HUNGARY_3_PRIMARY" Color="255,225,74,255"/>
+		<Row Type="COLOR_ME_AUSTRIA_HUNGARY_3_SECONDARY" Color="142,153,166,255"/>
+		<Row Type="COLOR_ME_RUSSIA_0_PRIMARY" Color="28,74,46,255"/>
+		<Row Type="COLOR_ME_RUSSIA_0_SECONDARY" Color="227,178,60,255"/>
+		<Row Type="COLOR_ME_RUSSIA_1_PRIMARY" Color="78,152,140,255"/>
+		<Row Type="COLOR_ME_RUSSIA_1_SECONDARY" Color="255,255,255,255"/>
+		<Row Type="COLOR_ME_RUSSIA_2_PRIMARY" Color="227,178,60,255"/>
+		<Row Type="COLOR_ME_RUSSIA_2_SECONDARY" Color="28,74,46,255"/>
+		<Row Type="COLOR_ME_RUSSIA_3_PRIMARY" Color="255,255,255,255"/>
+		<Row Type="COLOR_ME_RUSSIA_3_SECONDARY" Color="78,152,140,255"/>
+		<Row Type="COLOR_ME_OTTOMANS_0_PRIMARY" Color="142,15,44,255"/>
+		<Row Type="COLOR_ME_OTTOMANS_0_SECONDARY" Color="243,233,210,255"/>
+		<Row Type="COLOR_ME_OTTOMANS_1_PRIMARY" Color="15,122,108,255"/>
+		<Row Type="COLOR_ME_OTTOMANS_1_SECONDARY" Color="245,217,192,255"/>
+		<Row Type="COLOR_ME_OTTOMANS_2_PRIMARY" Color="243,233,210,255"/>
+		<Row Type="COLOR_ME_OTTOMANS_2_SECONDARY" Color="142,15,44,255"/>
+		<Row Type="COLOR_ME_OTTOMANS_3_PRIMARY" Color="245,217,192,255"/>
+		<Row Type="COLOR_ME_OTTOMANS_3_SECONDARY" Color="15,122,108,255"/>
+		<Row Type="COLOR_ME_SOKOTO_0_PRIMARY" Color="43,50,112,255"/>
+		<Row Type="COLOR_ME_SOKOTO_0_SECONDARY" Color="191,224,162,255"/>
+		<Row Type="COLOR_ME_SOKOTO_1_PRIMARY" Color="88,181,49,255"/>
+		<Row Type="COLOR_ME_SOKOTO_1_SECONDARY" Color="255,255,255,255"/>
+		<Row Type="COLOR_ME_SOKOTO_2_PRIMARY" Color="191,224,162,255"/>
+		<Row Type="COLOR_ME_SOKOTO_2_SECONDARY" Color="43,50,112,255"/>
+		<Row Type="COLOR_ME_SOKOTO_3_PRIMARY" Color="255,255,255,255"/>
+		<Row Type="COLOR_ME_SOKOTO_3_SECONDARY" Color="88,181,49,255"/>
+		<Row Type="COLOR_ME_ASHANTI_0_PRIMARY" Color="20,83,45,255"/>
+		<Row Type="COLOR_ME_ASHANTI_0_SECONDARY" Color="246,195,43,255"/>
+		<Row Type="COLOR_ME_ASHANTI_1_PRIMARY" Color="229,138,18,255"/>
+		<Row Type="COLOR_ME_ASHANTI_1_SECONDARY" Color="22,22,22,255"/>
+		<Row Type="COLOR_ME_ASHANTI_2_PRIMARY" Color="246,195,43,255"/>
+		<Row Type="COLOR_ME_ASHANTI_2_SECONDARY" Color="20,83,45,255"/>
+		<Row Type="COLOR_ME_ASHANTI_3_PRIMARY" Color="22,22,22,255"/>
+		<Row Type="COLOR_ME_ASHANTI_3_SECONDARY" Color="229,138,18,255"/>
+		<Row Type="COLOR_ME_ETHIOPIA_0_PRIMARY" Color="156,191,30,255"/>
+		<Row Type="COLOR_ME_ETHIOPIA_0_SECONDARY" Color="123,17,19,255"/>
+		<Row Type="COLOR_ME_ETHIOPIA_1_PRIMARY" Color="240,208,60,255"/>
+		<Row Type="COLOR_ME_ETHIOPIA_1_SECONDARY" Color="11,93,53,255"/>
+		<Row Type="COLOR_ME_ETHIOPIA_2_PRIMARY" Color="123,17,19,255"/>
+		<Row Type="COLOR_ME_ETHIOPIA_2_SECONDARY" Color="156,191,30,255"/>
+		<Row Type="COLOR_ME_ETHIOPIA_3_PRIMARY" Color="11,93,53,255"/>
+		<Row Type="COLOR_ME_ETHIOPIA_3_SECONDARY" Color="240,208,60,255"/>
+		<Row Type="COLOR_ME_ZANZIBAR_0_PRIMARY" Color="90,45,34,255"/>
+		<Row Type="COLOR_ME_ZANZIBAR_0_SECONDARY" Color="243,215,139,255"/>
+		<Row Type="COLOR_ME_ZANZIBAR_1_PRIMARY" Color="212,58,42,255"/>
+		<Row Type="COLOR_ME_ZANZIBAR_1_SECONDARY" Color="251,231,198,255"/>
+		<Row Type="COLOR_ME_ZANZIBAR_2_PRIMARY" Color="243,215,139,255"/>
+		<Row Type="COLOR_ME_ZANZIBAR_2_SECONDARY" Color="90,45,34,255"/>
+		<Row Type="COLOR_ME_ZANZIBAR_3_PRIMARY" Color="251,231,198,255"/>
+		<Row Type="COLOR_ME_ZANZIBAR_3_SECONDARY" Color="212,58,42,255"/>
+		<Row Type="COLOR_ME_LUNDA_0_PRIMARY" Color="196,122,74,255"/>
+		<Row Type="COLOR_ME_LUNDA_0_SECONDARY" Color="43,26,16,255"/>
+		<Row Type="COLOR_ME_LUNDA_1_PRIMARY" Color="110,90,43,255"/>
+		<Row Type="COLOR_ME_LUNDA_1_SECONDARY" Color="240,226,168,255"/>
+		<Row Type="COLOR_ME_LUNDA_2_PRIMARY" Color="43,26,16,255"/>
+		<Row Type="COLOR_ME_LUNDA_2_SECONDARY" Color="196,122,74,255"/>
+		<Row Type="COLOR_ME_LUNDA_3_PRIMARY" Color="240,226,168,255"/>
+		<Row Type="COLOR_ME_LUNDA_3_SECONDARY" Color="110,90,43,255"/>
+		<Row Type="COLOR_ME_ZULU_0_PRIMARY" Color="45,42,38,255"/>
+		<Row Type="COLOR_ME_ZULU_0_SECONDARY" Color="228,87,46,255"/>
+		<Row Type="COLOR_ME_ZULU_1_PRIMARY" Color="122,75,39,255"/>
+		<Row Type="COLOR_ME_ZULU_1_SECONDARY" Color="255,255,255,255"/>
+		<Row Type="COLOR_ME_ZULU_2_PRIMARY" Color="228,87,46,255"/>
+		<Row Type="COLOR_ME_ZULU_2_SECONDARY" Color="45,42,38,255"/>
+		<Row Type="COLOR_ME_ZULU_3_PRIMARY" Color="255,255,255,255"/>
+		<Row Type="COLOR_ME_ZULU_3_SECONDARY" Color="122,75,39,255"/>
+		<Row Type="COLOR_ME_PERSIA_0_PRIMARY" Color="31,166,160,255"/>
+		<Row Type="COLOR_ME_PERSIA_0_SECONDARY" Color="251,243,220,255"/>
+		<Row Type="COLOR_ME_PERSIA_1_PRIMARY" Color="15,94,120,255"/>
+		<Row Type="COLOR_ME_PERSIA_1_SECONDARY" Color="241,196,83,255"/>
+		<Row Type="COLOR_ME_PERSIA_2_PRIMARY" Color="251,243,220,255"/>
+		<Row Type="COLOR_ME_PERSIA_2_SECONDARY" Color="31,166,160,255"/>
+		<Row Type="COLOR_ME_PERSIA_3_PRIMARY" Color="241,196,83,255"/>
+		<Row Type="COLOR_ME_PERSIA_3_SECONDARY" Color="15,94,120,255"/>
+		<Row Type="COLOR_ME_DURRANI_0_PRIMARY" Color="46,85,165,255"/>
+		<Row Type="COLOR_ME_DURRANI_0_SECONDARY" Color="231,221,190,255"/>
+		<Row Type="COLOR_ME_DURRANI_1_PRIMARY" Color="107,122,43,255"/>
+		<Row Type="COLOR_ME_DURRANI_1_SECONDARY" Color="244,229,181,255"/>
+		<Row Type="COLOR_ME_DURRANI_2_PRIMARY" Color="231,221,190,255"/>
+		<Row Type="COLOR_ME_DURRANI_2_SECONDARY" Color="46,85,165,255"/>
+		<Row Type="COLOR_ME_DURRANI_3_PRIMARY" Color="244,229,181,255"/>
+		<Row Type="COLOR_ME_DURRANI_3_SECONDARY" Color="107,122,43,255"/>
+		<Row Type="COLOR_ME_MUGHAL_0_PRIMARY" Color="14,138,86,255"/>
+		<Row Type="COLOR_ME_MUGHAL_0_SECONDARY" Color="246,207,91,255"/>
+		<Row Type="COLOR_ME_MUGHAL_1_PRIMARY" Color="239,232,219,255"/>
+		<Row Type="COLOR_ME_MUGHAL_1_SECONDARY" Color="14,122,77,255"/>
+		<Row Type="COLOR_ME_MUGHAL_2_PRIMARY" Color="246,207,91,255"/>
+		<Row Type="COLOR_ME_MUGHAL_2_SECONDARY" Color="14,138,86,255"/>
+		<Row Type="COLOR_ME_MUGHAL_3_PRIMARY" Color="14,122,77,255"/>
+		<Row Type="COLOR_ME_MUGHAL_3_SECONDARY" Color="239,232,219,255"/>
+		<Row Type="COLOR_ME_MARATHAS_0_PRIMARY" Color="244,122,31,255"/>
+		<Row Type="COLOR_ME_MARATHAS_0_SECONDARY" Color="90,30,12,255"/>
+		<Row Type="COLOR_ME_MARATHAS_1_PRIMARY" Color="166,48,31,255"/>
+		<Row Type="COLOR_ME_MARATHAS_1_SECONDARY" Color="246,168,58,255"/>
+		<Row Type="COLOR_ME_MARATHAS_2_PRIMARY" Color="90,30,12,255"/>
+		<Row Type="COLOR_ME_MARATHAS_2_SECONDARY" Color="244,122,31,255"/>
+		<Row Type="COLOR_ME_MARATHAS_3_PRIMARY" Color="246,168,58,255"/>
+		<Row Type="COLOR_ME_MARATHAS_3_SECONDARY" Color="166,48,31,255"/>
+		<Row Type="COLOR_ME_BENGAL_0_PRIMARY" Color="35,160,60,255"/>
+		<Row Type="COLOR_ME_BENGAL_0_SECONDARY" Color="142,10,24,255"/>
+		<Row Type="COLOR_ME_BENGAL_1_PRIMARY" Color="67,56,184,255"/>
+		<Row Type="COLOR_ME_BENGAL_1_SECONDARY" Color="246,217,160,255"/>
+		<Row Type="COLOR_ME_BENGAL_2_PRIMARY" Color="142,10,24,255"/>
+		<Row Type="COLOR_ME_BENGAL_2_SECONDARY" Color="35,160,60,255"/>
+		<Row Type="COLOR_ME_BENGAL_3_PRIMARY" Color="246,217,160,255"/>
+		<Row Type="COLOR_ME_BENGAL_3_SECONDARY" Color="67,56,184,255"/>
+		<Row Type="COLOR_ME_KAZAKHS_0_PRIMARY" Color="201,183,156,255"/>
+		<Row Type="COLOR_ME_KAZAKHS_0_SECONDARY" Color="155,44,31,255"/>
+		<Row Type="COLOR_ME_KAZAKHS_1_PRIMARY" Color="73,179,224,255"/>
+		<Row Type="COLOR_ME_KAZAKHS_1_SECONDARY" Color="251,224,74,255"/>
+		<Row Type="COLOR_ME_KAZAKHS_2_PRIMARY" Color="155,44,31,255"/>
+		<Row Type="COLOR_ME_KAZAKHS_2_SECONDARY" Color="201,183,156,255"/>
+		<Row Type="COLOR_ME_KAZAKHS_3_PRIMARY" Color="251,224,74,255"/>
+		<Row Type="COLOR_ME_KAZAKHS_3_SECONDARY" Color="73,179,224,255"/>
+		<Row Type="COLOR_ME_QING_0_PRIMARY" Color="255,217,26,255"/>
+		<Row Type="COLOR_ME_QING_0_SECONDARY" Color="18,58,122,255"/>
+		<Row Type="COLOR_ME_QING_1_PRIMARY" Color="36,80,158,255"/>
+		<Row Type="COLOR_ME_QING_1_SECONDARY" Color="255,216,74,255"/>
+		<Row Type="COLOR_ME_QING_2_PRIMARY" Color="18,58,122,255"/>
+		<Row Type="COLOR_ME_QING_2_SECONDARY" Color="255,217,26,255"/>
+		<Row Type="COLOR_ME_QING_3_PRIMARY" Color="255,216,74,255"/>
+		<Row Type="COLOR_ME_QING_3_SECONDARY" Color="36,80,158,255"/>
+		<Row Type="COLOR_ME_JAPAN_0_PRIMARY" Color="250,250,247,255"/>
+		<Row Type="COLOR_ME_JAPAN_0_SECONDARY" Color="200,16,46,255"/>
+		<Row Type="COLOR_ME_JAPAN_1_PRIMARY" Color="42,52,72,255"/>
+		<Row Type="COLOR_ME_JAPAN_1_SECONDARY" Color="243,182,192,255"/>
+		<Row Type="COLOR_ME_JAPAN_2_PRIMARY" Color="200,16,46,255"/>
+		<Row Type="COLOR_ME_JAPAN_2_SECONDARY" Color="250,250,247,255"/>
+		<Row Type="COLOR_ME_JAPAN_3_PRIMARY" Color="243,182,192,255"/>
+		<Row Type="COLOR_ME_JAPAN_3_SECONDARY" Color="42,52,72,255"/>
+		<Row Type="COLOR_ME_VIETNAM_0_PRIMARY" Color="227,59,30,255"/>
+		<Row Type="COLOR_ME_VIETNAM_0_SECONDARY" Color="255,224,102,255"/>
+		<Row Type="COLOR_ME_VIETNAM_1_PRIMARY" Color="245,185,33,255"/>
+		<Row Type="COLOR_ME_VIETNAM_1_SECONDARY" Color="127,23,18,255"/>
+		<Row Type="COLOR_ME_VIETNAM_2_PRIMARY" Color="255,224,102,255"/>
+		<Row Type="COLOR_ME_VIETNAM_2_SECONDARY" Color="227,59,30,255"/>
+		<Row Type="COLOR_ME_VIETNAM_3_PRIMARY" Color="127,23,18,255"/>
+		<Row Type="COLOR_ME_VIETNAM_3_SECONDARY" Color="245,185,33,255"/>
+		<Row Type="COLOR_ME_JAVA_0_PRIMARY" Color="75,46,26,255"/>
+		<Row Type="COLOR_ME_JAVA_0_SECONDARY" Color="233,201,138,255"/>
+		<Row Type="COLOR_ME_JAVA_1_PRIMARY" Color="86,26,102,255"/>
+		<Row Type="COLOR_ME_JAVA_1_SECONDARY" Color="242,221,176,255"/>
+		<Row Type="COLOR_ME_JAVA_2_PRIMARY" Color="233,201,138,255"/>
+		<Row Type="COLOR_ME_JAVA_2_SECONDARY" Color="75,46,26,255"/>
+		<Row Type="COLOR_ME_JAVA_3_PRIMARY" Color="242,221,176,255"/>
+		<Row Type="COLOR_ME_JAVA_3_SECONDARY" Color="86,26,102,255"/>
+		<Row Type="COLOR_ME_MAORI_0_PRIMARY" Color="143,42,28,255"/>
+		<Row Type="COLOR_ME_MAORI_0_SECONDARY" Color="242,239,230,255"/>
+		<Row Type="COLOR_ME_MAORI_1_PRIMARY" Color="15,79,74,255"/>
+		<Row Type="COLOR_ME_MAORI_1_SECONDARY" Color="232,75,60,255"/>
+		<Row Type="COLOR_ME_MAORI_2_PRIMARY" Color="242,239,230,255"/>
+		<Row Type="COLOR_ME_MAORI_2_SECONDARY" Color="143,42,28,255"/>
+		<Row Type="COLOR_ME_MAORI_3_PRIMARY" Color="232,75,60,255"/>
+		<Row Type="COLOR_ME_MAORI_3_SECONDARY" Color="15,79,74,255"/>
+		<Row Type="COLOR_ME_TLINGIT_0_PRIMARY" Color="127,59,34,255"/>
+		<Row Type="COLOR_ME_TLINGIT_0_SECONDARY" Color="127,208,199,255"/>
+		<Row Type="COLOR_ME_TLINGIT_1_PRIMARY" Color="191,227,238,255"/>
+		<Row Type="COLOR_ME_TLINGIT_1_SECONDARY" Color="176,32,28,255"/>
+		<Row Type="COLOR_ME_TLINGIT_2_PRIMARY" Color="127,208,199,255"/>
+		<Row Type="COLOR_ME_TLINGIT_2_SECONDARY" Color="127,59,34,255"/>
+		<Row Type="COLOR_ME_TLINGIT_3_PRIMARY" Color="176,32,28,255"/>
+		<Row Type="COLOR_ME_TLINGIT_3_SECONDARY" Color="191,227,238,255"/>
+		<Row Type="COLOR_ME_LAKOTA_0_PRIMARY" Color="47,127,208,255"/>
+		<Row Type="COLOR_ME_LAKOTA_0_SECONDARY" Color="255,255,255,255"/>
+		<Row Type="COLOR_ME_LAKOTA_1_PRIMARY" Color="217,72,43,255"/>
+		<Row Type="COLOR_ME_LAKOTA_1_SECONDARY" Color="248,224,142,255"/>
+		<Row Type="COLOR_ME_LAKOTA_2_PRIMARY" Color="255,255,255,255"/>
+		<Row Type="COLOR_ME_LAKOTA_2_SECONDARY" Color="47,127,208,255"/>
+		<Row Type="COLOR_ME_LAKOTA_3_PRIMARY" Color="248,224,142,255"/>
+		<Row Type="COLOR_ME_LAKOTA_3_SECONDARY" Color="217,72,43,255"/>
+		<Row Type="COLOR_ME_COMANCHE_0_PRIMARY" Color="110,80,56,255"/>
+		<Row Type="COLOR_ME_COMANCHE_0_SECONDARY" Color="246,227,192,255"/>
+		<Row Type="COLOR_ME_COMANCHE_1_PRIMARY" Color="154,111,176,255"/>
+		<Row Type="COLOR_ME_COMANCHE_1_SECONDARY" Color="255,241,208,255"/>
+		<Row Type="COLOR_ME_COMANCHE_2_PRIMARY" Color="246,227,192,255"/>
+		<Row Type="COLOR_ME_COMANCHE_2_SECONDARY" Color="110,80,56,255"/>
+		<Row Type="COLOR_ME_COMANCHE_3_PRIMARY" Color="255,241,208,255"/>
+		<Row Type="COLOR_ME_COMANCHE_3_SECONDARY" Color="154,111,176,255"/>
+		<Row Type="COLOR_ME_UNITED_STATES_0_PRIMARY" Color="36,54,94,255"/>
+		<Row Type="COLOR_ME_UNITED_STATES_0_SECONDARY" Color="255,255,255,255"/>
+		<Row Type="COLOR_ME_UNITED_STATES_1_PRIMARY" Color="178,34,52,255"/>
+		<Row Type="COLOR_ME_UNITED_STATES_1_SECONDARY" Color="245,245,245,255"/>
+		<Row Type="COLOR_ME_UNITED_STATES_2_PRIMARY" Color="255,255,255,255"/>
+		<Row Type="COLOR_ME_UNITED_STATES_2_SECONDARY" Color="36,54,94,255"/>
+		<Row Type="COLOR_ME_UNITED_STATES_3_PRIMARY" Color="245,245,245,255"/>
+		<Row Type="COLOR_ME_UNITED_STATES_3_SECONDARY" Color="178,34,52,255"/>
+		<Row Type="COLOR_ME_MEXICO_0_PRIMARY" Color="132,219,166,255"/>
+		<Row Type="COLOR_ME_MEXICO_0_SECONDARY" Color="126,20,40,255"/>
+		<Row Type="COLOR_ME_MEXICO_1_PRIMARY" Color="163,22,63,255"/>
+		<Row Type="COLOR_ME_MEXICO_1_SECONDARY" Color="247,232,200,255"/>
+		<Row Type="COLOR_ME_MEXICO_2_PRIMARY" Color="126,20,40,255"/>
+		<Row Type="COLOR_ME_MEXICO_2_SECONDARY" Color="132,219,166,255"/>
+		<Row Type="COLOR_ME_MEXICO_3_PRIMARY" Color="247,232,200,255"/>
+		<Row Type="COLOR_ME_MEXICO_3_SECONDARY" Color="163,22,63,255"/>
+		<Row Type="COLOR_ME_GRAN_COLOMBIA_0_PRIMARY" Color="27,63,139,255"/>
+		<Row Type="COLOR_ME_GRAN_COLOMBIA_0_SECONDARY" Color="232,65,47,255"/>
+		<Row Type="COLOR_ME_GRAN_COLOMBIA_1_PRIMARY" Color="255,190,85,255"/>
+		<Row Type="COLOR_ME_GRAN_COLOMBIA_1_SECONDARY" Color="27,63,139,255"/>
+		<Row Type="COLOR_ME_GRAN_COLOMBIA_2_PRIMARY" Color="232,65,47,255"/>
+		<Row Type="COLOR_ME_GRAN_COLOMBIA_2_SECONDARY" Color="27,63,139,255"/>
+		<Row Type="COLOR_ME_GRAN_COLOMBIA_3_PRIMARY" Color="27,63,139,255"/>
+		<Row Type="COLOR_ME_GRAN_COLOMBIA_3_SECONDARY" Color="255,190,85,255"/>
+		<Row Type="COLOR_ME_PERU_0_PRIMARY" Color="242,147,127,255"/>
+		<Row Type="COLOR_ME_PERU_0_SECONDARY" Color="110,20,35,255"/>
+		<Row Type="COLOR_ME_PERU_1_PRIMARY" Color="227,165,58,255"/>
+		<Row Type="COLOR_ME_PERU_1_SECONDARY" Color="122,20,32,255"/>
+		<Row Type="COLOR_ME_PERU_2_PRIMARY" Color="110,20,35,255"/>
+		<Row Type="COLOR_ME_PERU_2_SECONDARY" Color="242,147,127,255"/>
+		<Row Type="COLOR_ME_PERU_3_PRIMARY" Color="122,20,32,255"/>
+		<Row Type="COLOR_ME_PERU_3_SECONDARY" Color="227,165,58,255"/>
+		<Row Type="COLOR_ME_BRAZIL_0_PRIMARY" Color="20,107,58,255"/>
+		<Row Type="COLOR_ME_BRAZIL_0_SECONDARY" Color="255,225,77,255"/>
+		<Row Type="COLOR_ME_BRAZIL_1_PRIMARY" Color="185,219,43,255"/>
+		<Row Type="COLOR_ME_BRAZIL_1_SECONDARY" Color="20,80,44,255"/>
+		<Row Type="COLOR_ME_BRAZIL_2_PRIMARY" Color="255,225,77,255"/>
+		<Row Type="COLOR_ME_BRAZIL_2_SECONDARY" Color="20,107,58,255"/>
+		<Row Type="COLOR_ME_BRAZIL_3_PRIMARY" Color="20,80,44,255"/>
+		<Row Type="COLOR_ME_BRAZIL_3_SECONDARY" Color="185,219,43,255"/>
+		<Row Type="COLOR_ME_MAPUCHE_0_PRIMARY" Color="127,163,240,255"/>
+		<Row Type="COLOR_ME_MAPUCHE_0_SECONDARY" Color="16,33,79,255"/>
+		<Row Type="COLOR_ME_MAPUCHE_1_PRIMARY" Color="38,35,31,255"/>
+		<Row Type="COLOR_ME_MAPUCHE_1_SECONDARY" Color="233,225,206,255"/>
+		<Row Type="COLOR_ME_MAPUCHE_2_PRIMARY" Color="16,33,79,255"/>
+		<Row Type="COLOR_ME_MAPUCHE_2_SECONDARY" Color="127,163,240,255"/>
+		<Row Type="COLOR_ME_MAPUCHE_3_PRIMARY" Color="233,225,206,255"/>
+		<Row Type="COLOR_ME_MAPUCHE_3_SECONDARY" Color="38,35,31,255"/>
+	</Colors>
+	<PlayerColors>
+		<Row><Type>LEADER_ME_VICTORIA</Type><Usage>Unique</Usage><PrimaryColor>COLOR_ME_BRITAIN_0_PRIMARY</PrimaryColor><SecondaryColor>COLOR_ME_BRITAIN_0_SECONDARY</SecondaryColor><Alt1PrimaryColor>COLOR_ME_BRITAIN_1_PRIMARY</Alt1PrimaryColor><Alt1SecondaryColor>COLOR_ME_BRITAIN_1_SECONDARY</Alt1SecondaryColor><Alt2PrimaryColor>COLOR_ME_BRITAIN_2_PRIMARY</Alt2PrimaryColor><Alt2SecondaryColor>COLOR_ME_BRITAIN_2_SECONDARY</Alt2SecondaryColor><Alt3PrimaryColor>COLOR_ME_BRITAIN_3_PRIMARY</Alt3PrimaryColor><Alt3SecondaryColor>COLOR_ME_BRITAIN_3_SECONDARY</Alt3SecondaryColor></Row>
+		<Row><Type>LEADER_ME_NAPOLEON</Type><Usage>Unique</Usage><PrimaryColor>COLOR_ME_FRANCE_0_PRIMARY</PrimaryColor><SecondaryColor>COLOR_ME_FRANCE_0_SECONDARY</SecondaryColor><Alt1PrimaryColor>COLOR_ME_FRANCE_1_PRIMARY</Alt1PrimaryColor><Alt1SecondaryColor>COLOR_ME_FRANCE_1_SECONDARY</Alt1SecondaryColor><Alt2PrimaryColor>COLOR_ME_FRANCE_2_PRIMARY</Alt2PrimaryColor><Alt2SecondaryColor>COLOR_ME_FRANCE_2_SECONDARY</Alt2SecondaryColor><Alt3PrimaryColor>COLOR_ME_FRANCE_3_PRIMARY</Alt3PrimaryColor><Alt3SecondaryColor>COLOR_ME_FRANCE_3_SECONDARY</Alt3SecondaryColor></Row>
+		<Row><Type>LEADER_ME_PIZARRO</Type><Usage>Unique</Usage><PrimaryColor>COLOR_ME_SPAIN_0_PRIMARY</PrimaryColor><SecondaryColor>COLOR_ME_SPAIN_0_SECONDARY</SecondaryColor><Alt1PrimaryColor>COLOR_ME_SPAIN_1_PRIMARY</Alt1PrimaryColor><Alt1SecondaryColor>COLOR_ME_SPAIN_1_SECONDARY</Alt1SecondaryColor><Alt2PrimaryColor>COLOR_ME_SPAIN_2_PRIMARY</Alt2PrimaryColor><Alt2SecondaryColor>COLOR_ME_SPAIN_2_SECONDARY</Alt2SecondaryColor><Alt3PrimaryColor>COLOR_ME_SPAIN_3_PRIMARY</Alt3PrimaryColor><Alt3SecondaryColor>COLOR_ME_SPAIN_3_SECONDARY</Alt3SecondaryColor></Row>
+		<Row><Type>LEADER_ME_FREDERICK</Type><Usage>Unique</Usage><PrimaryColor>COLOR_ME_PRUSSIA_0_PRIMARY</PrimaryColor><SecondaryColor>COLOR_ME_PRUSSIA_0_SECONDARY</SecondaryColor><Alt1PrimaryColor>COLOR_ME_PRUSSIA_1_PRIMARY</Alt1PrimaryColor><Alt1SecondaryColor>COLOR_ME_PRUSSIA_1_SECONDARY</Alt1SecondaryColor><Alt2PrimaryColor>COLOR_ME_PRUSSIA_2_PRIMARY</Alt2PrimaryColor><Alt2SecondaryColor>COLOR_ME_PRUSSIA_2_SECONDARY</Alt2SecondaryColor><Alt3PrimaryColor>COLOR_ME_PRUSSIA_3_PRIMARY</Alt3PrimaryColor><Alt3SecondaryColor>COLOR_ME_PRUSSIA_3_SECONDARY</Alt3SecondaryColor></Row>
+		<Row><Type>LEADER_ME_MARIA_THERESA</Type><Usage>Unique</Usage><PrimaryColor>COLOR_ME_AUSTRIA_HUNGARY_0_PRIMARY</PrimaryColor><SecondaryColor>COLOR_ME_AUSTRIA_HUNGARY_0_SECONDARY</SecondaryColor><Alt1PrimaryColor>COLOR_ME_AUSTRIA_HUNGARY_1_PRIMARY</Alt1PrimaryColor><Alt1SecondaryColor>COLOR_ME_AUSTRIA_HUNGARY_1_SECONDARY</Alt1SecondaryColor><Alt2PrimaryColor>COLOR_ME_AUSTRIA_HUNGARY_2_PRIMARY</Alt2PrimaryColor><Alt2SecondaryColor>COLOR_ME_AUSTRIA_HUNGARY_2_SECONDARY</Alt2SecondaryColor><Alt3PrimaryColor>COLOR_ME_AUSTRIA_HUNGARY_3_PRIMARY</Alt3PrimaryColor><Alt3SecondaryColor>COLOR_ME_AUSTRIA_HUNGARY_3_SECONDARY</Alt3SecondaryColor></Row>
+		<Row><Type>LEADER_ME_CATHERINE</Type><Usage>Unique</Usage><PrimaryColor>COLOR_ME_RUSSIA_0_PRIMARY</PrimaryColor><SecondaryColor>COLOR_ME_RUSSIA_0_SECONDARY</SecondaryColor><Alt1PrimaryColor>COLOR_ME_RUSSIA_1_PRIMARY</Alt1PrimaryColor><Alt1SecondaryColor>COLOR_ME_RUSSIA_1_SECONDARY</Alt1SecondaryColor><Alt2PrimaryColor>COLOR_ME_RUSSIA_2_PRIMARY</Alt2PrimaryColor><Alt2SecondaryColor>COLOR_ME_RUSSIA_2_SECONDARY</Alt2SecondaryColor><Alt3PrimaryColor>COLOR_ME_RUSSIA_3_PRIMARY</Alt3PrimaryColor><Alt3SecondaryColor>COLOR_ME_RUSSIA_3_SECONDARY</Alt3SecondaryColor></Row>
+		<Row><Type>LEADER_ME_SELIM</Type><Usage>Unique</Usage><PrimaryColor>COLOR_ME_OTTOMANS_0_PRIMARY</PrimaryColor><SecondaryColor>COLOR_ME_OTTOMANS_0_SECONDARY</SecondaryColor><Alt1PrimaryColor>COLOR_ME_OTTOMANS_1_PRIMARY</Alt1PrimaryColor><Alt1SecondaryColor>COLOR_ME_OTTOMANS_1_SECONDARY</Alt1SecondaryColor><Alt2PrimaryColor>COLOR_ME_OTTOMANS_2_PRIMARY</Alt2PrimaryColor><Alt2SecondaryColor>COLOR_ME_OTTOMANS_2_SECONDARY</Alt2SecondaryColor><Alt3PrimaryColor>COLOR_ME_OTTOMANS_3_PRIMARY</Alt3PrimaryColor><Alt3SecondaryColor>COLOR_ME_OTTOMANS_3_SECONDARY</Alt3SecondaryColor></Row>
+		<Row><Type>LEADER_ME_USMAN</Type><Usage>Unique</Usage><PrimaryColor>COLOR_ME_SOKOTO_0_PRIMARY</PrimaryColor><SecondaryColor>COLOR_ME_SOKOTO_0_SECONDARY</SecondaryColor><Alt1PrimaryColor>COLOR_ME_SOKOTO_1_PRIMARY</Alt1PrimaryColor><Alt1SecondaryColor>COLOR_ME_SOKOTO_1_SECONDARY</Alt1SecondaryColor><Alt2PrimaryColor>COLOR_ME_SOKOTO_2_PRIMARY</Alt2PrimaryColor><Alt2SecondaryColor>COLOR_ME_SOKOTO_2_SECONDARY</Alt2SecondaryColor><Alt3PrimaryColor>COLOR_ME_SOKOTO_3_PRIMARY</Alt3PrimaryColor><Alt3SecondaryColor>COLOR_ME_SOKOTO_3_SECONDARY</Alt3SecondaryColor></Row>
+		<Row><Type>LEADER_ME_OSEI_BONSU</Type><Usage>Unique</Usage><PrimaryColor>COLOR_ME_ASHANTI_0_PRIMARY</PrimaryColor><SecondaryColor>COLOR_ME_ASHANTI_0_SECONDARY</SecondaryColor><Alt1PrimaryColor>COLOR_ME_ASHANTI_1_PRIMARY</Alt1PrimaryColor><Alt1SecondaryColor>COLOR_ME_ASHANTI_1_SECONDARY</Alt1SecondaryColor><Alt2PrimaryColor>COLOR_ME_ASHANTI_2_PRIMARY</Alt2PrimaryColor><Alt2SecondaryColor>COLOR_ME_ASHANTI_2_SECONDARY</Alt2SecondaryColor><Alt3PrimaryColor>COLOR_ME_ASHANTI_3_PRIMARY</Alt3PrimaryColor><Alt3SecondaryColor>COLOR_ME_ASHANTI_3_SECONDARY</Alt3SecondaryColor></Row>
+		<Row><Type>LEADER_ME_MENELIK</Type><Usage>Unique</Usage><PrimaryColor>COLOR_ME_ETHIOPIA_0_PRIMARY</PrimaryColor><SecondaryColor>COLOR_ME_ETHIOPIA_0_SECONDARY</SecondaryColor><Alt1PrimaryColor>COLOR_ME_ETHIOPIA_1_PRIMARY</Alt1PrimaryColor><Alt1SecondaryColor>COLOR_ME_ETHIOPIA_1_SECONDARY</Alt1SecondaryColor><Alt2PrimaryColor>COLOR_ME_ETHIOPIA_2_PRIMARY</Alt2PrimaryColor><Alt2SecondaryColor>COLOR_ME_ETHIOPIA_2_SECONDARY</Alt2SecondaryColor><Alt3PrimaryColor>COLOR_ME_ETHIOPIA_3_PRIMARY</Alt3PrimaryColor><Alt3SecondaryColor>COLOR_ME_ETHIOPIA_3_SECONDARY</Alt3SecondaryColor></Row>
+		<Row><Type>LEADER_ME_SAID</Type><Usage>Unique</Usage><PrimaryColor>COLOR_ME_ZANZIBAR_0_PRIMARY</PrimaryColor><SecondaryColor>COLOR_ME_ZANZIBAR_0_SECONDARY</SecondaryColor><Alt1PrimaryColor>COLOR_ME_ZANZIBAR_1_PRIMARY</Alt1PrimaryColor><Alt1SecondaryColor>COLOR_ME_ZANZIBAR_1_SECONDARY</Alt1SecondaryColor><Alt2PrimaryColor>COLOR_ME_ZANZIBAR_2_PRIMARY</Alt2PrimaryColor><Alt2SecondaryColor>COLOR_ME_ZANZIBAR_2_SECONDARY</Alt2SecondaryColor><Alt3PrimaryColor>COLOR_ME_ZANZIBAR_3_PRIMARY</Alt3PrimaryColor><Alt3SecondaryColor>COLOR_ME_ZANZIBAR_3_SECONDARY</Alt3SecondaryColor></Row>
+		<Row><Type>LEADER_ME_MWATA_YAMVO</Type><Usage>Unique</Usage><PrimaryColor>COLOR_ME_LUNDA_0_PRIMARY</PrimaryColor><SecondaryColor>COLOR_ME_LUNDA_0_SECONDARY</SecondaryColor><Alt1PrimaryColor>COLOR_ME_LUNDA_1_PRIMARY</Alt1PrimaryColor><Alt1SecondaryColor>COLOR_ME_LUNDA_1_SECONDARY</Alt1SecondaryColor><Alt2PrimaryColor>COLOR_ME_LUNDA_2_PRIMARY</Alt2PrimaryColor><Alt2SecondaryColor>COLOR_ME_LUNDA_2_SECONDARY</Alt2SecondaryColor><Alt3PrimaryColor>COLOR_ME_LUNDA_3_PRIMARY</Alt3PrimaryColor><Alt3SecondaryColor>COLOR_ME_LUNDA_3_SECONDARY</Alt3SecondaryColor></Row>
+		<Row><Type>LEADER_ME_SHAKA</Type><Usage>Unique</Usage><PrimaryColor>COLOR_ME_ZULU_0_PRIMARY</PrimaryColor><SecondaryColor>COLOR_ME_ZULU_0_SECONDARY</SecondaryColor><Alt1PrimaryColor>COLOR_ME_ZULU_1_PRIMARY</Alt1PrimaryColor><Alt1SecondaryColor>COLOR_ME_ZULU_1_SECONDARY</Alt1SecondaryColor><Alt2PrimaryColor>COLOR_ME_ZULU_2_PRIMARY</Alt2PrimaryColor><Alt2SecondaryColor>COLOR_ME_ZULU_2_SECONDARY</Alt2SecondaryColor><Alt3PrimaryColor>COLOR_ME_ZULU_3_PRIMARY</Alt3PrimaryColor><Alt3SecondaryColor>COLOR_ME_ZULU_3_SECONDARY</Alt3SecondaryColor></Row>
+		<Row><Type>LEADER_ME_NASER_AL_DIN</Type><Usage>Unique</Usage><PrimaryColor>COLOR_ME_PERSIA_0_PRIMARY</PrimaryColor><SecondaryColor>COLOR_ME_PERSIA_0_SECONDARY</SecondaryColor><Alt1PrimaryColor>COLOR_ME_PERSIA_1_PRIMARY</Alt1PrimaryColor><Alt1SecondaryColor>COLOR_ME_PERSIA_1_SECONDARY</Alt1SecondaryColor><Alt2PrimaryColor>COLOR_ME_PERSIA_2_PRIMARY</Alt2PrimaryColor><Alt2SecondaryColor>COLOR_ME_PERSIA_2_SECONDARY</Alt2SecondaryColor><Alt3PrimaryColor>COLOR_ME_PERSIA_3_PRIMARY</Alt3PrimaryColor><Alt3SecondaryColor>COLOR_ME_PERSIA_3_SECONDARY</Alt3SecondaryColor></Row>
+		<Row><Type>LEADER_ME_DOST_MOHAMMAD</Type><Usage>Unique</Usage><PrimaryColor>COLOR_ME_DURRANI_0_PRIMARY</PrimaryColor><SecondaryColor>COLOR_ME_DURRANI_0_SECONDARY</SecondaryColor><Alt1PrimaryColor>COLOR_ME_DURRANI_1_PRIMARY</Alt1PrimaryColor><Alt1SecondaryColor>COLOR_ME_DURRANI_1_SECONDARY</Alt1SecondaryColor><Alt2PrimaryColor>COLOR_ME_DURRANI_2_PRIMARY</Alt2PrimaryColor><Alt2SecondaryColor>COLOR_ME_DURRANI_2_SECONDARY</Alt2SecondaryColor><Alt3PrimaryColor>COLOR_ME_DURRANI_3_PRIMARY</Alt3PrimaryColor><Alt3SecondaryColor>COLOR_ME_DURRANI_3_SECONDARY</Alt3SecondaryColor></Row>
+		<Row><Type>LEADER_ME_SHAH_ALAM</Type><Usage>Unique</Usage><PrimaryColor>COLOR_ME_MUGHAL_0_PRIMARY</PrimaryColor><SecondaryColor>COLOR_ME_MUGHAL_0_SECONDARY</SecondaryColor><Alt1PrimaryColor>COLOR_ME_MUGHAL_1_PRIMARY</Alt1PrimaryColor><Alt1SecondaryColor>COLOR_ME_MUGHAL_1_SECONDARY</Alt1SecondaryColor><Alt2PrimaryColor>COLOR_ME_MUGHAL_2_PRIMARY</Alt2PrimaryColor><Alt2SecondaryColor>COLOR_ME_MUGHAL_2_SECONDARY</Alt2SecondaryColor><Alt3PrimaryColor>COLOR_ME_MUGHAL_3_PRIMARY</Alt3PrimaryColor><Alt3SecondaryColor>COLOR_ME_MUGHAL_3_SECONDARY</Alt3SecondaryColor></Row>
+		<Row><Type>LEADER_ME_SHIVAJI</Type><Usage>Unique</Usage><PrimaryColor>COLOR_ME_MARATHAS_0_PRIMARY</PrimaryColor><SecondaryColor>COLOR_ME_MARATHAS_0_SECONDARY</SecondaryColor><Alt1PrimaryColor>COLOR_ME_MARATHAS_1_PRIMARY</Alt1PrimaryColor><Alt1SecondaryColor>COLOR_ME_MARATHAS_1_SECONDARY</Alt1SecondaryColor><Alt2PrimaryColor>COLOR_ME_MARATHAS_2_PRIMARY</Alt2PrimaryColor><Alt2SecondaryColor>COLOR_ME_MARATHAS_2_SECONDARY</Alt2SecondaryColor><Alt3PrimaryColor>COLOR_ME_MARATHAS_3_PRIMARY</Alt3PrimaryColor><Alt3SecondaryColor>COLOR_ME_MARATHAS_3_SECONDARY</Alt3SecondaryColor></Row>
+		<Row><Type>LEADER_ME_SIRAJ</Type><Usage>Unique</Usage><PrimaryColor>COLOR_ME_BENGAL_0_PRIMARY</PrimaryColor><SecondaryColor>COLOR_ME_BENGAL_0_SECONDARY</SecondaryColor><Alt1PrimaryColor>COLOR_ME_BENGAL_1_PRIMARY</Alt1PrimaryColor><Alt1SecondaryColor>COLOR_ME_BENGAL_1_SECONDARY</Alt1SecondaryColor><Alt2PrimaryColor>COLOR_ME_BENGAL_2_PRIMARY</Alt2PrimaryColor><Alt2SecondaryColor>COLOR_ME_BENGAL_2_SECONDARY</Alt2SecondaryColor><Alt3PrimaryColor>COLOR_ME_BENGAL_3_PRIMARY</Alt3PrimaryColor><Alt3SecondaryColor>COLOR_ME_BENGAL_3_SECONDARY</Alt3SecondaryColor></Row>
+		<Row><Type>LEADER_ME_ABLAI</Type><Usage>Unique</Usage><PrimaryColor>COLOR_ME_KAZAKHS_0_PRIMARY</PrimaryColor><SecondaryColor>COLOR_ME_KAZAKHS_0_SECONDARY</SecondaryColor><Alt1PrimaryColor>COLOR_ME_KAZAKHS_1_PRIMARY</Alt1PrimaryColor><Alt1SecondaryColor>COLOR_ME_KAZAKHS_1_SECONDARY</Alt1SecondaryColor><Alt2PrimaryColor>COLOR_ME_KAZAKHS_2_PRIMARY</Alt2PrimaryColor><Alt2SecondaryColor>COLOR_ME_KAZAKHS_2_SECONDARY</Alt2SecondaryColor><Alt3PrimaryColor>COLOR_ME_KAZAKHS_3_PRIMARY</Alt3PrimaryColor><Alt3SecondaryColor>COLOR_ME_KAZAKHS_3_SECONDARY</Alt3SecondaryColor></Row>
+		<Row><Type>LEADER_ME_QIANLONG</Type><Usage>Unique</Usage><PrimaryColor>COLOR_ME_QING_0_PRIMARY</PrimaryColor><SecondaryColor>COLOR_ME_QING_0_SECONDARY</SecondaryColor><Alt1PrimaryColor>COLOR_ME_QING_1_PRIMARY</Alt1PrimaryColor><Alt1SecondaryColor>COLOR_ME_QING_1_SECONDARY</Alt1SecondaryColor><Alt2PrimaryColor>COLOR_ME_QING_2_PRIMARY</Alt2PrimaryColor><Alt2SecondaryColor>COLOR_ME_QING_2_SECONDARY</Alt2SecondaryColor><Alt3PrimaryColor>COLOR_ME_QING_3_PRIMARY</Alt3PrimaryColor><Alt3SecondaryColor>COLOR_ME_QING_3_SECONDARY</Alt3SecondaryColor></Row>
+		<Row><Type>LEADER_ME_MEIJI</Type><Usage>Unique</Usage><PrimaryColor>COLOR_ME_JAPAN_0_PRIMARY</PrimaryColor><SecondaryColor>COLOR_ME_JAPAN_0_SECONDARY</SecondaryColor><Alt1PrimaryColor>COLOR_ME_JAPAN_1_PRIMARY</Alt1PrimaryColor><Alt1SecondaryColor>COLOR_ME_JAPAN_1_SECONDARY</Alt1SecondaryColor><Alt2PrimaryColor>COLOR_ME_JAPAN_2_PRIMARY</Alt2PrimaryColor><Alt2SecondaryColor>COLOR_ME_JAPAN_2_SECONDARY</Alt2SecondaryColor><Alt3PrimaryColor>COLOR_ME_JAPAN_3_PRIMARY</Alt3PrimaryColor><Alt3SecondaryColor>COLOR_ME_JAPAN_3_SECONDARY</Alt3SecondaryColor></Row>
+		<Row><Type>LEADER_ME_GIA_LONG</Type><Usage>Unique</Usage><PrimaryColor>COLOR_ME_VIETNAM_0_PRIMARY</PrimaryColor><SecondaryColor>COLOR_ME_VIETNAM_0_SECONDARY</SecondaryColor><Alt1PrimaryColor>COLOR_ME_VIETNAM_1_PRIMARY</Alt1PrimaryColor><Alt1SecondaryColor>COLOR_ME_VIETNAM_1_SECONDARY</Alt1SecondaryColor><Alt2PrimaryColor>COLOR_ME_VIETNAM_2_PRIMARY</Alt2PrimaryColor><Alt2SecondaryColor>COLOR_ME_VIETNAM_2_SECONDARY</Alt2SecondaryColor><Alt3PrimaryColor>COLOR_ME_VIETNAM_3_PRIMARY</Alt3PrimaryColor><Alt3SecondaryColor>COLOR_ME_VIETNAM_3_SECONDARY</Alt3SecondaryColor></Row>
+		<Row><Type>LEADER_ME_DIPONEGORO</Type><Usage>Unique</Usage><PrimaryColor>COLOR_ME_JAVA_0_PRIMARY</PrimaryColor><SecondaryColor>COLOR_ME_JAVA_0_SECONDARY</SecondaryColor><Alt1PrimaryColor>COLOR_ME_JAVA_1_PRIMARY</Alt1PrimaryColor><Alt1SecondaryColor>COLOR_ME_JAVA_1_SECONDARY</Alt1SecondaryColor><Alt2PrimaryColor>COLOR_ME_JAVA_2_PRIMARY</Alt2PrimaryColor><Alt2SecondaryColor>COLOR_ME_JAVA_2_SECONDARY</Alt2SecondaryColor><Alt3PrimaryColor>COLOR_ME_JAVA_3_PRIMARY</Alt3PrimaryColor><Alt3SecondaryColor>COLOR_ME_JAVA_3_SECONDARY</Alt3SecondaryColor></Row>
+		<Row><Type>LEADER_ME_TAWHIAO</Type><Usage>Unique</Usage><PrimaryColor>COLOR_ME_MAORI_0_PRIMARY</PrimaryColor><SecondaryColor>COLOR_ME_MAORI_0_SECONDARY</SecondaryColor><Alt1PrimaryColor>COLOR_ME_MAORI_1_PRIMARY</Alt1PrimaryColor><Alt1SecondaryColor>COLOR_ME_MAORI_1_SECONDARY</Alt1SecondaryColor><Alt2PrimaryColor>COLOR_ME_MAORI_2_PRIMARY</Alt2PrimaryColor><Alt2SecondaryColor>COLOR_ME_MAORI_2_SECONDARY</Alt2SecondaryColor><Alt3PrimaryColor>COLOR_ME_MAORI_3_PRIMARY</Alt3PrimaryColor><Alt3SecondaryColor>COLOR_ME_MAORI_3_SECONDARY</Alt3SecondaryColor></Row>
+		<Row><Type>LEADER_ME_KALYAAN</Type><Usage>Unique</Usage><PrimaryColor>COLOR_ME_TLINGIT_0_PRIMARY</PrimaryColor><SecondaryColor>COLOR_ME_TLINGIT_0_SECONDARY</SecondaryColor><Alt1PrimaryColor>COLOR_ME_TLINGIT_1_PRIMARY</Alt1PrimaryColor><Alt1SecondaryColor>COLOR_ME_TLINGIT_1_SECONDARY</Alt1SecondaryColor><Alt2PrimaryColor>COLOR_ME_TLINGIT_2_PRIMARY</Alt2PrimaryColor><Alt2SecondaryColor>COLOR_ME_TLINGIT_2_SECONDARY</Alt2SecondaryColor><Alt3PrimaryColor>COLOR_ME_TLINGIT_3_PRIMARY</Alt3PrimaryColor><Alt3SecondaryColor>COLOR_ME_TLINGIT_3_SECONDARY</Alt3SecondaryColor></Row>
+		<Row><Type>LEADER_ME_SITTING_BULL</Type><Usage>Unique</Usage><PrimaryColor>COLOR_ME_LAKOTA_0_PRIMARY</PrimaryColor><SecondaryColor>COLOR_ME_LAKOTA_0_SECONDARY</SecondaryColor><Alt1PrimaryColor>COLOR_ME_LAKOTA_1_PRIMARY</Alt1PrimaryColor><Alt1SecondaryColor>COLOR_ME_LAKOTA_1_SECONDARY</Alt1SecondaryColor><Alt2PrimaryColor>COLOR_ME_LAKOTA_2_PRIMARY</Alt2PrimaryColor><Alt2SecondaryColor>COLOR_ME_LAKOTA_2_SECONDARY</Alt2SecondaryColor><Alt3PrimaryColor>COLOR_ME_LAKOTA_3_PRIMARY</Alt3PrimaryColor><Alt3SecondaryColor>COLOR_ME_LAKOTA_3_SECONDARY</Alt3SecondaryColor></Row>
+		<Row><Type>LEADER_ME_QUANAH</Type><Usage>Unique</Usage><PrimaryColor>COLOR_ME_COMANCHE_0_PRIMARY</PrimaryColor><SecondaryColor>COLOR_ME_COMANCHE_0_SECONDARY</SecondaryColor><Alt1PrimaryColor>COLOR_ME_COMANCHE_1_PRIMARY</Alt1PrimaryColor><Alt1SecondaryColor>COLOR_ME_COMANCHE_1_SECONDARY</Alt1SecondaryColor><Alt2PrimaryColor>COLOR_ME_COMANCHE_2_PRIMARY</Alt2PrimaryColor><Alt2SecondaryColor>COLOR_ME_COMANCHE_2_SECONDARY</Alt2SecondaryColor><Alt3PrimaryColor>COLOR_ME_COMANCHE_3_PRIMARY</Alt3PrimaryColor><Alt3SecondaryColor>COLOR_ME_COMANCHE_3_SECONDARY</Alt3SecondaryColor></Row>
+		<Row><Type>LEADER_ME_WASHINGTON</Type><Usage>Unique</Usage><PrimaryColor>COLOR_ME_UNITED_STATES_0_PRIMARY</PrimaryColor><SecondaryColor>COLOR_ME_UNITED_STATES_0_SECONDARY</SecondaryColor><Alt1PrimaryColor>COLOR_ME_UNITED_STATES_1_PRIMARY</Alt1PrimaryColor><Alt1SecondaryColor>COLOR_ME_UNITED_STATES_1_SECONDARY</Alt1SecondaryColor><Alt2PrimaryColor>COLOR_ME_UNITED_STATES_2_PRIMARY</Alt2PrimaryColor><Alt2SecondaryColor>COLOR_ME_UNITED_STATES_2_SECONDARY</Alt2SecondaryColor><Alt3PrimaryColor>COLOR_ME_UNITED_STATES_3_PRIMARY</Alt3PrimaryColor><Alt3SecondaryColor>COLOR_ME_UNITED_STATES_3_SECONDARY</Alt3SecondaryColor></Row>
+		<Row><Type>LEADER_ME_AGUSTIN</Type><Usage>Unique</Usage><PrimaryColor>COLOR_ME_MEXICO_0_PRIMARY</PrimaryColor><SecondaryColor>COLOR_ME_MEXICO_0_SECONDARY</SecondaryColor><Alt1PrimaryColor>COLOR_ME_MEXICO_1_PRIMARY</Alt1PrimaryColor><Alt1SecondaryColor>COLOR_ME_MEXICO_1_SECONDARY</Alt1SecondaryColor><Alt2PrimaryColor>COLOR_ME_MEXICO_2_PRIMARY</Alt2PrimaryColor><Alt2SecondaryColor>COLOR_ME_MEXICO_2_SECONDARY</Alt2SecondaryColor><Alt3PrimaryColor>COLOR_ME_MEXICO_3_PRIMARY</Alt3PrimaryColor><Alt3SecondaryColor>COLOR_ME_MEXICO_3_SECONDARY</Alt3SecondaryColor></Row>
+		<Row><Type>LEADER_ME_BOLIVAR</Type><Usage>Unique</Usage><PrimaryColor>COLOR_ME_GRAN_COLOMBIA_0_PRIMARY</PrimaryColor><SecondaryColor>COLOR_ME_GRAN_COLOMBIA_0_SECONDARY</SecondaryColor><Alt1PrimaryColor>COLOR_ME_GRAN_COLOMBIA_1_PRIMARY</Alt1PrimaryColor><Alt1SecondaryColor>COLOR_ME_GRAN_COLOMBIA_1_SECONDARY</Alt1SecondaryColor><Alt2PrimaryColor>COLOR_ME_GRAN_COLOMBIA_2_PRIMARY</Alt2PrimaryColor><Alt2SecondaryColor>COLOR_ME_GRAN_COLOMBIA_2_SECONDARY</Alt2SecondaryColor><Alt3PrimaryColor>COLOR_ME_GRAN_COLOMBIA_3_PRIMARY</Alt3PrimaryColor><Alt3SecondaryColor>COLOR_ME_GRAN_COLOMBIA_3_SECONDARY</Alt3SecondaryColor></Row>
+		<Row><Type>LEADER_ME_SANTA_CRUZ</Type><Usage>Unique</Usage><PrimaryColor>COLOR_ME_PERU_0_PRIMARY</PrimaryColor><SecondaryColor>COLOR_ME_PERU_0_SECONDARY</SecondaryColor><Alt1PrimaryColor>COLOR_ME_PERU_1_PRIMARY</Alt1PrimaryColor><Alt1SecondaryColor>COLOR_ME_PERU_1_SECONDARY</Alt1SecondaryColor><Alt2PrimaryColor>COLOR_ME_PERU_2_PRIMARY</Alt2PrimaryColor><Alt2SecondaryColor>COLOR_ME_PERU_2_SECONDARY</Alt2SecondaryColor><Alt3PrimaryColor>COLOR_ME_PERU_3_PRIMARY</Alt3PrimaryColor><Alt3SecondaryColor>COLOR_ME_PERU_3_SECONDARY</Alt3SecondaryColor></Row>
+		<Row><Type>LEADER_ME_PEDRO_II</Type><Usage>Unique</Usage><PrimaryColor>COLOR_ME_BRAZIL_0_PRIMARY</PrimaryColor><SecondaryColor>COLOR_ME_BRAZIL_0_SECONDARY</SecondaryColor><Alt1PrimaryColor>COLOR_ME_BRAZIL_1_PRIMARY</Alt1PrimaryColor><Alt1SecondaryColor>COLOR_ME_BRAZIL_1_SECONDARY</Alt1SecondaryColor><Alt2PrimaryColor>COLOR_ME_BRAZIL_2_PRIMARY</Alt2PrimaryColor><Alt2SecondaryColor>COLOR_ME_BRAZIL_2_SECONDARY</Alt2SecondaryColor><Alt3PrimaryColor>COLOR_ME_BRAZIL_3_PRIMARY</Alt3PrimaryColor><Alt3SecondaryColor>COLOR_ME_BRAZIL_3_SECONDARY</Alt3SecondaryColor></Row>
+		<Row><Type>LEADER_ME_CALFUCURA</Type><Usage>Unique</Usage><PrimaryColor>COLOR_ME_MAPUCHE_0_PRIMARY</PrimaryColor><SecondaryColor>COLOR_ME_MAPUCHE_0_SECONDARY</SecondaryColor><Alt1PrimaryColor>COLOR_ME_MAPUCHE_1_PRIMARY</Alt1PrimaryColor><Alt1SecondaryColor>COLOR_ME_MAPUCHE_1_SECONDARY</Alt1SecondaryColor><Alt2PrimaryColor>COLOR_ME_MAPUCHE_2_PRIMARY</Alt2PrimaryColor><Alt2SecondaryColor>COLOR_ME_MAPUCHE_2_SECONDARY</Alt2SecondaryColor><Alt3PrimaryColor>COLOR_ME_MAPUCHE_3_PRIMARY</Alt3PrimaryColor><Alt3SecondaryColor>COLOR_ME_MAPUCHE_3_SECONDARY</Alt3SecondaryColor></Row>
+		<Row><Type>CIVILIZATION_ME_STOCKHOLM</Type><Usage>Minor</Usage><PrimaryColor>COLOR_PLAYER_CITY_STATE_PRIMARY</PrimaryColor><SecondaryColor>COLOR_PLAYER_CITY_STATE_SCIENCE_SECONDARY</SecondaryColor></Row>
+		<Row><Type>CIVILIZATION_ME_ROMA</Type><Usage>Minor</Usage><PrimaryColor>COLOR_PLAYER_CITY_STATE_PRIMARY</PrimaryColor><SecondaryColor>COLOR_PLAYER_CITY_STATE_RELIGIOUS_SECONDARY</SecondaryColor></Row>
+		<Row><Type>CIVILIZATION_ME_MARRAKESH</Type><Usage>Minor</Usage><PrimaryColor>COLOR_PLAYER_CITY_STATE_PRIMARY</PrimaryColor><SecondaryColor>COLOR_PLAYER_CITY_STATE_SCIENCE_SECONDARY</SecondaryColor></Row>
+		<Row><Type>CIVILIZATION_ME_OMDURMAN</Type><Usage>Minor</Usage><PrimaryColor>COLOR_PLAYER_CITY_STATE_PRIMARY</PrimaryColor><SecondaryColor>COLOR_PLAYER_CITY_STATE_RELIGIOUS_SECONDARY</SecondaryColor></Row>
+		<Row><Type>CIVILIZATION_ME_BISSANDUGU</Type><Usage>Minor</Usage><PrimaryColor>COLOR_PLAYER_CITY_STATE_PRIMARY</PrimaryColor><SecondaryColor>COLOR_PLAYER_CITY_STATE_MILITARISTIC_SECONDARY</SecondaryColor></Row>
+		<Row><Type>CIVILIZATION_ME_MENGO</Type><Usage>Minor</Usage><PrimaryColor>COLOR_PLAYER_CITY_STATE_PRIMARY</PrimaryColor><SecondaryColor>COLOR_PLAYER_CITY_STATE_CULTURAL_SECONDARY</SecondaryColor></Row>
+		<Row><Type>CIVILIZATION_ME_PRETORIA</Type><Usage>Minor</Usage><PrimaryColor>COLOR_PLAYER_CITY_STATE_PRIMARY</PrimaryColor><SecondaryColor>COLOR_PLAYER_CITY_STATE_INDUSTRIAL_SECONDARY</SecondaryColor></Row>
+		<Row><Type>CIVILIZATION_ME_MASQAT</Type><Usage>Minor</Usage><PrimaryColor>COLOR_PLAYER_CITY_STATE_PRIMARY</PrimaryColor><SecondaryColor>COLOR_PLAYER_CITY_STATE_TRADE_SECONDARY</SecondaryColor></Row>
+		<Row><Type>CIVILIZATION_ME_KATHMANDU</Type><Usage>Minor</Usage><PrimaryColor>COLOR_PLAYER_CITY_STATE_PRIMARY</PrimaryColor><SecondaryColor>COLOR_PLAYER_CITY_STATE_MILITARISTIC_SECONDARY</SecondaryColor></Row>
+		<Row><Type>CIVILIZATION_ME_LHASA</Type><Usage>Minor</Usage><PrimaryColor>COLOR_PLAYER_CITY_STATE_PRIMARY</PrimaryColor><SecondaryColor>COLOR_PLAYER_CITY_STATE_RELIGIOUS_SECONDARY</SecondaryColor></Row>
+		<Row><Type>CIVILIZATION_ME_SRIRANGAPATNA</Type><Usage>Minor</Usage><PrimaryColor>COLOR_PLAYER_CITY_STATE_PRIMARY</PrimaryColor><SecondaryColor>COLOR_PLAYER_CITY_STATE_INDUSTRIAL_SECONDARY</SecondaryColor></Row>
+		<Row><Type>CIVILIZATION_ME_AVA</Type><Usage>Minor</Usage><PrimaryColor>COLOR_PLAYER_CITY_STATE_PRIMARY</PrimaryColor><SecondaryColor>COLOR_PLAYER_CITY_STATE_RELIGIOUS_SECONDARY</SecondaryColor></Row>
+		<Row><Type>CIVILIZATION_ME_KUTARAJA</Type><Usage>Minor</Usage><PrimaryColor>COLOR_PLAYER_CITY_STATE_PRIMARY</PrimaryColor><SecondaryColor>COLOR_PLAYER_CITY_STATE_TRADE_SECONDARY</SecondaryColor></Row>
+		<Row><Type>CIVILIZATION_ME_MAYNILA</Type><Usage>Minor</Usage><PrimaryColor>COLOR_PLAYER_CITY_STATE_PRIMARY</PrimaryColor><SecondaryColor>COLOR_PLAYER_CITY_STATE_TRADE_SECONDARY</SecondaryColor></Row>
+		<Row><Type>CIVILIZATION_ME_SYDNEY</Type><Usage>Minor</Usage><PrimaryColor>COLOR_PLAYER_CITY_STATE_PRIMARY</PrimaryColor><SecondaryColor>COLOR_PLAYER_CITY_STATE_INDUSTRIAL_SECONDARY</SecondaryColor></Row>
+		<Row><Type>CIVILIZATION_ME_BYTOWN</Type><Usage>Minor</Usage><PrimaryColor>COLOR_PLAYER_CITY_STATE_PRIMARY</PrimaryColor><SecondaryColor>COLOR_PLAYER_CITY_STATE_INDUSTRIAL_SECONDARY</SecondaryColor></Row>
+		<Row><Type>CIVILIZATION_ME_NEW_ECHOTA</Type><Usage>Minor</Usage><PrimaryColor>COLOR_PLAYER_CITY_STATE_PRIMARY</PrimaryColor><SecondaryColor>COLOR_PLAYER_CITY_STATE_SCIENCE_SECONDARY</SecondaryColor></Row>
+		<Row><Type>CIVILIZATION_ME_CAP_HAITIEN</Type><Usage>Minor</Usage><PrimaryColor>COLOR_PLAYER_CITY_STATE_PRIMARY</PrimaryColor><SecondaryColor>COLOR_PLAYER_CITY_STATE_MILITARISTIC_SECONDARY</SecondaryColor></Row>
+		<Row><Type>CIVILIZATION_ME_ASUNCION</Type><Usage>Minor</Usage><PrimaryColor>COLOR_PLAYER_CITY_STATE_PRIMARY</PrimaryColor><SecondaryColor>COLOR_PLAYER_CITY_STATE_SCIENCE_SECONDARY</SecondaryColor></Row>
+		<Row><Type>CIVILIZATION_ME_CAIRO</Type><Usage>Minor</Usage><PrimaryColor>COLOR_PLAYER_CITY_STATE_PRIMARY</PrimaryColor><SecondaryColor>COLOR_PLAYER_CITY_STATE_SCIENCE_SECONDARY</SecondaryColor></Row>
+		<Row><Type>CIVILIZATION_ME_LISBOA</Type><Usage>Minor</Usage><PrimaryColor>COLOR_PLAYER_CITY_STATE_PRIMARY</PrimaryColor><SecondaryColor>COLOR_PLAYER_CITY_STATE_TRADE_SECONDARY</SecondaryColor></Row>
+		<Row><Type>CIVILIZATION_ME_GHARDAIA</Type><Usage>Minor</Usage><PrimaryColor>COLOR_PLAYER_CITY_STATE_PRIMARY</PrimaryColor><SecondaryColor>COLOR_PLAYER_CITY_STATE_TRADE_SECONDARY</SecondaryColor></Row>
+		<Row><Type>CIVILIZATION_ME_GEORGETOWN</Type><Usage>Minor</Usage><PrimaryColor>COLOR_PLAYER_CITY_STATE_PRIMARY</PrimaryColor><SecondaryColor>COLOR_PLAYER_CITY_STATE_INDUSTRIAL_SECONDARY</SecondaryColor></Row>
+		<Row><Type>CIVILIZATION_ME_HANSEONG</Type><Usage>Minor</Usage><PrimaryColor>COLOR_PLAYER_CITY_STATE_PRIMARY</PrimaryColor><SecondaryColor>COLOR_PLAYER_CITY_STATE_CULTURAL_SECONDARY</SecondaryColor></Row>
+		<Row><Type>CIVILIZATION_ME_LAHORE</Type><Usage>Minor</Usage><PrimaryColor>COLOR_PLAYER_CITY_STATE_PRIMARY</PrimaryColor><SecondaryColor>COLOR_PLAYER_CITY_STATE_MILITARISTIC_SECONDARY</SecondaryColor></Row>
+		<Row><Type>CIVILIZATION_ME_ANTANANARIVO</Type><Usage>Minor</Usage><PrimaryColor>COLOR_PLAYER_CITY_STATE_PRIMARY</PrimaryColor><SecondaryColor>COLOR_PLAYER_CITY_STATE_CULTURAL_SECONDARY</SecondaryColor></Row>
+		<Row><Type>CIVILIZATION_ME_DIRIYAH</Type><Usage>Minor</Usage><PrimaryColor>COLOR_PLAYER_CITY_STATE_PRIMARY</PrimaryColor><SecondaryColor>COLOR_PLAYER_CITY_STATE_RELIGIOUS_SECONDARY</SecondaryColor></Row>
+		<Row><Type>CIVILIZATION_ME_HONOLULU</Type><Usage>Minor</Usage><PrimaryColor>COLOR_PLAYER_CITY_STATE_PRIMARY</PrimaryColor><SecondaryColor>COLOR_PLAYER_CITY_STATE_MILITARISTIC_SECONDARY</SecondaryColor></Row>
+		<Row><Type>CIVILIZATION_ME_REYKJAVIK</Type><Usage>Minor</Usage><PrimaryColor>COLOR_PLAYER_CITY_STATE_PRIMARY</PrimaryColor><SecondaryColor>COLOR_PLAYER_CITY_STATE_CULTURAL_SECONDARY</SecondaryColor></Row>
+	</PlayerColors>
+</GameInfo>
