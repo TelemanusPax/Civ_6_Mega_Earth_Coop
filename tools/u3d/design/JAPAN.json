@@ -1,0 +1,1978 @@
+{
+ "civ": "JAPAN",
+ "style": {
+  "colours": [
+   "black urushi lacquer #1b191a",
+   "vermilion lacquer (shu) #a8321f",
+   "deep indigo (kon) #1f2a44",
+   "pale blue-green indigo (asagi) #7fa8ab",
+   "persimmon-tannin brown (kakishibu) #6b3b22",
+   "undyed hemp #cdbf9e",
+   "gold leaf on lacquer #c69a3c",
+   "army tea-brown khaki (chakasshoku) #8a7345",
+   "late-war green khaki #6b6f49",
+   "navy hull grey #6b7274",
+   "hinomaru red #b3202c"
+  ],
+  "emblems": [
+   "Hinomaru, plain red disc: ship flags of the shogunate and after, all aircraft",
+   "Brass five-pointed star: army caps and helmets 1870s-1945",
+   "Sixteen-petal chrysanthemum: only where it really was, gilded on the bows of warships",
+   "Clan crests: Oda quince flower (mokko), five lobes round a small five-petalled flower (MM); Date gold disc on dark blue (PS); Otomo and Nabeshima embracing leaves (daki-gyoyo), two broad curved leaves that rise from one base and close to a ring (BO, FC); Tokugawa hollyhock (mitsuba-aoi), three heart-shaped leaves in a ring, tips meeting in the middle (FR); Takeda four diamonds and Yamagata's white bellflower (CU)",
+   "Ship owners' marks: 平 in a wavy red ring (CA), む of admiral Mukai (FR)",
+   "誠 (sincerity) and white zigzag of the Shinsengumi (RA), 士 of the 11th Tank Regiment (TK)"
+  ],
+  "faces": "Japanese. Skin from #dcb08a (townsfolk, sailors below deck) to #b98658 (farmers, fishermen), black hair, dark brown eyes. 1550-1600: shaved pate with folded topknot, warriors often with moustache or full beard. 1800-1868: clean-shaven, neat topknot with shaved pate, or hair combed back; the new Western-drilled troops begin to cut it short. After 1873: cropped hair, moustaches for officers; soldiers and sailors 1890-1945 cropped to 3 mm, clean-shaven, stubble in the field. Average height 156-158 cm until 1868, 160-163 cm in 1930-45.",
+  "ground": {
+   "default": "grass",
+   "SC": "stone",
+   "MM": "mud",
+   "PS": "dry",
+   "BO": "stone",
+   "CA": "sea",
+   "FR": "sea",
+   "PR": "sea",
+   "M1": "mud",
+   "LI": "grass",
+   "CV": "dry",
+   "CU": "snow",
+   "FC": "mud",
+   "RA": "stone",
+   "IR": "sea",
+   "M2": "dry",
+   "IN": "dry",
+   "AT": "stone",
+   "TK": "grass",
+   "AR": "dry",
+   "BB": "sea",
+   "SU": "sea",
+   "BI": "air",
+   "M3": "dry",
+   "MG": "jungle",
+   "SO": "mud",
+   "HE": "air",
+   "DD": "sea",
+   "CR": "sea",
+   "FI": "air",
+   "BM": "air"
+  },
+  "patterns": "Indigo-dyed hemp and cotton, plain, striped (Kokura), with small white dots or with white splash weave (kasuri); arrow-feather pattern (yagasuri) on women's cotton. Armour in smooth lacquered bands with spaced lacing. One large crest per surface, much empty ground. Lettering in brush characters written downwards; ship names in white katakana, on the starboard side from bow to stern (right to left); tail codes in white Latin letters and Arabic numbers.",
+  "avoid": "Black-pyjama comic ninja with throwing stars; horned helmets on common soldiers; rising-sun rays before 1870 (army) and 1889 (navy) or as mere pattern; swords edge down in the sash (uchigatana sit edge up, only slung tachi hang edge down); the wrong name 'Nakajima' on the Ki-10 (it is a Kawasaki); a red disc on the forward deck of Akagi before June 1942; propeller spinners on a G4M of 1941; American markings on the Seiran before 22 July 1945; prayer texts, shrine objects and temple banners as ornament; wartime caricature faces; any glorifying of suicide attacks. Units of 1931-1945 are shown soberly."
+ },
+ "units": {
+  "SC": {
+   "name": "Onmitsu",
+   "year": 1817,
+   "line": "The shogun's hidden ears: agents who drew castle plans by night and walked as pedlars by day. Hokusai sketched such a climber on his rope in 1817.",
+   "basis": "documented",
+   "known": "Hokusai Manga vol. 6 (1817) shows the climbing man: dark hood, dark coat and trousers, sword slanting across the back, thick rope with a coloured strand. Tools after the six instruments of the manual Bansenshukai (1676): sedge hat, hook rope, stone pencil, medicine, three-foot cloth, fire tube. By 1817 the shogun's agents came from the garden guards (oniwaban), families brought from Kii province a century earlier, no longer from the Iga men. Real agents mostly wore everyday clothes; the night dress is the artist's image. Guessed: cut of the trousers, brown face cloth, way of carrying rope and hat.",
+   "sources": [
+    "Katsushika Hokusai, Hokusai Manga, vol. 6, 1817 (the reference picture)",
+    "Bansenshukai, 1676, chapter on the six tools [from memory, not opened]",
+    "Shoninki, 1681, advice on brown, dark blue and black clothing [from memory, not opened]"
+   ],
+   "figures": [
+    {
+     "role": "secret agent of the shogun, one of the garden guards (oniwaban), below a castle wall at night",
+     "people": "Japanese (Edo, family from Kii)",
+     "sex": "m",
+     "age": 31,
+     "build": "wiry",
+     "skin": "#c99b71",
+     "face": "only a strip with narrow eyes and thick brows is seen, soot on the cheekbones",
+     "hair": "black, topknot pressed flat under the hood",
+     "beard": "hidden",
+     "head": "Soft hood (zukin) of iron-black cotton #25262c: one long cloth wound over crown, brow and chin, flat knot at the nape with two ends of 20 cm; over nose and mouth a persimmon-brown cloth #6b3b22 that can be pulled down; eye slit 4 cm high",
+     "upper": [
+      "Hemp undershirt #c9b994, 1 cm seen at the neck",
+      "Work coat of cotton dyed black over indigo #24262f, left side over right, narrow sleeves tied at the wrist, rear skirt hanging to mid-thigh as Hokusai drew it; shoulders and elbows faded to #3c404b",
+      "Soft cotton belt 8 cm wide #1a1b20, twice round the waist, knotted behind",
+      "Hand guards (tekko) of dark blue cotton #1f2a44, laced on the inside of the forearm, loop over the middle finger"
+     ],
+     "lower": [
+      "Tattsuke trousers of the same black-blue cotton #24262f: wide to the knee, from there close like gaiters, tied below the knee and at the ankle with flat tapes #17181b"
+     ],
+     "feet": "Dark blue split-toe socks (tabi) #1f2a44 with quilted soles, thin straw sandals (waraji) #a98d55 tied over them",
+     "gear": [
+      "Hook rope (kaginawa): four-pronged iron hook 14 cm #36332f on 9 m of hemp rope, 12 mm thick, pale #c9b185 with one red-brown spiral strand #8a4a30; worn as a 35 cm coil from the left shoulder to the right hip, the hook hanging at the hip",
+      "Flat round sedge hat (amigasa) #b3975c, 45 cm across, strapped flat on the back: his face cover by day and the pale disc that marks this figure from afar",
+      "At the belt: three-tier black medicine case (inro) on a cord, bamboo fire tube 15 cm, folded plan in oiled paper #a8813f"
+     ],
+     "weapon": "Sword (uchigatana) with 60 cm blade dulled with soot #6d6f70, plain iron guard 7 cm, hilt wrapped in dark blue cord over white ray skin",
+     "other": [
+      "Matt black scabbard pushed round to the back in the belt, 2 m long brown cord (sageo) #5a4030"
+     ],
+     "fights": "Steps out of the shadow, one cut from above, springs back; throws the hook to climb",
+     "moves": "sword",
+     "condition": "Wall dust and moss #6f7a55 on knees, palms and toes, rope fuzzy, no metal shines"
+    }
+   ]
+  },
+  "MM": {
+   "name": "Teppo Ashigaru",
+   "year": 1575,
+   "line": "A farmer's son in a borrowed cuirass. In 1575, behind the fences of Nagashino, men like him shot down the famous horsemen of the Takeda.",
+   "basis": "documented",
+   "known": "Battle screens of Nagashino (17th-18th century), the soldiers' handbook Zohyo Monogatari (17th century, printed with pictures in 1846), many surviving lent armours and matchlocks. The screens (later copies) paint the gunners in many-coloured laced armour, standing before the fence; we follow the plain lent armour of the surviving pieces. Kuniyoshi's picture of 1855 shows the same gear in night drill, with cords that keep the barrels level. Guessed: the yellow shoulder cloth with a coin (taken from Nobunaga's yellow banners with three Eiraku coins), size of the crests.",
+   "sources": [
+    "Battle of Nagashino screen, Tokugawa Art Museum, Nagoya (detail seen on Wikimedia Commons)",
+    "Zohyo Monogatari, illustrated edition of 1846 [from memory, not opened]",
+    "Utagawa Kuniyoshi, Geijutsu Hiden Zue, 1855 (the reference picture)",
+    "Matchlock and armour collection of Matsumoto Castle [from memory, not opened]"
+   ],
+   "picture": {
+    "file": "File:Six fold screen of The Battle of Nagashino.png on Wikimedia Commons",
+    "licence": "public domain",
+    "author": "unknown, Edo period, Tokugawa Art Museum",
+    "why": "Oda gunners firing before the fence at Nagashino itself (small crop, 543 x 359; the whole screen in 5809 x 2500: File:Battle of Nagashino.jpg, public domain); the present picture is a drill print of 1855 and is used twice (MM and PS)"
+   },
+   "figures": [
+    {
+     "role": "matchlockman of Oda Nobunaga",
+     "people": "Japanese (Owari province)",
+     "sex": "m",
+     "age": 24,
+     "build": "lean",
+     "skin": "#bf8e62",
+     "face": "broad cheekbones, one eye half closed, powder-black on the right cheek",
+     "hair": "pate shaved, short topknot under the hat",
+     "beard": "thin moustache",
+     "head": "War hat (jingasa) of hardened hide, flat cone 38 cm wide and 14 cm high, black lacquer #1b191a, Oda quince-flower crest (five lobes round a small flower) 9 cm in gold lacquer #c69a3c in front; indigo neck cloth 25 cm long hanging behind; white hemp chin cord",
+     "upper": [
+      "Narrow-sleeved hemp jacket, indigo #2c4063 faded to #4a5e7e at the elbows, collar edge of undyed hemp #d3c8ae",
+      "Lent cuirass (okegawa-do): breast and back of riveted horizontal iron bands, smooth black lacquer #1b191a, tied under the right arm, gold crest 14 cm in the middle of breast and back",
+      "Skirt (kusazuri) of six hanging panels with four black lames each, laced with dark blue cord #233252",
+      "Armoured sleeves (kote): blue cloth with fine black mail and three splints on the forearm; no shoulder plates, so that the gun can come to the cheek",
+      "Field sign on the left shoulder: strip of yellow cotton #cf9f2e, 12 x 35 cm, with one black square-holed coin"
+     ],
+     "lower": [
+      "Short indigo trousers #2c4063 gathered below the knee",
+      "Hemp leg wraps #b8a981 with three black lacquered shin splints on each leg"
+     ],
+     "feet": "Bare feet in rice-straw sandals #b79a5c, a spare pair tied to the belt behind",
+     "gear": [
+      "Cord with twelve reloading tubes (hayago) from the left shoulder to the right hip: bamboo under lacquered paper, 9 cm long, red-brown #7a2f22 with black caps",
+      "Black leather cartridge box (doran) 18 x 12 x 6 cm at the right hip",
+      "Pear-shaped priming flask, black lacquer with bone spout, hanging on the breast",
+      "Slow match #cbb88d: a coil round the left wrist, its end glowing #e0672a",
+      "Rice ration: a cloth tube #cdbf9e tied off into ten balls, slung across the back"
+     ],
+     "weapon": "Japanese matchlock (tanegashima) of 6 monme, bore 16 mm, 130 cm long: eight-sided barrel of 1 m #35322f, short red-oak stock #7a4a2c without butt, held at the cheek; brass lock plate, serpentine and pan cover on the right side, brass sights, oak ramrod below",
+     "other": [
+      "Lent sword, blade 55 cm, black scabbard, stuck through the belt edge up"
+     ],
+     "fights": "Stands behind the fence, fires from the cheek, tips in the next tube, rams and primes while the man beside him shoots",
+     "moves": "musket",
+     "condition": "June rain: mud to the knee, wet straw sandals, lacquer chipped on the lowest lames"
+    }
+   ]
+  },
+  "PS": {
+   "name": "Yari Ashigaru",
+   "year": 1592,
+   "line": "In 1592 Date Masamune marched these men through Kyoto in tall golden hats. The city cheered, and that, people say, is why a dandy in Japan is called a 'Date man'.",
+   "basis": "texts",
+   "known": "The Date chronicles describe the march of spring 1592 to the Korean war: black cuirasses with a gold star before and behind ('star', hoshi, is a plain disc in Japanese heraldry), swords with silver fittings in vermilion scabbards, gilt pointed hats three shaku (90 cm) high, dark blue banners with a gold sun disc. Quoted from the literature; the chronicle text itself was not checked. No picture exists: material and rim of the hat, the clothes under the armour, the gold bands on the spear and the small back flag (after the big banners) are our reconstruction. The reference picture shows gunners only.",
+   "sources": [
+    "Date Nikki (chronicle of Date Shigezane, about 1600) and Date Chike Kiroku (1703) as quoted in the literature [from memory, not opened]",
+    "Black five-plate armour of Date Masamune, Sendai City Museum",
+    "Date banner, dark blue with gold disc (Flags of the World, jp-d_dm) [search result only, page not opened]",
+    "Lent armours and long spears in Japanese castle museums [from memory, not opened]"
+   ],
+   "figures": [
+    {
+     "role": "pike: spearman of Date Masamune",
+     "people": "Japanese (Mutsu, the north)",
+     "sex": "m",
+     "age": 27,
+     "build": "strong",
+     "skin": "#c8986c",
+     "face": "round, proud, chin up",
+     "hair": "pate shaved, topknot inside the hat",
+     "beard": "short moustache",
+     "head": "Golden war hat: steep cone 90 cm high and 36 cm wide at the rim, paper and linen over a bamboo frame, gold leaf on lacquer #c69a3c, eight seams faintly seen; black inside, padded ring, broad vermilion chin cords #a8321f",
+     "upper": [
+      "Cotton jacket, dark indigo #1f2a44, sleeve edges with small white dots #e0dccf",
+      "Five-plate cuirass of the Date type (Yukinoshita-do): thick smooth iron plates, hinged at the sides, black lacquer #1b191a, on breast and back one gold disc of 20 cm #c69a3c",
+      "Seven narrow skirt panels with five black lames each, dark blue lacing #233252",
+      "Black splint sleeves on dark blue cloth, no shoulder plates"
+     ],
+     "lower": [
+      "Dark blue trousers #1f2a44 tied below the knee",
+      "White cotton leg wraps #dcd5c3 with black lacquered shin splints"
+     ],
+     "feet": "Bare feet in new straw sandals #c4aa6a",
+     "gear": [
+      "Small back flag (sashimono) of dark blue silk #1f2a44, 45 x 110 cm, gold disc 30 cm, on a black pole in the socket of the back plate; its top stays below the tip of the hat"
+     ],
+     "weapon": "Long spear (nagae-yari), 5.4 m: oak core with glued bamboo strips, black lacquer with three gold bands below the head, triangular blade 15 cm, iron butt spike",
+     "other": [
+      "Long sword in a vermilion scabbard #a8321f with silver bands #b9bcbd, in the belt edge up",
+      "Short sword in the same dress"
+     ],
+     "fights": "In close line with the others he beats the long shaft down from above, then kneels and levels it as a hedge against horses",
+     "moves": "pike",
+     "condition": "Everything new for the march, only road dust on feet and leg wraps"
+    },
+    {
+     "role": "shot: matchlockman of the same company",
+     "people": "Japanese (Mutsu, the north)",
+     "sex": "m",
+     "age": 36,
+     "build": "lean",
+     "skin": "#bd8b60",
+     "face": "long, smallpox scars, burnt spot under the right eye",
+     "hair": "pate shaved, grey at the temples",
+     "beard": "thin chin beard",
+     "head": "The same golden cone hat, 90 cm high, gold leaf #c69a3c, vermilion chin cords #a8321f, a little soot on the right side of the rim",
+     "upper": [
+      "Cotton jacket, dark indigo #1f2a44, sleeve edges with white dots",
+      "The same black five-plate cuirass #1b191a with a gold disc #c69a3c on breast and back",
+      "Seven skirt panels with dark blue lacing #233252",
+      "Splint sleeve on the left arm only, right arm in cloth for aiming"
+     ],
+     "lower": [
+      "Dark blue trousers #1f2a44 tied below the knee",
+      "White cotton leg wraps #dcd5c3, black shin splints"
+     ],
+     "feet": "Bare feet in new straw sandals #c4aa6a",
+     "gear": [
+      "Vermilion lacquered cartridge box #a8321f, 18 x 12 cm, at the right hip",
+      "Cord with ten black reloading tubes across the breast",
+      "Black priming flask with bone spout, coil of slow match #cbb88d on the left wrist"
+     ],
+     "weapon": "Matchlock of 4 monme, 125 cm long, eight-sided barrel #35322f, dark oak stock #4f3020 without butt, brass lock",
+     "other": [
+      "Sword in a vermilion scabbard with silver bands #b9bcbd"
+     ],
+     "fights": "Steps between the spears, fires from the cheek, steps back behind them to load",
+     "moves": "musket",
+     "condition": "New and polished, powder black on the thumb only"
+    }
+   ]
+  },
+  "BO": {
+   "name": "Kunikuzushi",
+   "year": 1586,
+   "line": "'Destroyer of Provinces': a bronze gun from Portuguese Goa. In the winter of 1586 its thunder helped to save the island castle of Usuki from the Shimazu.",
+   "basis": "documented",
+   "known": "The gun survives in the Yushukan museum, Tokyo: 280 to 290 cm long and 9 to 9.5 cm in the bore (sources differ), bronze, cast in Goa, bought by Otomo Sorin in 1576; replica in Usuki Park. Its use in the defence of Usuki castle, then an island called Nyujima, is told by the Kyushu war chronicles. The reference picture is a European iron gun of 1410 and must not be copied. Reconstructed: the low timber carriage, the spare chambers, the dress of the crew (trousers called karusan, from Portuguese calcao, were worn in Kyushu at that time).",
+   "sources": [
+    "Original gun, Yushukan, Tokyo (photograph on Wikimedia Commons)",
+    "Japanese Wikipedia, article on breech-loading furanki guns: length, bore, origin, 1576 and 1586",
+    "Otomo Kohaiki, chronicle of the Otomo house [from memory, not opened]"
+   ],
+   "picture": {
+    "file": "File:Oda Nobunaga swivel breech loading gun.jpg on Wikimedia Commons",
+    "licence": "CC BY-SA 3.0",
+    "author": "Uploadalt",
+    "why": "The large bronze breech-loader in the Yushukan, Tokyo, taken to be the Kunikuzushi (its uploader calls it a gun of Oda Nobunaga); the present picture shows a European iron gun of 1410"
+   },
+   "machine": {
+    "type": "Portuguese bronze breech-loading cannon (furanki) on a Japanese timber carriage",
+    "size_m": [
+     3.6,
+     1.3,
+     1.2
+    ],
+    "shape": [
+     "Muzzle: short bell with a thick dark ring, bore 9.5 cm, small bead sight on top",
+     "Round barrel 1.6 m long, swelling gently to the rear, one flat ring moulding at mid length",
+     "Two round loop handles side by side on top, just in front of the trunnions",
+     "Trunnions held by a forged iron fork whose spike stands in a socket of the carriage beam, so the gun swings and tips",
+     "Breech: an open box 80 cm long with thick walls, four pointed ear-like fins standing up at its corners, raised leaf scrolls cast on the sides, a square wedge hole through both walls, a loose iron ring on each side",
+     "In the box the powder chamber, a bronze tankard 45 cm long with a handle, locked by an oak wedge",
+     "Tail: stepped cone, then a straight iron tiller 55 cm long with which one man aims",
+     "Carriage: two squared camphor beams 2.4 m long with cross-pieces, iron straps and nails, on four solid wooden disc wheels 45 cm across, two hemp drag ropes",
+     "In front three rice-straw bales filled with earth; beside it two spare chambers in a wooden tub and a small heap of iron and stone balls"
+    ],
+    "colours": [
+     "bronze, brown where touched #7a5f38, green-grey in all hollows #5f7a68",
+     "iron fork, tiller and straps #35312f",
+     "camphor wood #7b5a3a",
+     "straw bales #bfa267",
+     "hemp rope #c3b189"
+    ],
+    "marks": [
+     "No crest on the gun",
+     "White banner 40 x 160 cm on a bamboo pole with the black crest of the Otomo (daki-gyoyo): two broad curved leaves that rise from one base and close to a ring"
+    ],
+    "weapons": [
+     "Ball of about 3 kg, or a load of small balls and scrap; three filled chambers give three quick shots"
+    ],
+    "condition": "Sea air: green in the corners, powder black round muzzle and breech, wedge splintered, wheels muddy",
+    "crew": "gun captain at the tiller, helper with a chamber (see figures)",
+    "base": "Portuguese bronze breech-loading swivel gun (berco, large)"
+   },
+   "figures": [
+    {
+     "role": "gun captain",
+     "people": "Japanese (Bungo, Kyushu)",
+     "sex": "m",
+     "age": 41,
+     "build": "strong",
+     "skin": "#c39368",
+     "face": "heavy brows, right one singed, burn scar on the cheek",
+     "hair": "pate shaved, topknot bound with white cord",
+     "beard": "full short black beard",
+     "head": "Twisted white cotton headband #ddd6c5, knot in front",
+     "upper": [
+      "Sleeveless surcoat (jinbaori) of Portuguese scarlet wool #9e2b25, hip long, black collar, closed with two flat brass buttons #b08a3e",
+      "Under it a plain black lacquered cuirass #1b191a, seen at neck and sides",
+      "Quilted winter jacket of grey-blue cotton #5b6a7a, sleeves rolled to the elbow"
+     ],
+     "lower": [
+      "Karusan trousers of brown cotton with ochre stripes #6e5138 / #a98247, baggy, closed by a band below the knee",
+      "Hemp leg wraps #b8a981"
+     ],
+     "feet": "Smoked-leather tabi #8c6a3f and straw sandals",
+     "gear": [
+      "Cow-horn priming flask on a red cord",
+      "Wooden mallet and iron pricker in the belt for wedge and vent"
+     ],
+     "weapon": "Linstock: oak staff 1.2 m with a brass fork and glowing slow match #e0672a",
+     "other": [
+      "Short sword in a black scabbard at the left"
+     ],
+     "fights": "Sights along the barrel, swings it with the tiller, lights the vent at arm's length",
+     "moves": "gun_crew",
+     "condition": "Soot on hands and beard, salt spots on the red wool"
+    },
+    {
+     "role": "helper with powder chamber",
+     "people": "Japanese (Bungo, Kyushu)",
+     "sex": "m",
+     "age": 19,
+     "build": "lean",
+     "skin": "#c89a70",
+     "face": "young, cheeks blown out with effort",
+     "hair": "pate freshly shaved, short topknot",
+     "beard": "none",
+     "head": "Iron war hat, flat cone 36 cm, rust-brown lacquer #5a3024, white crest of two embracing leaves 8 cm #ddd6c5 in front",
+     "upper": [
+      "Short jacket of undyed hemp #cdbf9e, sleeves tied back with a white cord",
+      "Simple cuirass of iron bands, rust-brown lacquer #5a3024, dark blue lacing #233252"
+     ],
+     "lower": [
+      "Short trousers of dull green hemp #55614a, bare knees",
+      "Hemp leg wraps #b8a981"
+     ],
+     "feet": "Bare feet in straw sandals #b79a5c",
+     "gear": [
+      "Leather bag with priming powder at the belt",
+      "Rammer with sheepskin head, 1.8 m, leaning on the carriage"
+     ],
+     "weapon": "Bronze powder chamber #7a5f38, 45 cm long, about 15 kg, carried by the handle and against the hip",
+     "other": [],
+     "fights": "Knocks out the wedge, lifts out the smoking chamber, drops in the next one",
+     "moves": "gun_crew",
+     "condition": "Sweat-dark collar, black fingers, knees muddy from kneeling"
+    }
+   ]
+  },
+  "CA": {
+   "name": "Red Seal Ship",
+   "year": 1634,
+   "line": "Half junk, half galleon: under the shogun's red seal such ships carried silver from Nagasaki to Vietnam and Siam and came home with silk and deerskins, until all voyages were forbidden in 1635.",
+   "basis": "documented",
+   "known": "Copy of the votive painting of Suetsugu Heizo's ship, dated Kan'ei 11 (1634), and the museum model in our picture, made after it. Cut of the sails, rails, flags and fore gallery as painted; the brown of the mat sails (pale grey-green in the old painting) and the white lower hull as on the model. Length and beam are estimated from the usual 500 tons and 200 people; the deck guns are assumed (not clearly seen in the painting).",
+   "sources": [
+    "Votive painting of the Suetsugu ship, 1634, copy in Nagasaki (Wikimedia Commons)",
+    "Scale model of the Suetsugu ship (the reference picture)",
+    "Japanese Wikipedia, article on red seal ships: 500-750 tons, on average 236 people"
+   ],
+   "picture": {
+    "file": "File:Japanese Red Seal Ship Shuinsen 1634.png on Wikimedia Commons",
+    "licence": "public domain",
+    "author": "unknown, 1634",
+    "why": "Shows the same ship in colour with all flags, sails and people"
+   },
+   "machine": {
+    "type": "Red seal merchant ship of Suetsugu Heizo, Nagasaki (junk hull with galleon stern and topsails, about 500 tons)",
+    "size_m": [
+     46.0,
+     9.0,
+     38.0
+    ],
+    "shape": [
+     "Bowsprit rising at 35 degrees with a small square white spritsail bellying below it",
+     "Fore gallery: a cage that juts out on both sides of the flat bow, vermilion posts and lattice, below and above it carved green panels with gold scrolls; two or three men look out of it",
+     "Foremast with a tall junk sail of bamboo matting, 13 battens, serrated edges, and above it a square topsail of white cloth",
+     "Long low waist, deck line curving like a banana, with a double vermilion railing all along and three lattice bay windows with small dark roofs on each side",
+     "Mainmast, thickest and tallest, with the largest mat sail (10 x 16 m, 14 battens) and a white topsail",
+     "Mizzen mast leaning a little back with a white lateen sail on a long yard, sheets led to the stern",
+     "Stern rising in two steps to a high poop; on it a roofed gallery, dark roof, vermilion rail, green panels",
+     "Big rudder hanging behind the stern on ropes, pierced with slits, half out of the water",
+     "Rounded hull, keel line strongly curved, a white rubbing strake dividing tan planks above from the white lower hull"
+    ],
+    "colours": [
+     "planking above water, oiled reddish tan #b5825c",
+     "lower hull white with lime and oil #d9d4c6",
+     "railings, lattices, gallery frames vermilion #a8321f",
+     "carved panels green #4c6f5c with gold scrolls #c69a3c",
+     "mat sails of woven bamboo, weathered grey-brown #8c7a5c, battens dark brown #55483a",
+     "cloth sails #ddd3bd, masts grey-brown #6d6257, deck #b49b70"
+    ],
+    "marks": [
+     "Great stern flag, white, 4 x 3 m, with vermilion border and wavy vermilion ring round the black character 平 (for Heizo)",
+     "Red swallow-tailed pennants with a white field and a black ring mark on fore and main mast",
+     "Ship's boat, red with a red awning, towed or rowed alongside"
+    ],
+    "weapons": [
+     "Six light bronze guns behind the railing (assumed)",
+     "Matchlocks, bows and spears in the stern cabin"
+    ],
+    "condition": "Ready for the voyage to Tonkin: fresh lime below, new mats, salt streaks under the scuppers",
+    "crew": "About fifteen of 200 people: sailors in short blue jackets #35507a, two of them sitting on the yards as in the painting, merchants in long robes under the stern roof, a Portuguese pilot in black with a broad hat at the mizzen",
+    "base": ""
+   }
+  },
+  "FR": {
+   "name": "Atakebune",
+   "year": 1635,
+   "line": "The shogun's floating castle Atakemaru: a gilded dragon, a copper skin, 100 oars and 200 rowers. Too costly to keep, it was broken up in 1682.",
+   "basis": "documented",
+   "known": "Length 47.4 m, beam 16.2 m, copper plates 3 mm thick, 100 oars with two men each, dragon's head of three ken (5.5 m), two decks of fighting house and a two-storey tower at the bow are recorded. The look follows our picture, a 19th-century painting in the album Goshibune-zu, which is partly imagination. Assumed: height, loopholes, guns and oar slot (after other atakebune on battle screens). It never fought, it was a show of power.",
+   "sources": [
+    "Goshibune-zu, 19th-century ship album (the reference picture)",
+    "Ishii Kenji, Study of the giant ship Atakemaru, Kaijishi Kenkyu 22, 1974 (as used in the Japanese Wikipedia)",
+    "Atakebune on the Hizen Nagoya Castle screen, about 1593 [from memory, not opened]"
+   ],
+   "machine": {
+    "type": "Atakebune, oared castle ship of Shogun Tokugawa Iemitsu, the largest ever built",
+    "size_m": [
+     47.4,
+     16.2,
+     22.0
+    ],
+    "shape": [
+     "Bow: dragon's head and neck of carved wood, 5.5 m long and additional to the hull length: gilded scales, open jaws, red tongue, white eyes, long metal whiskers, red and gold flames round the neck where it meets the stem",
+     "Hull broad and heavy, straight raked stem, five wide strakes sweeping up to the stern, sheathed with small overlapping copper plates",
+     "Low slot between hull and upper works with fifty sculling oars on each side, the blades slanting back into the water",
+     "Fighting house (yagura) like a long box over the whole hull, 4 m high and a little wider than it, its top edge rising in a curve towards the stern; two rows of small square loopholes, wider gun ports in the bow wall",
+     "On each side dark blue cloth panels with five large white hollyhock crests, 2 m across",
+     "Just behind the bow a two-storey tower 7 m high: vermilion posts, dark lattice windows between white plaster panels, blue-grey tiled roofs with turned-up corners, a pair of gilded dolphins (shachihoko) on the ridge",
+     "Open upper deck with vermilion railings, short stairs, benches under red felt, racks with bows and spears",
+     "Row of tall standards along the middle, from the bow: a pole with three dark red balls one above the other and a white horsehair tuft, a pole with the black sign 大 three times one above the other, two poles with a small dark red gourd and white tuft, three poles with black cross-shaped heads, and behind the tower a dark red bell-shaped umbrella with a white tuft",
+     "Stern: long cabin with sloping roof, two sheaves of lances in red sheaths leaning out like feathers, a white carved beast's head at the corner, and the square rudder blade, 5 m high, hanging free behind"
+    ],
+    "colours": [
+     "upper works and wales, purple-brown lacquer #3a2532",
+     "copper sheathing #7d4630, green at the seams #5f7a68",
+     "cloth panels dark blue #1f2a52 with crests #e6e0d0",
+     "railings, posts, standards vermilion #a8321f",
+     "dragon gold #b98d35 with red flames #9c2c22",
+     "tower walls #e4dfd2, roofs blue-grey #3b4c66",
+     "deck planks #a98a5e"
+    ],
+    "marks": [
+     "Tokugawa hollyhock (three heart-shaped leaves in a ring, tips meeting in the middle), five on each side",
+     "Dark blue flag at the stern with the white sign む (mu) of admiral Mukai Shogen",
+     "One white flag with the hollyhock crest in red near the bow; four white flags with the red sun disc at the stern"
+    ],
+    "weapons": [
+     "Three heavy wall guns (o-zutsu) in the bow ports",
+     "Matchlocks and bows at about 60 loopholes on each side"
+    ],
+    "condition": "Lacquer and gold fresh for the shogun's visit off Shinagawa in 1635, weed only at the waterline",
+    "crew": "Ten men in dark blue jackets with white crests at the standards, two officers in stiff shoulder robes (kamishimo) before the tower; the 200 scullers stay hidden",
+    "base": ""
+   }
+  },
+  "PR": {
+   "name": "Wokou Raider",
+   "year": 1558,
+   "line": "Fast boats, bare legs, two-handed swords: for two centuries the wokou were the terror of the Chinese coast. By the 1550s most of them were Chinese themselves.",
+   "basis": "documented",
+   "known": "The Wako-zukan scroll (University of Tokyo) shows the men: small boats, bare legs, half-shaved heads, bows and long swords, a banner that infrared pictures date to Koji 4 (1558). The Chinese coast-defence book Chouhai Tubian (1562) describes Japanese boats: low, flat-bottomed, one mat sail on the middle mast, oars, weak in high seas, and leaders who signal with folding fans. Both are quoted from memory, neither was opened for this sheet. Hull lines and size are guessed after small Japanese sekibune. Our picture is an 18th-century painting of a sea fight.",
+   "sources": [
+    "Wako-zukan, Historiographical Institute, University of Tokyo [from memory, not opened]",
+    "Zheng Ruozeng, Chouhai Tubian, 1562 [from memory, not opened]",
+    "Japanese small warships (kobaya, sekibune) in 17th-century ship albums [from memory, not opened]"
+   ],
+   "machine": {
+    "type": "Japanese raiding boat of the wokou (small sekibune, called a bahan ship)",
+    "size_m": [
+     17.0,
+     3.6,
+     11.0
+    ],
+    "shape": [
+     "Sharp raked stem made of one heavy timber, standing 1 m above the rail, its tip painted black",
+     "Low, slim, flat-bottomed hull of four wide cedar planks with hard edges, seams black with pitch, hardly 90 cm above the water",
+     "Cross beams sticking out 50 cm beyond both sides carry an oar rail with eight long sculling oars on each side, worked standing",
+     "Row of loose wooden shields, 140 x 45 cm, along both rails, some with a black ring, with gaps for the archers",
+     "One mast amidships that can be laid down, with a square sail 5 x 6.5 m sewn from nine straw-mat strips, patched, on a bamboo yard",
+     "Open floor with rice bales, water tub, iron grapnels and two bamboo boarding ladders",
+     "Loot behind the mast: blue-white porcelain packed in straw, bolts of red and yellow silk, a black Chinese chest",
+     "Raised stern platform with leader and conch blower; high narrow rudder in the open notch of the stern"
+    ],
+    "colours": [
+     "weathered cedar #8d7252, pitch seams #25221f",
+     "straw-mat sail #b79c63 with darker patches #8f7a4e",
+     "shields grey wood #9a8c74 with rings #1e1c1b",
+     "banner white #dcd5c3",
+     "loot: silk red #a23a2e and yellow #cda042, porcelain #d9dfe2 with blue #2f4c86"
+    ],
+    "marks": [
+     "White banner 50 x 220 cm at the stern with the black signs 弘治四年 (fourth year of Koji, 1558), as on the scroll",
+     "Second, smaller white banner with two black bars at the mast"
+    ],
+    "weapons": [
+     "Long two-handed swords (nodachi), blade 100 cm, hilt 40 cm",
+     "Bows 2.2 m, spears with cross blades, two matchlocks"
+    ],
+    "condition": "Sun-bleached and salt-stained, river mud on the planks, sail patched, shields full of arrow holes",
+    "crew": "Fourteen men, the heart of the model: bare legs, white loincloths #d8d0bd, short open jackets in indigo #2c4063, hemp #cdbf9e and faded red #8f4436; half-shaved heads with small topknots, some with headbands; three wear a black breastplate; the leader aft gives signals with an open gold fan with a red disc, one man blows a conch; two are Chinese with full hair buns and long blue trousers. Skin #b98658",
+    "base": ""
+   }
+  },
+  "M1": {
+   "name": "Ikki Farmer",
+   "year": 1574,
+   "line": "Monks and farmers held the river islands of Nagashima against Oda Nobunaga through three campaigns, many with nothing but a straw coat and a bamboo spear.",
+   "basis": "extrapolated",
+   "known": "Straw coat, sedge hat, bamboo spear and straw-mat flag are the famous signs of Japanese peasant risings, but well recorded only for the 18th-19th century; for the leagues (ikki) of the 1570s there are mostly texts. Hat, coat and patched hemp after medieval picture scrolls. Our choice: the old belly armour picked up on a battlefield, and the two signs 一味 ('of one mind', from the oaths of such leagues) on the mat. The reference picture shows only an army servant.",
+   "sources": [
+    "Shincho Koki, chronicle of Oda Nobunaga: Nagashima campaigns of 1571, 1573 and 1574 [from memory, not opened]",
+    "Zohyo Monogatari (servants and farmers in the field) [from memory, not opened]",
+    "Straw coats and rising banners of the Edo period in Japanese local museums [from memory, not opened]"
+   ],
+   "figures": [
+    {
+     "role": "rice farmer of the Nagashima league",
+     "people": "Japanese (Ise province)",
+     "sex": "m",
+     "age": 44,
+     "build": "lean",
+     "skin": "#b5825a",
+     "face": "deep furrows, sunburnt neck, two front teeth missing, stubborn look",
+     "hair": "unkempt topknot, stubble on the once shaved pate, grey streaks",
+     "beard": "a week of grey-black stubble",
+     "head": "Sedge hat (sugegasa), low cone 48 cm wide #b89b5e, frayed rim, hemp chin cord; under it a white cotton band #d8d2c0",
+     "upper": [
+      "Shaggy raincoat (mino) of rice straw #b39455 in two tiers, from the neck to mid-thigh, open in front, plaited cord at the throat; stalks stick out 10 cm at the shoulders",
+      "Short work jacket of hemp, once indigo, now #5a6a7d, two brown patches #7a5a3c, sleeves tied up, forearms bare",
+      "Old belly armour (haramaki) of rust-brown lacquered scales #5b3428, half of its dark blue laces gone, seen where the straw coat opens"
+     ],
+     "lower": [
+      "Hemp loincloth #cdbf9e, thighs and knees bare under the jacket",
+      "Leg wraps woven of rush #a08a52, tied round the calves"
+     ],
+     "feet": "Bare feet in worn straw sandals #a58f5a, mud over the ankles",
+     "gear": [
+      "Straw-mat banner on his back: green bamboo pole 2.8 m, stuck in the rope belt and tied to a cord across the chest, leaning a little backwards so that it clears the hat rim, mat 70 x 150 cm #bfa268 hanging from a cross stick, two big black brush signs 一味 one above the other",
+      "Sickle with a 25 cm blade in the rope belt behind",
+      "Gourd flask and rice balls in a bamboo sheath at the hip"
+     ],
+     "weapon": "Bamboo spear (takeyari), 2.7 m long, 4.5 cm thick, fresh yellow-green #8b9a4c, the point cut off slantwise over 25 cm, scorched brown and oiled",
+     "other": [],
+     "fights": "Bursts out of the reeds and thrusts low with both hands, uses the shaft as a staff",
+     "moves": "spear",
+     "condition": "Wet and muddy to the knee from the paddy dikes, straw dark with rain at the lower edge"
+    }
+   ]
+  },
+  "LI": {
+   "name": "Shogunate Denshutai",
+   "year": 1868,
+   "line": "Gamblers, palanquin bearers and firemen of Edo, drilled by French officers with French commands. The shogun's best men did not give up until June 1869.",
+   "basis": "documented",
+   "known": "Colour print of 1867 (our picture is a detail): white cap covers with black peaks and neck cloths, black jackets, red sashes under a brown belt, red trouser stripe, long rifles with fixed bayonets. The recruits, their minimum height of 158 cm and the French commands are recorded. Sources differ on the rifle, Enfield or Chassepot; we take the Chassepot, a gift of Napoleon III. Guessed: number of buttons, gaiters, blanket roll, tattoo.",
+   "sources": [
+    "Anonymous Japanese print of the shogunate's French-style troops, 1867 (the reference picture)",
+    "Japanese Wikipedia, article Denshutai: recruits, strength, battles",
+    "Drawings by Lieutenant Jules Brunet of the French military mission, 1867 [from memory, not opened]"
+   ],
+   "figures": [
+    {
+     "role": "private of the 2nd Denshutai battalion at Utsunomiya, May 1868",
+     "people": "Japanese (Edo)",
+     "sex": "m",
+     "age": 29,
+     "build": "strong",
+     "skin": "#cb9c73",
+     "face": "broken nose, cocky grin, the blue scales of a fireman's dragon tattoo #3c5264 end at his right wrist",
+     "hair": "topknot cut off, rough short hair",
+     "beard": "none",
+     "head": "French kepi, dark blue #20273a, under a white cotton cover #e5e0d1 with a neck cloth falling to the shoulders; black patent-leather peak, thin black chin strap",
+     "upper": [
+      "Short tunic of imported wool, a blue so dark that it looks black #1f2330, stand collar 4 cm, one row of seven plain brass buttons, hip long, narrow red piping #a52b27 on collar and cuffs",
+      "White shirt collar edge #e5e0d1",
+      "Red wool sash #a52b27, 30 cm wide, three turns round the waist; over it a brown leather belt 4.5 cm #6a4128 with square brass plate"
+     ],
+     "lower": [
+      "Trousers of the same dark cloth with a red side stripe 2.5 cm, the legs in white cotton gaiters #d9d3c2 laced at the back"
+     ],
+     "feet": "Dark blue tabi #1f2a44 and straw sandals #b79a5c; the stiff French boots hang from the blanket roll",
+     "gear": [
+      "Scarlet blanket #b0332b rolled into a ring from the left shoulder to the right hip, ends tied with hemp cord",
+      "Black leather cartridge box at the right behind, bayonet frog at the left",
+      "Water flask made of a bamboo joint"
+     ],
+     "weapon": "Chassepot needle rifle model 1866, 131 cm, 11 mm: one-piece walnut stock #5e3d26, bright steel barrel, bolt with upright knob; sword bayonet with curved 57 cm blade and brass hilt fixed",
+     "other": [
+      "His own Japanese sword, black scabbard, hilt cord dark green #35483c, stuck through the red sash edge up"
+     ],
+     "fights": "Loads and fires kneeling in open order, bayonet charge at the bugle, at the last the sword",
+     "moves": "line",
+     "condition": "Spring campaign: white cover grey with dust, collar hook open, rain marks on the gaiters"
+    }
+   ]
+  },
+  "CV": {
+   "name": "Meiji Cavalry",
+   "year": 1894,
+   "line": "Small shaggy horses, red breeches, yellow braid: in 1894 Major Akiyama's troopers were the eyes of a brand-new army. Ten years later they stopped the Cossacks.",
+   "basis": "documented",
+   "known": "Regulations of 1886: short braided jacket, madder-red breeches with yellow-green stripe, yellow cap band and yellow braid for the line, red for the Guard. The Murata Type 18 carbine (three bands, no bayonet) went to this war. Trooper's sabre pattern 1886: Australian War Memorial. The collar carried the colour of the arm, for cavalry yellow-green. Guessed: five rows of braid, edge of the saddle cloth. The reference picture is only a portrait of General Akiyama in old age.",
+   "sources": [
+    "Uniforms of the Imperial Japanese Army, English and Japanese Wikipedia (regulations of 1886)",
+    "Australian War Memorial REL/16724, Japanese pattern 1886 cavalry trooper's sword (guard, grip, single ring)",
+    "Japanese Wikipedia, article on the Murata rifle: Type 18 cavalry carbine",
+    "Colour prints of the war of 1894-95 [from memory, not opened]"
+   ],
+   "figures": [
+    {
+     "role": "rider: trooper of the 1st Cavalry Battalion, Liaodong, November 1894",
+     "people": "Japanese",
+     "sex": "m",
+     "age": 23,
+     "build": "wiry",
+     "skin": "#c99a70",
+     "face": "wind-burnt cheeks, narrow alert eyes",
+     "hair": "cropped",
+     "beard": "small dark moustache",
+     "head": "Low peaked cap of dark blue wool #222a3f, yellow band and crown piping #c9a03a, black patent-leather peak, brass five-pointed star 2 cm, chin strap down",
+     "upper": [
+      "Short hussar jacket ('rib coat') of dark blue wool #222a3f reaching the hip: five rows of yellow worsted cord #c9a03a with loops at both ends, three rows of small brass ball buttons, yellow cord along all edges and the back seams",
+      "Stand collar yellow-green #8a9a4a, yellow shoulder cords",
+      "White cotton gloves #ddd8ca"
+     ],
+     "lower": [
+      "Madder-red riding breeches #8e2f2b with a yellow-green side stripe 2 cm, brown leather patches inside the knees"
+     ],
+     "feet": "Black knee boots with steel spurs #8c8f91",
+     "gear": [
+      "Brown leather belt #6a4128 with one long sabre sling at the left hip and a cartridge pouch at the right",
+      "Murata Type 18 carbine across the back, muzzle up at the left shoulder: single-shot bolt action, 11 mm, three barrel bands, walnut stock #6b4328",
+      "Haversack of white canvas at the left"
+     ],
+     "weapon": "Trooper's sabre pattern 1886: lightly curved blade 80 cm with one fuller on each side, small D-guard of sheet steel, chequered wooden grip and chequered steel backstrap; the empty scabbard of blackened steel hangs at the left hip from its single loose ring, 8 cm below the mouth",
+     "other": [
+      "Brown leather sword knot"
+     ],
+     "fights": "Leans forward in the gallop with the sabre at arm's length; dismounts to shoot the carbine",
+     "moves": "rider",
+     "condition": "Frost of a Manchurian November, mud on boots, braid dulled",
+     "mount": {
+      "animal": "horse",
+      "colour": "small Japanese horse of Nanbu blood, 142 cm at the withers, dark bay #4a3022 with black legs, shaggy winter coat, small white star, stiff upright forelock",
+      "tack": [
+       "Brown leather military saddle of French type #5f3d26, dark blue saddle cloth #222a3f with a yellow edge 3 cm",
+       "Bridle with brass rosettes, double reins, rope halter round the neck",
+       "Rolled dark blue cloak in front of the saddle; behind it forage net, mess tin and a leather case with two spare shoes"
+      ],
+      "armour": "",
+      "tail": "long, black, cut square at the hocks, mud at the ends"
+     }
+    }
+   ]
+  },
+  "CU": {
+   "name": "Takeda Red Horse",
+   "year": 1573,
+   "line": "A whole company in vermilion, down to saddle and whip: when Yamagata's red horsemen came over the snow of Mikatagahara, the future shogun fled for his life.",
+   "basis": "documented",
+   "known": "Chronicles (Koyo Gunkan) say that the companies of Obu Toramasa and after him Yamagata Masakage wore nothing but red, saddle, stirrups and whip included. His black banner with the white bellflower is on the Nagashino screens. Red armours survive from the Ii 'red devils', who took the custom over from the Takeda. Snow at Mikatagahara, 25 January 1573, is told by chronicles. All this is quoted from general knowledge of the literature. Guessed: this rider's helmet, mask and the crest on his back flag. The reference picture (1878) shows older, 13th-century style armour with a bow.",
+   "sources": [
+    "Koyo Gunkan, chronicle of the Takeda house [from memory, not opened]",
+    "Nagashino battle screens [from memory, not opened]",
+    "Red-lacquered armours of the Ii retainers, Hikone Castle Museum [from memory, not opened]"
+   ],
+   "figures": [
+    {
+     "role": "rider: samurai of Yamagata Masakage's red company",
+     "people": "Japanese (Kai province)",
+     "sex": "m",
+     "age": 34,
+     "build": "strong",
+     "skin": "#c4936a",
+     "face": "only the eyes and the bridge of the nose are free above the mask",
+     "hair": "loosened under the helmet",
+     "beard": "moustache hidden by the mask",
+     "head": "Helmet (kabuto) of ribbed iron plates, vermilion lacquer #a02c20, visor and four-lame neck guard laced in dark blue #22304f, flat gilt horns 28 cm high #c69a3c and between them a small gilt plate with the four diamonds of the Takeda; half mask of iron, vermilion, with a white bristle moustache #dcd6c8",
+     "upper": [
+      "Cuirass of horizontal iron bands, vermilion lacquer #a02c20, spaced cross lacing in dark blue #22304f, gilt hinge plates",
+      "Seven skirt panels with five red lames each",
+      "Small shoulder guards of six red lames",
+      "Sleeves of dark blue brocade #2a3350 with black mail and red splints, red iron hand plates"
+     ],
+     "lower": [
+      "Thigh guards (haidate) of small red plates on dark blue cloth",
+      "Shin guards of red splints, inside of smoked leather #8c6a3f"
+     ],
+     "feet": "Smoked-deerskin tabi #8c6a3f and straw sandals #b79a5c",
+     "gear": [
+      "Back flag: black silk #1c1b1d, 55 x 150 cm, with a white five-petalled bellflower 35 cm, on a red pole 2 m high in the socket of the back plate"
+     ],
+     "weapon": "Horseman's spear 3 m long, vermilion shaft, straight double-edged blade 24 cm, black horsehair tuft below it",
+     "other": [
+      "Long sword hung at the left edge down, vermilion scabbard with gilt fittings #c69a3c",
+      "Short sword in the belt",
+      "Red leather whip at the right wrist"
+     ],
+     "fights": "Rides in with the spear held low in both hands, thrusts, beats down with the shaft, wheels away",
+     "moves": "rider",
+     "condition": "Snow on helmet and shoulders, breath on the mask, scratches down to black undercoat on the lacquer, mud on the shins",
+     "mount": {
+      "animal": "horse",
+      "colour": "Kiso horse, 133 cm at the withers, black-brown #2c211c, thick neck, bushy standing mane, snow on the croup",
+      "tack": [
+       "Wooden saddle (kura) with high arches, vermilion lacquer #a02c20 with gilt rim, over a black bearskin pad",
+       "Open iron stirrups shaped like a shoe with a long foot plate, vermilion inside",
+       "Breast and crupper straps of scarlet silk #b0332b with thick fringes hanging a hand deep",
+       "Bridle of twisted red cotton rope, iron curb bit with round openwork cheek plates, red reins 3 m long"
+      ],
+      "armour": "none, as usual in the field",
+      "tail": "long, tied once with a red cord"
+     }
+    }
+   ]
+  },
+  "FC": {
+   "name": "Armstrong Gun of Boshin",
+   "year": 1868,
+   "line": "Two Armstrong guns of Saga fired from the Kaga estate right across Shinobazu Pond. By the evening of 4 July 1868 the shogun's last men in Edo were beaten.",
+   "basis": "documented",
+   "known": "The gun: photograph of the piece said to have been used at Ueno (our picture), with riveted iron trail and twelve-spoked wheels. Its size is disputed, 12-pounder (3 inch) or 6-pounder (2.5 inch); we build the 12-pounder of 8 cwt, because the barrel in the photograph is roughly one and a half times as long as the wheels are high. Brocade scrap on the arm and black Western jackets: famous photograph of Satsuma men of 1868. The uniform of Saga's gunners is not recorded and follows it. Long yak-hair wigs were worn by officers of the emperor's side; tradition gives black to Satsuma, white to Choshu, red to Tosa, so white for Saga is our choice.",
+   "sources": [
+    "Photograph of the Saga Armstrong gun (the reference picture)",
+    "Photograph 'Satsuma samurai during the Boshin war period', Wikimedia Commons",
+    "Japanese Wikipedia, article on the Armstrong gun: calibres and breech",
+    "Handbooks of the British 12-pounder RBL field gun [from memory, not opened]"
+   ],
+   "machine": {
+    "type": "Armstrong rifled breech-loading field gun, 12-pounder of 8 cwt, bought by the Saga domain",
+    "size_m": [
+     3.7,
+     1.9,
+     1.6
+    ],
+    "shape": [
+     "Slim barrel 2.13 m long built of wrought-iron coils, two visible steps in thickness, plain muzzle, bore 76 mm with many fine grooves",
+     "Thick breech with a square slot on top, in which the vent piece sits, a steel block with a lifting shackle",
+     "Behind it the hollow breech screw, a wide steel ring with a double lever ending in two iron balls",
+     "Brass tangent sight at the right of the breech, small foresight on the trunnion ring",
+     "Upright elevating screw with a flat round hand wheel below the breech, between the trail sides",
+     "Trail of two riveted iron plates that run together to a towing eye, short wooden handspike at the end",
+     "Two wheels 1.52 m high with twelve wooden spokes, thick felloes, iron tyres and heavy hubs",
+     "On the ground an open wooden box with lead-coated shells, a leather bucket and a sponge staff"
+    ],
+    "colours": [
+     "barrel browned iron #2f2b29, bright wear at the screw #9a9c9a",
+     "trail black paint #232323 with rivet heads",
+     "wheels oiled wood #6a4b32 under grey dust",
+     "brass sight #b08a3e",
+     "shells lead grey #77797b with brass fuzes"
+    ],
+    "marks": [
+     "No crest on the gun, only the engraved Elswick number",
+     "Narrow white banner with the black crest of the Nabeshima of Saga (two broad curved leaves closing to a ring) stuck in the ground"
+    ],
+    "weapons": [
+     "76 mm rifled breech-loader, lead-coated shell of about 5 kg, range about 3 km"
+    ],
+    "condition": "Steaming rain of early July: wet barrel, mud to the hubs, powder smoke",
+    "crew": "battery officer and gunner (see figures)",
+    "base": "Armstrong RBL 12-pounder field gun"
+   },
+   "figures": [
+    {
+     "role": "battery officer",
+     "people": "Japanese (Saga, Hizen)",
+     "sex": "m",
+     "age": 33,
+     "build": "average",
+     "skin": "#cd9f77",
+     "face": "narrow, stern, side view towards the target",
+     "hair": "hidden",
+     "beard": "none",
+     "head": "Hood-like wig of long white yak hair (haguma) #dedad0 on a padded cap, falling over brow, ears and down to the shoulder blades, tied under the chin",
+     "upper": [
+      "Black wool tunic of Western cut #1e1d1f, stand collar, one row of six plain brass buttons #b08a3e",
+      "White crepe sash #d9d3c4, 15 cm wide, for the swords",
+      "Scrap of red and gold brocade #a2382a / #c69a3c, 10 x 20 cm, sewn on the left upper arm: sign of the emperor's army",
+      "Thin brown leather strap across the breast with the case of a spyglass"
+     ],
+     "lower": [
+      "Black wool trousers, narrow, with white cotton gaiters #d9d3c2"
+     ],
+     "feet": "Western ankle boots of black leather",
+     "gear": [
+      "Leather map pouch #6a4128 at the right"
+     ],
+     "weapon": "Brass spyglass, drawn out to 60 cm, in the left hand, right arm raised to give the sign to fire",
+     "other": [
+      "Long and short sword in black scabbards, edge up, white hilt cord #cfc9ba"
+     ],
+     "fights": "Watches the fall of the shells across the pond and gives new ranges",
+     "moves": "gun_crew",
+     "condition": "Rain drops in the white hair, tunic wet on the shoulders"
+    },
+    {
+     "role": "gunner with shell",
+     "people": "Japanese (Saga, Hizen)",
+     "sex": "m",
+     "age": 22,
+     "build": "strong",
+     "skin": "#c4936a",
+     "face": "square jaw, calm",
+     "hair": "short topknot",
+     "beard": "none",
+     "head": "Nirayama hat: narrow folded hat of twisted, black lacquered paper cord #1f1d1c, 40 cm long and flat like a folded fan, white crest of two embracing leaves 5 cm in front, white cotton chin cord",
+     "upper": [
+      "Tight-sleeved jacket of black cotton #26252a, left side over right, tied with cords",
+      "Same red and gold brocade scrap #a2382a / #c69a3c on the left upper arm",
+      "Broad belt of white cotton #d9d3c4"
+     ],
+     "lower": [
+      "Narrow black cotton trousers #26252a",
+      "Hemp gaiters #b8a981"
+     ],
+     "feet": "Straw sandals #b79a5c over dark blue tabi",
+     "gear": [
+      "Leather finger stall on the left hand",
+      "Wrench for the breech screw in the belt"
+     ],
+     "weapon": "Lead-coated shell #77797b, 25 cm long, 5 kg, held in both hands before the breech",
+     "other": [
+      "Short sword in the belt behind"
+     ],
+     "fights": "Turns the screw loose, lifts out the vent piece, pushes shell and powder bag through the hollow screw, closes",
+     "moves": "gun_crew",
+     "condition": "Sleeves wet, black hands, mud to the calf"
+    }
+   ]
+  },
+  "RA": {
+   "name": "Shinsengumi",
+   "year": 1864,
+   "line": "The wolves of Mibu: one hot July night in 1864 a handful of them stormed the Ikedaya inn in Kyoto. Their pale blue coats were worn for barely a year.",
+   "basis": "texts",
+   "known": "No coat survives. Eye-witnesses and memoirs speak of pale blue (asagi) coats with white zigzags at the sleeve ends; last seen at the Ikedaya on 8 July 1864, afterwards the men wore black. Iron brow plates and mail shirts are preserved or recorded, the red banner with 誠 as well. Shade, zigzag along the lower hem and the whistle are later tradition or our choice. The reference picture shows Hijikata Toshizo in Western dress in 1869, not the coat.",
+   "sources": [
+    "Memoirs of Nagakura Shinpachi [from memory, not opened]",
+    "Nishimura Kanefumi, Mibu Roshi Shimatsuki, 1889 [from memory, not opened]",
+    "Brow plate of Hijikata Toshizo, Hijikata Toshizo Museum, Hino [from memory, not opened]",
+    "Japanese Wikipedia, article Shinsengumi: coat, banner, armour"
+   ],
+   "picture": {
+    "file": "File:Shinsengumi-Uniformen.jpg on Wikimedia Commons",
+    "licence": "CC BY-SA 3.0",
+    "author": "Michael Reeve (MykReeve), 2004",
+    "why": "Display figures at Kyoto station in the blue coat with white zigzags; the present picture shows only a man in Western dress"
+   },
+   "figures": [
+    {
+     "role": "swordsman of the first unit at the Ikedaya",
+     "people": "Japanese (from the Tama villages near Edo)",
+     "sex": "m",
+     "age": 22,
+     "build": "wiry",
+     "skin": "#d3a57d",
+     "face": "young, concentrated, blood-thin scratch over the cheekbone; not a portrait",
+     "hair": "shaved strip on the pate, high topknot with a long brush, loose strands at the temples",
+     "beard": "none",
+     "head": "Iron brow plate (hachigane) 20 x 6 cm #5a5c5d riveted on a white cotton band #dcd6c6, long ends flying behind",
+     "upper": [
+      "Mail shirt: small black iron rings #35363a sewn on dark cotton, seen at neck and wrists",
+      "Kimono of black cotton #232228, white collar edge",
+      "Thin hemp coat (haori), pale blue-green #7fa8ab, to mid-thigh, wide open in front, tied with a white cord; sleeve ends and lower hem with white zigzag teeth 12 cm high #e6e2d6",
+      "White cotton cord (tasuki) that ties back the wide sleeves and crosses on the back"
+     ],
+     "lower": [
+      "Hakama of grey Kokura cotton #6d6c68 with thin black stripes, side hems pulled up into the belt",
+      "Dark blue leg wraps #1f2a44 with thin iron splints"
+     ],
+     "feet": "Straw sandals #b79a5c over dark blue tabi",
+     "gear": [
+      "Whistle on a cord at the breast"
+     ],
+     "weapon": "Katana with 73 cm blade, shallow curve, bright steel #b9bcbe with misty edge line, round iron guard, hilt wrapped in dark brown cord #3b2a22, held in both hands",
+     "other": [
+      "Black lacquered scabbard and short sword (wakizashi, blade 45 cm) in the belt, edge up"
+     ],
+     "with": "White paper lantern with black 誠 and a red zigzag band on a short pole, set down beside him",
+     "fights": "Guard of the Tennen Rishin school: point at the enemy's eyes, a hard two-handed thrust, then a cut",
+     "moves": "two_hand",
+     "condition": "Summer night fight: sweat, left sleeve slit open, dark splashes on the pale coat, sandals tied with extra cord"
+    }
+   ]
+  },
+  "IR": {
+   "name": "Kōtetsu",
+   "year": 1869,
+   "line": "Built in Bordeaux for the Confederates, bought by the shogun, sailed for the emperor. At Miyako Bay in 1869 swordsmen leapt on her deck and met a Gatling gun.",
+   "basis": "documented",
+   "known": "Photograph of the ship as CSS Stonewall (our picture) and her data: 56.9 m overall with ram, beam 9.9 m, draught 4.3 m, brig rig, two screws, two rudders. In 1869 one of the two 70-pounders had been landed; two 6-pounder Armstrongs, four 4-pounders and a Gatling gun were added. Battle of Miyako Bay, 6 May 1869. Assumed: black hull, colour of funnel and masts, height, dress of the sailors.",
+   "sources": [
+    "Photograph of CSS Stonewall / Kotetsu (the reference picture)",
+    "Wikipedia, Japanese ironclad Kotetsu",
+    "Photographs at Washington Navy Yard, 1865 [from memory, not opened]"
+   ],
+   "machine": {
+    "type": "French-built ironclad ram, ex Sphinx, Stader and CSS Stonewall, first armoured ship of Japan",
+    "size_m": [
+     56.9,
+     9.9,
+     28.0
+    ],
+    "shape": [
+     "Long ram bow: an armoured beak running out just above and below the water like a plough, 4 m ahead of the deck",
+     "Armoured gun house filling the whole bow, rounded in front and higher than the deck, with three ports: one ahead, one on each side; catheads and anchors beside it",
+     "Hull with strong tumblehome, much wider at the water than on deck, belt of bolted iron plates along the waterline, low bulwarks",
+     "Foremast just behind the gun house, with a platform (top) half way up and two crossed yards as in the photograph, tarred shrouds with ratlines",
+     "One tall thin funnel between the masts, with steam pipe and four stays",
+     "Main mast of the same build with two crossed yards and a gaff for the flag; two boats on davits on each side, one skylight and deck hatches",
+     "Low oval armoured turret behind the main mast, fixed, with a port on each side",
+     "Flat overhanging stern with two rudders under it",
+     "On the open deck amidships the Gatling gun: six barrels in a brass-ended bundle on a wheeled wooden carriage"
+    ],
+    "colours": [
+     "hull and upperworks black #23272a, thin white line at the deck edge #cfcbbf",
+     "copper sheathing under water #8a4b2d",
+     "funnel black #1d1e1f with a brown rust ring #6b3f2a",
+     "lower masts oiled pine #b98a55, yards black, sails furled #d6ccb4",
+     "deck #b59a6e",
+     "gun house inside white #d8d4c8"
+    ],
+    "marks": [
+     "White flag with the red sun disc at the gaff #b3202c",
+     "Small red pennant at the main mast"
+    ],
+    "weapons": [
+     "One 10-inch 300-pounder Armstrong muzzle-loader in the bow gun house",
+     "One 70-pounder in the after turret",
+     "Two 6-pounder Armstrong and four 4-pounder guns, one Gatling gun on deck"
+    ],
+    "condition": "Salt-grey sides, rust streaks under the anchor and along the armour bolts, coal dust round the funnel",
+    "crew": "Eight sailors in short dark blue jackets and white trousers with small swords, two at the Gatling gun; an officer in a black coat with two swords at the main mast",
+    "base": ""
+   }
+  },
+  "M2": {
+   "name": "Shizoku of Satsuma",
+   "year": 1877,
+   "line": "The new army took their swords, their pay and their rank. So the samurai of Satsuma followed Saigo Takamori, and on 24 September 1877 the last of them charged.",
+   "basis": "documented",
+   "known": "Prints of 1877 (our picture), newspaper drawings and photographs of Satsuma men: mostly kimono, hakama, white crepe sash and headband, a few Western jackets, Enfield and Snider rifles, hardly any ammunition left by late summer. Plain Satsuma sword mountings with long hilt and very small guard survive in number. The prints dress the rebels far too richly in brocade. Guessed: the exact cloths of this man and his captured cartridge pouch.",
+   "sources": [
+    "Nagashima Mosai (Yoshitora), The Battle of Shiroyama, 1877 (the reference picture)",
+    "Le Monde Illustre and Illustrated London News, 1877 [from memory, not opened]",
+    "Satsuma-style sword mountings, Reimeikan museum, Kagoshima [from memory, not opened]"
+   ],
+   "figures": [
+    {
+     "role": "former samurai at Shiroyama hill, Kagoshima",
+     "people": "Japanese (Satsuma, Kyushu)",
+     "sex": "m",
+     "age": 38,
+     "build": "strong",
+     "skin": "#bf8f64",
+     "face": "thick straight brows, large eyes, hollow cheeks after seven months of war",
+     "hair": "grown long, tied back in a short tail, first grey at the temples",
+     "beard": "ten days of black stubble",
+     "head": "White cotton headband #ddd7c7, 5 cm wide, sweat-stained, knotted behind",
+     "upper": [
+      "Kimono of Satsuma splash-weave cotton, deep blue #25335a with rows of small white crosses #cfd3d6, the right sleeve slipped off for the sword arm, showing a white cotton undershirt #d9d4c6",
+      "Broad soft sash (heko-obi) of white crepe #e1dccd, three turns, ends hanging 40 cm down behind",
+      "White cotton cord (tasuki) over the left shoulder"
+     ],
+     "lower": [
+      "Hakama of grey-brown cotton #6b6256 with darker stripes #3e3a36, side hems pulled up into the sash so that knees and shins are free",
+      "Dark blue leg wraps #1f2a44"
+     ],
+     "feet": "Bare feet in straw sandals #a98d55, one mended with cord",
+     "gear": [
+      "Captured army pouch of black leather with six cartridges on a brown belt",
+      "Cloth roll with rice #8b7d62 tied across the back"
+     ],
+     "weapon": "Snider-Enfield short rifle, .577 inch, 124 cm: walnut stock #5b3a26, two bands, breech block opening to the right, brass butt plate and trigger guard #a98542",
+     "other": [
+      "Satsuma sword at the left, edge up: straight 30 cm hilt wrapped in black leather, very small plain iron guard, black scabbard"
+     ],
+     "fights": "Shoots from behind a stone wall; when the cartridges are gone he raises the sword high at the right shoulder and runs in with a long yell (Jigen school)",
+     "moves": "rifle",
+     "condition": "Hem torn, cuffs burnt, volcanic dust to the knee, dried blood on the leg wrap"
+    }
+   ]
+  },
+  "IN": {
+   "name": "Rikugun Rifleman",
+   "year": 1931,
+   "line": "With its bayonet the Type 38 rifle stood taller than the man who carried it. In September 1931 his regiment took Mukden, and fourteen years of war began.",
+   "basis": "documented",
+   "known": "Clothing rules of 1912 and 1930: tea-brown wool, stand collar, scarlet swallow-tailed collar patches with the regiment's number, scarlet shoulder straps with yellow stars, dark copper buttons, two flapped breast pockets, cap with scarlet band and star. The 29th Infantry Regiment (2nd Division, Sendai) lay at Mukden on 18-19 September 1931 (general knowledge). The picture shows troops in that city from behind, some with early steel helmets.",
+   "sources": [
+    "Japanese and English Wikipedia, uniforms of the Imperial Japanese Army (1912, 1930)",
+    "Photograph, Mukden, 1931 (the reference picture)",
+    "TM-E 30-480, Handbook on Japanese Military Forces, US War Department, 1944 [from memory, not opened]"
+   ],
+   "figures": [
+    {
+     "role": "private first class, 29th Infantry Regiment, Mukden, September 1931",
+     "people": "Japanese (Sendai, north-east)",
+     "sex": "m",
+     "age": 22,
+     "build": "average",
+     "skin": "#cfa077",
+     "face": "round farm boy's face, red cheeks, serious",
+     "hair": "cropped to 3 mm",
+     "beard": "none",
+     "head": "Peaked wool cap, tea-brown #8a7345, scarlet band 4 cm #a8302a, brass five-pointed star 2.6 cm, black leather peak",
+     "upper": [
+      "Wool tunic pattern 1930, tea-brown #8a7345, stand collar, five dark copper buttons #5b4032, two breast pockets with flaps, hip long",
+      "Scarlet swallow-tailed collar patches #a8302a with brass figures 29",
+      "Scarlet shoulder straps, long and narrow, with two yellow stars #d1aa3c"
+     ],
+     "lower": [
+      "Straight wool trousers #857044 bound in spiral puttees #93804f from ankle to knee, held by tapes crossed in front"
+     ],
+     "feet": "Ankle boots of brown pigskin #5d3b25, rough side out, hobnailed",
+     "gear": [
+      "Brown leather belt #6a4128 with two front boxes of 30 cartridges and a larger one of 60 behind",
+      "Calfskin knapsack, brown-white hair outside #7a4f30, rolled overcoat #7d6a42 strapped round it like a horseshoe, mess tin on top",
+      "Aluminium water bottle in web straps at the right, canvas bread bag #a2936a at the left",
+      "Bayonet frog at the left hip with black steel scabbard"
+     ],
+     "weapon": "Arisaka Type 38 rifle, 6.5 mm, 128 cm, very long slim barrel, oiled walnut stock #6b4328, sheet-steel dust cover over the bolt; Type 30 bayonet with hooked guard and 40 cm blade fixed: together 166 cm",
+     "other": [],
+     "fights": "Fires lying with the long barrel resting, works the bolt, goes forward in short rushes with the bayonet fixed",
+     "moves": "rifle",
+     "condition": "Dust of the Manchurian autumn on boots and puttees, tunic buttoned to the throat"
+    }
+   ]
+  },
+  "AT": {
+   "name": "Type 1 AT Crew",
+   "year": 1945,
+   "line": "On 19 April 1945 one hidden gun of this kind at Kakazu Ridge on Okinawa stopped four Shermans with sixteen shots and was never seen.",
+   "basis": "documented",
+   "known": "The action at Kakazu as told in the US Army history, quoted from memory. The gun after the museum piece in our picture and a US intelligence report of the war (barrel 2.53 m, filled tyres without valves, firing plunger in the hub of the elevating wheel); overall measures, late-war cotton uniforms, helmet net and cover, split-toe shoes from general knowledge. Free choice: faces, plants used as cover, which man wears what.",
+   "sources": [
+    "Appleman and others, Okinawa: The Last Battle, US Army, 1948 [from memory, not opened]",
+    "US intelligence report on the Japanese 47-mm antitank gun M-1941, reprinted on lonesentry.com",
+    "TM-E 30-480, Handbook on Japanese Military Forces, 1944 [from memory, not opened]",
+    "Surviving Type 1 47 mm gun, photograph by Max Smith (the reference picture)"
+   ],
+   "machine": {
+    "type": "Type 1 47 mm anti-tank gun (1942)",
+    "size_m": [
+     4.1,
+     1.6,
+     1.1
+    ],
+    "shape": [
+     "Slim barrel 2.53 m long without muzzle brake, only a thin ring at the muzzle, hardly 80 cm above the ground",
+     "Shield of 4 mm steel in two halves riveted together in the middle, with a slot for the barrel that is open below: straight top edge, trimmed upper corners, outer edges running in towards the bottom to clear the wheels; left of the barrel two small sight slits one above the other, an oval hole low on the same half, two hooks above and two eyes below",
+     "Short recoil box under the barrel, breech block sliding sideways; on the left side a straight telescope, a toothed elevating arc and the elevating handwheel with the firing plunger in its hub; no shoulder rest",
+     "Two rubber tyres 75 cm high with deep block tread, filled solid with sponge rubber (no valve), on pressed steel disc wheels",
+     "Two straight trail legs spread wide, each with a spade hammered into the ground",
+     "Position: hollow behind a low wall of grey coral blocks, roofed with pampas grass and a string net",
+     "Wooden box with 47 mm rounds, empty brass cases behind the gun"
+    ],
+    "colours": [
+     "olive khaki #6d6a45 with brushed dark green patches #3f4a32",
+     "tyres #2a2826",
+     "worn steel #7c7d7a",
+     "brass cases #b08d45",
+     "coral rock #b9b2a0",
+     "dry grass #a89a62"
+    ],
+    "marks": [
+     "Small white factory plate on the shield, no unit sign"
+    ],
+    "weapons": [
+     "47 mm L/54, armour-piercing shell 830 m/s, about 15 shots a minute"
+    ],
+    "condition": "White coral dust on everything, paint burnt off at the muzzle ring",
+    "crew": "gunner and loader (see figures)",
+    "base": "Type 1 47 mm anti-tank gun"
+   },
+   "figures": [
+    {
+     "role": "gunner",
+     "people": "Japanese",
+     "sex": "m",
+     "age": 27,
+     "build": "lean",
+     "skin": "#bd8d62",
+     "face": "eye at the telescope, cracked lips, white dust in the brows",
+     "hair": "cropped",
+     "beard": "stubble",
+     "head": "Type 90 steel helmet, olive khaki #6b6a48, small star in front, string net #8a8258 stuffed with pampas grass #a89a62, tied with crossed cotton tapes",
+     "upper": [
+      "Cotton tunic of 1943, faded grey-green #747757, fold-down collar, five plastic buttons, sleeves rolled to the elbow",
+      "Small red rank patch with three yellow stars #a8302a / #d1aa3c on the collar",
+      "Cotton towel #cfcab8 round the neck"
+     ],
+     "lower": [
+      "Cotton trousers #6b6f49, puttees #7f7a55 to the knee"
+     ],
+     "feet": "Split-toe rubber-soled canvas shoes (jika-tabi) #3a3a38",
+     "gear": [
+      "Canvas belt with Type 14 pistol in a clamshell leather holster #6a4128",
+      "Gas-mask bag used for rations"
+     ],
+     "weapon": "Kneels at the left of the Type 1 47 mm gun behind the shield, right eye at the telescope, left hand on the elevating handwheel with the thumb at the firing plunger in its hub, right hand on the traversing wheel",
+     "other": [],
+     "fights": "Waits until the tank shows its side, fires, corrects, fires again",
+     "moves": "gun_crew",
+     "condition": "Knees and elbows white with coral dust, tunic dark with sweat"
+    },
+    {
+     "role": "loader",
+     "people": "Japanese",
+     "sex": "m",
+     "age": 20,
+     "build": "strong",
+     "skin": "#b98658",
+     "face": "square, jaw set, eyes narrowed, looks past the edge of the shield",
+     "hair": "cropped",
+     "beard": "none",
+     "head": "Type 90 steel helmet in a plain khaki cotton cover #8a7f58 with a sewn yellow felt star, crossed cotton chin tapes; no net, no leaves",
+     "upper": [
+      "Long-sleeved collarless cotton undershirt (juban) #c2bda2, three buttons at the neck, open, sleeves pushed above the elbows, back dark with sweat",
+      "Crossed straps #a2936a of the water bottle (right hip) and the bread bag (left hip), brown leather belt #6a4128 over them"
+     ],
+     "lower": [
+      "Cotton breeches #6b6f49 to below the knee, puttees #7f7a55 on the calves"
+     ],
+     "feet": "Split-toe rubber-soled canvas shoes #3a3a38",
+     "gear": [
+      "Aluminium water bottle in a khaki cover",
+      "Type 97 hand grenade at the belt: black grooved iron body #2f2f2d, brass fuze on top"
+     ],
+     "weapon": "47 mm round, 45 cm long, brass case #b08d45 and black shell with white ring, held in both hands before the breech",
+     "other": [],
+     "fights": "Rams the round home with the fist, ducks to the right, grabs the next",
+     "moves": "gun_crew",
+     "condition": "Dust stuck to wet arms, one knee bandaged with a strip of cloth"
+    }
+   ]
+  },
+  "TK": {
+   "name": "Chi-Ha",
+   "year": 1945,
+   "line": "Its number eleven, written in one sign, reads 'samurai'. The 11th Tank Regiment wore it on the turret in its last fight, in the fog of Shumshu in August 1945.",
+   "basis": "documented",
+   "known": "The sign 士 (ten and one, eleven, 'samurai') on the turrets is confirmed by today's 11th tank unit of the Self-Defence Forces, which keeps the tradition. Of the 39 medium tanks on Shumshu 19 still had the old 57 mm turret (Japanese Wikipedia, article on the Type 97); the frame antenna was usual on tanks built before 1943. Size and form after surviving tanks (our picture, which lacks the antenna). Three-colour scheme of 1942 without the older yellow bands. Guessed: exact patches, size of the sign, number on the hull.",
+   "sources": [
+    "Page on unit history, 11th Tank Unit, Japan Ground Self-Defense Force [search result only, page not opened]",
+    "Type 97 Chi-Ha in the Museum of the Great Patriotic War, Moscow (the reference picture)",
+    "TM-E 30-480, Handbook on Japanese Military Forces, 1944 [from memory, not opened]",
+    "Reports on the battle of Shumshu, 18 August 1945 [from memory, not opened]"
+   ],
+   "machine": {
+    "type": "Type 97 medium tank Chi-Ha with 57 mm gun, early turret",
+    "size_m": [
+     5.52,
+     2.33,
+     2.23
+    ],
+    "shape": [
+     "Low riveted hull, nose plate rounded forward over the gearbox with two big bolted hatches, tow hooks, one headlamp in the middle",
+     "Driver's box with visor flap on the tank's right side, ball mount with 7.7 mm machine gun in a half-round bulge on its left side",
+     "Small round turret set a little to the right, sloping walls, short thick 57 mm barrel without muzzle brake",
+     "Horseshoe-shaped tube antenna carried round the turret top on seven short posts, the mark of the type",
+     "Drum-shaped commander's cupola with split hatch on the right half of the turret roof, a flat double hatch for the gunner on the left half; second machine gun in a ball at the left rear of the turret",
+     "Drive wheel in front; six rubber-tyred road wheels on each side, the middle four in pairs with long coil springs lying along the hull; three return rollers; narrow steel track",
+     "Engine deck with louvres; on both rear fenders a long silencer under a mesh cover; tool boxes, spade, jack, spare track links",
+     "Rolled tarpaulin, cut branches of dwarf pine and a small sun flag on a stick at the turret rear"
+    ],
+    "colours": [
+     "dry-grass khaki #8f8152",
+     "earth brown #5b4431",
+     "dark green #45502f, all three in big soft-edged patches",
+     "tracks brown steel #4a4038 with bright wear #85827b",
+     "silencer rust #6e4630",
+     "dwarf pine green #3c4a34"
+    ],
+    "marks": [
+     "White sign 士, 45 cm high, on both turret sides",
+     "White number 27 on the rear plate (guess)",
+     "Yellow metal star 15 cm on the nose plate"
+    ],
+    "weapons": [
+     "57 mm Type 97 gun, L/18",
+     "Two 7.7 mm Type 97 machine guns"
+    ],
+    "condition": "Wet with fog, volcanic mud and torn turf in the running gear, paint scraped by scrub",
+    "crew": "Commander in the open hatch (see figures), the other three inside",
+    "base": "Type 97 Chi-Ha (57 mm turret)"
+   },
+   "figures": [
+    {
+     "role": "tank commander, seen from the waist up in the cupola",
+     "people": "Japanese",
+     "sex": "m",
+     "age": 30,
+     "build": "lean",
+     "skin": "#c99a70",
+     "face": "lean, wet with fog, oil on the chin",
+     "hair": "cropped",
+     "beard": "short moustache",
+     "head": "Padded tank helmet of khaki canvas #8a7a4c with sewn ribs, ear flaps, brass star, goggles with leather rims #4f3524 pushed up",
+     "upper": [
+      "One-piece canvas overall #7d7448, breast pocket, buttoned to the neck",
+      "Leather gauntlets #5a3a26",
+      "Cotton towel #ddd8ca tucked in the collar",
+      "Red collar patch with stars #a8302a / #d1aa3c of the tunic seen at the neck"
+     ],
+     "lower": [
+      "Overall #7d7448, not seen"
+     ],
+     "feet": "Short brown leather boots, not seen",
+     "gear": [
+      "Binoculars on a strap",
+      "Headphone lead hanging from the helmet"
+     ],
+     "weapon": "Type 94 pistol in a leather holster",
+     "other": [
+      "Small red and white signal flags in the left hand"
+     ],
+     "fights": "Gives directions with the flags, ducks into the cupola when shots fall",
+     "moves": "pistol",
+     "condition": "Damp canvas, oil stains, unshaved"
+    }
+   ]
+  },
+  "AR": {
+   "name": "Type 96 Howitzer",
+   "year": 1939,
+   "line": "Shells of thirty kilos, thrown twelve kilometres. In July 1939 batteries like this one duelled with Soviet guns for days over the bare steppe of Nomonhan.",
+   "basis": "documented",
+   "known": "Gun after the howitzer in Romsey (our picture) and two data sheets: bore 149.1 mm, barrel 3.52 m, 4,140 kg, range 11,900 m, elevation 65 degrees with a pit dug under the breech, spoked wheels with solid rubber, tractor-drawn. The 1st Heavy Field Artillery Regiment took this new gun to Nomonhan in July 1939 (after Coox, from memory). Crew dress (undershirts, sun helmets, towels) from general knowledge of that summer's photographs, not copied from one picture; the men are free.",
+   "sources": [
+    "Surviving Type 96, Romsey, England (the reference picture)",
+    "TM-E 30-480, Handbook on Japanese Military Forces, 1944 [from memory, not opened]",
+    "Pacific Wrecks and ww2db, data sheets Type 96 15 cm howitzer [search result only, page not opened]",
+    "A. D. Coox, Nomonhan, 1985 [from memory, not opened]"
+   ],
+   "machine": {
+    "type": "Type 96 15 cm howitzer (1936) in firing position",
+    "size_m": [
+     7.3,
+     2.0,
+     2.4
+    ],
+    "shape": [
+     "Thick round barrel 3.52 m long with a plain raised ring at the muzzle, pointing up at 40 degrees",
+     "Long recoil cradle with riveted sides below the barrel, reaching to half its length",
+     "Tall flat shield with a straight top edge and rounded upper corners, a big round-topped opening for the barrel, a second smaller cut-out for the sight at the left, stays to the axle",
+     "Interrupted-screw breech opening to the right, loading tray",
+     "Two big wheels 1.3 m high with twelve thick spokes and solid rubber tyres 12 cm wide",
+     "Split trail: two long riveted box legs spread wide, each ending in a flat plate with a hammered spade",
+     "Shallow pit dug between the trail legs under the breech, spoil heaped round the gun",
+     "Beside it a stack of five shells on a tarpaulin, brass cartridge cases in wicker tubes, a water bucket"
+    ],
+    "colours": [
+     "olive khaki #6f6b46, sun-faded",
+     "dust of the steppe #b3a27c on the lower half",
+     "tyres #2c2a28",
+     "breech steel #83868a",
+     "shells black #26272a with yellow and red bands, brass cases #b08d45"
+    ],
+    "marks": [
+     "Small white factory plate and gun number on the left trail leg"
+    ],
+    "weapons": [
+     "149.1 mm howitzer, high-explosive shell 31 kg, 3 to 4 shots a minute"
+    ],
+    "condition": "Weeks of firing: paint blistered on the barrel, dust and oil streaks, grass burnt off in front",
+    "crew": "gunlayer and shell bearer of the crew of eight (see figures)",
+    "base": "Type 96 15 cm howitzer"
+   },
+   "figures": [
+    {
+     "role": "gunlayer, corporal",
+     "people": "Japanese",
+     "sex": "m",
+     "age": 28,
+     "build": "lean",
+     "skin": "#b98760",
+     "face": "peeling sunburnt nose, eyes screwed up at the panoramic sight",
+     "hair": "cropped",
+     "beard": "short stubble",
+     "head": "Cloth-covered cork sun helmet (boshobo) #a8976a, wide brim, five-pointed star of yellow metal in front, brown chin tape",
+     "upper": [
+      "White cotton undershirt with short sleeves #d6d1bf, grey with sweat",
+      "Cotton towel #d9d5c6 with a blue stripe round the neck",
+      "Leather sling of a pistol case across the chest"
+     ],
+     "lower": [
+      "Cotton breeches, tea-brown #8f7d50, brown leather belt #6a4128",
+      "Spiral puttees #93804f"
+     ],
+     "feet": "Brown pigskin ankle boots #5d3b25, white with dust",
+     "gear": [
+      "Whistle and small ruler on a cord"
+     ],
+     "weapon": "Sits on the left trail leg, both hands on the elevating and traversing wheels",
+     "other": [],
+     "fights": "Lays the gun, calls 'yoshi!', pulls the lanyard",
+     "moves": "gun_crew",
+     "condition": "Oil to the elbows, dust lines round the eyes"
+    },
+    {
+     "role": "shell bearer",
+     "people": "Japanese",
+     "sex": "m",
+     "age": 23,
+     "build": "strong",
+     "skin": "#b07e55",
+     "face": "broad, teeth clenched under the weight",
+     "hair": "cropped, white cotton band #d9d5c6 round the head",
+     "beard": "none",
+     "head": "White cotton headband #d9d5c6 tied in front, no helmet",
+     "upper": [
+      "Bare chest and arms, sunburnt, a folded towel #d9d5c6 as a pad on the right shoulder",
+      "Identity disc on a cord"
+     ],
+     "lower": [
+      "Cotton breeches #8f7d50 with a dark sweat edge, belt #6a4128",
+      "Spiral puttees #93804f"
+     ],
+     "feet": "Brown ankle boots #5d3b25",
+     "gear": [
+      "Aluminium water bottle in a khaki cover #7d7044 at the hip"
+     ],
+     "weapon": "15 cm shell, 60 cm long, black #26272a with a yellow band and brass fuze, carried on the shoulder with both hands",
+     "other": [],
+     "fights": "Lifts the shell on the tray, rams with the next man, runs back for another",
+     "moves": "gun_crew",
+     "condition": "Sweat streaks through the dust, bruised shoulder"
+    }
+   ]
+  },
+  "BB": {
+   "name": "Yamato",
+   "year": 1941,
+   "line": "Nine guns that threw shells of one and a half tons over 42 kilometres. The largest battleship ever built bore the oldest name of Japan, and sank under bombs and torpedoes in April 1945.",
+   "basis": "documented",
+   "known": "Trial photograph of 20 October 1941 (our picture). Measures, deck details and colours from general knowledge of the literature; model makers should check them against a published plan. State at commissioning, 16 December 1941: four triple 15.5 cm turrets, two of them on the sides, six twin 12.7 cm mounts; the side turrets were replaced by anti-aircraft guns only in 1944. Colours after the grey of Kure Navy Yard. Height is counted from keel to mast top and rounded.",
+   "sources": [
+    "Photograph of the trials, 20 October 1941 (the reference picture)",
+    "J. Skulski, The Battleship Yamato, Anatomy of the Ship [from memory, not opened]",
+    "US Naval Technical Mission to Japan, reports of 1946 [from memory, not opened]"
+   ],
+   "machine": {
+    "type": "Battleship Yamato, as commissioned in December 1941",
+    "size_m": [
+     263.0,
+     38.9,
+     55.0
+    ],
+    "shape": [
+     "Sharp raked stem with a gilded chrysanthemum 1 m across, below the water a huge round bulb",
+     "Deck line in one long wave: high bow, a dip at turret one, a gentle rise to turret two; flush deck, very broad amidships and narrow at both ends",
+     "Steel-plated foredeck with two heavy anchor chains and a V-shaped breakwater, behind it planked deck",
+     "Turrets one and two, the second firing over the first: low, broad, many-sided boxes with three 46 cm barrels of 21 m, white canvas bags at their roots, rangefinder arms 15 m wide sticking out behind",
+     "On the deckhouse behind them a triple 15.5 cm turret; two more on the sides amidships, a fourth behind the mainmast above turret three",
+     "Smooth round tower bridge with rows of windows, narrower than the 'pagodas' of older ships, on top the 15 m rangefinder and the director, signal yards at the sides",
+     "One big funnel leaning back 25 degrees with a domed grating, four searchlights 1.5 m across on platforms on each side",
+     "Round the funnel on two levels six twin 12.7 cm high-angle guns and eight shielded triple 25 mm guns",
+     "Three-legged mainmast leaning back, behind it the small after control tower with a 10 m rangefinder",
+     "Turret three on the after deck, then the aircraft deck one step lower with rails, two catapults, two floatplanes and a lattice crane at the stern"
+    ],
+    "colours": [
+     "hull and upperworks dark neutral grey of Kure Yard #63696c",
+     "under water red-brown #6e2f28, meeting the grey without a black band",
+     "deck planks of hinoki cypress #bfa479, steel decks grey #5d6265",
+     "funnel top black #1f2122",
+     "canvas bags at the guns #d9d5c8",
+     "floatplanes light grey-green #9da391 with red discs"
+    ],
+    "marks": [
+     "Gilded sixteen-petal chrysanthemum on the stem",
+     "Naval flag with sixteen red rays, disc set towards the hoist, at the mainmast gaff"
+    ],
+    "weapons": [
+     "Nine 46 cm L/45 in three triple turrets",
+     "Twelve 15.5 cm L/60 in four triple turrets",
+     "Twelve 12.7 cm L/40 in six twin mounts",
+     "Twenty-four 25 mm and four 13.2 mm guns"
+    ],
+    "condition": "Brand-new, clean paint, white bow wave, light salt haze on the sides",
+    "crew": "About twenty sailors in dark blue winter dress #1f2738 and flat caps: six at the anchor chains, look-outs on the tower bridge, four at the aircraft crane, the rest along the rail",
+    "base": ""
+   }
+  },
+  "SU": {
+   "name": "I-400",
+   "year": 1945,
+   "line": "The largest submarine before the nuclear age carried three folding bombers in a tube on her back, meant for the Panama Canal. The war ended before she struck.",
+   "basis": "documented",
+   "known": "US Navy photograph of the surrendered boat (our picture); dates after her record of movement on combinedfleet.com. Measures and layout from general knowledge of the literature; check them against a published plan. 122 m, 12 m beam, hangar 31 m long and 3.5 m wide, 26 m catapult, three Aichi M6A1 Seiran. Shown in June 1945 at flight training in Nanao Bay with one aircraft ready on the catapult; the false American markings for the raid on Ulithi were painted on only at Ominato on 22 July, so the aircraft has its normal Japanese ones; colour shade of the rubber-like hull coating is approximate.",
+   "sources": [
+    "US Navy photograph of the surrendered I-400, 1945 (the reference picture)",
+    "Combinedfleet.com, record of movement of I-400 (Nanao Bay 5-19 June, Ominato 22-23 July 1945)",
+    "US Naval Technical Mission to Japan, report on Japanese submarines, 1946 [from memory, not opened]",
+    "Aichi M6A1 Seiran, National Air and Space Museum [from memory, not opened]"
+   ],
+   "machine": {
+    "type": "Aircraft-carrying submarine I-400 (Sen-Toku class)",
+    "size_m": [
+     122.0,
+     12.0,
+     15.5
+    ],
+    "shape": [
+     "Long narrow bow, slightly raised, with net-cutter wire and rows of flood holes in the side plating",
+     "Catapult: two rails 26 m long on the foredeck, rising a little towards the bow",
+     "Crane lying in a groove at the left edge of the foredeck, lattice jib, folded down",
+     "Round watertight hangar 31 m long and 3.5 m wide in the middle of the boat, closed in front by a big outward-swinging domed door, here open",
+     "Conning tower beside and above the hangar, shifted to the left, open bridge with wind deflector, two periscopes, trumpet-shaped and ladder-shaped radar aerials, breathing mast",
+     "On top of the hangar three triple 25 mm guns, one before and two behind the bridge, a single one on the bridge",
+     "Behind the hangar a 14 cm deck gun without shield on a low platform",
+     "Very long flat after deck sinking slowly to the water, wire rails, small flagstaff",
+     "Two round hulls side by side make the midship body broad, like a figure eight lying down",
+     "On the catapult a Seiran floatplane, wings spread 12.3 m, long glass canopy, two big floats, a practice bomb under the belly; the tail of a second one with folded wings shows in the hangar door"
+    ],
+    "colours": [
+     "hull and tower dark green-grey #48514f with a dull, rough coating",
+     "deck slats black-brown #2b2826",
+     "below the waterline dark red-brown #5a2c26",
+     "hangar inside white-grey #b9bbb5",
+     "Seiran dark green above #33432f, light grey below #a7aba5, orange-yellow leading edges #d2962e"
+    ],
+    "marks": [
+     "No number (removed in the war)",
+     "Canvas with the red sun disc on the tower rail",
+     "Red discs with thin white ring on the aircraft"
+    ],
+    "weapons": [
+     "Three Aichi M6A1 Seiran with one 800 kg bomb or torpedo each",
+     "Eight 53 cm torpedo tubes in the bow",
+     "One 14 cm L/40 gun, ten 25 mm guns"
+    ],
+    "condition": "Weeks of hard training: coating flaking in patches, salt streaks from the flood holes, rust at the hangar door",
+    "crew": "Six mechanics in green overalls and caps round the aircraft, three look-outs with binoculars on the bridge",
+    "base": ""
+   }
+  },
+  "BI": {
+   "name": "Kawasaki Ki-10",
+   "year": 1938,
+   "line": "The Japanese army's last biplane fighter, built by Kawasaki: open cockpit, wires and struts, wild agility. Over China in 1938 it could still out-turn faster monoplanes.",
+   "basis": "documented",
+   "known": "The unit list calls it 'Nakajima Ki-10'; that is an error, Takeo Doi designed it at Kawasaki (Nakajima lost the competition). Form after the photograph of a Ki-10-II from Kumagaya (our picture): three-blade metal propeller, splayed N-struts, wheels without spats. Colour overall grey-green, red discs on the wings only. The 1st company of the 2nd Air Battalion at Zhangde (Anyang, Henan; old spelling Changte) in March 1938 is named by a profile site, but its fuselage signs are not known to us: red slanting band and white field band are guesses.",
+   "sources": [
+    "Photograph of a Ki-10, Kumagaya (the reference picture)",
+    "R. J. Francillon, Japanese Aircraft of the Pacific War [from memory, not opened]",
+    "Wikipedia, Kawasaki Ki-10 [search result only, page not opened]",
+    "Web search result on Kato Tateo's company at Changte, March 1938 (page itself could not be opened)"
+   ],
+   "machine": {
+    "type": "Kawasaki Ki-10-II (Army Type 95 fighter model 2)",
+    "size_m": [
+     7.55,
+     10.02,
+     3.0
+    ],
+    "shape": [
+     "Long sharp nose for a water-cooled V-12 engine, a row of six exhaust stubs on each side",
+     "Three-blade metal propeller with a small pointed hub cap",
+     "Deep radiator bath under the nose: rounded front opening with narrow horizontal slats, five broad horizontal louvres in each side",
+     "Two fabric-covered wings of unequal span with round tips: the upper 10 m wide, straight and level, the lower much shorter and raised at the tips",
+     "Outward-leaning N-struts, four short struts from the fuselage to the upper wing, crossed bracing wires",
+     "Open cockpit behind the upper wing's cut-out, small flat windscreen, faired headrest running into the back",
+     "Fixed undercarriage of two V-legs with uncovered wheels, tail skid",
+     "Oval fuselage of metal plates in front and fabric behind, round fin and rudder, strutted tailplane"
+    ],
+    "colours": [
+     "overall light grey-green #8f9a86, slightly glossy, fabric parts a shade lighter #99a38f",
+     "propeller front bare metal #b4b7b8, rear of the blades red-brown #5f2e25",
+     "exhaust stains #4b4743",
+     "tyres #2b2927",
+     "struts grey-green, wires steel #8a8d8e"
+    ],
+    "marks": [
+     "Red discs 1.2 m across #b3202c without white edge, on top of the upper wing and below the lower wing, none on the fuselage",
+     "White band 25 cm round the rear fuselage (field sign, guess)",
+     "Slanting red band in front of the tail for the 1st company (guess)",
+     "Small black type inscription on the left of the fin"
+    ],
+    "weapons": [
+     "Two fixed 7.7 mm Type 89 machine guns in the upper nose, firing through the propeller"
+    ],
+    "condition": "Grass airfield: oil film on the belly, yellow dust on wheels and lower wing",
+    "crew": "Pilot in a brown leather helmet #5a3a26 with goggles, fur collar and white scarf",
+    "base": "Kawasaki Ki-10-II"
+   }
+  },
+  "M3": {
+   "name": "Bōkūdan",
+   "year": 1945,
+   "line": "Buckets, padded hoods and bamboo poles against four-engined bombers: in 1945 the women of the neighbourhood watch were told to save cities of wood and paper.",
+   "basis": "documented",
+   "known": "The air-defence corps (Bokudan) proper was merged with the fire brigades into the Keibodan in 1939; in 1945 the neighbourhood groups (tonarigumi) did the work shown here. Padded hoods sewn from old kimono, work trousers (monpe), name tags with blood group, bucket chains, fire beaters and drill with bamboo spears are well known from photographs, museum pieces and memoirs (general knowledge, none opened for this sheet). The picture shows schoolgirls of 1945 learning to shoot. The cloth patterns and the sash of this woman are free, but typical of cotton and meisen silk of the 1930s.",
+   "sources": [
+    "Photograph of the Volunteer Fighting Corps, 1945 (the reference picture)",
+    "Showa-kan National Museum, Tokyo: hoods, monpe, fire beaters [from memory, not opened]",
+    "Edo-Tokyo Museum, objects of the air-raid defence [from memory, not opened]"
+   ],
+   "figures": [
+    {
+     "role": "head of a neighbourhood group, Tokyo, spring 1945",
+     "people": "Japanese",
+     "sex": "f",
+     "age": 41,
+     "build": "woman",
+     "skin": "#d2a47c",
+     "face": "thin, tired, very steady eyes, soot smear on the cheek",
+     "hair": "black with a few grey hairs, parted, tied in a low knot, seen at the brow only",
+     "beard": "none",
+     "head": "Thickly padded air-raid hood (boku-zukin) sewn from an old kimono: plum purple #6f3350 with a cream arrow-feather pattern #d8cdb4, falling over ears and shoulders to the upper arm, tied under the chin with two tapes",
+     "upper": [
+      "Work jacket of dark blue splash-weave cotton #27395c with small white flecks #cdd1d4, crossed left over right, narrow sleeves buttoned at the wrists (rubber was scarce)",
+      "White cloth tag 7 x 10 cm #e2ddd0 on the left breast with name, address and blood group in small black writing",
+      "White sash #ddd8c9, 12 cm wide, from the right shoulder to the left hip, bold black writing 防空 (air defence)"
+     ],
+     "lower": [
+      "Work trousers (monpe) of brown-grey striped cotton #6d6252 / #8b7f69, baggy, gathered at waist and ankles, patch on one knee"
+     ],
+     "feet": "Dark blue split-toe rubber-soled shoes #2a3044",
+     "gear": [
+      "First-aid bag of khaki canvas #8d8059 on a strap, red cross not shown",
+      "Cotton gloves in the belt",
+      "Whistle on a cord"
+     ],
+     "weapon": "Bamboo spear 1.8 m, 4 cm thick, dry yellow bamboo #b3a05a, point cut slantwise and browned over the fire, held with both hands",
+     "other": [],
+     "with": "At her side a zinc bucket #8b9092 with water and, leaning on it, a fire beater: bamboo pole 2 m with a mop of straw ropes #b79f68",
+     "fights": "Short thrusts from the hip as taught in the school yard, awkward but determined",
+     "moves": "spear",
+     "condition": "Washed-out, mended, ash on hood and shoulders"
+    }
+   ]
+  },
+  "MG": {
+   "name": "Type 92 Crew",
+   "year": 1942,
+   "line": "They carried 55 kilos of gun by its own feet over the Owen Stanley mountains. The Australians knew it by ear: slow, hard knocking, 'the Woodpecker'.",
+   "basis": "documented",
+   "known": "Gun body after our picture, which lacks the tripod; tripod, weights and rate of fire from general knowledge. The tripod has sockets in the front legs and a yoke behind for carrying handles, so that two to four men can lift gun and tripod in one piece. The 144th Infantry Regiment of the South Seas Force crossed the Kokoda track in August-September 1942. Net, ferns, malaria and torn clothes from general knowledge of that campaign; the two men are free.",
+   "sources": [
+    "Type 92 heavy machine gun (the reference picture)",
+    "TM-E 30-480, Handbook on Japanese Military Forces, 1944 [from memory, not opened]",
+    "Australian War Memorial, collections on the Kokoda campaign [from memory, not opened]"
+   ],
+   "machine": {
+    "type": "Type 92 heavy machine gun, 7.7 mm, on its tripod",
+    "size_m": [
+     1.45,
+     0.9,
+     0.8
+    ],
+    "shape": [
+     "Barrel with a cone-shaped flash hider in front and narrow cooling rings round its front half",
+     "Second, thicker set of cooling rings round the chamber, the whole body looks like a ribbed insect",
+     "Square receiver; from the left a stiff brass strip with 30 cartridges goes in, on the right it comes out empty",
+     "Two pistol-like grips hanging down behind and spreading outwards, thumb trigger between them",
+     "Short telescope in a bracket at the right of the receiver",
+     "Heavy tripod with two front legs and one rear leg, flat spade feet; tubular carrying handles plugged into the front legs and a U-shaped yoke at the rear leg"
+    ],
+    "colours": [
+     "blued steel #2c2f31, bright edges #777b7d",
+     "tripod khaki-brown paint #6b6340, chipped",
+     "brass strips #b08d45",
+     "wooden grips #5c3b26"
+    ],
+    "marks": [],
+    "weapons": [
+     "7.7 mm, about 450 shots a minute in slow bursts, 55 kg with tripod"
+    ],
+    "condition": "Wet and muddy, fern leaves stuck in the cooling rings",
+    "crew": "gunner and loader (see figures)",
+    "base": "Type 92 heavy machine gun"
+   },
+   "figures": [
+    {
+     "role": "gunner",
+     "people": "Japanese (Kochi, Shikoku)",
+     "sex": "m",
+     "age": 25,
+     "build": "wiry",
+     "skin": "#b9875f",
+     "face": "hollow-cheeked and pale from malaria, sunken eyes, mosquito bites",
+     "hair": "cropped, growing out",
+     "beard": "two weeks of stubble",
+     "head": "Type 90 steel helmet #615f41 with string net #857c55, stuck full of green fern #4f6a35 and vines, crossed cotton chin tapes",
+     "upper": [
+      "Tropical cotton shirt, faded green-khaki #7a7b55, open collar, two breast pockets, sleeves rolled up, dark with sweat",
+      "Brown leather belt #6a4128 with bayonet"
+     ],
+     "lower": [
+      "Tropical half-breeches #7a7b55 ending below the knee, torn on the left thigh",
+      "Puttees #857a52 wound to the knee"
+     ],
+     "feet": "Split-toe rubber-soled canvas shoes #3b3a37, muddy",
+     "gear": [
+      "Leather case of the telescope across the back",
+      "Oil can and barrel tool in a canvas pouch"
+     ],
+     "weapon": "Sits behind the Type 92 on its tripod, both hands on the hanging grips, thumbs on the trigger",
+     "other": [],
+     "fights": "Short knocking bursts of ten, moves the gun by tapping the rear leg",
+     "moves": "mgun",
+     "condition": "Soaked, leeches' blood spots on the puttees, red mud #7a4a34 to the thighs"
+    },
+    {
+     "role": "loader",
+     "people": "Japanese (Kochi, Shikoku)",
+     "sex": "m",
+     "age": 21,
+     "build": "lean",
+     "skin": "#b17f56",
+     "face": "boyish, high cheekbones, eyes on the strip",
+     "hair": "cropped",
+     "beard": "thin fluff",
+     "head": "Cloth field cap #857a52 with yellow star and four neck flaps #948a64 to the shoulders",
+     "upper": [
+      "Sleeveless undershirt #bdb898, torn at the side",
+      "Carrying strap of the ammunition box across the breast #6a4128"
+     ],
+     "lower": [
+      "Tropical half-breeches #7a7b55",
+      "Puttees #857a52, one hanging loose"
+     ],
+     "feet": "Split-toe rubber-soled canvas shoes #3b3a37",
+     "gear": [
+      "Varnished wooden ammunition box #7a5a38 with rope handles, 540 cartridges, open beside him",
+      "Carrying handle of the tripod, a bent steel tube, stuck in the belt behind"
+     ],
+     "weapon": "Brass feed strip with 30 cartridges #b08d45 on the flat hands, guided into the left side of the gun",
+     "other": [
+      "Aluminium water bottle"
+     ],
+     "fights": "Hooks one strip behind the other so that the gun never stops; on the move he takes a front foot of the gun",
+     "moves": "mgun",
+     "condition": "Bandaged shin, mud to the hips, shoulders rubbed raw by the carrying poles"
+    }
+   ]
+  },
+  "SO": {
+   "name": "Teishin Raider",
+   "year": 1944,
+   "line": "In the night of 6 December 1944 the Takachiho paratroopers found each other on Leyte by sound: a flute, a gong, a pigeon whistle, wooden clappers.",
+   "basis": "documented",
+   "known": "US Army report of 1945 on Japanese parachute troops: signals of each company (clappers and flutes for the 2nd and 3rd), Type 100 submachine gun, take-down rifle, pistols, three grenades, demolition charges, compass, Golden Kite badge (the report puts it on the sleeve, Japanese sources on the breast). Photograph of a jumper at Palembang 1942 (our picture) for smock and helmet. From general knowledge: regiment and airstrip, the eight-pocket magazine belt. Guessed: exact green of the smock, that this man wears the belt over it, green face paint.",
+   "sources": [
+    "US War Department, Japanese Parachute Troops, Special Series, 1945",
+    "Tactical and Technical Trends no. 8, 1942, equipment of Japanese parachute troops",
+    "Photograph, Palembang, February 1942 (the reference picture)",
+    "M. H. Cannon, Leyte: The Return to the Philippines, US Army, 1954 [from memory, not opened]"
+   ],
+   "figures": [
+    {
+     "role": "raider of the 3rd Raiding Regiment (Takachiho) on Buri airstrip",
+     "people": "Japanese",
+     "sex": "m",
+     "age": 24,
+     "build": "wiry",
+     "skin": "#c4946b",
+     "face": "streaks of dull green #55603c on cheeks and nose, eyes wide open in the dark",
+     "hair": "cropped",
+     "beard": "none",
+     "head": "Rimless-looking steel parachute helmet, high smooth dome with a tiny peak only in front, dull khaki #6f6c49, three cotton tapes forming a V at each ear, chin strap; two fern leaves in a net",
+     "upper": [
+      "Jump smock of cotton twill, dull green #66704a, long to mid-thigh, front closed with a covered row of snaps, skirts snapped round the thighs, big flat side pockets, darker brush strokes #4a5236",
+      "Collar of a khaki tunic with red rank patch #a8302a seen at the neck",
+      "Golden Kite badge of the parachute troops, yellow thread #cfa63a on a khaki oval, 8 cm wide, on the right breast",
+      "Light khaki gloves #9a8a5e"
+     ],
+     "lower": [
+      "Baggy jump trousers #6b6f49 gathered over the boots, first-aid pocket on the right thigh"
+     ],
+     "feet": "Brown leather jump boots #5d3b25 with thick rubber soles, laced above the ankle",
+     "gear": [
+      "Canvas chest belt with eight tall narrow pockets #8d8059, each with a curved 30-round magazine",
+      "Canvas satchel with a 2 kg demolition charge on the left hip, pull cord hanging out",
+      "Three hand grenades in a pouch on the belt",
+      "Pair of wooden clappers (hyoshigi), 18 cm, light oak #b98d58, joined by a red cord round the neck: the call sign of his company",
+      "Luminous compass on the left wrist"
+     ],
+     "weapon": "Type 100 submachine gun, 8 mm, paratroop pattern with the stock hinged behind the trigger, 87 cm: perforated barrel jacket, curved magazine sticking out to the left, bayonet lug below, walnut stock #6b4328",
+     "other": [
+      "Type 94 pistol in a leather holster at the right"
+     ],
+     "fights": "Runs bent low between the parked aircraft, short bursts from the hip, throws the charge and drops flat",
+     "moves": "rifle",
+     "condition": "Rain and rice-field mud to the waist, one knee torn, a cut parachute line still in a buckle"
+    }
+   ]
+  },
+  "HE": {
+   "name": "Kawasaki KV-107",
+   "year": 1985,
+   "line": "The flying bus of the Ground Self-Defence Force: from 1966 to 2002 it carried soldiers, howitzers and flood victims, and never had to fire a shot in war.",
+   "basis": "documented",
+   "known": "Preserved machine 51807 at Camp Shinodayama (photographs by Hunini): colours, windows, lettering and drop tanks taken from it. 60 were delivered to the ground forces, eighteen of them the stronger IIA-4. The reference picture shows a grey CH-46 of the US Marines, not a Japanese machine. Year within the service life and the crew are free.",
+   "sources": [
+    "Photographs of KV-107IIA-4 no. 51807, Camp Shinodayama, 2014 (Wikimedia Commons)",
+    "Japanese Wikipedia, article V-107: numbers, load, years",
+    "Boeing Vertol 107-II data [from memory, not opened]"
+   ],
+   "picture": {
+    "file": "File:JGSDF KV-107ⅡA-4(51807) right side view at Camp Shinodayama April 20, 2014.jpg on Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "author": "Hunini",
+    "why": "The real Japanese machine in green-brown camouflage instead of a grey US Marine CH-46"
+   },
+   "machine": {
+    "type": "Kawasaki KV-107IIA-4 transport helicopter, Japan Ground Self-Defense Force, no. 51807",
+    "size_m": [
+     25.4,
+     15.24,
+     5.1
+    ],
+    "shape": [
+     "Blunt glazed nose with large windscreens, side windows and small panes at the pilots' feet",
+     "Low front rotor tower above the cockpit, sloping forward, with an air scoop",
+     "Smooth tube-like fuselage 13.6 m long, crew door behind the cockpit on the right with the upper half open",
+     "Round windows along the cabin; on the right side from the tail: two plain ones, a green-tinted bubble, then the red disc, then one more in front of it",
+     "High broad rear tower with a round engine exhaust on each side, two CT58 turbines inside",
+     "Two three-blade rotors of 15.24 m turning against each other, blades overlapping over the back",
+     "Stub-like fuel pods low at the rear sides, carrying the main wheels; a torpedo-shaped drop tank on each side in front of them",
+     "Nose wheel and two main wheel units, all with twin tyres; loading ramp in the upswept tail, half open",
+     "Hook under the belly for a sling load of up to 4.5 tons"
+    ],
+    "colours": [
+     "blue-tinged olive green #4b5d50",
+     "earth brown #7a634f, both in large hard-edged cloud patches running over the belly",
+     "narrow black-brown patches #2d2c2a",
+     "rotor blades dark grey #3a3d3e with yellow tips #d0a22e",
+     "cabin inside grey-green #7d8a7a"
+    ],
+    "marks": [
+     "Red disc 80 cm with white ring #b3202c / #e8e6e0 in the middle of each side",
+     "Black characters 陸上自衛隊 (Ground Self-Defence Force) below it",
+     "Black JG-1807 on the rear tower, black IIH near the cockpit"
+    ],
+    "weapons": [],
+    "condition": "Well kept, exhaust soot on the rear tower, dust from field landings on the belly",
+    "crew": "Two pilots in white helmets #e4e2da, a crew chief in green overalls and headset leaning out of the right door",
+    "base": "Boeing Vertol 107-II / CH-46 family"
+   }
+  },
+  "DD": {
+   "name": "Yukikaze",
+   "year": 1940,
+   "line": "She fought in nearly every great battle from the Java Sea to Okinawa and always came home, then carried thousands of Japanese back from overseas.",
+   "basis": "documented",
+   "known": "Trial photograph off Sasebo, December 1939 (our picture), with the name in white katakana on the starboard side, written from bow to stern. State of 1940 as built: three twin turrets, eight torpedo tubes. In 1943-44 turret two was exchanged for light guns, radar followed. Division number 16 on the bow belongs to the peacetime look of 1940-41. Height is keel to mast top, rounded.",
+   "sources": [
+    "Photograph by Shizuo Fukui, 1939 (the reference picture)",
+    "Fukui Shizuo, Japanese destroyers, photographs and plans [from memory, not opened]",
+    "Wikipedia, Kagero-class destroyer [from memory, not opened]"
+   ],
+   "machine": {
+    "type": "Destroyer Yukikaze, Kagero class",
+    "size_m": [
+     118.5,
+     10.8,
+     27.0
+    ],
+    "shape": [
+     "Bow with a graceful S-curve and strong flare, anchor in a recess, high forecastle over a third of the length, then a step down",
+     "Twin 12.7 cm turret on the forecastle: a closed box with slanting face, two barrels, white canvas bags",
+     "Compact round bridge with a band of windows, on top the gun director and a 3 m rangefinder, behind it a slim three-legged mast",
+     "Broad front funnel leaning back with a sickle-shaped cap, narrow second funnel",
+     "Between the funnels and behind the second one a shielded mount with four 61 cm torpedo tubes, lockers with spare torpedoes beside them",
+     "Searchlight platform, two twin 25 mm guns, boats on davits",
+     "After deckhouse with two more twin turrets, the front one firing over the rear one, pole mast between",
+     "Low stern with depth-charge rails, sweeping gear and flagstaff"
+    ],
+    "colours": [
+     "hull and upperworks blue-tinged grey of Sasebo Yard #6b7478",
+     "decks covered with red-brown linoleum #7d4a35 in brass strips, steel parts grey",
+     "funnel caps black #1f2122",
+     "under water red-brown #6e2f28",
+     "canvas bags and boat covers #d6d2c4"
+    ],
+    "marks": [
+     "White katakana 1.3 m high low on the side below the second funnel, always written from bow to stern: seen from outside the starboard side shows ゼカキユ from left (stern) to right (bow), the port side ユキカゼ from left (bow) to right (stern)",
+     "White number 16 on both sides of the bow",
+     "Naval flag with sixteen red rays, disc set towards the hoist, at the gaff of the after mast, because she is under way (in harbour it flies at the stern)"
+    ],
+    "weapons": [
+     "Six 12.7 cm L/50 in three twin turrets",
+     "Eight 61 cm tubes for the oxygen torpedo Type 93, eight spare torpedoes",
+     "Four 25 mm guns, depth charges"
+    ],
+    "condition": "New paint, bow wave up to the anchor, first rust streaks below the hawse",
+    "crew": "Ten sailors: four in white working dress #dcd8cc at the forward torpedo tubes, two at the stern rails, two look-outs with binoculars and two officers in dark blue #1f2738 on the bridge",
+    "base": ""
+   }
+  },
+  "CR": {
+   "name": "Akagi",
+   "year": 1942,
+   "line": "A battlecruiser turned carrier, with her bridge on the 'wrong' side: flagship of the attack on Pearl Harbor and unbeaten for half a year, until Midway.",
+   "basis": "documented",
+   "known": "Photograph of the deck in April 1942 on the Indian Ocean raid (our picture) and data after the rebuilding of 1935-38: 260.7 m, flight deck 249.2 m, island on the port side, one big funnel casing to starboard, six 20 cm guns aft. The famous stacked three decks existed only until 1935. No red disc on the forward deck in the photograph. Aircraft types and paint as usual in spring 1942 (general knowledge): dive bombers still in the light grey-olive of the fighters, only the torpedo bombers green; their number on deck is free. Height rounded.",
+   "sources": [
+    "Deck photograph, April 1942 (the reference picture)",
+    "Wikipedia, Japanese aircraft carrier Akagi",
+    "H. Lengerer, Akagi and Kaga, Warship journal [from memory, not opened]"
+   ],
+   "machine": {
+    "type": "Aircraft carrier Akagi after rebuilding, Indian Ocean, April 1942",
+    "size_m": [
+     260.7,
+     31.3,
+     40.0
+    ],
+    "shape": [
+     "Cruiser bow with gilded chrysanthemum; the flight deck ends some 10 m behind the stem and stands on tall pairs of steel posts over the open forecastle",
+     "Flight deck 249 m long and 30 m wide, planked lengthwise, highest amidships and falling a little to both ends, three lifts marked by dark lines",
+     "White lines on deck: a solid broad centre line, a dashed line near each edge, close to the bow four thin rays, two on each side, that spread backwards from the centre line and show the wind",
+     "Small slender bridge island on the port side amidships, three storeys, windows all round, its front and sides hung with rolled hammocks as splinter cover, signal mast on it",
+     "Large flat funnel on the starboard side opposite, curving out and down towards the sea",
+     "High straight hull sides with two closed hangar decks, galleries, nets and platforms along the deck edge",
+     "On platforms three twin 12 cm anti-aircraft guns on each side, fourteen twin 25 mm guns",
+     "Aft, low above the water, three 20 cm guns in single casemates on each side",
+     "Stern: deck end rounded down with red and white stripes on tall posts, boats below it, landing-light booms on both sides, folding lattice radio masts"
+    ],
+    "colours": [
+     "hull grey of Sasebo Yard #6b7478",
+     "wooden flight deck worn grey-brown #a08a68 with tyre marks #5a5048",
+     "steel deck ends grey #6a6f71",
+     "under water red-brown #6e2f28",
+     "hammocks off-white #cfc9b4, funnel mouth black #1f2122",
+     "aircraft: Zeros and dive bombers grey-olive #a5a48e with blue-black engine cowlings #202427, torpedo bombers dark green above #3d4b36"
+    ],
+    "marks": [
+     "White katakana ア (A), 4 m high, at the rear port corner of the flight deck",
+     "Red and white stripes at the deck end",
+     "Naval flag with sixteen red rays at the gaff of the island's signal mast; aircraft with one red band round the rear fuselage and tail codes AI-1.. (Zero), AI-2.. (dive bomber), AI-3.. (torpedo bomber)"
+    ],
+    "weapons": [
+     "Six 20 cm L/50 in casemates",
+     "Twelve 12 cm L/45 anti-aircraft guns",
+     "Twenty-eight 25 mm guns",
+     "About 60 aircraft: A6M2 Zero, D3A1 dive bombers, B5N2 torpedo bombers"
+    ],
+    "condition": "Four months of war: rust at the side ports, soot on the funnel, deck patched and oil-stained",
+    "crew": "Nine Zeros and six dive bombers parked aft with engines running; deck crew in white, green and red caps, pilots in brown overalls by the island",
+    "base": ""
+   }
+  },
+  "FI": {
+   "name": "Zero",
+   "year": 1943,
+   "line": "Hours in the air, tight turns, two cannon: in 1941 nothing could dogfight with the Zero. By 1943 mechanics at Rabaul brushed it jungle green to hide it.",
+   "basis": "documented",
+   "known": "Photograph of UI-105 of the 251st Air Group in flight over the Solomon Islands, 1943: patchy green brushed over the grey factory paint, light patches at nose, canopy and wing root, discs with a thin white ring, drop tank with white tip, white figures 105 (the letters UI cannot be seen on the print). The aircraft is linked with the ace Nishizawa Hiroyoshi. The reference picture shows a restored A6M3 in American hands with a modern code. Shades of green and grey are approximate.",
+   "sources": [
+    "Photograph of UI-105, 1943 (Wikimedia Commons)",
+    "Restored A6M3 Model 22 (the reference picture)",
+    "R. J. Francillon, Japanese Aircraft of the Pacific War [from memory, not opened]"
+   ],
+   "picture": {
+    "file": "File:A6M3 Model22 UI105 Nishizawa.jpg on Wikimedia Commons",
+    "licence": "public domain",
+    "author": "Imperial Japanese Navy, 1943",
+    "why": "The very aircraft of the design, in the air over the Solomon Islands"
+   },
+   "machine": {
+    "type": "Mitsubishi A6M3 Model 22 (navy Type 0 carrier fighter), UI-105, 251st Air Group, Rabaul",
+    "size_m": [
+     9.06,
+     12.0,
+     3.57
+    ],
+    "shape": [
+     "Round, smooth cowling with an air intake lip above, a scoop below, small pointed spinner, three-blade propeller",
+     "Slim fuselage tapering to a pointed tail cone behind the rudder",
+     "Long glass canopy with many frames, sliding middle part, rear part running down into the back, radio mast leaning forward",
+     "Low, thin wing of 12 m with rounded folding tips, slightly raised, two cannon barrels showing at the leading edge",
+     "Ammunition slots and two troughs for machine guns on top of the nose",
+     "Tall rounded fin, narrow tailplane, small arrester hook recess",
+     "Wide undercarriage folding inwards, here retracted",
+     "Teardrop drop tank of 330 litres under the belly on three struts"
+    ],
+    "colours": [
+     "underside and paint showing through, olive-tinged grey #9fa28f",
+     "upper side dark green #34452f, brushed on by hand, thick on the back, patchy at nose, wing root and canopy",
+     "cowling blue-black #1d2126",
+     "spinner and propeller front bare aluminium #b7babb, rear of the blades red-brown #5c2b22",
+     "drop tank dark green #34452f with white nose tip #e2e0d8, soot #3b3836 behind the exhausts"
+    ],
+    "marks": [
+     "Red discs #b3202c on fuselage sides and wings, with a thin white ring",
+     "White tail code UI-105, figures 35 cm high",
+     "Small black type inscription on the left rear fuselage"
+    ],
+    "weapons": [
+     "Two 20 mm Type 99 cannon in the wings",
+     "Two 7.7 mm Type 97 machine guns in the nose"
+    ],
+    "condition": "Coral dust and sun: green rubbed off to grey and bare metal at the wing walk and round the hatches, oil streaks on the belly",
+    "crew": "Pilot in a brown leather helmet #5a3a26, goggles, kapok life vest #9a8a5e",
+    "base": "Mitsubishi A6M Zero"
+   }
+  },
+  "BM": {
+   "name": "Mitsubishi G4M",
+   "year": 1941,
+   "line": "Its torpedoes helped to sink HMS Repulse in December 1941. The day after, one pilot flew back and dropped two wreaths on the sea: one for his comrades, one for the British dead.",
+   "basis": "documented",
+   "known": "Twenty-six G4M1 of the Kanoya Air Group attacked HMS Prince of Wales and Repulse on 10 December 1941. K-331 was the aircraft of Lieutenant Iki Haruki, 3rd company (Pacific Wrecks; many books wrongly give K-310). The two wreaths of 11 December are told after Iki's own letters (j-aircraft.com). Machines of that time had no propeller spinners, these came in summer 1942. The green and brown cloud camouflage is from general knowledge; the shape of the patches and the bare lower side are our choice. The reference picture shows a later machine with a plain dark upper side.",
+   "sources": [
+    "Pacific Wrecks, entry on Haruki Iki (tail code K-331) [search result only, page not opened]",
+    "j-aircraft.com, Haruki Iki: letters on the attack and the wreaths",
+    "Wikipedia, Mitsubishi G4M (spinners from summer 1942) [search result only, page not opened]",
+    "R. J. Francillon, Japanese Aircraft of the Pacific War [from memory, not opened]"
+   ],
+   "machine": {
+    "type": "Mitsubishi G4M1 Model 11 (navy Type 1 land attack bomber), K-331, Kanoya Air Group",
+    "size_m": [
+     19.97,
+     24.89,
+     4.9
+    ],
+    "shape": [
+     "Fat cigar-shaped fuselage, almost equally thick from nose to tail",
+     "Round glass nose with many frames and a machine gun in the middle, small windows below it",
+     "Long low cockpit glazing far forward, radio mast behind it",
+     "Tapered wing of 25 m set at half height, two big round radial engines, three-blade propellers with bare hubs, no spinners",
+     "Round-topped gun blister on the back, an oval gun window in each side over the wing's rear edge",
+     "Belly open between the wings, a torpedo of 5.5 m hanging half outside, with wooden box fins at its tail",
+     "One tall rounded fin; behind it the early tail position, a large closed glass cone with a slot for the 20 mm cannon",
+     "Main wheels retracted into the engine housings, fixed tail wheel"
+    ],
+    "colours": [
+     "upper side in cloud patches of dark green #3d4d38 and earth brown #6b5138, soft narrow edges",
+     "lower side light grey over metal #a8aba4",
+     "engine cowlings blue-black #202427",
+     "propellers bare aluminium #b4b7b8, rear side red-brown #5c2b22",
+     "torpedo bare steel #868a8c with dark head #2c2f30, wooden fins #a57d4a"
+    ],
+    "marks": [
+     "Red discs #b3202c without white ring on fuselage and on both sides of the wings",
+     "White tail code K-331 on the fin"
+    ],
+    "weapons": [
+     "One Type 91 torpedo, 45 cm, 835 kg",
+     "Four 7.7 mm machine guns in nose, back and sides, one 20 mm cannon in the tail"
+    ],
+    "condition": "Tropical airfields of Indochina: red dust on the belly, long exhaust streaks over the wings, some bullet holes",
+    "crew": "Seven men, seen as heads with brown leather helmets #5a3a26 behind the glass",
+    "base": "Mitsubishi G4M1"
+   }
+  }
+ }
+}

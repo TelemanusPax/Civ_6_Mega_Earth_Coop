@@ -1,0 +1,1963 @@
+{
+ "civ": "SPAIN",
+ "style": {
+  "colours": [
+   "kermes red (grana) #9e2b25",
+   "weld yellow (gualda) #d0a038",
+   "Bourbon dark blue (azul turquí) #22304f",
+   "Hermandad green #4f7a3a",
+   "undyed brown homespun (paño pardo) #5e4632",
+   "raw linen #d8cdb4",
+   "hemp of rope soles #c2ab7d",
+   "army khaki (caqui) #8a7750",
+   "Legion grey-green twill #7c9377",
+   "gun bronze #b08d4f",
+   "warship grey #8f989c"
+  ],
+  "emblems": [
+   "ragged red cross of Burgundy on white: infantry colours, 16th century to 1843",
+   "castle and lion quarters (Castile and León)",
+   "crowned cipher of the king: C III, C IIII, F VII",
+   "red cockade of the Bourbon army",
+   "flaming bomb: grenadiers and artillery",
+   "crossed sabre and palm branch: dragoons",
+   "red-yellow-red ensign: navy from 1785, whole state from 1843 (red-yellow-purple 1931-39)",
+   "red-yellow-red roundel and black St Andrew's cross on a white rudder: aircraft",
+   "halberd, crossbow and arquebus crossed: the Legion"
+  ],
+  "faces": "Iberian peoples: skin light olive to sun-brown #c99b76 to #a5734c, dark brown to black hair, brown eyes, some chestnut and fair men from the north. 1480-1510 shaven or stubble, hair to the jaw; 1585 short hair, moustache and pointed beard; 18th century queue and shaven chin, moustache for grenadiers and horsemen; irregulars of 1808 long hair and heavy side whiskers; 1936-38 short hair, often unshaven; the Legion sideburns and beards. Walloon guards are fairer #d3a080. Ages 19 to 50.",
+  "ground": {
+   "default": "dry",
+   "SC": "dry",
+   "PS": "mud",
+   "BO": "dry",
+   "CA": "sea",
+   "FR": "sea",
+   "PR": "sea",
+   "M1": "dry",
+   "LI": "dry",
+   "CV": "beach",
+   "CU": "dry",
+   "FC": "grass",
+   "RA": "stone",
+   "IR": "sea",
+   "M2": "stone",
+   "IN": "dry",
+   "AT": "snow",
+   "TK": "dry",
+   "AR": "dry",
+   "BB": "sea",
+   "SU": "sea",
+   "BI": "air",
+   "M3": "stone",
+   "MG": "sand",
+   "SO": "stone",
+   "HE": "air",
+   "DD": "sea",
+   "CR": "sea",
+   "FI": "air",
+   "BM": "air"
+  },
+  "patterns": "Brown homespun, red and yellow silk for show, striped blankets with dark bands at the ends, plaited hemp and esparto, filigree silver buttons, white lace loops on Bourbon coats. Lettering: Roman capitals chased on bronze guns, tall white block letters on warships, plain black numerals on aircraft.",
+  "avoid": "No bullfighters, flamenco or guitars; no conquistador armour after 1600; no musketeer boots on tercio infantry; no modern Royal Guard parade dress for 1810; no yoke-and-arrows, party or union letters, no eagle flag; no rosaries or saints as ornaments; not every cap and flag in toy red and yellow."
+ },
+ "units": {
+  "SC": {
+   "name": "Adalid",
+   "year": 1482,
+   "line": "Twelve guides vouched for him and lifted him on a shield. On the Granada frontier he knew every ford and watchtower, and led the raiders in and out by night.",
+   "basis": "texts",
+   "known": "Moment: the night march on Alhama, February 1482. The office is documented (Siete Partidas II, 22: chosen by twelve adalides, raised on a shield, must know land, water, grass and passes); no portrait of one exists. Dress, adarga and light arms follow the war reliefs of the lower choir stalls of Toledo Cathedral and the Moorish boots and head cloths that frontier Castilians wore. Cut of the jerkin, colours and the dog are guesses. The old reference picture is an Italian fencing-book figure of about 1550: do not copy its puffed clothes or round shield; the new picture shows the war itself.",
+   "sources": [
+    "Siete Partidas, Partida II, título XXII",
+    "Toledo Cathedral, lower choir stalls by Rodrigo Alemán, war of Granada, 1489-95",
+    "Adargas in the Real Armería, Madrid",
+    "Andrés Bernáldez, Memorias del reinado de los Reyes Católicos"
+   ],
+   "picture": {
+    "file": "File:Choir stall - Choir - Cathedral of Toledo (2).JPG on Wikimedia Commons",
+    "licence": "CC BY-SA 3.0",
+    "author": "José Luiz Bernardes Ribeiro",
+    "why": "Carved relief of 1489-95 from the war of Granada itself: a light horseman carries the heart-shaped adarga, men in war hats with lances crowd behind him. The present picture is an Italian fencer drawn sixty years later"
+   },
+   "figures": [
+    {
+     "role": "frontier guide on foot",
+     "people": "Castilian of the Granada frontier",
+     "sex": "m",
+     "age": 45,
+     "build": "lean",
+     "skin": "#a5734c",
+     "face": "narrow, hollow cheeks, eyes creased from looking into the sun, old cut through the left eyebrow",
+     "hair": "black going grey #4a4540, cut straight at the jaw",
+     "beard": "a week of grey stubble",
+     "head": "Low round brimless cap (bonete) of red felt #8e2a24, 9 cm high, wound round with a white cotton head cloth (toca) #d9cfba with two thin red end stripes; one end hangs 30 cm over the left shoulder and can cover the mouth",
+     "upper": [
+      "Linen shirt #d8cdb4, 1 cm seen at neck and wrists",
+      "Quilted fustian doublet (jubón) #6b5a3e, 4 cm standing collar, laced in front, tight sleeves slit at the elbow",
+      "Sleeveless jerkin (cuera) of thick smoked deerskin #a9753f to mid thigh, side slits from the hip, closed in front with five leather toggles, edges bound in dark leather #5d3d23",
+      "Hooded shoulder cape of brown homespun #5e4632 to the elbow, hood down"
+     ],
+     "lower": [
+      "Joined wool hose #4e4a42, knees patched with goatskin"
+     ],
+     "feet": "Soft Moorish boots (borceguíes) of honey-coloured goatskin #b98a4f to the knee, laced on the inner side, inside flat dark strap shoes #4a3423",
+     "gear": [
+      "Adarga hung on the back over the cape: heart-shaped double-oval shield 75 x 63 cm of three layers of whitened hide #d9cdb0, sewn with curling cord patterns, two red silk tassels #9e2b25 on the face",
+      "Brown belt 4 cm with purse, fire-steel pouch and a small signal horn",
+      "Goatskin wine bag (bota) at the right hip"
+     ],
+     "weapon": "Three throwing javelins (azagayas), ash shafts 1.5 m #a8875a, slim leaf points 18 cm: one ready in the right hand, two in the left",
+     "other": [
+      "Captured Nasrid-style sword (jineta), 92 cm, hilt with drooping dark guard, in a red-brown leather scabbard with three plain brass bands, on a shoulder strap high under the left arm"
+     ],
+     "fights": "Throws the javelins one after the other, then draws the sword behind the adarga",
+     "moves": "throw",
+     "condition": "Red dust to the thighs, jerkin shiny with grease, one shield tassel torn off"
+    }
+   ],
+   "with": "An alano, the Spanish catch dog: 60 cm at the shoulder, brindle #7a5a3a with black muzzle, short coat, cropped ears, broad leather collar with iron studs; stands listening at his left knee"
+  },
+  "PS": {
+   "name": "Tercio",
+   "year": 1585,
+   "line": "Pikes like a wheat field, arquebuses at the corners: for a century no army cared to meet the tercio. Unpaid and hungry, dressed like parrots, it would not give way.",
+   "basis": "documented",
+   "known": "Moment: the Kouwenstein dyke before Antwerp, 26 May 1585. Arms and cut after Dutch and German engravings of the army of Flanders (Hogenberg, de Gheyn) and corselets in the Real Armería. The tercios had no uniform: a red sash or red ragged cross was the field sign, and whole tercios were nicknamed for their clothes (the black 'Sacristans'). The colours of these two men are our choice. The reference painting shows Breda in 1625, forty years later: take the upright pikes from it, not the wide hats and boots.",
+   "sources": [
+    "Frans Hogenberg, prints of the siege of Antwerp, 1585",
+    "Jacob de Gheyn, Wapenhandelinghe, 1607 (drawn about 1597)",
+    "Corselets and morions, Real Armería, Madrid",
+    "Julio Albi, De Pavía a Rocroi"
+   ],
+   "figures": [
+    {
+     "role": "armoured pikeman (coselete)",
+     "people": "Castilian",
+     "sex": "m",
+     "age": 34,
+     "build": "strong",
+     "skin": "#b98560",
+     "face": "long, wind-burnt, dark rings under the eyes",
+     "hair": "black #2b2320, short",
+     "beard": "moustache turned up, small pointed beard",
+     "head": "Combed morion of blackened steel #3b3a38, comb 9 cm high, brim swept up to points in front and behind, a ring of brass lining rivets #a8823f, cheek plates on red cloth tied under the chin, broken red plume in the holder behind",
+     "upper": [
+      "Small limp linen ruff #d9d0ba, 4 cm deep",
+      "Doublet of weld-yellow fustian #c2922f, only the sleeves and wrists seen",
+      "Black-painted half armour with bright filed edges #7d7f80: gorget, peascod breastplate with a middle ridge, backplate, shoulder and upper arm lames to the elbow, tassets of six lames lying over the trunk hose to mid thigh",
+      "Red taffeta sash #a32b26 from right shoulder to left hip, knotted, ends hanging 40 cm"
+     ],
+     "lower": [
+      "Paned trunk hose to mid thigh: red wool strips #9e2b25 with yellow lining #c9973a bulging between",
+      "Grey-brown knitted stockings #6e5d48, red ribbon garters"
+     ],
+     "feet": "Low closed shoes of black leather #2c2622 tied on the instep, clay to the ankles",
+     "gear": [
+      "Narrow black sword belt with a slanting hanger of three straps"
+     ],
+     "weapon": "Pike 5.2 m long, ash shaft 3.5 cm thick #a58a5c tapering towards the point, small steel leaf head 12 cm on two iron cheeks 50 cm long",
+     "other": [
+      "Soldier's sword with swept iron hilt, straight blade 95 cm, black scabbard, left hip",
+      "Left-hand dagger across the back"
+     ],
+     "fights": "Levels the pike at shoulder height and thrusts with both hands",
+     "moves": "pike",
+     "condition": "Black paint worn to bare steel on edges, rust freckles in the joints, dyke mud to the knees"
+    },
+    {
+     "role": "arquebusier (arcabucero)",
+     "people": "Andalusian",
+     "sex": "m",
+     "age": 23,
+     "build": "wiry",
+     "skin": "#c2906a",
+     "face": "sharp nose, powder-black right cheek, grin",
+     "hair": "dark brown #3a2b22, curly, short",
+     "beard": "thin young moustache",
+     "head": "Tall black felt hat #26221f, crown 16 cm, brim 7 cm pinned up on the left, twisted yellow silk band, two long ostrich plumes, red #a32b26 and yellow #d2a13a, sweeping backwards",
+     "upper": [
+      "Flat linen collar #d9d0ba, open, the cord ties hanging",
+      "Doublet of parrot-green wool #56723a with shoulder wings, rows of 2 cm slashes showing yellow lining #cf9f3c, sixteen pewter buttons",
+      "Red sash #a32b26 tied round the waist"
+     ],
+     "lower": [
+      "Full knee breeches (greguescos) in vertical red and yellow bands 3 cm wide #9e2b25 / #cf9f3c",
+      "White knitted stockings #cfc5ae, one slipped down"
+     ],
+     "feet": "Low brown leather shoes #5a3f2a with ribbon ties",
+     "gear": [
+      "Triangular powder flask, wood under black leather with iron mounts, 22 cm, on red cords with tassels at the right hip",
+      "Small priming flask and deerskin bullet bag at the belt",
+      "Two metres of match cord #b7a77f coiled at the belt"
+     ],
+     "weapon": "Spanish matchlock arquebus, 1.35 m, 1 m barrel, walnut stock #6a4a2e with short curved butt, long lever trigger; the glowing match held between the fingers of the left hand",
+     "other": [
+      "Rapier at the left hip"
+     ],
+     "fights": "Blows on the match, fires, steps back through the pikes to reload",
+     "moves": "musket",
+     "condition": "Finery gone ragged: torn knee, one sleeve mended with other cloth, wet shoes"
+    }
+   ]
+  },
+  "BO": {
+   "name": "Lombarda",
+   "year": 1489,
+   "line": "Smiths forged her stave by stave like a barrel, and her stone balls broke the castles of Granada one by one. The lombards left at Baza stood for centuries in its market place as pillars.",
+   "basis": "documented",
+   "known": "Moment: the siege of Baza, autumn 1489; the town gave up by treaty on 4 December, not by storm. The size follows the great lombards of this war as W. H. Prescott describes them (twelve feet long, iron bars two inches wide held by rings, fixed to the bed, stone balls), several of them kept at Baza. A relief of the Toledo choir stalls (new picture, lower middle) shows such a hooped gun on its low bed with a block behind it and no wheels, and the dress of its men; the hinged mantlet is the usual one in pictures of 15th-century sieges. The Austrian bombard of the old reference picture is far wider and has no bed: take only its hoops and iron skin. The smith's mark is invented.",
+   "sources": [
+    "W. H. Prescott, Ferdinand and Isabella, part I, on the artillery of the war of Granada",
+    "Lombards of Baza and of the Museo del Ejército, Toledo",
+    "Toledo Cathedral, lower choir stalls, 1489-95"
+   ],
+   "picture": {
+    "file": "File:Choir stall - Choir - Cathedral of Toledo.JPG on Wikimedia Commons",
+    "licence": "CC BY-SA 3.0",
+    "author": "José Luiz Bernardes Ribeiro",
+    "why": "Relief of 1489-95 from the war of Granada itself: a hooped lombard on its bed, a light wheeled gun, crossbowmen and a handgunner before a tower. Dark, brighten it. The present picture is an Austrian giant"
+   },
+   "machine": {
+    "type": "Lombarda gruesa: wrought-iron siege gun with a separate powder chamber, lashed to an oak bed on the ground",
+    "size_m": [
+     5.2,
+     1.3,
+     1.2
+    ],
+    "size_note": "with bed and thrust block; the gun itself is 3.66 m long",
+    "shape": [
+     "Hinged mantlet in front: a plank screen 2.2 x 1.8 m between two posts, propped open like a trap door to fire",
+     "Barrel (caña) 2.35 m long, bore 35 cm, 55 cm thick over the hoops; the ends of about two dozen long iron staves show as lines inside the muzzle",
+     "Skin of broad flat sleeves 12-15 cm wide alternating with thick round rings, about eleven pairs, the muzzle ring the heaviest",
+     "Four pairs of loose iron carrying rings 14 cm wide in eyes along both sides",
+     "Powder chamber (servidor) 1.3 m long, only 40 cm thick, with its own hoops and four rings, its neck pushed into the back of the barrel, the joint smeared with clay",
+     "Hemp ropes 3.5 cm thick lash chamber to barrel and barrel to bed, three turns on each side",
+     "Bed: one squared oak trunk 4.2 m long, 90 cm wide, 50 cm high, hollowed so that the gun lies half sunk; iron straps at both ends; two cross sleepers below; no wheels",
+     "Thrust block behind: an oak baulk wedged against four stakes driven into the earth",
+     "Beside it four chiselled stone balls, a powder keg under a wet ox hide, a wooden ladle and a rammer 3.5 m long"
+    ],
+    "colours": [
+     "forged iron brown-black #3d3733, rust red #7a4a32 between the hoops",
+     "oak grey-brown #7a6248",
+     "ropes #b09a6b",
+     "limestone balls #cdbfa4",
+     "earth and trampled straw #a58a5e"
+    ],
+    "marks": [
+     "Three chisel cuts and a letter B by the touch hole"
+    ],
+    "weapons": [
+     "Stone ball 34 cm thick, about 55 kg, a few shots a day"
+    ],
+    "condition": "Soot fan round the touch hole and muzzle, ropes frayed, bed split at one end and held with a new strap",
+    "crew": "master gunner and one helper",
+    "base": ""
+   },
+   "figures": [
+    {
+     "role": "master gunner (lombardero)",
+     "people": "Burgundian in Castilian pay",
+     "sex": "m",
+     "age": 50,
+     "build": "strong",
+     "skin": "#c08a68",
+     "face": "red, burnt eyebrows, squint",
+     "hair": "grey #7d766c, thin, to the ears",
+     "beard": "shaven, sooty stubble",
+     "head": "Black knitted wool cap #2a2624 with a split turned-up brim, scorched at the edge",
+     "upper": [
+      "Linen shirt #cfc3a6, sleeves rolled above the elbow",
+      "Rust-red wool doublet #8a4030, its sleeves untied at the shoulders and hanging behind",
+      "Leather apron #6f4a2c from chest to knee, burn holes"
+     ],
+     "lower": [
+      "Dark green wool hose #45523a, back laces undone for bending"
+     ],
+     "feet": "Round-toed ankle shoes of brown leather #4d3524",
+     "gear": [
+      "Priming horn on a cord",
+      "Iron pricker and wooden mallet in the belt"
+     ],
+     "weapon": "Linstock (botafuego) 1.4 m long with a glowing match in an iron claw",
+     "fights": "Stands to the side, turns his face away and puts the match to the touch hole",
+     "moves": "gun_crew",
+     "condition": "Black to the elbows with powder"
+    },
+    {
+     "role": "helper",
+     "people": "Andalusian labourer",
+     "sex": "m",
+     "age": 20,
+     "build": "strong",
+     "skin": "#a5734c",
+     "face": "open mouth, cloth plugs in the ears",
+     "hair": "black #231d1a, bowl cut",
+     "beard": "",
+     "head": "Straw hat #c9ad6c with 9 cm brim",
+     "upper": [
+      "Coarse shirt #cbbd9b, neck open",
+      "Short sleeveless jacket of brown homespun #5e4632, unlaced"
+     ],
+     "lower": [
+      "Linen breeches rolled to the knee #bfb291"
+     ],
+     "feet": "Esparto grass sandals #b89b5e, bare legs",
+     "gear": [
+      "Folded sack on the right shoulder for carrying balls"
+     ],
+     "weapon": "Rammer 3.5 m long with a wooden head and a wet sheepskin sponge at the other end",
+     "fights": "Swabs and rams, covers his ears",
+     "moves": "gun_crew",
+     "condition": "Sweat-streaked dust"
+    }
+   ]
+  },
+  "CA": {
+   "name": "Santa María",
+   "year": 1492,
+   "line": "The slowest of the three, her admiral grumbled. She carried Columbus over the edge of the map and left her ribs on a reef of Haiti on Christmas Eve 1492.",
+   "basis": "extrapolated",
+   "known": "Moment: 24 October 1492, off the Bahamas, when the log lists all her sails: main course with two bonnets, foresail, spritsail, mizzen, topsail, and the boat towing astern. No picture or plan of the ship exists. Hull after J. M. Martínez-Hidalgo's study of 1964 with hints of the 1892 replica (the reference photo). Red crosses on the sails are later tradition, kept because everybody knows her by them; the painted strakes are a guess.",
+   "sources": [
+    "Columbus' log in the abstract of Las Casas, 12 and 24 October 1492",
+    "J. M. Martínez-Hidalgo, Las naves de Colón",
+    "Replica of 1892, photo by E. H. Hart"
+   ],
+   "machine": {
+    "type": "Nao, a small carrack of about 100 toneles, owned by Juan de la Cosa",
+    "size_m": [
+     29.6,
+     8.0,
+     2.8
+    ],
+    "size_note": "length over beakhead, beam, draught; main truck about 24 m above the water",
+    "shape": [
+     "Bowsprit steeved at 35 degrees with a small square spritsail under it, anchor lashed on each bow",
+     "Low triangular forecastle jutting over the round, full bow on carved knees, open rail",
+     "Short foremast with one square foresail",
+     "Round carvel hull with strong sheer, four thick rubbing wales and upright outside ribs (bulárcamas) amidships",
+     "Open waist: main hatch with grating, windlass, iron cook box on a bed of sand, spare spars, four small guns on wooden beds",
+     "Tall mainmast with a round basket top; one huge main course with two bonnets laced to its foot, above it a small square topsail",
+     "Half deck from the mainmast aft, then a small high poop cabin for the admiral, square transom stern with two little windows",
+     "Mizzen with a lateen sail sheeted to a spar over the stern, big outboard rudder on iron straps, one lantern",
+     "Ship's boat towed astern with two sailors"
+    ],
+    "colours": [
+     "oiled pine and oak planks dark brown #5b4230",
+     "wales and seams pitched black #2f2822",
+     "strakes of the castles ochre #b98b3e and dull red #8a3b2c",
+     "bottom pitch and tallow, dirty grey #8f8672",
+     "flax sails #d6cbb0 in 60 cm cloths, crosses red #a32b26",
+     "shrouds and stays tarred black-brown #3a3028, running ropes of hemp #a08a5e"
+    ],
+    "marks": [
+     "Main top: royal banner quartered with gold castles on red and purple lions on white",
+     "Foremast: the expedition flag, white with a green cross between a crowned F and a crowned Y",
+     "Plain red cross with flared ends on main course and foresail"
+    ],
+    "weapons": [
+     "Four short iron lombards in the waist, stone balls",
+     "Four swivel guns on the rails of the castles"
+    ],
+    "condition": "Eleven weeks from Palos: planks bleached, weed at the waterline, one bonnet newly patched",
+    "crew": "About forty men: sailors barefoot in red wool caps #9e2b25 and hooded grey-brown smocks, one in the top, the admiral in a dark red cloak on the poop",
+    "base": ""
+   }
+  },
+  "FR": {
+   "name": "Santísima Trinidad",
+   "year": 1805,
+   "line": "The biggest warship of her age, with four decks of guns, and a brute to steer. At Trafalgar she fought until no mast was left standing; the storm after the battle finished her.",
+   "basis": "documented",
+   "known": "Moment: 21 October 1805, before the first shot. Dismasted and taken, she was sunk by her captors in the storm on 24 October. Built at Havana in 1769 as a three-decker; the fourth deck was closed about 1796. Colours after accounts of Trafalgar: dark red sides with white lines between the decks and a white figurehead group. Greenwich has a model in black with red bands, which some painters follow. The big wooden cross at the boom end is reported for the Spanish ships that day. The carving of the stern is simplified from models.",
+   "sources": [
+    "William James, Naval History of Great Britain, on Trafalgar",
+    "Royal Museums Greenwich, model of a Santísima Trinidad, 140 guns",
+    "Museo Naval, Madrid, models",
+    "Jacob Hägg, drawing, 1913 (reference picture)"
+   ],
+   "machine": {
+    "type": "First-rate ship of the line with four gun decks, about 136 guns, flagship of Rear Admiral Cisneros",
+    "size_m": [
+     61.3,
+     16.2,
+     8.0
+    ],
+    "size_note": "length of the gun deck, beam, draught; about 76 m with bowsprit; main truck about 60 m above the water",
+    "shape": [
+     "Long bowsprit and jib-boom with a spritsail yard, three jibs",
+     "Open beakhead with a white carved figurehead group of the Trinity",
+     "Bluff round bow; high, almost wall-like side with four unbroken rows of square gunports, 16, 17, 18 and 14 on each side, lids raised",
+     "No step between forecastle and quarterdeck: one long spar deck with hammock nettings along the rail",
+     "Three full-rigged masts, topsails set, fore and main course clewed up for battle, tops full of marines",
+     "Spanker on the mizzen with a boom reaching far over the stern",
+     "Flat stern with three rows of windows and two open galleries, three big lanterns; three-storeyed quarter galleries",
+     "Four anchors at the bows, two boats on the booms, one towed"
+    ],
+    "colours": [
+     "gun bands dark lake red #7a2a26",
+     "white lines between them, 30 cm wide #d9d4c4",
+     "wales at the water and top rail black #25211f",
+     "copper bottom brown-green #7d5d45",
+     "masts ochre #b98b4a, yards black",
+     "sails grey-cream #d3c9b2",
+     "stern carvings white and dull gold #b3924e"
+    ],
+    "marks": [
+     "Very large naval ensign of 1785: red, double-width yellow, red, with the crowned arms of Castile and León near the staff",
+     "Admiral's flag on the mizzen",
+     "Plain wooden cross about 2.5 m high hung from the end of the spanker boom"
+    ],
+    "weapons": [
+     "Lowest deck: thirty-two 36-pounders",
+     "second deck: thirty-four 24-pounders",
+     "third deck: thirty-six 12-pounders",
+     "fourth deck: eighteen 8-pounders and some sixteen howitzers and light pieces"
+    ],
+    "condition": "Fitted out in haste at Cádiz: fresh paint over old, sails badly set, salt on the bows",
+    "crew": "Over a thousand men; blue jackets at the rail, marines in dark blue with red facings in the tops",
+    "base": ""
+   }
+  },
+  "PR": {
+   "name": "Guarda Costa",
+   "year": 1762,
+   "line": "A hull like a knife, three sails like shark fins and oars for the calm: with such xebecs the Majorcan Antonio Barceló hunted the corsairs of Algiers off the coast of Spain.",
+   "basis": "documented",
+   "known": "Hull and rig after the model 'Spanish xebec about 1762' in the Museo Naval, Madrid, of the type used by Barceló's squadron, and the Marqués de la Victoria's naval album. Sizes are those usual for 18- to 24-gun xebecs. The model flies the red-yellow-red ensign of 1785, too late for 1762: use the white one. The paint is not recorded: yellow gun band and red inside are the custom of the time. The Caribbean guarda costas of the same years were mostly sloops; we chose the Mediterranean xebec because of the three lateen sails.",
+   "sources": [
+    "Museo Naval, Madrid, model of a Spanish xebec, about 1762",
+    "Marqués de la Victoria, Diccionario demostrativo (naval album), 1719-56",
+    "F. H. af Chapman, Architectura Navalis Mercatoria, 1768, xebec plate"
+   ],
+   "picture": {
+    "file": "File:JabequeEspañolHacia1762.jpg on Wikimedia Commons",
+    "licence": "CC BY-SA 3.0",
+    "author": "Rowanwindwhistler",
+    "why": "Photo of the Museo Naval model of exactly this type; the present picture is only a rigging diagram"
+   },
+   "machine": {
+    "type": "Jabeque (xebec) of the royal coast guard against Barbary corsairs, 18 guns",
+    "size_m": [
+     36.0,
+     7.2,
+     2.6
+    ],
+    "size_note": "with beak and stern overhang, beam, draught; deck length about 27 m; peak of the main yard about 25 m above the water",
+    "shape": [
+     "Long low beak running 5 m out over the water between two rails, no bowsprit, only a thin spar for a jib",
+     "Sharp narrow hull, five beams long, low amidships, sheer rising at both ends, sides flaring out",
+     "Foremast leaning forward over the bow, upright mainmast, small mizzen; each a single pole with a square block head",
+     "One huge triangular lateen sail on each mast; yards spliced from two spars, the main yard 30 m long",
+     "Nine gunports a side and between them small square ports for fifteen oars a side",
+     "Deck rounded like a turtle back so that water runs off, wooden gratings laid level over it",
+     "Swivel guns on posts along the rail",
+     "Stern drawn out 4 m behind the rudder as an open platform on carved brackets, low cabin with three windows, tall flagstaff",
+     "Boat on chocks before the mainmast, shot racks, boarding pikes round the mast"
+    ],
+    "colours": [
+     "tarred upper hull black-brown #332a24",
+     "gun band ochre yellow #c08f3a",
+     "inside of bulwarks and port lids red #8e2f26",
+     "tallowed bottom off-white #cfc7b2",
+     "masts and yards oiled pine #a97e4a",
+     "sails cream flax #dccfb0 with vertical seams"
+    ],
+    "marks": [
+     "Naval ensign before 1785: white, 3 x 2 m, with the crowned royal arms of Charles III in the middle",
+     "Long red pennant at the main yard"
+    ],
+    "weapons": [
+     "Eighteen 8-pounder guns, nine a side",
+     "Eight swivel guns (pedreros)"
+    ],
+    "condition": "Fast and well kept, hull newly tallowed, salt-white streaks, patched foresail",
+    "crew": "A dozen Majorcan sailors in red caps, white shirts, red sashes and bare legs at the sheets, captain in a blue coat at the stern",
+    "base": ""
+   }
+  },
+  "M1": {
+   "name": "Hermandad",
+   "year": 1500,
+   "line": "Spain's first country police wore green sleeves and always came too late: 'A buenas horas, mangas verdes!' The robbers they did catch were shot with crossbows.",
+   "basis": "documented",
+   "known": "A constable (cuadrillero) of the Santa Hermandad Vieja of Toledo about 1500. Cut of the clothes, belt, boots, quiver and sword follow the two stone constables over the door of the brotherhood's own house in Toledo (new picture): a belted tunic whose sleeves stop at the elbow, so that the doublet sleeves below it show. That these were green is known from the proverb; the half staff and the tin box with his warrants come from Don Quixote I, 16 (1605, a century later), death by arrows from the laws of the brotherhood. The stone men have long hair and at most small caps; the war hat is an ordinary Castilian piece of the time and our choice for the road. The colour of the tunic is a guess. The old reference picture shows modern Catalan re-enactors and does not help.",
+   "sources": [
+    "Two stone constables with crossbows, portal of the Posada de la Santa Hermandad, Toledo, late 15th century",
+    "Cortes de Madrigal, 1476, laws of the Santa Hermandad",
+    "Cervantes, Don Quixote I, chapter 16",
+    "Spanish war hats and crossbows in the Real Armería"
+   ],
+   "picture": {
+    "file": "File:La Santa Hermandad (Toledo). Portada.jpg on Wikimedia Commons",
+    "licence": "CC BY 3.0",
+    "author": "Jose Luis Filpo Cabana",
+    "why": "Portraits of these men from their own time: two stone constables of the late 15th century above the door of their house, with crossbow, quiver, sword, half-sleeved belted tunic and boots. Crop the two figures at the top. The present picture shows modern Catalan re-enactors"
+   },
+   "figures": [
+    {
+     "role": "constable (cuadrillero)",
+     "people": "Castilian of Toledo",
+     "sex": "m",
+     "age": 40,
+     "build": "heavy",
+     "skin": "#b8845e",
+     "face": "round, bull neck, sleepy eyes, bent nose",
+     "hair": "dark brown #3b2c22, to the jaw",
+     "beard": "shaven, blue chin",
+     "head": "Spanish war hat (capacete) of plain steel #7b7e80: almond-shaped skull ending in a small stalk, narrow sloping brim pointed in front and behind; quilted linen cap #cbbd9b under it, leather chin strap",
+     "upper": [
+      "Linen shirt #d8cdb4, gathered neck, 1 cm seen",
+      "Doublet (jubón), of which only the tight bright green wool sleeves #4f7a3a are seen, from the elbow to the wrist, closed there with four small buttons",
+      "Belted tunic (sayo) of tawny brown wool #7d5c3c to just above the knee, V-opening on the breast tied with two cords, wide sleeves cut off at the elbow with a stitched edge, skirt in deep pipe folds so that the hem hangs in waves"
+     ],
+     "lower": [
+      "Joined wool hose grey-brown #6b5d4b"
+     ],
+     "feet": "Soft boots of dark leather #4a3323 to just below the knee, tops turned over in a loose cuff, round toes, thin soles",
+     "gear": [
+      "Narrow leather belt #5a3f2a tied in front, one end hanging 25 cm",
+      "Leather purse #6a4a30, 18 cm, hanging from the belt in front of the right thigh",
+      "Quiver of badger skin at the right hip with twelve bolts, wooden vanes",
+      "Goat's-foot lever (gafa) hanging from the belt behind the quiver",
+      "Flat tin box 24 x 10 cm #9b9a92 on a cord across the chest: his written warrants",
+      "Half staff of office, 70 cm, painted green #3f6b35, stuck through the belt behind",
+      "Coil of thin rope for prisoners"
+     ],
+     "weapon": "Spanish crossbow, slim straight walnut stock 88 cm #6a4a2e with bone inlay strips, steel bow 70 cm wide #4b4b4d, long trigger bar below",
+     "other": [
+      "Short broad sword in a black scabbard, left hip"
+     ],
+     "fights": "Spans the bow with the lever, shoots, waits behind a tree",
+     "moves": "crossbow",
+     "condition": "Dry road dust on boots and hem, tunic dark with sweat under the arms, belly pressing the belt"
+    }
+   ]
+  },
+  "LI": {
+   "name": "Walloon Guard",
+   "year": 1808,
+   "line": "Walloons, Flemings and Germans in the King of Spain's own guard. In the furnace heat of Bailén their bearskins stood in the line that first beat an army of Napoleon in the open field.",
+   "basis": "documented",
+   "known": "Grenadier, 3rd battalion, Reales Guardias Walonas, Bailén, 19 July 1808. The dress is that of the ordinance plate of 1806 for the grenadiers of the Royal Spanish Guards, the twin regiment; a print of the Walloon Guards of the 1790s shows the same blue and red with white lace. Small differences between the two regiments are not certain. The reference picture is of 1717: hat, cut and red stockings do not belong to 1808.",
+   "sources": [
+    "Uniform plate 'Granadero, Guardias Españolas', 1806",
+    "Gardes Wallones 1790-1793, NYPL Vinkhuijzen b14896507-87693",
+    "J. M. Bueno, Uniformes españoles de la Guerra de la Independencia"
+   ],
+   "picture": {
+    "file": "File:Granadero Guardias Españolas.jpg on Wikimedia Commons",
+    "licence": "Public domain",
+    "author": "unknown, 1806",
+    "why": "Grenadier of the twin guard regiment in the dress of 1806 with the bearskin the unit is meant to have; the present picture is ninety years too old"
+   },
+   "figures": [
+    {
+     "role": "grenadier",
+     "people": "Walloon from Namur",
+     "sex": "m",
+     "age": 33,
+     "build": "strong",
+     "skin": "#d3a080",
+     "face": "tall man, sunburnt nose, pale eyes",
+     "hair": "light brown #7a5c3e, greased back into a short queue with black ribbon",
+     "beard": "thick moustache and side whiskers to the mouth",
+     "head": "Black bearskin cap #1d1b1a, 33 cm high, rounded, no front plate; behind it a red cloth bag #a32b26 embroidered with white lace hangs to the shoulders",
+     "upper": [
+      "Black stock, thin white shirt edge",
+      "Red waistcoat #a5312a cut straight at the waist, edged and barred with white lace #e6e1d3, small pewter buttons",
+      "Dark blue tail coat #22304f worn open: blue standing collar edged white, red lapels to the waist with white lace and seven pewter buttons a side, red cuffs with three upright white loops, red turnbacks hooked back at the knee"
+     ],
+     "lower": [
+      "Dark blue wool breeches #22304f to below the knee",
+      "White linen gaiters #dedacb over the knee, a row of black buttons outside, black garter strap"
+     ],
+     "feet": "Black round-toed shoes #211e1c",
+     "gear": [
+      "Two white buff cross belts 6.5 cm wide #e3dfd0",
+      "Brass match case 14 cm on the chest where the belts cross, the old badge of grenadiers",
+      "Black cartridge box behind the right hip",
+      "Cowhide knapsack, brown and white hair outside #6c4a32",
+      "Glass flask in wicker on a cord"
+     ],
+     "weapon": "Spanish flintlock musket, model 1801, 1.51 m, walnut stock #5f4027, three brass bands, triangular bayonet 38 cm fixed",
+     "other": [
+      "Short curved sabre with brass hilt and bayonet scabbard on the left belt"
+     ],
+     "fights": "Stands in line, volley, then bayonet",
+     "moves": "line",
+     "condition": "White dust on gaiters and bearskin, lips black from biting cartridges, collar soaked with sweat"
+    }
+   ]
+  },
+  "CV": {
+   "name": "Yellow Dragoon",
+   "year": 1808,
+   "line": "The Almansa Dragoons rode to Denmark for Napoleon in canary yellow. In 1808 they slipped home on British ships and had to leave their horses loose on the beach.",
+   "basis": "documented",
+   "known": "Trooper of the Dragoons of Almansa, 3rd of the arm, with the Marqués de la Romana's division in Hamburg and Denmark, 1807-08. Yellow coat with sky-blue facings after the plate of 1806 and the Suhr brothers' Hamburg pictures of the same men (the New York copy of the plate paints the facings a much stronger blue: keep to sky-blue). Horse colour is a choice: dark Andalusian stallions with uncut tails. The reference picture shows a leather-jacketed frontier dragoon of New Spain, another corps altogether.",
+   "sources": [
+    "3-o Regimento de Dragones Almansa, 1806, NYPL Vinkhuijzen b14896507-87877",
+    "C. Suhr, uniforms of the troops quartered in Hamburg, 1806-15",
+    "Robert Southey, History of the Peninsular War, on La Romana's embarkation"
+   ],
+   "picture": {
+    "file": "File:3-o Regimento de Dragones ALMANSA (1806) (NYPL b14896507-87877) (cropped).tiff on Wikimedia Commons",
+    "licence": "Public domain",
+    "author": "Vinkhuijzen collection, New York Public Library",
+    "why": "Shows this very regiment on horseback in yellow and blue instead of a colonial dragoon"
+   },
+   "figures": [
+    {
+     "role": "dragoon trooper",
+     "people": "Castilian",
+     "sex": "m",
+     "age": 28,
+     "build": "average",
+     "skin": "#c08f69",
+     "face": "straight nose, chin up, amused look",
+     "hair": "dark brown #33261e, curls at the ears, queue in black ribbon",
+     "beard": "moustache",
+     "head": "Black felt bicorne #232020 worn across, back wing 24 cm high, edge of white lace 2 cm, red cockade under a white loop, round red pompon #a32b26",
+     "upper": [
+      "Black stock",
+      "Yellow wool tail coat #d8a63a: sky-blue standing collar #5f86ad with an embroidered white crossed sabre and palm, sky-blue lapels with seven pewter buttons and white loops a side, sky-blue cuffs, yellow turnbacks edged blue",
+      "Yellow waistcoat #d8a63a, only the lower edge seen"
+     ],
+     "lower": [
+      "Yellow wool breeches #cf9c35"
+     ],
+     "feet": "Black boots to above the knee #1f1c1a with stiff cuffs, steel spurs",
+     "gear": [
+      "White buff bandolier #e3dfd0 over the left shoulder with steel carbine hook",
+      "Black cartridge box at the back",
+      "White sword belt with three pewter plates",
+      "Steel-mounted scabbard, black leather, 1 m"
+     ],
+     "weapon": "Heavy cavalry sword, straight double-edged blade 94 cm, iron double-shell hilt, resting on the shoulder or pointed forward in the charge",
+     "other": [
+      "Dragoon musket 1.3 m, butt in a leather bucket at the right stirrup, muzzle up behind the arm",
+      "Pair of pistols in the saddle holsters"
+     ],
+     "fights": "Charges with the sword point forward; can dismount and fire",
+     "moves": "rider",
+     "condition": "Good order after a winter in Hamburg, yellow bleached paler on the shoulders, boots splashed",
+     "mount": {
+      "animal": "horse",
+      "colour": "Andalusian stallion, 1.52 m, near-black brown #2e2521, arched neck, long wavy mane",
+      "tack": [
+       "Black bridle with steel curb bit and a white rope halter",
+       "Yellow saddle cloth #d8a63a with a 4 cm white border, square corners",
+       "Yellow holster caps with the same border",
+       "Round yellow valise with sky-blue ends behind the saddle",
+       "Black breast strap, brown leather saddle"
+      ],
+      "armour": "",
+      "tail": "long, full, to the fetlocks, never docked"
+     }
+    }
+   ]
+  },
+  "CU": {
+   "name": "Coracero",
+   "year": 1811,
+   "line": "In January 1810 Spanish horsemen took the breastplates of a French squadron at Mollet. A new regiment wore them over Spanish red, against their old owners.",
+   "basis": "documented",
+   "known": "Trooper of the regiment Coraceros Españoles, raised at Reus on 24 May 1810 under Juan Malats; one squadron had the captured cuirasses. Dress after the Clonard lithograph 'Coraceros, años 1810 y 1811' and later uniform studies: red coat without lapels, green collar and cuffs, French helmet and armour. The print shows the brass-scaled straps of the cuirass and no epaulettes. The colour of most horses is not known. The reference picture shows today's Royal Guard, nothing of which existed in 1811.",
+   "sources": [
+    "Españoles (Coraceros) 1810 y 1811, NYPL Vinkhuijzen b14896507-90787, after the Conde de Clonard",
+    "littlewars.se, Coraceros Españoles",
+    "French cuirassier helmet and cuirass, Musée de l'Armée, Paris"
+   ],
+   "picture": {
+    "file": "File:Españoles (Coraceros) (Años 1810 y 1811) (NYPL b14896507-90787).tiff on Wikimedia Commons",
+    "licence": "Public domain",
+    "author": "Vinkhuijzen collection, New York Public Library",
+    "why": "The regiment itself, on horseback, with red sleeves, captured cuirass and green saddle cloth"
+   },
+   "figures": [
+    {
+     "role": "cuirassier trooper",
+     "people": "Catalan",
+     "sex": "m",
+     "age": 31,
+     "build": "strong",
+     "skin": "#bd8a64",
+     "face": "square jaw, sabre scar on the cheek",
+     "hair": "black #221c19, short, side whiskers",
+     "beard": "big black moustache",
+     "head": "French cuirassier helmet: steel skull #9aa0a2, black fur band, brass crest #b08d4f 10 cm high with a small red tuft in front, black horsehair mane falling to mid back, brass-scaled chin straps, black peak edged with brass",
+     "upper": [
+      "Red cloth coatee #a3302a without lapels, short tails with white turnbacks, green collar #3f6045 and green cuffs piped white, no epaulettes, pewter buttons",
+      "French steel cuirass, breast and back #a3a8aa, brass rivets all round, brass-scaled shoulder straps, brown waist strap, red cloth lining with white edge showing 2 cm at neck, arms and waist"
+     ],
+     "lower": [
+      "White wool breeches #ddd8c9"
+     ],
+     "feet": "High stiff black boots over the knee #1f1c1a, steel spurs",
+     "gear": [
+      "Buff gauntlets #d8c59c with stiff cuffs",
+      "White buff sword belt with brass plate"
+     ],
+     "weapon": "French heavy cavalry sword, model of the year XIII: straight blade 97 cm, brass guard with three branches, steel scabbard",
+     "other": [
+      "Two pistols in the holsters"
+     ],
+     "fights": "Charges knee to knee, thrusts with the long blade",
+     "moves": "rider",
+     "condition": "Cuirass with two musket dents and scratches under the polish, helmet mane tangled, coat of new red cloth",
+     "mount": {
+      "animal": "horse",
+      "colour": "dark brown #4a3324, 1.55 m, black legs and mane, small star",
+      "tack": [
+       "Black bridle and breast strap, steel bit",
+       "Saddle covered with white sheepskin #d6cfbd edged with red cloth teeth",
+       "Green saddle cloth #3f6045 with a 4 cm white lace border",
+       "Round green valise with white-laced ends"
+      ],
+      "armour": "",
+      "tail": "long, natural, black-brown"
+     }
+    }
+   ]
+  },
+  "FC": {
+   "name": "Royal Artillery",
+   "year": 1808,
+   "line": "On 2 May 1808 captains Daoíz and Velarde opened Madrid's artillery park to the people and died beside the guns. The brass guns went on speaking until 1814.",
+   "basis": "documented",
+   "known": "Two gunners of the 4th Regiment, Real Cuerpo de Artillería (La Coruña), summer 1808, with a short 4-pounder of the Gribeauval system as Spain had adopted it. Dress and gun follow the re-enacted crew of that very regiment in the new picture: dark blue coat, waistcoat and breeches, red collar and cuffs, blue lapels piped red, black gaiters, yellow-laced hat; written descriptions of 1808 agree. The plate of 1797 shows the older dress with red waistcoat and white gaiters, a drawing of 1807 a red waistcoat with white breeches: do not mix them. Carriage colour: blue-green on the replica, cobalt blue-grey weathering to light grey in the books. The name on the barrel is invented, but Spanish bronze guns did carry names.",
+   "sources": [
+    "Re-enactment of the 4th Regiment, Museo Histórico Militar, La Coruña, 5 August 2017, photos by Contando Estrelas",
+    "littlewars.se, Spanish artillery of 1808",
+    "Real cuerpo de Artilleria, 1797, NYPL Vinkhuijzen b14896507-87788",
+    "Infanteria Ligera (Catalonia); Artilleria, 1807, NYPL Vinkhuijzen b14896507-90746",
+    "Bronze guns in the Museo del Ejército, Toledo"
+   ],
+   "picture": {
+    "file": "File:Disparo de un cañón de la Artillería española de comienzos del siglo XIX - 36215530820 (Firing Spanish artillery 1805-1814, Reenactment 2017-08-05).jpg on Wikimedia Commons",
+    "licence": "CC BY-SA 2.0",
+    "author": "Contando Estrelas",
+    "why": "The whole gun from trail to muzzle with two gunners at full length in the dress of 1805-14: barrel with lifting handles, carriage, wheels, belts, gaiters, sponge and sabre can all be read, where the statue shows none of it. The same men from the front: File:Disparo de un cañón de la Artillería española de comienzos del siglo XIX - 36443101142 (Firing Spanish artillery 1805-1814, Reenactment 2017-08-05).jpg. A picture of the time itself: File:Real cuerpo de Artilleria; se creo este en Regimiento el Año, de 1710, y consta, de seis Batallones, cada vno de siete Compañias, y estas de 108 Plazas. (1797) (NYPL b14896507-87788).tiff, public domain"
+   },
+   "machine": {
+    "type": "Bronze 4-pounder field gun (cañón de batalla de a 4 corto), Gribeauval system, cast at Seville",
+    "size_m": [
+     3.4,
+     1.95,
+     1.35
+    ],
+    "size_note": "in firing position",
+    "shape": [
+     "Bronze barrel 1.57 m long, bore 84 mm, flared muzzle with a double ring, two raised rings along the tube, two curved lifting handles side by side over the trunnions, plain round knob at the breech",
+     "Crowned royal cipher on the breech part, ribbon with the gun's name near the muzzle, foundry and year on the rear ring",
+     "Two straight wooden cheeks 2.6 m long with a slight bend, iron straps and bolt heads, joined by three cross pieces",
+     "Two wheels 1.35 m high with twelve spokes, thick elm hubs with iron bands, tyres of iron strips with big nails",
+     "Elevating screw with a four-armed handle under the breech",
+     "Rounded trail end with iron shoe, two rings and two handspikes 1.6 m long sticking out behind, a chain hooked along the right cheek",
+     "Sloping-lidded ammunition chest taken off and set down behind the trail",
+     "Wooden water bucket with iron hoops under the axle, sponge and rammer 2 m, worm, coiled drag ropes on the cheeks"
+    ],
+    "colours": [
+     "carriage and wheels blue-grey with a green cast #6f8a84",
+     "ironwork black #2a2a2a",
+     "bronze #b08d4f, brown on top #7d6236, bright at the muzzle",
+     "tyres worn iron #5c5a55",
+     "sheepskin sponge #cfc6b0, ropes #b09a6b"
+    ],
+    "marks": [
+     "Crowned C IIII on the barrel",
+     "ribbon EL FIRME near the muzzle",
+     "SEVILLA 1796 on the rear ring"
+    ],
+    "weapons": [
+     "4-pound round shot to 800 m, canister to 300 m"
+    ],
+    "condition": "Road dust on the trail, paint chipped on the spokes, vent and muzzle black",
+    "crew": "two gunners",
+    "base": "Gribeauval 4-pounder field gun"
+   },
+   "figures": [
+    {
+     "role": "gunner with the match",
+     "people": "Galician",
+     "sex": "m",
+     "age": 35,
+     "build": "average",
+     "skin": "#c4936d",
+     "face": "broad, calm, grey eyes",
+     "hair": "dark brown #3a2b22, short queue",
+     "beard": "side whiskers",
+     "head": "Black felt bicorne #232020 worn across, 2 cm yellow lace edge #d0a038, red cockade under a yellow loop, red pompon",
+     "upper": [
+      "Black stock, 1 cm of white shirt collar",
+      "Dark blue long-tailed coat #22304f, hooked at the chest and cut away below it: red standing collar #a32b26 with a brass flaming bomb on each side, dark blue lapels piped red with seven brass buttons a side, red shoulder straps, red cuffs, red turnbacks, upright tail pockets piped red",
+      "Dark blue waistcoat #22304f piped red, brass buttons, 8 cm of it seen below the lapels"
+     ],
+     "lower": [
+      "Dark blue breeches #22304f",
+      "Black cloth gaiters #211f1e over the knee, brass buttons outside"
+     ],
+     "feet": "Black shoes #1f1c1a",
+     "gear": [
+      "Two white buff cross belts #e3dfd0, 6 cm wide",
+      "Black pouch at the right hip",
+      "Brown leather tube #8a4f2a, 35 cm, for priming tubes and portfires, in front of the right hip on a narrow brown strap from the left shoulder"
+     ],
+     "weapon": "Linstock (botafuego) 80 cm with burning match, in the right hand",
+     "other": [
+      "Short curved sabre with brass hilt at the left hip"
+     ],
+     "fights": "Leans in from the side and touches the match to the vent",
+     "moves": "gun_crew",
+     "condition": "Neat coat, powder on hands and cuffs"
+    },
+    {
+     "role": "gunner with the sponge",
+     "people": "Asturian",
+     "sex": "m",
+     "age": 24,
+     "build": "strong",
+     "skin": "#cf9f7c",
+     "face": "red cheeks, teeth clenched",
+     "hair": "chestnut #5a3d28, tied back",
+     "beard": "",
+     "head": "Blue cloth forage cap #22304f with red band #a32b26 and a yellow tassel, bag folded to the left",
+     "upper": [
+      "Linen shirt #d8cdb4, sleeves rolled up",
+      "Dark blue waistcoat #22304f piped red #a32b26, brass buttons, half open"
+     ],
+     "lower": [
+      "Dark blue breeches #22304f",
+      "Black cloth gaiters #211f1e over the knee"
+     ],
+     "feet": "Black shoes #1f1c1a",
+     "gear": [
+      "White buff drag strap over the shoulder with rope and iron hook"
+     ],
+     "weapon": "Sponge and rammer staff 2 m long, sheepskin at one end, wooden head at the other",
+     "fights": "Swabs the barrel, rams the charge, jumps clear",
+     "moves": "gun_crew",
+     "condition": "Shirt wet and black-spotted, one gaiter unbuttoned"
+    }
+   ]
+  },
+  "RA": {
+   "name": "Guerrillero",
+   "year": 1811,
+   "line": "Ploughman by day, gone by night: men like him cut the roads of Castile, emptied Napoleon's mailbags and gave the small war its name, guerrilla.",
+   "basis": "documented",
+   "known": "Man of a band in La Alcarria (Guadalajara), 1811, the country of El Empecinado. Dress of a Castilian muleteer or farmhand as in Goya's Disasters of War and French prints of 1812: kerchief, short jacket, sash, blanket, blunderbuss. The captured courier's bag is our addition. The reference picture shows the band's leader in his red hussar jacket, not the ordinary man.",
+   "sources": [
+    "Guérillas, 1812, NYPL Vinkhuijzen b14896507-90850",
+    "Insurgés Espagnols, Guerilleros, 1812, NYPL Vinkhuijzen b14896507-90848",
+    "Goya, Los desastres de la guerra",
+    "Blunderbusses with miquelet lock, Museo del Ejército"
+   ],
+   "picture": {
+    "file": "File:Guérillas. (1812) (NYPL b14896507-90850).jpg on Wikimedia Commons",
+    "licence": "Public domain",
+    "author": "Vinkhuijzen collection, New York Public Library",
+    "why": "Engraving of three guerrilleros with short jackets, sash, laced leggings and a checked blanket: the ordinary fighters, not their general"
+   },
+   "figures": [
+    {
+     "role": "guerrillero",
+     "people": "Castilian of La Alcarria",
+     "sex": "m",
+     "age": 36,
+     "build": "wiry",
+     "skin": "#a5734c",
+     "face": "high cheekbones, missing tooth, hard stare",
+     "hair": "black #201a17, long, to the shoulders under the kerchief",
+     "beard": "heavy side whiskers to the jaw, three-day stubble",
+     "head": "Printed cotton kerchief #8f2e28 with small white dots knotted at the nape, ends hanging; on it, pushed back, a low black felt hat #2b2725 with the brim rolled up all round and a small red cockade",
+     "upper": [
+      "Linen shirt #d4c8ac, open to the chest",
+      "Dark blue velveteen waistcoat #2f3a4d, half open, eight round filigree silver buttons #b9b6a8",
+      "Waist-length jacket of brown homespun #5e4632 with black cloth elbow patches and hanging silver buttons at the cuffs",
+      "Crimson wool sash #9b2d2a wound four times, 25 cm high"
+     ],
+     "lower": [
+      "Olive corduroy knee breeches #4b4a35, open at the knee with five silver buttons over white linen drawers",
+      "Tooled leather leggings #7a5030, open at the calf, tied with thongs"
+     ],
+     "feet": "Rawhide sandals (abarcas) #6d4c30 with thongs over grey wool foot cloths",
+     "gear": [
+      "Cartridge belt (canana) over the sash, twelve tin tubes under a leather flap",
+      "Striped blanket (manta) brown #6e5540 and cream #cdbd99 with a fringe, folded over the left shoulder",
+      "Captured French courier's satchel, black leather with a brass eagle plate, on the right hip"
+     ],
+     "weapon": "Blunderbuss (trabuco), 82 cm, iron barrel flaring to 5.5 cm, miquelet lock with a big ring screw, walnut stock #5f4027 studded with brass nails",
+     "other": [
+      "Folding knife (navaja) 25 cm and a dragoon pistol pushed into the sash"
+     ],
+     "fights": "Fires from the hip out of the rocks, throws the gun over the shoulder and closes with the knife",
+     "moves": "hunter",
+     "condition": "Sun-faded and mended, thorns in the blanket, dust to the knees"
+    }
+   ]
+  },
+  "IR": {
+   "name": "Numancia",
+   "year": 1866,
+   "line": "Critics swore an iron ship could not cross the oceans. Numancia shrugged off the shells of Callao and came home the long way: the first ironclad round the world.",
+   "basis": "documented",
+   "known": "Moment: 2 May 1866, the bombardment of Callao, flagship of Casto Méndez Núñez. Before the battle the white stripes of her hull were painted over in black. The reference photo is of later years with the pale band back and part of the rig: use it for hull, funnel and masts, not for the colour. The colour of the funnel in 1866 and the sandbags are guesses.",
+   "sources": [
+    "Reference photo, Fragata Numancia",
+    "English Wikipedia, Spanish ironclad Numancia (dimensions, guns, stripes painted over)",
+    "Rafael Monleón, paintings of the Callao battle, Museo Naval"
+   ],
+   "machine": {
+    "type": "Armoured broadside frigate, built 1862-64 at La Seyne, Toulon",
+    "size_m": [
+     96.0,
+     17.3,
+     7.7
+    ],
+    "size_note": "length, beam, draught; upper deck 5 m above the water; main truck about 50 m",
+    "shape": [
+     "Stem sloping forward to a blunt ram under water, short raised forecastle, long low bowsprit with jib-boom",
+     "Long, high, plain iron hull with a slight inward lean; big armour plates with rows of bolt heads",
+     "One covered battery deck with seventeen square gunports a side, lids triced up, guns run out; three more guns a side on the upper deck",
+     "Two low round iron conning towers on the upper deck, a narrow bridge between them",
+     "One wide round funnel between foremast and mainmast with a thin steam pipe behind it",
+     "Three square-rigged masts, topgallant yards sent down for battle, sails furled tight, riflemen in the tops",
+     "Eight boats on curved davits along the rail",
+     "Rounded stern with small windows, gilded name NUMANCIA under them, ensign staff and gaff"
+    ],
+    "colours": [
+     "whole hull black #1f1f20, the hidden white stripes showing as a slightly paler band #343434",
+     "below water red lead #7b3a2d",
+     "funnel dull white #c9c4b6 with black rim",
+     "lower masts ochre #b98b4a, yards black",
+     "deck pine #b09468",
+     "boats white #d9d6cc"
+    ],
+    "marks": [
+     "Very large naval ensign red, double-width yellow, red with crowned arms, at the gaff",
+     "Commodore's pennant at the mainmast"
+    ],
+    "weapons": [
+     "Forty 68-pounder smoothbores, 20 cm, thirty-four of them in the battery"
+    ],
+    "condition": "Fifteen months out from Cádiz: rust streaks under the hawse holes, weed at the waterline, two fresh shell scars on the armour, sandbags on the bridge",
+    "crew": "Officers in dark blue frock coats on the bridge, sailors in white shirts and black straw hats at the upper guns",
+    "base": ""
+   }
+  },
+  "M2": {
+   "name": "Migueletes",
+   "year": 1809,
+   "line": "Volunteers from the mountain villages of Catalonia, in red caps and rope soles: they shot at Napoleon's columns from above and were gone before the smoke.",
+   "basis": "extrapolated",
+   "known": "A miguelete outside besieged Gerona, autumn 1809. Migueletes were enlisted and paid; the village levy called out by the church bells was another body, the somatén. In June 1808 the Catalan Junta called for forty tercios of migueletes; money ran out and most came in country dress. Red knitted cap, laced espadrilles, cartridge belt and blanket or coat on the shoulders are what prints of the time give to Catalan countrymen. The blue coat with red lining, worn as a cape, continues the 18th-century mountain fusiliers of the reference picture (1744); for 1809 it is a guess. Guns and pistols are those of Ripoll.",
+   "sources": [
+    "Fusiliers de Montagne, P.-B. de La Rue (reference picture)",
+    "Miquelets Catalans en 1793, NYPL Vinkhuijzen b14896507-87697",
+    "A. Moliner i Prada on somatenes and migueletes in the French War, 2003",
+    "Ripoll firearms in Catalan museums"
+   ],
+   "figures": [
+    {
+     "role": "miguelete",
+     "people": "Catalan of the Pyrenees",
+     "sex": "m",
+     "age": 24,
+     "build": "lean",
+     "skin": "#b98661",
+     "face": "long, quick dark eyes, chapped lips",
+     "hair": "dark brown #36271f, tied at the nape",
+     "beard": "short side whiskers",
+     "head": "Long red knitted wool cap (barretina) #a8312a, 45 cm bag folded forward over the brow, black band inside",
+     "upper": [
+      "Linen shirt #d8cdb4, neck open",
+      "Short brown homespun jacket #5e4632 to the waist, two rows of six brass buttons",
+      "Knee-length blue wool coat (gambeto) #2f4468 with bright red lining #9e2b25 thrown over both shoulders like a cape, sleeves hanging empty, one cord across the chest",
+      "Black sash #2a2624 wound three times"
+     ],
+     "lower": [
+      "Wide brown velveteen knee breeches #6b4c35, open at the knee, bare shins"
+     ],
+     "feet": "Espadrilles with thick hemp soles #c2ab7d, white canvas toe, blue tapes #40597e crossed five times up to mid calf",
+     "gear": [
+      "Broad leather cartridge belt (canana) #6a4a30 with eighteen tin tubes under a tooled flap, across the belly",
+      "Cow horn powder flask on a red cord",
+      "Coarse linen bread bag on the back"
+     ],
+     "weapon": "Light long Ripoll gun (escopeta), 1.38 m, miquelet lock, slim walnut stock #6a4a2e with pierced brass plates and a deep curved butt",
+     "other": [
+      "Pair of short Ripoll pistols with ball butts hooked on the left side of the belt",
+      "Broad knife bayonet in the sash"
+     ],
+     "fights": "Kneels behind a rock, fires, runs uphill to the next one",
+     "moves": "musket",
+     "condition": "Coat hem torn and wet, hemp soles frayed, scratched shins"
+    }
+   ]
+  },
+  "IN": {
+   "name": "Civil War Infantry",
+   "year": 1938,
+   "line": "In July 1938 he rowed across the Ebro by night with a blanket, a rifle and rope-soled shoes, and then held the bare hills of Gandesa for almost four months.",
+   "basis": "documented",
+   "known": "Soldier of the Republic's Popular Army, Army of the Ebro, Sierra de Pàndols, August 1938. Dress after press photos of the battle; both sides wore nearly the same khaki, tasselled cap and blanket roll. Badges and stars are left off on purpose. The reference picture shows re-enactors at Abánades with winter coats: use the blanket rolls and caps.",
+   "sources": [
+    "Press photographs of the Ebro battle, July-November 1938",
+    "Re-enactment at Abánades, 2024 (reference picture)",
+    "Mauser rifle model 1893, Museo del Ejército"
+   ],
+   "figures": [
+    {
+     "role": "rifleman",
+     "people": "Valencian",
+     "sex": "m",
+     "age": 20,
+     "build": "lean",
+     "skin": "#b0794f",
+     "face": "boyish, sunken cheeks, peeling nose",
+     "hair": "black #221c19, cropped, dusty",
+     "beard": "first thin stubble",
+     "head": "Khaki side cap (gorrillo) #8a7750 with pointed ends in front and behind, red piping, red wool tassel #a8312a swinging on a short cord over the forehead",
+     "upper": [
+      "Khaki cotton shirt #8f7d58, two breast pockets, sleeves rolled above the elbow, collar open",
+      "Brown army blanket #6e5540 with two dark bands #3f3026 rolled as thick as an arm, worn from left shoulder to right hip, ends tied with rope"
+     ],
+     "lower": [
+      "Khaki trousers #7f6c48, very full at the thigh, buttoned tight on the calf"
+     ],
+     "feet": "Espadrilles, hemp soles #c2ab7d, black canvas toe and heel, black tapes round bare ankles",
+     "gear": [
+      "Brown leather belt and Y-straps #6b4527 with three stiff Mauser pouches",
+      "Aluminium canteen in brown felt on a strap, tin cup on top",
+      "Linen bread bag #b8a886 at the left hip with a round loaf",
+      "Tin Lafitte hand grenade, plain cylinder 9 cm, on the belt"
+     ],
+     "weapon": "Spanish Mauser rifle model 1893, 7 mm, 1.235 m, straight bolt handle, flush magazine, walnut stock #6b4a2e, sling",
+     "other": [
+      "Knife bayonet model 1893, blade 25 cm, steel scabbard, left hip"
+     ],
+     "fights": "Fires from behind piled stones, works the bolt, throws the grenade",
+     "moves": "rifle",
+     "condition": "White limestone dust to the hips, salt rings on the shirt, one elbow scraped"
+    }
+   ]
+  },
+  "AT": {
+   "name": "Pak 36 Crew",
+   "year": 1938,
+   "line": "Teruel, January 1938, eighteen degrees below zero. Wrapped in blankets and sheepskin, the crew of a small German gun waits for tanks it can pierce like tin.",
+   "basis": "documented",
+   "known": "A Nationalist anti-tank company at Teruel, January 1938, with a German-supplied 3.7 cm gun. Hooded blanket coats, sheepskins, balaclavas and the rimless Spanish helmet are seen in photos of that winter. The lime wash on the shield is a guess. The reference picture shows a German crew in France in 1944: use only the gun, with none of the German clothing.",
+   "sources": [
+    "Photographs of the battle of Teruel, winter 1937-38",
+    "J. M. Manrique and L. Molina, Las armas de la guerra civil española",
+    "3.7 cm Pak 35/36, technical data"
+   ],
+   "machine": {
+    "type": "3.7 cm Pak 35/36 anti-tank gun, in Spain cañón contracarro de 37 mm",
+    "size_m": [
+     3.4,
+     1.65,
+     1.17
+    ],
+    "size_note": "trails open; weight about 330 kg",
+    "shape": [
+     "Thin barrel 1.67 m long, no muzzle brake, recoil cylinder in a flat cradle below",
+     "Low shield 5 mm thick, leaning back 30 degrees, wings swept to the sides, upper edge folding down",
+     "Two pressed-steel disc wheels with a ring of bolts round the hub and broad block-tread rubber tyres, 75 cm across, on short sprung arms",
+     "Two tubular trails spread to a V, spades hammered into the snow",
+     "Telescopic sight on the left, two handwheels, horizontal sliding breech",
+     "Open grey ammunition box with twelve small shells beside the right trail, drag ropes on the hubs"
+    ],
+    "colours": [
+     "German dark grey #4a4d4e with broad brown patches #5c4a3a",
+     "patchy lime wash #d6d5ce on the front of the shield",
+     "tyres #2a2928",
+     "brass shells #b08d4f with dark points"
+    ],
+    "marks": [
+     "None"
+    ],
+    "weapons": [
+     "37 mm L/45, armour-piercing shell, 34 mm of steel at 100 m"
+    ],
+    "condition": "Snow packed in the wheels, frost on the barrel, paint worn at the handles",
+    "crew": "gunner and loader",
+    "base": "3.7 cm Pak 35/36"
+   },
+   "figures": [
+    {
+     "role": "gunner",
+     "people": "Galician conscript",
+     "sex": "m",
+     "age": 23,
+     "build": "average",
+     "skin": "#cfa07e",
+     "face": "only eyes, red nose and frosted eyebrows seen",
+     "hair": "brown #4a3526",
+     "beard": "stubble",
+     "head": "Rimless rounded Spanish steel helmet model 1926 (Trubia) in dull brown-green #55584a over a brown knitted balaclava #6b5a48",
+     "upper": [
+      "Capote-manta: heavy khaki-brown blanket coat #7a6346 to below the knee, put on over the head, tall collar and hood lying on the back, sides thrown over the shoulders to free the arms",
+      "Khaki wool tunic #87744e buttoned to the neck"
+     ],
+     "lower": [
+      "Khaki wool breeches #7f6c48",
+      "Sacking #b09a72 wound round the shins over leather leggings"
+     ],
+     "feet": "Nailed ankle boots #3b2a1e stuffed with straw",
+     "gear": [
+      "Brown leather belt with two pouches"
+     ],
+     "weapon": "None in the hands: right eye at the sight, hands in grey wool gloves on the handwheels",
+     "other": [
+      "Mauser carbine slung on his back"
+     ],
+     "fights": "Kneels on the left behind the shield, aims and fires",
+     "moves": "gun_crew",
+     "condition": "Frozen snow on knees and hem"
+    },
+    {
+     "role": "loader",
+     "people": "Aragonese",
+     "sex": "m",
+     "age": 29,
+     "build": "strong",
+     "skin": "#b98360",
+     "face": "broad, wind-cracked cheeks",
+     "hair": "black #221c19",
+     "beard": "four-day beard",
+     "head": "Khaki side cap #8a7750 with red tassel #a8312a, a grey wool scarf #8c8a83 tied over it and under the chin to cover the ears",
+     "upper": [
+      "Shepherd's sheepskin waistcoat (zamarra), cream wool outside #c9b48c, over a khaki tunic #87744e",
+      "Fingerless brown mittens"
+     ],
+     "lower": [
+      "Khaki trousers #7f6c48 tucked into thick white socks #cfc8b5"
+     ],
+     "feet": "Rubber-soled rawhide sandals (abarcas) #4a3728 over the socks, tied with thongs",
+     "gear": [
+      "Belt with pouches"
+     ],
+     "weapon": "A 37 mm shell held in both hands ready for the breech",
+     "fights": "Loads, taps the gunner's shoulder, reaches for the next shell",
+     "moves": "gun_crew",
+     "condition": "Breath frozen on the scarf, soot on the mittens"
+    }
+   ]
+  },
+  "TK": {
+   "name": "Verdeja",
+   "year": 1940,
+   "line": "Captain Verdeja pieced his tank together from war scrap and a Ford V8, so low that a man looks over it. In the trials of 1940 it outscored the Soviet T-26, yet it never went into series.",
+   "basis": "documented",
+   "known": "Verdeja No. 1, the turreted prototype, on trial at Carabanchel, Madrid, 1940. Dimensions, engine, gun and elevation are documented; the turret is known from a few photos only, its hatch and the place of the two machine guns beside the gun are partly guessed. The driver's visor is placed as on the surviving chassis in the photo; books put the engine on that side in the first prototype of 1939, so check it on a photo of the turreted tank. Exhaust, tools, paint and the small national flash are guesses after army practice. Important: the reference picture shows the later 75 mm self-propelled gun on this chassis. Use its nose, tracks and running gear, but NOT the tall open casemate and thick gun.",
+   "sources": [
+    "Wikipedia (English and Spanish), Verdeja",
+    "Javier de Mazarrasa, Carro de combate Verdeja",
+    "Surviving 75 mm Verdeja, El Goloso, Madrid (running gear)"
+   ],
+   "machine": {
+    "type": "Light tank Verdeja No. 1, prototype, 6.5 t, crew of three",
+    "size_m": [
+     4.5,
+     2.15,
+     1.57
+    ],
+    "size_note": "very low: only 1.57 m to the top of the turret",
+    "shape": [
+     "Nose a smooth plate rolled like a drum between two big front sprockets with round holes and heavy teeth",
+     "Long, nearly flat sloping front deck with rows of bolts and two hinged covers; behind it a low upright front wall with the driver's hinged visor and a slit below it on the vehicle's right (left as one faces the tank), and beside it on the other side a raised sloping cover over the engine",
+     "Low superstructure with sides leaning in and a quarter-round armoured cowl on the right track guard, hull sides hardly higher than the tracks",
+     "Turret behind the middle: a low cone cut flat on top with all faces sloping about 45 degrees, one large hatch, wedge-shaped gun mantlet",
+     "45 mm gun 2 m long, thin, without muzzle brake; it can rise to 70 degrees",
+     "A short machine gun barrel in the mantlet on each side of the gun",
+     "Running gear: eight small rubber-tyred wheels a side in two sprung groups with leaf springs, small return rollers, plain rear idler",
+     "Narrow cast tracks whose links have a deep middle groove in which the wheels run",
+     "Sloping rear plate, exhaust pipe on the left track guard, shovel and tow rope on the right"
+    ],
+    "colours": [
+     "grey-green field paint #5f6552",
+     "tracks and sprocket teeth worn steel #6a665f",
+     "rubber #2b2a28",
+     "dust ochre #a88f63",
+     "exhaust rust #7a4a32"
+    ],
+    "marks": [
+     "Red-yellow-red flash 30 x 20 cm on each side of the turret",
+     "small white 1 on the front"
+    ],
+    "weapons": [
+     "45 mm L/44 Mark I gun by Placencia de las Armas, 72 shells",
+     "two 7.92 mm MG 13 machine guns"
+    ],
+    "condition": "Hand-made and test-worn: weld seams visible, fresh paint over scratches, ochre dust of the proving ground",
+    "crew": "commander standing in the hatch",
+    "base": ""
+   },
+   "figures": [
+    {
+     "role": "tank commander, chest-high in the hatch",
+     "people": "Madrilenian",
+     "sex": "m",
+     "age": 30,
+     "build": "average",
+     "skin": "#c4936d",
+     "face": "oil-smeared, narrow moustache",
+     "hair": "black #221c19, combed back",
+     "beard": "narrow moustache",
+     "head": "Black wool beret #232120 pulled to the right, dust goggles pushed up on it",
+     "upper": [
+      "Grey-blue cotton overall #56616b with a breast pocket, sleeves rolled once",
+      "Short dark brown leather jacket #4a3324 open over it"
+     ],
+     "lower": [
+      "Same overall #56616b (hidden in the hatch)"
+     ],
+     "feet": "Black ankle boots #1f1c1a (hidden)",
+     "gear": [
+      "Brown belt #6b4527 with pistol holster"
+     ],
+     "weapon": "",
+     "fights": "Points, drops down and closes the hatch",
+     "moves": "gun_crew",
+     "condition": "Grease on hands and cheek"
+    }
+   ]
+  },
+  "AR": {
+   "name": "Schneider 155",
+   "year": 1925,
+   "line": "A short French howitzer with a deep voice: it threw 43 kilos of steel over the ridges of Morocco, and Spaniards on both sides still served it in the next war.",
+   "basis": "documented",
+   "known": "A Spanish battery near Melilla in the summer of 1925 with the 155 mm model 1917 (in Spain obús de 155/13). The gun is well documented, the Belgian museum piece of the reference picture is the same type. The crew wears the hot-weather khaki and wide bush hat (chambergo) of the Army in Africa; we found no document for its battery or regiment there, so none is named. Paint after Spanish army grey-green, shade guessed.",
+   "sources": [
+    "Canon de 155 C modèle 1917 Schneider, technical data",
+    "Reference photo, gun at Halen, Belgium",
+    "Photographs of the Spanish army in Morocco, 1921-26"
+   ],
+   "machine": {
+    "type": "155 mm howitzer Schneider model 1917 (obús de 155/13)",
+    "size_m": [
+     4.9,
+     2.1,
+     1.9
+    ],
+    "size_note": "in firing position; weight 3.3 t",
+    "shape": [
+     "Short thick barrel 2.3 m long, plain muzzle ring, lying on a heavy square recoil sledge that slides back with it",
+     "Low curved steel shield with a wide notch for the barrel, side wings bent back, hinged lower flap",
+     "Two wooden wheels 1.33 m high, fourteen thick spokes, broad steel tyres",
+     "Riveted box trail, wide at the axle and narrowing backwards, big spade dug into the ground",
+     "Breech with a screw block swinging open to the right, curved loading tray in front of it",
+     "Large elevating handwheel and toothed arc on the left, panoramic sight in a small box behind the shield",
+     "Behind the gun a row of six standing shells on planks, wicker tubes of powder bags, a rammer staff and two handspikes"
+    ],
+    "colours": [
+     "Spanish artillery grey-green #6d7560",
+     "bare steel breech and slide #8d8f8c",
+     "wheels same grey-green, worn wood #8a6f4c at the edges",
+     "shells grey #7c8082 with a red band #a32b26",
+     "ochre dust #b1935f"
+    ],
+    "marks": [
+     "White number 2 on the left of the shield",
+     "brass maker's plate on the trail"
+    ],
+    "weapons": [
+     "155 mm shell of 43 kg to 11 km, two to three shots a minute"
+    ],
+    "condition": "Sun-bleached, dusted ochre, paint blistered on the barrel",
+    "crew": "layer and loader",
+    "base": "Schneider 155 mm C mle 1917 howitzer"
+   },
+   "figures": [
+    {
+     "role": "layer (apuntador)",
+     "people": "Andalusian",
+     "sex": "m",
+     "age": 25,
+     "build": "lean",
+     "skin": "#a5734c",
+     "face": "one eye closed at the sight, white squint lines",
+     "hair": "black #221c19, short",
+     "beard": "small moustache",
+     "head": "Wide khaki bush hat (chambergo) #a38d62, 8 cm brim pinned up on the left with a red-yellow cockade, chin strap",
+     "upper": [
+      "Collarless off-white undershirt #d5cbb4",
+      "Khaki drill shirt #a38d62 open over it, two breast pockets, sleeves rolled above the elbow"
+     ],
+     "lower": [
+      "Khaki drill breeches #94804f"
+     ],
+     "feet": "Brown leather leggings #6b4527 and ankle boots #4a3323",
+     "gear": [
+      "Brown leather belt with small pouch"
+     ],
+     "weapon": "Left hand on the handwheel, right hand raised to signal",
+     "other": [
+      "Short artillery sword-bayonet at the hip"
+     ],
+     "fights": "Lays the gun, jumps aside, pulls the lanyard",
+     "moves": "gun_crew",
+     "condition": "Dust caked by sweat"
+    },
+    {
+     "role": "loader",
+     "people": "Extremaduran",
+     "sex": "m",
+     "age": 22,
+     "build": "strong",
+     "skin": "#96653f",
+     "face": "broad, jaw set, neck burnt dark",
+     "hair": "black #221c19, shaved short",
+     "beard": "",
+     "head": "White handkerchief #ddd6c4 knotted at the four corners",
+     "upper": [
+      "Bare arms in a sleeveless undershirt #d5cbb4, dark with sweat",
+      "Folded sack #b09a72 on the right shoulder",
+      "Khaki braces #94804f"
+     ],
+     "lower": [
+      "Khaki drill trousers #94804f rolled to the calf"
+     ],
+     "feet": "Espadrilles, hemp soles #c2ab7d, black tapes",
+     "gear": [],
+     "weapon": "Carries a 43 kg shell on the right shoulder",
+     "fights": "Heaves the shell on to the tray and rams it home with a second man's staff",
+     "moves": "gun_crew",
+     "condition": "Oil and rust on chest and arms"
+    }
+   ]
+  },
+  "BB": {
+   "name": "España",
+   "year": 1922,
+   "line": "The smallest dreadnought ever built: eight 12-inch guns squeezed into a hull of 140 metres. In August 1923 she ran on to the rocks of Morocco in fog and never came off.",
+   "basis": "documented",
+   "known": "The first España, as photographed in 1922 (reference picture), one year before her loss off Cape Tres Forcas, after shelling the Rif coast. The photo looks at her from the starboard quarter: the starboard wing turret is seen forward, below the bridge wing, so the port one must stand aft of the funnel. The class was first painted black and went over to grey in the 1920s, as the photo already shows.",
+   "sources": [
+    "Photo by Ricardo Martín, 1922",
+    "España-class battleship, dimensions and armament (Conway; Wikipedia)",
+    "Museo Naval, Madrid, ship model"
+   ],
+   "machine": {
+    "type": "Dreadnought battleship, España class, built at Ferrol, in service 1913",
+    "size_m": [
+     139.9,
+     24.0,
+     7.8
+    ],
+    "size_note": "length, beam, draught; masthead about 45 m above the water",
+    "shape": [
+     "Upright stem with a slight ram foot, long low hull with only 4.6 m of freeboard amidships, three hawse pipes",
+     "First twin turret on the foredeck, low, with rounded back and two long 12-inch barrels",
+     "Round conning tower, small bridge, tripod foremast with a big round spotting top",
+     "Two more twin turrets amidships, one near each side and staggered: the starboard one forward, below the bridge wing, the port one aft of the funnel, so that both can fire across the deck",
+     "One single tall round funnel between the masts, with steam pipes",
+     "Row of ten 4-inch guns a side in casemates in the hull, under the edge of the main deck",
+     "Tripod mainmast with a second top, boat cranes, white motor boats and searchlights at its foot",
+     "Fourth twin turret on the quarterdeck, awning stanchions, stern walk rail, ensign staff on a rounded stern"
+    ],
+    "colours": [
+     "light warship grey #959b9c on hull and upperworks",
+     "boot topping black #232323",
+     "bottom red #7a332a",
+     "deck teak #a98f68",
+     "funnel top black",
+     "boats white #d9d6cc"
+    ],
+    "marks": [
+     "ESPAÑA in raised bronze letters on both sides of the stern",
+     "Large ensign red, double-width yellow, red with crowned arms on the stern staff"
+    ],
+    "weapons": [
+     "Eight 305 mm L/50 guns in four twin turrets",
+     "twenty 102 mm guns in casemates",
+     "four 47 mm guns on the upper works"
+    ],
+    "condition": "Neat, coal smoke on the after mast, rust streaks under the casemates and hawse pipes",
+    "crew": "Sailors in white with round blue caps lining the rail, a steam launch alongside",
+    "base": ""
+   }
+  },
+  "SU": {
+   "name": "Peral Submarine",
+   "year": 1890,
+   "line": "Naval lieutenant Isaac Peral's electric boat dived, steered under water and fired torpedoes in 1890, years ahead of its rivals. The navy's commission shelved it all the same.",
+   "basis": "documented",
+   "known": "Trials in the Bay of Cádiz, June 1890. The boat itself survives in Cartagena; the reference photo shows it on its old stand in the open, today it is in the naval museum. Size, tube, propellers and fins are taken from it. Grey is its museum paint; the colour of 1890 is not recorded for us, a lead-coloured hull is assumed.",
+   "sources": [
+    "The boat, Museo Naval de Cartagena",
+    "Submarino Peral, Spanish Wikipedia",
+    "Isaac Peral's memoir on his submarine, 1890"
+   ],
+   "machine": {
+    "type": "Electric torpedo submarine, launched at La Carraca on 8 September 1888",
+    "size_m": [
+     22.0,
+     2.87,
+     2.76
+    ],
+    "size_note": "length, beam, height of the hull; 77 t on the surface; tower 1 m higher",
+    "shape": [
+     "Hull a clean steel spindle, thickest a little before the middle, pointed at both ends, overlapping plates with rows of rivets",
+     "Round torpedo door in the very tip of the bow, hinged upwards",
+     "Small oval tower in the middle, 1 m high, with four round windows, a hatch on top and a short brass optical tube (a fixed periscope)",
+     "Narrow wooden walkway on the back with thin rail posts and a chain, two deck hatches, a mooring ring at each end",
+     "Two vertical shafts through bow and stern with small horizontal propellers in recesses under the hull, which hold the depth",
+     "Stern with two side-by-side bronze propellers with three blades on long shaft brackets",
+     "Big square rudders above and below the stern, held in round-cornered frames, and flat horizontal fins on each side",
+     "Flagstaff before the upper rudder"
+    ],
+    "colours": [
+     "lead grey #6f7d86",
+     "waterline stain dark green-black #3a4038",
+     "bronze propellers #b08d4f",
+     "brass tower fittings #b99a50",
+     "walkway pine #a58a62"
+    ],
+    "marks": [
+     "Naval ensign red, double-width yellow, red with crowned arms on the stern staff",
+     "PERAL in small brass letters on the tower (guess)"
+    ],
+    "weapons": [
+     "One 36 cm bow tube, three Schwartzkopff torpedoes"
+    ],
+    "condition": "Clean dockyard boat, wet, salt marks along the rivets",
+    "crew": "The commander in dark blue frock coat and white-topped cap in the hatch, two sailors in dark blue jerseys holding the chain rail; twelve men in all",
+    "base": ""
+   }
+  },
+  "BI": {
+   "name": "Fiat CR.32 Chirri",
+   "year": 1937,
+   "line": "Spanish ears turned the Italian 'ci-erre' into Chirri. The most famous one, 3-51, carried three birds on her fin and the motto 'Eyes open, good luck, and at the bull!'",
+   "basis": "documented",
+   "known": "Aircraft 3-51 of Joaquín García-Morato's Blue Patrol, 2-G-3, summer 1937. Camouflage in the Italian colours recorded for 3-51: ochre yellow with dense mottles of green and brown, plain light grey below; wing discs plain black as on the museum machine, which is itself painted darker and greener. Three birds (falcon, bustard, blackbird) and the motto 'Vista, suerte y al toro' are its true badge; its exact size and place are from memory of photos. The reference picture shows machines with Italian wing badges and must not be copied for markings. Leave out the party badge that some aircraft had on the fuselage disc.",
+   "sources": [
+    "Fiat CR.32 (HA-132-L) in the Museo del Aire, Cuatro Vientos",
+    "J. García-Morato, Guerra en el aire, 1940",
+    "CR.32 technical data",
+    "Stormo Magazine, study and model of Fiat CR.32 3-51"
+   ],
+   "picture": {
+    "file": "File:Fiat CR.32 Museo del Aire DSCN3864 (2).jpg on Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "author": "Smolik",
+    "why": "The Spanish museum's Chirri in Spanish camouflage and markings instead of a machine with Italian badges"
+   },
+   "machine": {
+    "type": "Single-seat biplane fighter Fiat CR.32, engine Fiat A.30 RA, 600 hp",
+    "size_m": [
+     7.45,
+     9.5,
+     2.63
+    ],
+    "size_note": "length, span, height",
+    "shape": [
+     "Pointed round spinner and two-bladed metal propeller, blunt cowling with a row of six exhaust slots a side",
+     "Deep round radiator tub under the nose between the wheels",
+     "Two gun troughs on top of the cowling before the windscreen",
+     "Upper wing 9.5 m, straight, well forward; lower wing much shorter and narrower",
+     "Stiff W-shaped steel struts between the wings on each side, almost no wires",
+     "Open cockpit behind the wing with small windscreen and a long faired headrest running into the spine",
+     "Fixed legs with big teardrop wheel covers",
+     "Rounded fin and rudder, strut-braced tailplane, small tail wheel with cover"
+    ],
+    "colours": [
+     "upper side ochre yellow (giallo mimetico) #b59a63 with dense small mottles of dark green (verde mimetico) #45553a and red-brown (marrone mimetico) #6a4a33",
+     "underside plain light grey (grigio mimetico) #9fa3a0",
+     "spinner and propeller bare metal #b5b8b8, backs of blades black",
+     "rudder white #dedcd2",
+     "code black #232323"
+    ],
+    "marks": [
+     "Black disc 80 cm on both sides of the fuselage between the black figures 3 and 51",
+     "Black St Andrew's cross from corner to corner on the white rudder",
+     "Plain black discs above and below the wings",
+     "Light blue disc 35 cm on the fin with the three birds and the motto"
+    ],
+    "weapons": [
+     "Two 12.7 mm Breda-SAFAT machine guns",
+     "light bombs, 100 kg"
+    ],
+    "condition": "Oil streaks along the belly, exhaust soot, patched fabric, dusty wheel covers",
+    "crew": "Pilot in brown leather helmet, goggles and white scarf",
+    "base": "Fiat CR.32"
+   }
+  },
+  "M3": {
+   "name": "Miliciano / Miliciana",
+   "year": 1936,
+   "line": "July 1936: bakers, tram drivers and typists, women among them, pulled on blue overalls, took a rifle they had never fired and caught the train to the front.",
+   "basis": "documented",
+   "known": "Madrid militia in the Guadarrama passes, late July 1936. We build a militiawoman: women fought in these columns until they were ordered to the rear that autumn, and she cannot be mistaken for the khaki infantry. Blue mono, red kerchief, rope shoes and a looted barracks belt are seen in countless photos. The old reference picture is a wall painting of 2022 with a hooded jacket: do not copy it, use the new one. Face and hair are invented, no known person. Party and trade union letters on caps and kerchiefs are left off on purpose. If a man is wanted: same clothes, sleeves rolled, stubble.",
+   "sources": [
+    "Press photographs of Madrid and Barcelona, July-September 1936",
+    "Gerda Taro, militiawomen in training near Barcelona, August 1936 (new picture)",
+    "Mauser short rifle model 1916"
+   ],
+   "picture": {
+    "file": "File:Milicianas em 1936 por Gerda Taro.jpg on Wikimedia Commons",
+    "licence": "Public domain",
+    "author": "Gerda Taro (1910-1937)",
+    "why": "Militiawomen of summer 1936 in dark overalls with their Mausers, photographed at the time; the present picture is a wall painting of 2022. A small file (414 x 442), but the real thing"
+   },
+   "figures": [
+    {
+     "role": "militiawoman (miliciana)",
+     "people": "Castilian of Madrid, a seamstress by trade",
+     "sex": "f",
+     "age": 21,
+     "build": "woman",
+     "skin": "#c99b76",
+     "face": "round, freckled, sunburnt nose, determined half smile",
+     "hair": "black #1f1a18, wavy, cut to the jaw",
+     "beard": "",
+     "head": "Dark blue cloth side cap #2f4058 with red piping and a red tassel #b5342b, worn far back on the head",
+     "upper": [
+      "Blue cotton work overall (mono) #3e5a7c in one piece, turned-down collar, six buttons to the waist, two breast pockets, one size too big, sleeves rolled above the elbow",
+      "Red cotton neckerchief #b5342b knotted in front, no letters"
+     ],
+     "lower": [
+      "Legs of the overall #3e5a7c turned up twice above the ankle"
+     ],
+     "feet": "White canvas espadrilles #cfc6ad with hemp soles #c2ab7d, laced round the ankle",
+     "gear": [
+      "Soldier's brown leather belt #6b4527 with two stiff Mauser pouches, last hole punched with a nail",
+      "Grey wool blanket #85807a rolled and slung on a rope",
+      "Linen bag #cbbd9b with bread and a tin bottle"
+     ],
+     "weapon": "Short Mauser rifle (mosquetón) model 1916, 7 mm, 1.05 m, walnut stock #6b4a2e, bent bolt handle",
+     "fights": "Fires standing over a granite wall, kicked back by the gun, reloads carefully",
+     "moves": "rifle",
+     "condition": "Overall new from the shop with fold lines still in it, one knee grey with granite dust, thread pinned to the collar"
+    }
+   ]
+  },
+  "MG": {
+   "name": "Alfa 44 Crew",
+   "year": 1957,
+   "line": "Ifni, winter 1957: a modern Spanish machine gun and, behind it, conscripts in rope-soled shoes and worn-out winter wool, holding stone walls above the Atlantic.",
+   "basis": "documented",
+   "known": "Expeditionary infantry battalion (Soria No. 9 landed in late November) on the ring of hills round Sidi Ifni, December 1957. Reports of the time complain of canvas shoes falling apart, a single worn suit and winter cloth in the heat; Spanish army notes give the Alfa guns their first action in this campaign. The gun is taken from the piece in the new picture. The head cloth and the exact mix of clothes of these two men are guessed. The reference picture is a French Hotchkiss: do not copy it.",
+   "sources": [
+    "modernfirearms.net, Alfa 44 / Alfa 55",
+    "Ifni, la guerra oblidada, thesis, UAB 2015 (quoting T. Bárbulo and veterans)",
+    "IHCM Ceuta, sheet on the Alfa M55 machine gun"
+   ],
+   "picture": {
+    "file": "File:Alfa 44 Ejército español.jpg on Wikimedia Commons",
+    "licence": "Attribution (free use with credit)",
+    "author": "Outisnn",
+    "why": "The Alfa 44 itself on its olive tripod, from the side"
+   },
+   "machine": {
+    "type": "Alfa 44 heavy machine gun, 7.92 mm, Oviedo arms factory, on tripod",
+    "size_m": [
+     1.45,
+     0.8,
+     0.75
+    ],
+    "size_note": "gun 1.45 m long; with tripod legs about 1.6 m; gun 13 kg, tripod 27 kg",
+    "shape": [
+     "Smooth barrel 75 cm, no ring fins: rear half thick, front half thin, front sight on a tall post and a short flared muzzle piece",
+     "Gas tube under the barrel with a knurled regulator",
+     "Carrying handle with a turned wooden grip, hinged on the gas block at mid barrel and folded back over it",
+     "Long flat box receiver with a hinged top cover and a folding rear sight",
+     "At the back an upright steel frame with two grips and a thumb trigger",
+     "Drum-shaped steel belt box on the left, steel belt running through to the right",
+     "Heavy tubular tripod: one long leg to the rear, two short ones in front, broad feet with spikes, curved traverse bar with a clamp"
+    ],
+    "colours": [
+     "gun phosphated black-grey #2e2f30",
+     "tripod olive #5b5a3c, worn steel #7a7a76 at the joints",
+     "wooden grip #7a5230",
+     "steel belt and brass rounds #b08d4f"
+    ],
+    "marks": [
+     "Small stamped ALFA on the receiver"
+    ],
+    "weapons": [
+     "7.92 mm, about 780 rounds a minute"
+    ],
+    "condition": "Nearly new, dusted ochre, wiped with an oily rag",
+    "crew": "gunner and feeder",
+    "base": ""
+   },
+   "figures": [
+    {
+     "role": "gunner",
+     "people": "Castilian conscript from Soria",
+     "sex": "m",
+     "age": 22,
+     "build": "average",
+     "skin": "#b5835c",
+     "face": "wind-burnt, lips cracked",
+     "hair": "brown #46331f, cropped",
+     "beard": "week-old stubble",
+     "head": "Sand-coloured cotton cloth #cdb88a wound round head and neck like a turban, dust goggles pushed up on it",
+     "upper": [
+      "Khaki wool tunic #7d6b47 open at the neck, four pockets, one button missing",
+      "Faded khaki shirt #a5946c"
+     ],
+     "lower": [
+      "Khaki wool trousers #75643f gathered at the ankle"
+     ],
+     "feet": "Espadrilles, hemp soles #c2ab7d fraying, black canvas toe, tapes round grey socks",
+     "gear": [
+      "Brown leather belt #6b4527 with pistol holster"
+     ],
+     "weapon": "Both hands on the grips of the Alfa 44, thumbs on the trigger",
+     "fights": "Sits behind the gun with legs apart, fires short bursts",
+     "moves": "mgun",
+     "condition": "Patched elbows, white dust in every fold"
+    },
+    {
+     "role": "feeder",
+     "people": "Canary Islander",
+     "sex": "m",
+     "age": 21,
+     "build": "wiry",
+     "skin": "#a5734c",
+     "face": "narrow, thick eyebrows",
+     "hair": "black #221c19",
+     "beard": "",
+     "head": "Spanish steel helmet model Z (1942), khaki #716a4a, flared rim, small empty badge bracket in front, chin strap open",
+     "upper": [
+      "Brown army blanket #6e5540 with dark bands over the shoulders like a cloak",
+      "Khaki wool pullover #857450"
+     ],
+     "lower": [
+      "Khaki cotton work trousers #94855c, knee torn"
+     ],
+     "feet": "Espadrilles, hemp soles #c2ab7d, bare ankles",
+     "gear": [
+      "Leather belt with Mauser pouches #6b4527",
+      "Aluminium canteen"
+     ],
+     "weapon": "Holds the steel belt level with both hands; Mauser rifle model 1943 leaning on the wall beside him",
+     "fights": "Feeds the belt, points out targets, changes the drum",
+     "moves": "mgun",
+     "condition": "Blanket hem in the dust, shivering at dawn"
+    }
+   ],
+   "with": "A low horseshoe wall of loose ochre stones #b1935f, 50 cm high, round the gun"
+  },
+  "SO": {
+   "name": "Spanish Legion",
+   "year": 1970,
+   "line": "They march at 160 steps a minute, collar open in any weather, sing of being Death's bridegroom, and go wherever the trouble is.",
+   "basis": "documented",
+   "known": "Legionary of the Tercio Gran Capitán, 1st of the Legion, Melilla, about 1970, in field dress with the CETME C rifle introduced in 1964. Open grey-green shirt, tasselled cap and rolled sleeves have been the Legion's sign since the 1920s. The reference picture shows bandsmen of 2022: paler cloth, modern boots, bugles; the clothes here are the older twill. The black leather gear and buckled boots are the usual pieces of those years, not proven for this very unit. The tattoo is a choice, tattoos were common.",
+   "sources": [
+    "Photographs of the Legion in Melilla, Ceuta and the Sahara, 1960s-70s",
+    "CETME model C, technical data",
+    "Parade photo of 2022 (reference picture)"
+   ],
+   "figures": [
+    {
+     "role": "legionary (caballero legionario)",
+     "people": "Andalusian",
+     "sex": "m",
+     "age": 29,
+     "build": "strong",
+     "skin": "#a9764f",
+     "face": "hard, broken nose, scar on the chin",
+     "hair": "black #1f1a18, clipped at the sides",
+     "beard": "sideburns running into a short full beard",
+     "head": "Legion side cap (chapiri) of grey-green twill #6f8468, high pointed ends in front and behind, red piping, red tassel #b5342b hanging over the right eyebrow, black leather strap on the chin",
+     "upper": [
+      "Grey-green twill shirt #7c9377, no undershirt, open to the breastbone, wide collar spread flat, sleeves rolled tight above the elbow, two pleated breast pockets with buttoned flaps, no rank badge",
+      "Brass badge of crossed halberd, arquebus and crossbow on each collar point"
+     ],
+     "lower": [
+      "Straight trousers of the same twill #6b8268, bloused over the boots"
+     ],
+     "feet": "Black leather boots #1f1c1a with a cuff closed by two buckles",
+     "gear": [
+      "Black leather belt with brass plate and black Y-straps",
+      "Three tall black magazine pouches",
+      "Canteen in green cloth and rolled poncho #4f5a3f behind"
+     ],
+     "weapon": "CETME model C, 7.62 mm, 1.015 m, walnut butt and fore-end #6b4a2e, dark steel #2f3031, straight 20-round magazine, bolo-shaped bayonet at the belt",
+     "other": [
+      "Old blue tattoo of a sailing ship #4a6070 on the right forearm"
+     ],
+     "fights": "Runs in, fires from the hip and the shoulder, fixes the bayonet",
+     "moves": "rifle",
+     "condition": "Sweat-dark back, sleeves faded, dust on polished boots"
+    }
+   ]
+  },
+  "HE": {
+   "name": "Bell UH-1 of the FAMET",
+   "year": 1975,
+   "line": "Twelve new Hueys went to the Spanish Sahara in 1971 to carry legionaries, water and sick nomads across a desert bigger than Britain. The last flew home in December 1975.",
+   "basis": "documented",
+   "known": "Helicopter unit UHEL II, base Santiago at El Aaiún, on a flight to Smara in autumn 1975. The army history gives unit, dates and twelve UH-1H (Spanish designation HU.10); HU.10-43 with army code ET-266 is recorded. Plain US-type olive drab with small roundels is certain, the exact place of the lettering, the type of door gun and the sand stains are guessed. The reference picture shows a preserved US Army machine: same airframe, but without its red cross triangle, white tail stripes and American lettering.",
+   "sources": [
+    "Ejército de Tierra, FAMET, leaflet 'Sahara'",
+    "airhistory.net, photo of HU.10-43",
+    "Bell UH-1H technical data"
+   ],
+   "machine": {
+    "type": "Bell UH-1H Iroquois (HU.10), single Lycoming T53 turbine",
+    "size_m": [
+     12.77,
+     2.62,
+     4.41
+    ],
+    "size_note": "fuselage length without rotors, width at the cabin, height; 17.6 m with rotors turning; main rotor 14.63 m",
+    "shape": [
+     "Rounded glass nose with two large windscreens, two small chin windows and two roof windows tinted green",
+     "Long cabin of the H model: wide sliding door with two windows on each side, pushed fully back",
+     "Mast with two broad blades and a crosswise stabiliser bar with weights at the ends",
+     "Engine hump on the roof with a square sand filter at the intake and a round exhaust pipe at the back",
+     "Long tapering tail boom with small elevators halfway along",
+     "Swept fin with a two-bladed tail rotor on its left side, tail skid",
+     "Two plain tube skids on bent cross tubes, steps, cargo hook below",
+     "In the left door a machine gun on a post with a belt box; five legionaries on the floor with their boots on the skid step; two water cans strapped inside"
+    ],
+    "colours": [
+     "olive drab #4b4a34, sun-faded to grey-olive #62604a on the roof",
+     "nose and skids stained with ochre sand #b89a68",
+     "rotor blades black #26262a with yellow tips #d0a038",
+     "exhaust soot dark grey #3c3b38",
+     "cabin inside light grey #9a9c96"
+    ],
+    "marks": [
+     "Red-yellow-red roundel 40 cm on both sides of the tail boom",
+     "ET-266 in white letters 25 cm behind it, small white HU.10-43 on the fin",
+     "White square 45 cm with black St Andrew's cross on the fin",
+     "Small white rescue arrows by the doors"
+    ],
+    "weapons": [
+     "One belt-fed 7.62 mm machine gun on a post in the door"
+    ],
+    "condition": "Hard-used: sand-blasted leading edges, oil stains under the engine, dusty glass",
+    "crew": "Two pilots in grey-green overalls and white helmets with dark visors, door gunner with a sand-coloured scarf",
+    "base": "UH-1H"
+   }
+  },
+  "DD": {
+   "name": "Churruca",
+   "year": 1934,
+   "line": "Churruca and her sisters were the greyhounds of the Spanish fleet: 36 knots, five guns, six torpedoes. The name honours a captain who died fighting at Trafalgar.",
+   "basis": "documented",
+   "known": "The second Churruca (the first was sold to Argentina), in peacetime service with the Republic's fleet, 1934. Shape, funnel bands and the white recognition letters follow the reference photo of her sister José Luis Díez, which has DZ; CH for Churruca follows the same system but should be checked. Guns and size from the class data.",
+   "sources": [
+    "Reference photo of José Luis Díez, about 1930",
+    "Churruca-class destroyer, English Wikipedia",
+    "British Scott-class flotilla leaders, on which the design is based"
+   ],
+   "machine": {
+    "type": "Flotilla leader / destroyer, Churruca class, first group, built at Cartagena",
+    "size_m": [
+     101.5,
+     9.68,
+     3.2
+    ],
+    "size_note": "length, beam, draught; masthead about 30 m above the water",
+    "shape": [
+     "Straight, slightly raked stem with flare, high forecastle over a third of the length, two rows of portholes, anchors in the hawse pipes",
+     "Guns 1 and 2 in open-backed shields on the forecastle, the second on a deckhouse firing over the first",
+     "Tall block-shaped bridge with open top, round rangefinder and wing platforms",
+     "Forward funnel close behind the bridge, black-capped; thin pole foremast with yards and a long wireless aerial to the after mast",
+     "Gun 3 on a raised platform between the two funnels",
+     "Second round upright funnel with black top and two white bands",
+     "Low main deck with two triple torpedo tubes on the centre line, a 76 mm anti-aircraft gun and searchlight platform between them",
+     "Guns 4 and 5 aft, one firing over the other from a deckhouse",
+     "Low rounded stern with depth charge throwers and ensign staff; two whalers in davits"
+    ],
+    "colours": [
+     "medium light grey hull and upperworks #9aa1a3",
+     "decks darker grey #6b7072",
+     "boot topping black #232323",
+     "bottom red #7a332a",
+     "funnel tops black, bands white #e2e0d8"
+    ],
+    "marks": [
+     "White letters CH, 2.4 m high with thin black shadow, on both sides of the hull at the after end of the forecastle, below the forward funnel",
+     "Ensign of the Republic at the stern: red, yellow, purple #5b3a68 with small arms"
+    ],
+    "weapons": [
+     "Five 120 mm L/45 guns in single mounts",
+     "one 76 mm anti-aircraft gun",
+     "six 533 mm torpedo tubes",
+     "two depth charge throwers"
+    ],
+    "condition": "Smart, freshly painted, thin rust lines below the hawse pipes, light oil smoke",
+    "crew": "Sailors in white with blue collars at the rail, signalmen on the bridge",
+    "base": ""
+   }
+  },
+  "CR": {
+   "name": "Dédalo",
+   "year": 1988,
+   "line": "She fought in the Pacific as USS Cabot, then got a second life under Spain's flag and became one of the first carriers to keep jump jets as her own fighters.",
+   "basis": "documented",
+   "known": "Dédalo (R01) in the Mediterranean on 1 June 1988, after the reference photo and its twin from the side (File:... 1 June 1988 (6430232).jpg), both US Navy. Of the four wartime funnels two were taken out in her American rebuilding for submarine hunting: both photos show only TWO, with a pole mast between them; do not build four. Aircraft on deck are those of that day. No hull number can be seen on the bow.",
+   "sources": [
+    "US Navy photos 6430232 and 6430233, 1 June 1988 (the second is the reference picture)",
+    "USS Cabot CVL-28, Independence class, dimensions",
+    "Arma Aérea de la Armada, AV-8S Matador and SH-3 Sea King"
+   ],
+   "machine": {
+    "type": "Light aircraft carrier, ex USS Cabot, Independence class on a cruiser hull, launched 1943, Spanish since 1967",
+    "size_m": [
+     189.7,
+     33.3,
+     7.9
+    ],
+    "size_note": "length, greatest width at the flight deck, draught; waterline beam 21.8 m; mast about 45 m above the water",
+    "shape": [
+     "Slim raked cruiser bow with an open forecastle and anchor in front of the flight deck, which begins about 10 m behind the stem",
+     "Long narrow straight flight deck, 166 m, rounded down at the stern, catwalks and a row of white life-raft drums along the edges, five with bright red covers aft on the port side",
+     "Very small box island on the starboard side, a third of the way aft: two bridge levels, a tall grey mast with yards and a white radome, a big square radar on its after side, a light derrick crane in front",
+     "Two short flat-sided funnels with black tops, 5 m above the deck, standing outside the starboard edge: one close behind the island, one 25 m further aft, each fed by a trunk rising from the hull side",
+     "Halfway between the two funnels a thin black pole mast, 19 m high, with three yards full of aerials",
+     "Bulged hull with a long open gallery under the deck edge; about ten round gun tubs a side with 40 mm Bofors guns; long whip aerials slanting out over the port side",
+     "Two square lifts on the centre line, outlined in red and white dashes, one just before the island, one far aft",
+     "On deck: four AV-8S Matador jump jets parked in two pairs at the after end, one big grey Sea King and two near-black AB 212 helicopters with tied rotors beside and ahead of the island, yellow tow tractors",
+     "Square stern with boat booms"
+    ],
+    "colours": [
+     "haze grey hull and island #8f989c",
+     "flight deck brownish dark grey #5a5650, worn to rust and wood tone #7b6a55",
+     "boot topping black #232323, a strip of red-brown bottom #7a332a showing in the swell",
+     "deck lines white #dddbd2 and yellow #d0a038, lift outlines red #b5342b",
+     "Matadors light gull grey #b4b8b4 over white",
+     "Sea King medium grey #7f8688, AB 212 near-black blue-grey #2b3136"
+    ],
+    "marks": [
+     "Plain grey bows without a number",
+     "Two broken centre lines, yellow and white; white V-shaped landing marks; white and yellow bars across the forward end",
+     "Spanish ensign red, double-width yellow, red with the arms of 1981, flown at sea from the pole mast",
+     "Red-yellow-red roundels and ARMADA on the aircraft"
+    ],
+    "weapons": [
+     "About twenty-six 40 mm Bofors guns in twin and quadruple mounts",
+     "Matador fighters with 30 mm gun pods and Sidewinders",
+     "anti-submarine helicopters"
+    ],
+    "condition": "Old lady well scrubbed: patched plates, rust under the funnels and hawse pipes, tyre marks on the deck",
+    "crew": "Deck crews in coloured jerseys (yellow, red, green) round a fifth Matador lifting off",
+    "base": "Independence-class light carrier"
+   }
+  },
+  "FI": {
+   "name": "Hispano Buchón",
+   "year": 1964,
+   "line": "A Messerschmitt with the heart of a Spitfire: Seville put a Merlin into the Bf 109, and its swollen throat earned it the name Buchón, the pouter pigeon.",
+   "basis": "documented",
+   "known": "HA-1112-M1L, C.4K-158, code 471-23, 471 Squadron at Tablada, Seville, 1964-65, the machine kept in the Museo del Aire, silver above and azure below. The museum gives serial and code; the machine entered service in 1960 and got this code at its last posting. Important: the present reference picture shows the older three-bladed K1L 'Tripala' with a slim nose; the unit needs the deep-chinned M1L of the new picture.",
+   "sources": [
+    "Museo del Aire, Cuatro Vientos, leaflet of 2020 on its Buchón C.4K-158",
+    "AAMA sheet on Buchón and Tripala",
+    "HA-1112 technical data"
+   ],
+   "picture": {
+    "file": "File:Hispano Aviación Ha 1112 Buchon.jpeg on Wikimedia Commons",
+    "licence": "Public domain",
+    "author": "Diego Dabrio",
+    "why": "The real Buchón with the deep chin, four-bladed propeller, rocket rails and its Spanish silver and azure paint; the present picture is the slim-nosed Tripala"
+   },
+   "machine": {
+    "type": "Single-seat fighter-bomber Hispano Aviación HA-1112-M1L, engine Rolls-Royce Merlin 500-45",
+    "size_m": [
+     9.1,
+     9.92,
+     2.6
+    ],
+    "size_note": "length, span, height",
+    "shape": [
+     "Big blunt spinner and four broad propeller blades",
+     "Deep bulging chin under the nose, much deeper than on a Bf 109, with the carburettor intake in it",
+     "Six exhaust stubs high on each side of the nose, behind them a black soot panel running back over the wing root",
+     "Small angular cockpit hood with heavy frames, hinged to the right, sunk into a high spine",
+     "Tapered wings with rounded tips, a small upright fence on each, one long 20 mm cannon barrel sticking out of each leading edge",
+     "Four rocket rails under each wing with 80 mm rockets",
+     "Two shallow radiators under the wings, tall thin undercarriage legs close together and splayed outwards",
+     "Slim fuselage, rounded fin, small tail wheel"
+    ],
+    "colours": [
+     "upper side aluminium lacquer #b9bcbd",
+     "underside and rocket rails azure blue #5f9cc4",
+     "spinner and soot panel black #232323",
+     "propeller blades grey metal #a9adaf with yellow tips",
+     "rudder white #e4e2da"
+    ],
+    "marks": [
+     "Large red-yellow-red roundels above and below the wings and on the fuselage",
+     "Black St Andrew's cross on the white rudder",
+     "Black code 471-23 on the fuselage, C.4K-158 small on the fin",
+     "Badge of the old 7th Group on the side of the cowling, 30 cm: a diving big-throated bird in white and black over a figure 7"
+    ],
+    "weapons": [
+     "Two 20 mm Hispano cannons",
+     "eight 80 mm Oerlikon rockets"
+    ],
+    "condition": "Lacquer dulled and scratched at the wing roots, oil drops on the azure belly",
+    "crew": "Pilot in blue-grey overall and white cloth helmet, hood closed",
+    "base": ""
+   }
+  },
+  "BM": {
+   "name": "CASA 2.111",
+   "year": 1958,
+   "line": "A Heinkel built in Seville with British Merlin engines: in 1958 it bombed the rocks of Ifni, in 1968 it played the Luftwaffe in the film Battle of Britain.",
+   "basis": "documented",
+   "known": "CASA 2.111B (Spanish B.2I) with Merlin engines on a flight to Ifni, January 1958. Paint, cross on the rudder, badge on the fin and code style follow the colour photo of the reference picture, which shows such a machine in Spanish service colours. The full code cannot be read there: 29-37 is our filling. No swastika and no German crosses: this is a Spanish aircraft.",
+   "sources": [
+    "Reference photo, CASA 2.111B in flight",
+    "CASA 2.111, English Wikipedia",
+    "Heinkel He 111 H-16 drawings (same airframe)"
+   ],
+   "machine": {
+    "type": "Twin-engined medium bomber CASA 2.111B, two Rolls-Royce Merlin 500-29",
+    "size_m": [
+     16.4,
+     22.5,
+     4.0
+    ],
+    "size_note": "length, span, height",
+    "shape": [
+     "Fully glazed rounded nose, the ball gun mounting set off to the right side, pilot's seat behind the glass on the left",
+     "Two deep-chinned Merlin nacelles with four-bladed propellers and exhaust stubs high on the sides, unlike the slim German engines",
+     "Broad wings with rounded tips, almost elliptical, curved cut-out at the root of the trailing edge",
+     "Smooth cigar fuselage with small square windows, open gun position with a sliding hood on the back",
+     "Long gondola under the belly with a gun pointing aft",
+     "Teardrop aerial housing and two short masts on the spine",
+     "Rounded fin and wide oval tailplane, retractable main wheels in the nacelles, fixed tail wheel",
+     "Bomb bay doors ahead of the gondola, a rack with four 50 kg bombs below"
+    ],
+    "colours": [
+     "upper side and flanks silver-white aluminium lacquer #c6c9c8",
+     "belly and gondola blue-grey #6f8aa3",
+     "spinners grey #9a9d9d, blades black #26262a",
+     "rudder white #e4e2da",
+     "engine soot #5a5753"
+    ],
+    "marks": [
+     "Red-yellow-red roundels on wings and fuselage",
+     "Black St Andrew's cross on the white rudder",
+     "Black code 29-37 on both sides of the fuselage roundel",
+     "Small round dark brown animal-head badge and tiny serial on the fin"
+    ],
+    "weapons": [
+     "One 12.7 mm Breda-SAFAT in the back position",
+     "two 7.92 mm MG 15 in nose and gondola",
+     "up to 2,000 kg of bombs"
+    ],
+    "condition": "Clean but dulled, oil and soot behind the engines, sand-worn leading edges",
+    "crew": "Pilot and observer visible in the glass nose in cloth helmets",
+    "base": "Heinkel He 111 H / CASA 2.111"
+   }
+  }
+ }
+}

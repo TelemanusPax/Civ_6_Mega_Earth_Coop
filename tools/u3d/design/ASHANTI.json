@@ -1,0 +1,1856 @@
+{
+ "civ": "ASHANTI",
+ "style": {
+  "colours": [
+   "undyed hand-woven cotton #ddd0b3",
+   "indigo strip cloth #232f4d",
+   "kuntunkuni bark russet #6b3526 (men's cloth of war and mourning)",
+   "kobene red #9b2d22 (cloth of war, danger and grief)",
+   "kente silk: gold #d3a12a, green #2f6a3e, maroon #7d2430",
+   "gold leaf on wood #c99a32",
+   "cast brass #ad8638",
+   "dull red leather from the north #7a3027",
+   "leopard skin #b98748 with rings #2c2018",
+   "white clay (hyire) #e7e0d0",
+   "red laterite earth #a3573a",
+   "black iron of old blades #2d2926",
+   "trade-gun stock stained red-brown #6a3a24",
+   "Ghana from 1957: red #b9262c, gold #e3b022, green #1f6b3c, black star #15130f"
+  ],
+  "emblems": [
+   "Porcupine (kotoko) seen from the side, nose low, 12 to 20 quills raised in a fan: the war emblem of Asante ('Kum apem a, apem beba': kill a thousand, a thousand will come). Crest of the what-if guns and ships",
+   "Two crossed state swords (akofena), points down, a gold ball at each end of the grips",
+   "Adinkra signs, only one per machine: ram's horns seen from above (dwennimmen) on the ironclad, butterfly (fafanto) on the biplane, bird looking back (sankofa) on the bomber",
+   "Crocodile (denkyem): canoe of the Volta, town flag, submarine",
+   "Invented state flag for the what-if ships before 1957 (Asante had no national flag): field deep maroon #6f1f26, gold porcupine facing the staff, along the outer edge a strip of gold and black squares",
+   "Flag of Ghana from 6 March 1957: red, gold, green from the top, black five-pointed star in the gold band. From 1 January 1964 to 28 February 1966 the middle band was WHITE; no unit here is dated in those years",
+   "Air force roundel as on the preserved aircraft G706 and G707: red outer ring, yellow ring, green centre, NO star; the black star is only in the small flag on the fin",
+   "Naval ensign of Ghana: white field, upright red cross, national flag in the upper corner at the staff",
+   "81st (West African) Division 1943-45: black spider (Ananse) on a yellow disc"
+  ],
+  "faces": "Asante and Fante: skin medium to very dark brown, #5a3b28 to #3f291c, round to oval heads, broad nose, full lips; men's hair cropped, often shaved in a clean line round the brow, small chin beards; hardly any scars. Women's hair cropped to a smooth dark cap. White clay on cheeks, shoulders and arms on great days. Northerners (Dagomba, Mamprusi, Grunshi): leaner, darker #38261b, fine scars on the cheeks, shaved heads under caps. Hausa: long faces, short pointed beards, tiny scars at the corners of the mouth. Soldiers of the 20th century: 19 to 35 years, cropped, clean-shaven or a pencil moustache.",
+  "ground": {
+   "default": "jungle",
+   "PS": "red",
+   "BO": "red",
+   "CA": "sea",
+   "FR": "sea",
+   "PR": "river",
+   "M1": "beach",
+   "LI": "red",
+   "CV": "dry",
+   "CU": "dry",
+   "FC": "mud",
+   "IR": "sea",
+   "IN": "grass",
+   "AT": "mud",
+   "TK": "red",
+   "AR": "stone",
+   "BB": "sea",
+   "SU": "sea",
+   "BI": "air",
+   "M3": "red",
+   "MG": "grass",
+   "SO": "dry",
+   "HE": "air",
+   "DD": "sea",
+   "CR": "sea",
+   "FI": "air",
+   "BM": "air"
+  },
+  "patterns": "Strip weaving is the base of everything: bands 9 to 10 cm wide sewn edge to edge, seen as upright seams on smocks, trousers, sails and quilts. Kente: plain warp stripes change with blocks of weft pattern, so that the cloth looks like a chessboard of stripes; gold, maroon, green, a little black and white. Adinkra (known from 1817): black stamped signs in squares divided by comb lines on russet or white cloth. Goldsmiths' surfaces: fine parallel wax-thread lines, spirals, shells, discs ribbed like flowers. Carving: pierced lattice and arches as on the supports of stools. Leather from the north: red, black and straw, fringes, square cases for written charms. Lettering: none before 1874 except on foreign objects; later plain capitals in English or Twi.",
+  "avoid": "Never show the Golden Stool or a copy of it, on no ship, flag or crest: it holds the soul of the nation; two ships here only bear its name. No skulls or jawbones on drums and horns, though Bowdich saw them. No shields and no bundles of spears for Asante infantry: from 1700 on this was an army of guns. No masks, grass skirts or bones in noses, no Zulu or Masai shapes. No kente on men in the field: it is the cloth of court and feast. No adinkra on units before 1800. No party cockerel, no portraits of politicians. No red-gold-green flag between January 1964 and February 1966."
+ },
+ "units": {
+  "SC": {
+   "name": "Akwansrafo Path Guard",
+   "year": 1839,
+   "line": "Nobody walked the great roads to Kumasi unseen. He took the toll, asked every traveller's errand and in 1839 kept a missionary waiting seven weeks for the King's word.",
+   "basis": "texts",
+   "known": "The road guards (nkwansrafo) are certain: posts on the great roads, tolls, search for smugglers, strangers held until the King allowed them on, as the missionary Freeman was in the Adansi hills in 1839. Histories of the wars tell that scouts shook the trees with long hooked sticks to make hidden men show themselves. Nobody described their dress. It is put together from Bowdich's common soldiers (pangolin cap, knives, white clay) and Rattray's hunters (bark-dyed smock, skin bag, dog). The brass token is invented: envoys of higher rank carried a gold-hilted sword.",
+   "sources": [
+    "T. B. Freeman, Journal of Various Visits to the Kingdoms of Ashanti, Aku and Dahomi, 1844",
+    "T. E. Bowdich, Mission from Cape Coast Castle to Ashantee, 1819",
+    "I. Wilks, Asante in the Nineteenth Century, 1975 (great roads and their guards)",
+    "R. S. Rattray, Religion and Art in Ashanti, 1927 (hunters and charms)",
+    "R. B. Edgerton, The Fall of the Asante Empire, 1995 (hooked sticks)"
+   ],
+   "with": "Hunting dog of the forest, 43 cm at the shoulder: short red-brown coat #9a5c34, white chest, feet and tail tip, upright ears, wrinkled brow, tail curled in a ring; wooden clapper bell 9 cm on a hide collar, stuffed with grass when it must be silent",
+   "figures": [
+    {
+     "role": "guard of the toll post in the Adansi hills on the southern great road",
+     "people": "Asante",
+     "sex": "m",
+     "age": 33,
+     "build": "wiry",
+     "skin": "#4e3222",
+     "face": "watchful, narrow eyes, a deep line on each side of the mouth, one stripe of white clay on each cheekbone",
+     "hair": "black #1c1714, cropped to 5 mm, shaved in a clean line round the brow",
+     "beard": "chin tuft 3 cm, twisted, one blue glass bead on it",
+     "head": "Close cap of pangolin skin as Bowdich's soldiers wore it: overlapping horn scales of 3 to 5 cm, polished brown #7c5a38 with pale edges #b08f62, points downward, the animal's tail 28 cm long hanging down the neck; leather chin cord",
+     "upper": [
+      "Sleeveless hunter's smock of cotton strips 10 cm wide sewn edge to edge, once white, dyed with bark to brown #6f4a30, darker in the seams, to a hand above the knee, V-shaped neck, gussets at the sides so that the hem stands out",
+      "Six charms on the chest, sewn on by their upper corners: four flat leather cases 5 x 7 cm, two red #7a3027 and two black #2a2320, an antelope horn tip 8 cm with a stopper of red cloth, a bundle of porcupine quills 12 cm",
+      "Three stripes of white clay #e7e0d0, 2 cm wide, round each upper arm"
+     ],
+     "lower": [
+      "Loincloth of hand-woven cotton in blue and white checks #3a4c6e, 25 cm wide, ends hanging 30 cm in front and behind below the smock",
+      "Under the right knee a band of plaited raffia #b99a5f with two cowries and a small leather case"
+     ],
+     "feet": "Bare, red earth to the ankle; a pair of antelope-hide sandals hangs by its thongs at the back of the belt",
+     "gear": [
+      "Hide belt 6 cm wide #4b3322, tied in front",
+      "Hunter's bag of duiker skin with the red-brown hair outside #8a5a36, 30 x 26 cm, on the right hip, twisted hide strap from the left shoulder",
+      "Toll purse: netted raffia bag 14 cm full of cowries #e6dcc2, at the belt in front on the left",
+      "Gourd bottle 20 cm with wooden stopper on a cord behind the bag"
+     ],
+     "weapon": "Bush cutlass in the right hand, 62 cm long: broad blade of local iron 44 cm, 8 cm wide before a blunt hooked tip, dark #4a4642 with a bright edge, wooden grip bound with brass wire #ad8638",
+     "other": [
+      "In the left hand the guard's pole: 2.3 m of smooth brown wood #6e5034, 3 cm thick, a natural side branch as a hook at the top",
+      "Empty leather sheath with a fur end at the left hip on a shoulder cord",
+      "Round brass plate 9 cm on a neck cord, hammered with a porcupine: the token of his post"
+     ],
+     "fights": "Lets the enemy pass, steps out of the leaves behind him, hooks an ankle or a gun barrel with the pole and cuts once from above",
+     "moves": "sword",
+     "condition": "Long watch in the rains: hem frayed and muddy, shins scratched by thorns, the cap polished by years of hands"
+    }
+   ]
+  },
+  "MM": {
+   "name": "Asafo Musketeer",
+   "year": 1824,
+   "line": "On 21 January 1824, in the wet forest at Nsamankow, men like him destroyed a British column: one rank fired and stepped back to load, and the next was already there.",
+   "basis": "documented",
+   "known": "Bowdich (1817) describes the soldiers' gourd cartridge belts in leopard or pig skin with red shells and brass bells, the skins round the gun locks, the knives on hip and shoulder and the white streaks on face and arms that looked like armour; Dupuis (1820) praises their quick fire. The gilded ram's horns were the mark of captains, so he is the leader of a company, not a private. Number and order of the amulets are ours. The reference painting, made in London, shows the fight near Cape Coast in July 1824.",
+   "sources": [
+    "T. E. Bowdich, Mission from Cape Coast Castle to Ashantee, 1819",
+    "J. Dupuis, Journal of a Residence in Ashantee, 1824",
+    "H. J. Ricketts, Narrative of the Ashantee War, 1831",
+    "M. J. Manu-Osafo in Journal of African History 62, 2021 (war shirt with amulets)"
+   ],
+   "figures": [
+    {
+     "role": "captain of a company in the van",
+     "people": "Asante of Kumasi",
+     "sex": "m",
+     "age": 38,
+     "build": "strong",
+     "skin": "#47301f",
+     "face": "broad, heavy brow, white clay streaks 1 cm wide from the temples down to the jaw",
+     "hair": "cropped black #1b1613",
+     "beard": "full short chin beard 3 cm, grey in the middle #6d655c",
+     "head": "Close cap of leopard skin #b98748 with dark rings #2c2018 down to the brow; on the forehead a band of gilded wood 4 cm high from which two curled ram's horns covered with gold leaf #c99a32 stand forward, 26 cm across together; double chin band of cowries #e6dcc2. No plumes",
+     "upper": [
+      "War smock (batakari) of cotton strips, sleeveless, to the hip, wide square shoulders falling over the upper arm, darkened by oil and smoke to red-brown #5a3a28",
+      "On it about seventy charm cases in rows, overlapping like scales front and back: flat squares of 4 to 9 cm in red #7a3027, black #2a2320 and straw leather #a8814e, eight of hammered silver #b9b6ab, six of brass #ad8638, between them horn tips and tufts of fur; only the shoulder seams and the sides stay bare",
+      "Nine brass bells of 2 cm along the front hem",
+      "A leopard's tail 60 cm long hanging from the back of the neck",
+      "White clay streaks 2 cm wide round the upper arms #e7e0d0"
+     ],
+     "lower": [
+      "Short wide trousers from the north, to the knee, white cotton strips #d8ccb0 with thin indigo lines #2b3a5c",
+      "Switches of white horse hair #dcd5c4, 35 cm, tied below each knee"
+     ],
+     "feet": "Bare; dark iron ring 1.5 cm thick round the left ankle #3c3835",
+     "gear": [
+      "Cartridge belt round the waist: fourteen small gourds 9 cm tall upright in a row, one charge in each, wooden stoppers, the belt covered with leopard skin and studded with red shells #a2402f",
+      "Hide bag with iron and lead slugs behind the right hip, 18 cm",
+      "Three knives in one cluster of red leather sheaths at the left hip, grips bound with brass wire; a fourth knife high on the left shoulder",
+      "Antelope horn 14 cm with priming powder on a neck cord"
+     ],
+     "weapon": "Long Danish trade musket ('Dane gun'), 172 cm overall, barrel 130 cm, bore 18 mm, flintlock, slim full stock stained red-brown #6a3a24, dark barrel #3a3632 held by five brass bands, a cuff of leopard skin a hand wide round the lock, iron ramrod",
+     "fights": "Fires from the hip at twenty paces, walks back between the files while the second rank steps through, pours in a gourd charge and a handful of slugs, comes forward again",
+     "moves": "musket",
+     "condition": "A day of rain forest: smock heavy and dark, right hand and cheek black with powder, mud to the calves, the gold horns still bright"
+    }
+   ]
+  },
+  "PS": {
+   "name": "Afena Swordbearer",
+   "year": 1820,
+   "line": "The sword spoke for the King: whoever held its golden grip carried his oath, his message or his anger. Beside him stands one of the King's own gunmen.",
+   "basis": "documented",
+   "known": "State swords with pierced black blades and two gilded balls survive in many museums; the one on the reference picture is a gift sword of the 20th century of the same pattern. The gunman follows Bowdich's youths behind the chairs almost word for word: leopard corslet with gold shells and small knives with blue stone handles, elephant-hide cartridge box, gold rims on the Danish gun, sword behind the shoulder, white horse tails. Feather cap, gold disc and white clay of the swordbearer follow later photographs of the same office at Kumasi. That the two fight as a pair is our arrangement: in battle both stood round the King's chair.",
+   "sources": [
+    "T. E. Bowdich, Mission from Cape Coast Castle to Ashantee, 1819",
+    "M. D. McLeod, The Asante, 1981",
+    "D. H. Ross, Gold of the Akan from the Glassell Collection, 2002"
+   ],
+   "figures": [
+    {
+     "role": "swordbearer of the King's household (blade of the pair)",
+     "people": "Asante",
+     "sex": "m",
+     "age": 24,
+     "build": "lean",
+     "skin": "#4a3021",
+     "face": "calm, chin raised, high round forehead",
+     "hair": "cropped black #1b1613",
+     "beard": "none",
+     "head": "Close cap of black antelope skin #231d19; behind it an upright fan of eighteen eagle feathers, dark brown #3a2c22 with white roots #d9cfba, 34 cm high and 45 cm wide; on the brow a cast gold shell 5 cm #c99a32. No horns",
+     "upper": [
+      "Bare to the waist, skin rubbed with shea butter until it shines; white clay #e7e0d0 in broad smears over shoulders and upper arms",
+      "Gold disc 10 cm across, ribbed like a flower #c99a32, on a white fibre cord in the middle of the chest",
+      "Gold and blue beads round the left upper arm, three gold bangles at the left wrist"
+     ],
+     "lower": [
+      "Kente cloth of silk and cotton, strips of 9 cm, wrapped round the hips to mid-calf and rolled into a thick ring at the waist: maroon ground #7d2430, blocks of gold #d3a12a and green #2f6a3e set like a chessboard, thin black and white lines"
+     ],
+     "feet": "Bare: nobody wears sandals before the King; one string of gold beads round the right ankle",
+     "gear": [
+      "Sheath of leopard skin 58 cm #b98748 at the left hip on a band of scarlet cloth 6 cm wide #a5302a from the right shoulder; on it a cast gold crocodile 9 cm long"
+     ],
+     "weapon": "State sword (afena), 84 cm: iron blade 55 cm, black #2d2926, 4 cm wide at the grip and 12 cm before the end, curved up to a small hook at the tip, two arrow-shaped openings near the end, edge bright; grip 29 cm of wood under gold leaf #c99a32: a ribbed ball of 8 cm at each end, a slim fluted handle between them",
+     "other": [
+      "White horse tail #dcd5c4, 45 cm, hanging from the right upper arm"
+     ],
+     "fights": "Wide downward cuts, drawing the broad end of the blade through; covers the gunman while he loads",
+     "moves": "sword",
+     "condition": "Court-clean: oiled skin, bright gold, only the feet red with the dust of the great square"
+    },
+    {
+     "role": "King's gunman (shot of the pair)",
+     "people": "Asante",
+     "sex": "m",
+     "age": 21,
+     "build": "average",
+     "skin": "#57382a",
+     "face": "young, full lips, eyes straight ahead",
+     "hair": "head shaved but for a crest 2 cm high and 5 cm wide from brow to nape #1b1613",
+     "beard": "none",
+     "head": "Bare; a green and gold silk band 3 cm wide #2f6a3e round the temples, knotted behind with ends of 15 cm",
+     "upper": [
+      "Corslet of leopard skin #b98748 with rings #2c2018, sleeveless, from the collar bones to the waist, laced at the sides, set with thirty gold cockle shells of 3 cm #c99a32",
+      "Eight small knives stuck into it in two slanting rows: sheaths in turn gold and silver #b9b6ab, handles of blue stone #4a6a8c",
+      "Yellow silk scarf #d3a12a streaming from the left arm, 80 cm"
+     ],
+     "lower": [
+      "Waist-cloth of deep red cotton and silk #9b2d22, wrapped tight to the knee, border 6 cm of gold-yellow #d3a12a"
+     ],
+     "feet": "Bare, a string of blue glass beads below each knee",
+     "gear": [
+      "Cartridge box of elephant hide #5c5249, 22 x 14 cm, on a broad belt in front of the belly, five gold shells on the lid",
+      "Large sword with gold ball grip fixed slanting behind the left shoulder, the grip rising 25 cm above it",
+      "Two white horse tails 50 cm from the belt at the back"
+     ],
+     "weapon": "Long Danish flintlock musket, 170 cm; six broad rims of sheet gold #c99a32 round the dark barrel #3a3632, stock #6a3a24 set with white shells along the butt",
+     "fights": "Kneels in front of the swordbearer, fires once, holds the empty gun across the body and loads behind his partner's blade",
+     "moves": "musket",
+     "condition": "New and polished; only the lock and the right thumb are black with powder"
+    }
+   ]
+  },
+  "BO": {
+   "name": "Kumasi Brass Cannon",
+   "year": 1723,
+   "line": "Dutch guns won in the war of 1701 stood as a trophy on a square in Kumasi. What if the King's smiths had put one on wheels and sent it to the next war?",
+   "basis": "what-if",
+   "known": "Real: Dutch guns taken from Denkyira after the battle of Feyiase (1701) were kept on a 'cannon square' in Kumasi, and one of the old quarters, Apremoso, is named after cannon. No cannon is recorded on the march with an Asante army. The barrel follows light bronze guns of the Dutch West India Company of about 1690, the carriage the low truck carriages of the coast forts, carved and brass-plated here like an Asante stool and chair (ours). The gunner's old Dutch coat is a guess. The reference picture shows a much heavier iron ship's gun.",
+   "sources": [
+    "I. Wilks, Asante in the Nineteenth Century, 1989 (Dutch cannon in Kumasi)",
+    "T. C. McCaskie, State and Society in Pre-colonial Asante, 2003",
+    "W. Bosman, A New and Accurate Description of the Coast of Guinea, 1705"
+   ],
+   "machine": {
+    "type": "Dutch bronze 3-pounder of about 1690 on a truck carriage built in Kumasi",
+    "size_m": [
+     2.1,
+     1.05,
+     0.95
+    ],
+    "shape": [
+     "Bronze barrel 150 cm long, bore 7.6 cm, tapering in three steps, plain ring behind the swelling muzzle",
+     "Two curved lifting handles shaped like dolphins above the trunnions",
+     "On the breech part in relief the monogram of the West India Company: a large W with a G and a C on its arms; round the breech ring AMSTELREDAM ANNO 1692",
+     "Round knob behind the breech with a collar of plaited raffia",
+     "Two carriage cheeks of dark odum wood, 115 cm long, stepped down behind, cut through in arches and lattice like the support of a stool",
+     "Edges of the cheeks and the front board covered with hammered brass sheet: rows of bosses and circles in circles",
+     "Four solid wooden wheels, 34 cm in front, 30 cm behind, iron hoops, brass hub caps like small suns",
+     "Two carrying poles 2.4 m long lashed along the sides, dark and shining from shoulders: on forest paths sixteen men lift the whole gun"
+    ],
+    "colours": [
+     "bronze rubbed bright on rings and handles #b08a3c, brown-green in the hollows #6c6236",
+     "carriage wood red-brown #5a3422",
+     "brass sheet #c09a45",
+     "iron hoops #2f2b28",
+     "raffia collar and ropes #b99a5f"
+    ],
+    "marks": [
+     "Hammered brass porcupine, 22 cm, on the front board",
+     "A strip of red cloth #9b2d22 knotted round the left handle"
+    ],
+    "weapons": [
+     "One muzzle-loading 3-pounder firing round stones, iron balls or a bag of slugs"
+    ],
+    "condition": "Dented in one war and polished for the next: scratches from the road, black fan of soot at the muzzle, laterite dust on the wheels",
+    "crew": "Gunner and loader; the other bearers rest out of sight",
+    "base": "Dutch light bronze gun of about 1690"
+   },
+   "figures": [
+    {
+     "role": "gunner, born at Elmina, once a slave of the Company's castle",
+     "people": "Akan of Elmina",
+     "sex": "m",
+     "age": 46,
+     "build": "average",
+     "skin": "#5a3b28",
+     "face": "creased round the eyes, burnt spot on the left cheek",
+     "hair": "cropped, grey at the temples #6f665d",
+     "beard": "chin beard 4 cm, black and grey",
+     "head": "Black felt hat of a Dutch soldier #2e2a26, round crown, brim 12 cm turned up on the left and held by a cowrie, band of red cloth #9b2d22",
+     "upper": [
+      "Old coat of a Company soldier: blue wool faded to #46536b, to the knee, no collar, red-brown lining #7d3b30, wide cuffs turned back, ten pewter buttons #8d8b84 left of eighteen, worn open over the bare chest",
+      "Two leather charm cases and a brass vent pick on a neck cord"
+     ],
+     "lower": [
+      "Waist-cloth of country cotton to the knee, white #ddd0b3 with blue stripes #3a4c6e"
+     ],
+     "feet": "Bare, dusty",
+     "gear": [
+      "Powder horn of a forest buffalo, 35 cm, brass stopper, at the right hip"
+     ],
+     "weapon": "Linstock: staff of dark wood 95 cm with a forked iron head like two birds' heads, glowing match cord wound round it",
+     "fights": "Sights over the breech, steps to the left, lays the match to the vent at arm's length",
+     "moves": "gun_crew",
+     "condition": "The coat has lost its nap at the elbows, one pocket hangs"
+    },
+    {
+     "role": "loader, one of the King's bearers",
+     "people": "Asante",
+     "sex": "m",
+     "age": 22,
+     "build": "strong",
+     "skin": "#43291c",
+     "face": "round, sweating, mouth open",
+     "hair": "shaved",
+     "beard": "none",
+     "head": "Carrying ring of twisted cloth, indigo #232f4d and white #ddd0b3, 16 cm across, still on the head",
+     "upper": [
+      "Bare; a pad of folded hide #6a4a30 on the right shoulder, held by a cord round the chest"
+     ],
+     "lower": [
+      "Loincloth and short apron of beaten bark cloth #8a5a38, tucked high"
+     ],
+     "feet": "Bare",
+     "gear": [
+      "Raffia bag with stone balls at his feet, 35 cm #b99a5f"
+     ],
+     "weapon": "Rammer 190 cm with a sheepskin sponge #cfc3a6 at the other end",
+     "fights": "Sponges, rams, jumps back to the wheel and heaves the gun forward",
+     "moves": "gun_crew",
+     "condition": "Oiled and dusty, soot on both hands"
+    }
+   ]
+  },
+  "CA": {
+   "name": "Fante Surf Canoe",
+   "year": 1700,
+   "line": "Cut from one silk-cotton tree and driven through the breakers by seventeen paddles and a song, while the ships of Europe had to wait outside the surf.",
+   "basis": "documented",
+   "known": "Barbot and Bosman describe the canoes of Elmina: one trunk, sharp ends, a raised board against the sea, spade-shaped paddles, small sails of mat, paint, charms and ears of maize at the bow; the reference print shows the fishing fleet off Elmina. The exact pattern of the paint is ours. Small swivel guns are recorded on big canoes of the lagoon coast further east; on this one it is a guess.",
+   "sources": [
+    "J. Barbot, A Description of the Coasts of North and South Guinea, 1732",
+    "W. Bosman, A New and Accurate Description of the Coast of Guinea, 1705",
+    "R. Smith, The Canoe in West African History, Journal of African History 11, 1970"
+   ],
+   "machine": {
+    "type": "Sea-going dugout canoe of the Mina coast, 'seventeen-hand canoe'",
+    "size_m": [
+     12.5,
+     1.9,
+     1.1
+    ],
+    "shape": [
+     "Long sharp bow raised 60 cm above the water, ending in a blunt upright post with a carved ring",
+     "Round-bottomed hull hollowed from a single trunk, walls 4 cm thick, widest a third of the length from the bow, adze marks inside",
+     "One plank 25 cm high added on each side from the bow to midships, sewn on with cord and caulked",
+     "Nine thwarts lashed across; on eight of them the paddlers sit in pairs facing forward",
+     "Mast of 3.2 m through the second thwart, with a square sail of plaited rush mat 2.4 x 2.2 m on a bamboo yard, stays of bark rope",
+     "Small brass swivel gun on a forked post at the first thwart",
+     "Amidships two round water jars, a covered basket and a bale of cloth under a hide",
+     "Stern lower than the bow and cut square; the steersman stands there with a paddle of 2.4 m"
+    ],
+    "colours": [
+     "hull outside blackened with fire and palm oil #2f2620",
+     "raised plank: triangles of 25 cm in red ochre #9a3f2a, white clay #e2d9c3 and yellow ochre #c08f3a",
+     "inside bare wood #a77d50",
+     "mat sail straw #c2a66e with two dark stripes #5b4630",
+     "paddles red wood #8a4b30"
+    ],
+    "marks": [
+     "On each side of the bow a white fish 70 cm long with red fins",
+     "Three dried ears of maize and a small bundle of charms tied to the bow post",
+     "No flag"
+    ],
+    "weapons": [
+     "One brass swivel gun, 80 cm long, bore 4 cm",
+     "Four trade muskets under the hide amidships"
+    ],
+    "condition": "In daily use: paint rubbed off where hands lift her, white salt line, wet to the thwarts",
+    "crew": "Seventeen: sixteen paddlers, lean and strong, bare to the waist, loincloths of blue and white checked cotton #3a4c6e, three with small straw caps, paddles 1.4 m with spade-shaped blades all at the same angle; an elderly steersman with a white cloth round the hips and a white head-cloth",
+    "base": "West African dugout canoe"
+   }
+  },
+  "FR": {
+   "name": "Elmina Trader",
+   "year": 1718,
+   "line": "What if the Asante had not only sold gold at Elmina but bought a ship with it: a Dutch fluyt under striped sails, a golden porcupine on her stern.",
+   "basis": "what-if",
+   "known": "Dutch envoys from Elmina went to Kumasi from 1701 on, and Asante gold paid for guns, iron and cloth; an Asante ship never existed. Hull and rig: a Dutch fluyt armed for the Guinea trade, about 1700 to 1720; the reference etching by Hollar shows an older one of the 1640s. Carving, painted band, striped sails and flag are ours, made from the porcupine, the state sword, the stool's lattice and strip cloth. Kumasi used no letters then, so the Dutch builder has given her a Dutch name: Het Gouden Stekelvarken, the Golden Porcupine.",
+   "sources": [
+    "W. Hollar, Navis Mercatoria Hollandica (etching, about 1647)",
+    "A. J. Hoving, Nicolaes Witsen and Shipbuilding in the Dutch Golden Age, 2012",
+    "A. van Dantzig, Les Hollandais sur la cote de Guinee 1680-1740, 1980"
+   ],
+   "machine": {
+    "type": "Dutch armed merchant fluyt of the Guinea trade, 18 guns, about 1710",
+    "size_m": [
+     37.0,
+     8.4,
+     4.0
+    ],
+    "shape": [
+     "Full round bow with a short beakhead; figurehead a leopard with raised forepaw, 1.6 m, gilded spots",
+     "Bowsprit with spritsail yard, furled",
+     "Pear-shaped hull: broad at the waterline, sides leaning inward to a narrow deck, two heavy black wales",
+     "Seven gun ports a side on one deck, lids open, insides dark red",
+     "Fore and main mast with three square sails each, mizzen with a lateen sail and one small square topsail",
+     "Open waist with a grating; on it the ship's boat and, bottom up, a black surf canoe",
+     "Half deck and short quarterdeck, their rails cut in arches and lattice like the side of a stool, four small guns",
+     "High narrow stern: round tuck below, above it a flat board 2.6 m wide and 4 m high with two windows",
+     "On the stern board a carved porcupine with raised quills, 1.8 m, on each side a standing swordbearer as corner post; one large gilded lantern above"
+    ],
+    "colours": [
+     "wales and rigging tar black #29231e",
+     "planking oiled oak #7a5632",
+     "painted band 45 cm high under the rail: blocks of gold #c99a32, green #2f6a3e and maroon #7d2430, set off like strip cloth",
+     "underwater whitish tallow and sulphur #cfc6b0",
+     "sails undyed #ddd0b3, every fourth cloth indigo #232f4d from top to foot",
+     "carving gold leaf #c99a32 on maroon"
+    ],
+    "marks": [
+     "Below the windows in gold letters: HET GOUDEN STEKELVARKEN, and 1718",
+     "At the stern staff and the main top the invented state flag: maroon #6f1f26, gold porcupine, gold and black squares along the outer edge"
+    ],
+    "weapons": [
+     "Fourteen 6-pounder guns on the main deck",
+     "Four 3-pounders on the quarterdeck"
+    ],
+    "condition": "Second voyage: salt-bleached sides, green weed at the waterline, sails patched, gold leaf fresh",
+    "crew": "About twenty seen: Elmina sailors in blue-striped waist-cloths and red caps, bare feet; three Dutch mates in brown coats and black hats; on the quarterdeck an Asante official in a dark indigo cloth over the left shoulder with a gold-hilted sword carried before him",
+    "base": "Dutch fluyt, 1640-1720"
+   }
+  },
+  "PR": {
+   "name": "War Canoe of the Volta",
+   "year": 1869,
+   "line": "When Asante went to war beyond the Volta in 1869, its Akwamu friends held the river with long canoes: poles at both ends, a hedge of muskets between.",
+   "basis": "texts",
+   "known": "The alliance of Asante and Akwamu in the war east of the Volta (1869-71) and fighting on the river and its islands are recorded, but nobody drew the canoes. The hull follows the dugouts of the lower Volta; the reference picture shows a plank-built canoe of today on the Oti. Umbrella and talking drums went with every Asante captain on the march. The screens of palm ribs are a guess.",
+   "sources": [
+    "M. Johnson, Ashanti East of the Volta, Transactions of the Historical Society of Ghana 8, 1965",
+    "C. C. Reindorf, History of the Gold Coast and Asante, 1895",
+    "R. Smith, The Canoe in West African History, Journal of African History 11, 1970"
+   ],
+   "machine": {
+    "type": "River war canoe: long dugout with one sewn-on plank a side",
+    "size_m": [
+     15.0,
+     1.45,
+     0.9
+    ],
+    "shape": [
+     "Very long, low, flat-bottomed hull; both ends drawn out into square platforms 80 cm long, 40 cm above the water",
+     "Under the bow platform a crocodile carved in relief, 1.2 m, head forward",
+     "One plank sewn on each side, the seam covered with split bamboo",
+     "Low screens of raffia-palm ribs lashed side by side, 55 cm high, along the middle eight metres, with gaps to shoot through",
+     "Behind them twelve musketmen kneeling in two rows, barrels out over both sides",
+     "Amidships the captain on a low three-legged seat under his umbrella: dome 1.7 m across, red and white segments, fringed edge, pole 2.2 m",
+     "Before him two tall drums tied leaning against the thwart, skins held by wooden pegs, the drummer with two hooked sticks",
+     "Behind him a powder keg under a hide and a basket of yams",
+     "At each end two men standing with poles of 5 m and behind them two paddlers"
+    ],
+    "colours": [
+     "hull weathered grey-brown #6f5c48, joints tarred #2a2420",
+     "palm-rib screens #b99a5f",
+     "umbrella red #9b2d22 and white #ddd0b3, fringe gold-yellow #c79a35",
+     "drums dark wood #4b3222 with pale skins #d8c8a4",
+     "crocodile rubbed with white clay #e2d9c3"
+    ],
+    "marks": [
+     "Carved gilded sword, 20 cm, as finial on the umbrella",
+     "Strips of red cloth on the stern pole"
+    ],
+    "weapons": [
+     "Twelve flintlock trade guns",
+     "One short iron swivel gun on the bow platform"
+    ],
+    "condition": "Weeks on the river: mud on the bottom boards, one screen shot through and patched with mat",
+    "crew": "Twenty-two: twelve gunmen, captain, drummer, four polers and four paddlers; Akwamu and Asante men in short dark smocks #5a3a28 or bare to the waist with indigo and russet loincloths; captain in a smock covered with charm cases and a leopard-skin cap",
+    "base": "West African dugout canoe"
+   }
+  },
+  "M1": {
+   "name": "Town Asafo Company",
+   "year": 1869,
+   "line": "Carpenter or fisherman by day, soldier of his quarter when the drum called. The sewn flag boasts for him: small fish grow fat, but for the crocodile.",
+   "basis": "documented",
+   "known": "The town companies (asafo) of Elmina, friends of Asante, held the town against the Fante Confederation in 1868-69. Appliqué flags of this kind survive from the later 19th century on; crocodile and fishes illustrate an Akan proverb found on many. That an Elmina flag carried the Dutch colours in the corner, as others carried the British, is a guess. In reality the flag-bearer danced with the flag while others guarded him; tied to his back it leaves both hands free, which is our solution. Gun and ivory horn come from the reference print of an Asante soldier of 1824.",
+   "sources": [
+    "P. Adler and N. Barnard, Asafo! African Flags of the Fante, 1992",
+    "R. Baesjou, An Asante Embassy on the Gold Coast: the Mission of Akyempon Yaw to Elmina 1869-1872, 1979"
+   ],
+   "picture": {
+    "file": "File:Brooklyn Museum 2009.39.1 Asafo Company Flag Frankaa.jpg",
+    "licence": "CC BY 3.0",
+    "author": "Brooklyn Museum",
+    "why": "shows a real asafo flag; the present picture is an Asante soldier of 1824 without any flag"
+   },
+   "figures": [
+    {
+     "role": "flag-bearer and musketeer of an Elmina town company",
+     "people": "Akan of Elmina",
+     "sex": "m",
+     "age": 29,
+     "build": "average",
+     "skin": "#533626",
+     "face": "open, laughing, gap between the front teeth",
+     "hair": "cropped black #1c1714",
+     "beard": "thin moustache",
+     "head": "Red knitted sailor's cap #9a2e28 with a white band 2 cm, the end falling 25 cm to the left",
+     "upper": [
+      "Sleeveless waistcoat of printed trade cotton, dark blue #27385a with small white dots, open, four bone buttons",
+      "Necklace of blue and yellow glass beads, on it one red leather charm case"
+     ],
+     "lower": [
+      "Waist-cloth of checked trade cotton, brick red and cream #8f3b35 / #d8ccb0, to the knee, the end pulled through between the legs and tucked in behind for running",
+      "Twisted white cotton sash #ddd0b3 as thick as an arm"
+     ],
+     "feet": "Bare, white with sand",
+     "gear": [
+      "Old Dutch cartridge box of black leather #2a2522 at the right hip on a shoulder belt once white #cfc6b0",
+      "Flag on the back, 150 x 95 cm, two layers of cotton: red field #a62f28; on both faces a black crocodile #1d1a18, 80 cm long, snapping at three white fishes #e4dcc6 above a pond of blue wave bands #3a5c86; in the upper corner at the staff a small Dutch flag, red, white, blue, 40 x 28 cm; border of white and black triangles 7 cm; white fringe 5 cm on the outer edge",
+      "Bamboo staff 210 cm with a brass spear tip, standing in a leather socket on the back, held by two crossed cloth straps"
+     ],
+     "weapon": "Flintlock trade musket made at Liege in the Danish style, 155 cm, barrel 115 cm, stock painted red #7a2c22 as sold on the coast, brass butt cap #ad8638",
+     "other": [
+      "Ivory horn, 45 cm, yellowed #d8c79c, square mouth-hole on the inner curve, raffia tassel 30 cm, at the left hip",
+      "Short broad knife in the sash"
+     ],
+     "fights": "Runs forward in zigzag, fires from the hip, turns so that the enemy sees the flag, loads while dancing on the spot",
+     "moves": "musket",
+     "condition": "Sunday clothes of a fisherman at war: salt stains, the flag bright and newly sewn"
+    }
+   ]
+  },
+  "LI": {
+   "name": "Hausa Force",
+   "year": 1879,
+   "line": "King Mensa Bonsu paid double: in 1879 Hausa deserters of the British constabulary, still in blue and red, taught his Asante the new breech-loader.",
+   "basis": "texts",
+   "known": "A. B. Ellis, who served on this coast, tells in 1883 of breech-loaders bought at the end of 1878, of twice the colonial pay and free rations for deserters of the Gold Coast Constabulary, of a German adventurer who helped to raise the corps and fetched more Hausas from Salaga, and of constabulary men in Asante lands armed and in uniform as early as 1875. The uniform (blue serge, red braid, red fez) follows prints of the Hausas in the war of 1874; button numbers and braid are simplified. Sword plate, scarf and charms added in Kumasi are guesses. The reference photograph shows the West African Frontier Force of 1903.",
+   "sources": [
+    "A. B. Ellis, The Land of Fetish, 1883, pp. 199-201",
+    "I. Wilks, Asante in the Nineteenth Century, 1975 (reforms of Mensa Bonsu)",
+    "Illustrated London News, 1873-74 (prints of the Hausas)"
+   ],
+   "figures": [
+    {
+     "role": "drill instructor of the King's Hausa corps at Kumasi",
+     "people": "Hausa",
+     "sex": "m",
+     "age": 31,
+     "build": "strong",
+     "skin": "#45301f",
+     "face": "long, high cheekbones, three tiny scars at each corner of the mouth",
+     "hair": "shaved",
+     "beard": "short pointed chin beard, black #1b1613",
+     "head": "Red felt fez #9e2a25, 14 cm high, slightly tapering, straight on the head; black tassel 16 cm falling to the right; a strip of white cotton 4 cm wide wound once round the rim",
+     "upper": [
+      "Loose tunic of dark blue serge #27304a, to the hip, stand collar 3 cm, six small brass buttons #ad8638 down the front; red worsted braid 1.5 cm #a52e28 on collar, front, hem and as a point on each cuff",
+      "Red sash #a52e28, 16 cm wide, wound twice under the belt, one end hanging 25 cm at the left",
+      "Narrow scarf of Asante strip cloth, yellow #d3a12a and green #2f6a3e, knotted round the left upper arm"
+     ],
+     "lower": [
+      "Zouave trousers of the same blue serge, very full, gathered below the knee, red welt on the side seam"
+     ],
+     "feet": "Bare legs and feet; a pair of red leather sandals of Hausa work #7a3027 tucked into the sash behind",
+     "gear": [
+      "Black leather belt #2a2522 with a cast brass plate of Kumasi work: two crossed state swords",
+      "Black ammunition pouch for 20 rounds in front on the right, bayonet frog at the left",
+      "Three red leather charm cases with written verses on a neck cord, one on the right upper arm"
+     ],
+     "weapon": "Snider-Enfield short rifle, breech-loading, 124 cm, two iron bands, walnut stock #5a3a26, browned barrel #453a33, breech block hinged on the right; curved sword bayonet of 1860, blade 58 cm, in a black scabbard",
+     "fights": "Kneels in line, throws the block open, drops in a cartridge, fires at command ten times a minute; the bayonet comes last",
+     "moves": "line",
+     "condition": "Uniform three years old and carefully brushed: blue faded at the shoulders, knees darned with blue strip cloth, brass bright"
+    }
+   ]
+  },
+  "CV": {
+   "name": "Dagomba Horseman",
+   "year": 1865,
+   "line": "The forest killed horses, so Asante looked north: from Yendi, whose king paid it tribute, came riders who saw an enemy's dust hours before any man on foot.",
+   "basis": "extrapolated",
+   "known": "Dagomba paid tribute to Asante from the middle of the 18th century until 1874. Spear and sword as arms of the Dagomba horse, the high saddle and the box-shaped stirrups of the savanna are attested; the gored smock, soft cap and red boots follow later photographs of Dagomba chiefs' riders and are carried back to 1865. The reference print shows an Asante captain on horseback in 1820, with the feather cap used here for the Forest Scout.",
+   "sources": [
+    "R. Law, The Horse in West African History, 1980",
+    "L.-G. Binger, Du Niger au Golfe de Guinee, 1892",
+    "M. Staniland, The Lions of Dagbon, 1975"
+   ],
+   "figures": [
+    {
+     "role": "rider of a chief's household at Yendi",
+     "people": "Dagomba",
+     "sex": "m",
+     "age": 30,
+     "build": "lean",
+     "skin": "#3f2a1e",
+     "face": "long, one fine slanting scar on each cheek, dust in the brows",
+     "hair": "shaved under the cap",
+     "beard": "thin chin beard",
+     "head": "Tall soft cap of cotton strips, indigo #232f4d and white #ddd0b3, 35 cm, the upper half falling to the neck; a narrow white cloth wound twice round it and once under the chin",
+     "upper": [
+      "Smock of hand-woven strips 10 cm wide, white #ddd0b3 with broad indigo #232f4d and thin red-brown #8a4a35 stripes, upright on the body; round neck with white embroidery, sleeves wide as wings to the elbow; from the chest down some twenty wedge-shaped gussets, so that the hem at the knee is 5 m round and stands out like a bell",
+      "On each upper arm a band of four red leather charm cases #7a3027"
+     ],
+     "lower": [
+      "Wide trousers of plain white cotton #d8ccb0, gathered at the knee and tucked into the boots"
+     ],
+     "feet": "Soft riding boots of red-brown goat leather #8a3a2b to above the knee, seams covered with yellow leather strips #c79a35, flat soles, no spurs: the sharp corner of the stirrup does their work",
+     "gear": [
+      "Broad straw hat #c9a764, 55 cm, crown and rim sewn with red leather, hanging on the back by its cord",
+      "Short whip of hippopotamus hide on the right wrist"
+     ],
+     "weapon": "Riding spear 230 cm in the right hand: light brown shaft 2.5 cm thick, leaf-shaped blade 26 cm #5c5a56, iron butt spike 18 cm",
+     "other": [
+      "Straight double-edged sword 92 cm in a red leather scabbard on a cotton cord from the right shoulder, at the left side",
+      "Throwing spear 160 cm under the left thigh, point to the rear"
+     ],
+     "fights": "Gallops in, throws the short spear at fifteen paces, wheels and comes back with the long one held overhand",
+     "moves": "rider",
+     "condition": "Road dust to the thighs, smock mended under one arm",
+     "mount": {
+      "animal": "horse",
+      "colour": "bay #7a4a2c with black mane, legs and tail, white star, small and hardy, 140 cm at the withers",
+      "tack": [
+       "High saddle: wooden tree under red leather #8e3328, upright pommel 20 cm, high round back; below it a blanket striped indigo and white with fringe",
+       "Iron ring bit, headstall of red and yellow leather, two tassels of red wool at the brow",
+       "Broad stirrups of brass sheet #ad8638 like open boxes, 24 cm long",
+       "Breast strap with nine leather tassels, neck strap with six small brass bells",
+       "Goat-hide water skin behind the saddle on the left"
+      ],
+      "armour": "none",
+      "tail": "black, natural, to the hocks, red thread wound round the top"
+     }
+    }
+   ]
+  },
+  "CU": {
+   "name": "Mamprusi Knight",
+   "year": 1888,
+   "line": "From Mamprusi rode the conquerors who founded the Mossi kingdoms. Their heirs still went to war in quilted cotton so thick that arrows stuck in it.",
+   "basis": "extrapolated",
+   "known": "Spear and sword as arms of the Mamprusi horse are recorded, and quilted armour stuffed with kapok for man and horse is known from Bornu and Hausa westward across the savanna; no Mamprusi set has survived. Pattern and cut follow quilted horse armour in the British Museum and Hausa pieces. Turban, lance and bearing come from the reference engraving after Binger's journey (1888-92), which shows a Mossi prince and his escort, their close kin.",
+   "sources": [
+    "R. Law, The Horse in West African History, 1980",
+    "L.-G. Binger, Du Niger au Golfe de Guinee, 1892 (Riou's engravings; Binger crossed Mamprusi in 1888)",
+    "British Museum: quilted cotton horse armour, 19th century"
+   ],
+   "figures": [
+    {
+     "role": "horseman of the king's guard at Nalerigu",
+     "people": "Mamprusi",
+     "sex": "m",
+     "age": 36,
+     "build": "strong",
+     "skin": "#3a271c",
+     "face": "only the eyes and the bridge of the nose are seen, deep crow's feet",
+     "hair": "shaved under the turban",
+     "beard": "short, black, hidden",
+     "head": "White cotton turban #ddd0b3 wound high round a red felt cap #8e2c25, one end drawn over chin and nose; in front a charm case of silver sheet 6 cm #b9b6ab and a bunch of speckled guinea-fowl feathers 15 cm high",
+     "upper": [
+      "Quilted war coat to the knee, kapok 3 cm thick between layers of strip cloth, stitched in upright channels 5 cm apart, covered with large lozenges of red #9b2d22, white #d9ccae, black #25211f and yellow #c79a35 cloth; stiff sleeves to the elbow, slit behind for riding",
+      "Thick quilted collar standing 8 cm",
+      "On the breast twelve red and black leather charm cases in three rows, below them two brass discs of 10 cm #ad8638"
+     ],
+     "lower": [
+      "Quilted leg pieces from hip to shin on both sides in the same lozenges, tied behind the knee",
+      "Full indigo trousers #232f4d"
+     ],
+     "feet": "High boots of yellow-brown leather #a06a35 with red tops, no spurs",
+     "gear": [
+      "Red leather belt 8 cm wide over the coat, long fringe at the left"
+     ],
+     "weapon": "Lance 290 cm: pale shaft, cuff of red cloth under the socket, narrow blade 34 cm with a mid-rib and two barbs at its foot, iron butt 20 cm",
+     "other": [
+      "Broad straight sword 95 cm, brass cross-guard, red leather scabbard with tassels, at the left side"
+     ],
+     "fights": "Walks, then trots knee to knee with his neighbours, lance under the arm; the weight of cotton and horse breaks the line",
+     "moves": "rider",
+     "condition": "Cotton faded by sun, two arrow holes darned with black thread, sweat-dark at the neck",
+     "mount": {
+      "animal": "horse",
+      "colour": "black-brown #2d2320, white blaze, 146 cm at the withers",
+      "tack": [
+       "High red leather saddle #8e3328 on top of the housing",
+       "Iron ring bit with short curb, reins of plaited red leather",
+       "Brass box stirrups #ad8638",
+       "Neck strap with nine brass bells"
+      ],
+      "armour": "Quilted cotton housing from behind the ears to the fetlocks, 3 cm thick, two halves laced along the back, open at the chest: rows of triangles 20 cm high in red #9b2d22, white #d9ccae, indigo #232f4d and ochre #c08f3a, black hem 8 cm; head piece of red cloth with three brass plates, eye holes edged with leather, a standing tuft of black goat hair 15 cm between the ears",
+      "tail": "drawn out through a slit, wrapped in red leather for 20 cm, then loose"
+     }
+    }
+   ]
+  },
+  "FC": {
+   "name": "Gold Coast Mountain Gun",
+   "year": 1895,
+   "line": "What if Asante's envoys in London in 1895 had bought guns as well as lawyers? Taken apart, the little cannon goes where no wheel can: on men's heads.",
+   "basis": "what-if",
+   "known": "Real: 7-pounders of this pattern, served by Hausa gunners, were used against Asante in 1874, and a photograph of the garrison of Kumasi fort in 1900 shows two light wheeled guns. An Asante embassy led by the brothers Owusu Ansa was in London in 1895 and hired lawyers, but bought no guns. Battery, dress and porcupine badge are ours; the cap with the gilded plate was worn by the King's heralds. The reference photograph shows the same gun with an Indian mountain battery.",
+   "sources": [
+    "W. Tordoff, Ashanti under the Prempehs 1888-1935, 1965 (the embassy)",
+    "War Office handbook for the 7-pounder R.M.L. gun of 200 lb",
+    "File:FortKumasi 1900 Besatzung B004b-2.jpg, Wikimedia Commons"
+   ],
+   "machine": {
+    "type": "British 7-pounder rifled muzzle-loading mountain gun, steel, 200 lb, Mark IV",
+    "size_m": [
+     1.9,
+     0.97,
+     0.98
+    ],
+    "shape": [
+     "Short steel barrel 104 cm long, even taper, no rings, bore 76 mm with three broad grooves at the mouth",
+     "Round knob at the breech, brass tangent sight on the right",
+     "Carriage of two riveted steel side plates joined by cross pieces, short trail curving to the ground, iron eye at its end",
+     "Elevating screw with a four-armed handwheel under the breech",
+     "Two wooden wheels of 91 cm, twelve spokes, iron tyres, bronze hubs",
+     "Two drag ropes hooked to the axle, coiled over the trail",
+     "On the ground to the right an open ammunition box with nine shells in two rows"
+    ],
+    "colours": [
+     "barrel browned steel #4b4641",
+     "carriage black #2a2725 lined gold-yellow #c99a32 along the edges",
+     "wheels red-brown wood #6e4630",
+     "ropes hemp #b8a67e"
+    ],
+    "marks": [
+     "Cast brass porcupine 12 cm riveted to the left side plate",
+     "Maker's line and weight stamped round the right trunnion"
+    ],
+    "weapons": [
+     "One 7-pounder: common shell, shrapnel and case shot, range 2,700 m"
+    ],
+    "condition": "Three weeks on forest paths: mud on spokes and trail, black paint chipped to the metal where the carrying poles rub",
+    "crew": "Gunner and head carrier are shown; a full team has twenty men, each with one part of the gun",
+    "base": "RML 7-pounder mountain gun Mk IV (200 lb)"
+   },
+   "figures": [
+    {
+     "role": "gunner of the King's battery",
+     "people": "Asante",
+     "sex": "m",
+     "age": 27,
+     "build": "average",
+     "skin": "#4c3121",
+     "face": "broad, serious, powder smear on the chin",
+     "hair": "cropped black #1c1714",
+     "beard": "small moustache",
+     "head": "Cap of long black colobus monkey hair #1f1b19, 12 cm high, in front a square plate of gilded brass 6 cm #c99a32",
+     "upper": [
+      "Jacket of indigo strip cloth #232f4d cut like that of the constabulary: to the hip, stand collar, seven brass buttons, yellow cord #d3a12a along collar and front and as a loop on each cuff",
+      "Red cotton sash 12 cm wide #9b2d22"
+     ],
+     "lower": [
+      "White cotton knee breeches #d8ccb0, loose, tied below the knee"
+     ],
+     "feet": "Bare; above the right ankle a band of black leather with three small bells",
+     "gear": [
+      "Black leather pouch for friction tubes on the belt, lanyard coiled on its button"
+     ],
+     "weapon": "Sponge and rammer staff 150 cm, sheepskin head #cfc3a6",
+     "fights": "Sponges, rams, primes, stands clear and pulls the lanyard",
+     "moves": "gun_crew",
+     "condition": "Best cloth worn daily: hem muddy, sleeves pushed up, soot on both forearms"
+    },
+    {
+     "role": "head carrier of the battery",
+     "people": "Asante",
+     "sex": "m",
+     "age": 24,
+     "build": "strong",
+     "skin": "#3f291c",
+     "face": "neck muscles tight, eyes on the path",
+     "hair": "cropped #1b1613",
+     "beard": "none",
+     "head": "On the head a ring of plaited plantain fibre #b99a5f and on it an ammunition box: teak #7d5732, 48 x 28 x 26 cm, iron corners, rope handles, 7 PR in white stencil, 30 kg",
+     "upper": [
+      "Sleeveless smock of russet strip cloth #6b3526 to the hip, open at the sides; a small gilded plate 3 cm on the left breast"
+     ],
+     "lower": [
+      "Loincloth of indigo cotton #232f4d, tucked high"
+     ],
+     "feet": "Bare, mud to the knee",
+     "gear": [
+      "Cutlass 55 cm in a hide sheath on the back",
+      "Water gourd at the belt"
+     ],
+     "weapon": "One 7-pounder shell in the right hand, 20 cm, black with a red ring #9b2d22 and two rows of studs; the left hand steadies the box",
+     "fights": "Kneels without spilling the load, hands shells to the gunner two at a time",
+     "moves": "gun_crew",
+     "condition": "Glistening with sweat, shoulders scarred by ropes"
+    }
+   ]
+  },
+  "RA": {
+   "name": "Kwadwom Forest Scout",
+   "year": 1817,
+   "line": "In May 1817 captains dressed like this danced out to meet the first British envoys: eagle plumes, gilded horns, amulets from neck to belt, a bow with poisoned arrows.",
+   "basis": "documented",
+   "known": "Every piece is in Bowdich's text and coloured plate of 1819: cap with gilded ram's horns, eagle plumes, chin bands of cowries, red vest covered with gold, silver and embroidered charm cases, bells, knives and tails, small bow covered with charms, quiver of poisoned arrows at the right wrist, spear wrapped in red cloth, red leather boots to mid-thigh. It is the dress of a war captain for the dance and the day of battle; a scout at work would leave the plumes at home. He carried the chain with its written charm between the teeth; here it hangs from the neck. Bow in the hand and spear on the back are our change. The project's reference print of 1873 shows an ordinary soldier.",
+   "sources": [
+    "T. E. Bowdich, Mission from Cape Coast Castle to Ashantee, 1819, p. 32 and plate 1",
+    "W. Hutton, A Voyage to Africa, 1821 (captain Adoo Quamina)"
+   ],
+   "picture": {
+    "file": "File:BOWDICH(1819) p053 PLATE 1 - CAPTAIN IN HIS WAR DRESS.jpg",
+    "licence": "Public domain",
+    "author": "T. E. Bowdich",
+    "why": "the original coloured plate of exactly this dress"
+   },
+   "figures": [
+    {
+     "role": "war captain leading the scouts",
+     "people": "Asante",
+     "sex": "m",
+     "age": 35,
+     "build": "wiry",
+     "skin": "#3f291c",
+     "face": "hollow cheeks, wide eyes, white clay round the eyes and along the jaw",
+     "hair": "hidden by the cap",
+     "beard": "thin plait of 6 cm at the chin with a gold bead",
+     "head": "Cap with a gold-leaf band #c99a32 5 cm high over the brow, from it two curled ram's horns covered with gold leaf stand forward, 24 cm across together; behind them at each side a huge curling bunch of eagle feathers, tawny brown #8a6a44 to black-brown #3a2c22, 65 cm long, spreading like two wings to 120 cm across; two chin bands of cowries #e6dcc2",
+     "upper": [
+      "Sleeveless vest of red cloth #a5302a to the waist, almost hidden under some fifty charm cases of 4 to 7 cm, set edge to edge like patchwork: embroidered red, yellow #d3a12a, green #2f6a3e, blue #35507a, black, between them round gold discs of 6 cm",
+      "Iron chain 60 cm round the neck with a folded written paper #d8ccb0 in a small case at its end",
+      "Two knives with gold and red grips standing up from behind the shoulders",
+      "Five long tails of horse hair, white #dcd5c4, brown and black, 45 cm, from cords round each upper arm",
+      "Three leopards' tails 70 cm down the back"
+     ],
+     "lower": [
+      "Loose white cotton trousers #ddd0b3, gathered above the knee",
+      "Strings of small charms, horse tails and shreds of red leather hanging from the belt to the knee"
+     ],
+     "feet": "Boots of soft dull red leather #7a3027 with foot part, up to mid-thigh, fringed with leather shreds at the top, held by thin chains to the belt; three small gold bells at each ankle",
+     "gear": [
+      "Black cartridge belt 9 cm wide #2a2320 with a row of red bosses, brass bells of 2 cm along its lower edge",
+      "Quiver of red leather 28 cm hanging from the right wrist with ten arrows of 38 cm, iron heads smeared black"
+     ],
+     "weapon": "Small bow, 95 cm, strongly curved, stave wrapped in red and black leather and hung with six charm cases, string of twisted hide",
+     "other": [
+      "Short spear 140 cm slanting on the back: shaft bound with twisted red cloth #8e2b26, three red silk tassels, bright leaf blade 20 cm"
+     ],
+     "fights": "Stands without moving behind a tree, one short arrow at ten paces, then the knife",
+     "moves": "bow",
+     "condition": "Splendid and worn: feathers a little ruffled, amulets dark with grease, forest mud only on the soles of the boots"
+    }
+   ]
+  },
+  "IR": {
+   "name": "Golden Stool",
+   "year": 1871,
+   "line": "What if Asante gold had bought armour plate: a ship of four turrets from the Thames, low as a raft, trimmed with gold and named after the soul of the nation.",
+   "basis": "what-if",
+   "known": "The type is HMS Prince Albert, built by Samuda on the Thames and launched in 1864, the first British ship designed for turrets; the reference photograph shows her. Asante had gold enough and no navy. Paint, crest and flag are ours. The Golden Stool, which holds the soul of the Asante, is not shown anywhere on the ship; only the name stands on the stern, and the crest is the porcupine.",
+   "sources": [
+    "O. Parkes, British Battleships, 1957",
+    "Conway's All the World's Fighting Ships 1860-1905"
+   ],
+   "machine": {
+    "type": "Iron-hulled coast-defence turret ship of the HMS Prince Albert type",
+    "size_m": [
+     73.2,
+     14.6,
+     6.2
+    ],
+    "shape": [
+     "Nearly upright bow with a shallow curve, no ram seen above water",
+     "Long low hull, deck only 2.1 m above the water, flat from end to end",
+     "Hinged iron bulwarks 1.5 m high along the sides, let down outward beside the turrets",
+     "Four round turrets on the centre line, 6.5 m across and low, one short thick gun in each: two before and two behind the middle superstructure",
+     "Low oval armoured conning tower behind the second turret",
+     "Light hurricane deck on pillars above the middle, on it the wheel, the bridge rail and four boats",
+     "One plain round upright funnel",
+     "Two light pole masts with gaffs, sails furled, no yards",
+     "Rounded stern with four small windows under a gilded scroll"
+    ],
+    "colours": [
+     "hull black #23211f with one gold line 25 cm wide #c99a32 below the deck edge",
+     "turrets deep maroon #5e2226 with a gilded ring of ram's-horn signs 60 cm high",
+     "superstructure cream #d9d2bd, pillars black",
+     "funnel cream with a band of gold, green #2f6a3e and maroon blocks, black top",
+     "deck planks #a98f66",
+     "masts ochre #b98a3e",
+     "below water red-brown #7a2f28"
+    ],
+    "marks": [
+     "On both sides of the bow a gilded porcupine 1.6 m long on a maroon shield",
+     "On the stern in raised gilt letters 35 cm high: GOLDEN STOOL",
+     "At the gaff the invented state flag, maroon with gold porcupine; at the main top a gold pennant 9 m long"
+    ],
+    "weapons": [
+     "Four 9-inch 12-ton rifled muzzle-loaders, one in each turret",
+     "Two brass 7-pounder boat guns on the hurricane deck"
+    ],
+    "condition": "Delivery trim: fresh paint and gold, a little coal dust round the funnel, wet decks",
+    "crew": "About thirty: sailors from Elmina and Cape Coast in dark blue frocks, white trousers, straw hats with a maroon ribbon, many barefoot; two British engineers in black; the captain in an indigo cloth with a gold-hilted sword",
+    "base": "HMS Prince Albert (1864)"
+   }
+  },
+  "M2": {
+   "name": "Yaa Asantewaa's Fighters",
+   "year": 1900,
+   "line": "When the governor demanded the Golden Stool in 1900, the Queen Mother of Ejisu called Asante to arms. From walls of logs they fired lead and telegraph wire.",
+   "basis": "extrapolated",
+   "known": "The log walls and the guns loaded with slugs and cut wire are described by British officers who stormed them. Women fed the lines and marched in the war rites (mmomomme); Asante tradition also puts them behind the walls with guns, but no eyewitness drew one. This is a woman of Ejisu, not a portrait of Yaa Asantewaa, who was about sixty. The war smock borrowed from a brother follows the way she is remembered in statues; red cloth and leaf wreath belong to the customs of war and grief. The reference picture is an English fantasy that shows only British troops.",
+   "sources": [
+    "C. H. Armitage and A. F. Montanaro, The Ashanti Campaign of 1900, 1901",
+    "A. A. Boahen, Yaa Asantewaa and the Asante-British War of 1900-1, 2003",
+    "E. Akyeampong and P. Obeng, Spirituality, Gender, and Power in Asante History, 1995"
+   ],
+   "with": "Piece of a stockade, 2 m long: two rows of hardwood logs 15 to 20 cm thick #5b4632, 1.7 m high, rammed red earth #a3573a between them, tied with telegraph wire and creepers, one loophole at chest height, cut leafy branches hung on the front",
+   "figures": [
+    {
+     "role": "woman fighter from Ejisu",
+     "people": "Asante",
+     "sex": "f",
+     "age": 34,
+     "build": "woman",
+     "skin": "#50341f",
+     "face": "strong jaw, set mouth, eyes narrowed over the barrel, a smear of white clay on each temple",
+     "hair": "cropped to a smooth black cap #1b1613, edge cut in a clean high line over the brow",
+     "beard": "",
+     "head": "Wreath of fresh vine leaves #4c6b35, 5 cm wide, round the brow",
+     "upper": [
+      "A man's sleeveless war smock, strips of cotton dyed dark russet #6b3526, to the hip, too wide for her and drawn in by the belt; on it twenty-two charm cases of red #7a3027 and black #2a2320 leather",
+      "Below it, seen at the neck and under the arms, red cloth #9b2d22 wound round the breast",
+      "White clay #e7e0d0 rubbed on both forearms"
+     ],
+     "lower": [
+      "War and mourning cloth (kobene) of plain red cotton #9b2d22, wrapped twice round the hips and hitched up to the knee on the left to free the leg",
+      "Under-cloth of dark indigo #232f4d showing 8 cm below it"
+     ],
+     "feet": "Bare, red earth to the ankles",
+     "gear": [
+      "Belt with nine small wooden cartridge tubes 8 cm long in loops of hide",
+      "Over the right shoulder a twisted cloth sling with a powder gourd 22 cm and a bag of slugs: lead lumps and pieces of telegraph wire",
+      "Cutlass 55 cm stuck through the belt behind"
+     ],
+     "weapon": "Old flintlock Dane gun, 160 cm, stock #6a3a24 cracked at the wrist and bound with telegraph wire and rawhide, three brass bands, a red rag round the lock",
+     "fights": "Rests the long barrel in the loophole, waits until the khaki jackets are twenty paces off, fires, ducks, loads kneeling",
+     "moves": "musket",
+     "condition": "Second month behind the wall: cloth torn at the hem, smock smoky, nails broken, the leaves fresh from this morning"
+    }
+   ]
+  },
+  "IN": {
+   "name": "Gold Coast Regiment",
+   "year": 1916,
+   "line": "Alhaji Grunshi of this regiment fired the first British rifle shot of the First World War, in Togoland in August 1914. In 1916 they stormed Gold Coast Hill in East Africa.",
+   "basis": "documented",
+   "known": "Moment: 15 December 1916, the attack on the bare hill near Kibata in German East Africa that has been called Gold Coast Hill since. Clifford's history of the regiment gives the service kit: green knitted forage cap, khaki blouse, shorts, puttees, leather sandals known as 'chuplies', brown jersey for the highlands. Most men came from north of Asante, as this one does. Leather equipment and matchet follow photographs of the West African Frontier Force; that every man already had the short Lee-Enfield is probable, not proved. The reference photograph shows the Nigeria Regiment on parade.",
+   "sources": [
+    "H. Clifford, The Gold Coast Regiment in the East African Campaign, 1920",
+    "P. Abbott, Armies in East Africa 1914-18, 2002",
+    "A. Haywood and F. A. S. Clarke, The History of the Royal West African Frontier Force, 1964"
+   ],
+   "figures": [
+    {
+     "role": "private, Gold Coast Regiment, West African Frontier Force",
+     "people": "Grunshi from the Northern Territories",
+     "sex": "m",
+     "age": 24,
+     "build": "wiry",
+     "skin": "#38261b",
+     "face": "wide cheekbones, a fan of fine scars on each cheek from the ear towards the mouth, cracked lips",
+     "hair": "shaved",
+     "beard": "none",
+     "head": "Round close cap of knitted wool, dull green #4e5a3a, 9 cm high, flat on top, no peak and no badge, dark with sweat at the rim, pulled level to the brow",
+     "upper": [
+      "Loose khaki drill blouse #a08a60 to the hip, low turned-down collar, five brass buttons, two breast pockets, sleeves rolled above the elbow, bleached to #bda67c on the shoulders",
+      "Brown knitted jersey #6a4e35 tied by its sleeves round the waist under the belt, for the cold nights in the hills"
+     ],
+     "lower": [
+      "Khaki drill shorts #a08a60, wide, to just above the knee, darker patch on the seat"
+     ],
+     "feet": "Khaki puttees #877750 from the ankle to below the knee; leather sandals with a heel strap #6b4428 on bare feet",
+     "gear": [
+      "Brown leather belt #5b3a24 with two ammunition pouches in front; leather bandolier with five pockets from the left shoulder",
+      "Matchet 55 cm with wooden grip in a leather sheath on the right hip",
+      "Khaki canvas haversack at the left hip, felt-covered water bottle behind it",
+      "Grey blanket #6d6a62 rolled and strapped across the small of the back"
+     ],
+     "weapon": "Short Magazine Lee-Enfield rifle Mark III, 113 cm, walnut stock #5a3a26, sword bayonet of 1907 (blade 43 cm) fixed, khaki sling",
+     "fights": "Climbs bent low, throws himself down, five quick rounds, then bayonet and matchet",
+     "moves": "rifle",
+     "condition": "Four months of bush: knees grey with ash, blouse torn at one elbow, sandal strap mended with wire, rifle clean"
+    }
+   ]
+  },
+  "AT": {
+   "name": "Gold Coast PIAT Team",
+   "year": 1944,
+   "line": "Their badge was Ananse, the clever spider of Asante tales. Fed only from the air, carrying everything on their heads, they fought down the Kaladan valley in 1944.",
+   "basis": "documented",
+   "known": "81st (West African) Division in the Kaladan valley, Arakan, February 1944; its 5th Brigade held the 5th, 7th and 8th Battalions of the Gold Coast Regiment. Documented: black spider on a yellow disc on both sleeves, worn head down so that it runs forward when the arm aims; jungle green, bush hats, matchets, loads on the head because the division had no vehicles. The PIAT was used in Burma against bunkers. The exact contents of the box and the repairs are ours. The reference picture is from the First World War.",
+   "sources": [
+    "J. A. L. Hamilton, War Bush: 81 (West African) Division in Burma 1943-1945, 2001",
+    "Royal West African Frontier Force photographers, Imperial War Museum, K series",
+    "A. Haywood and F. A. S. Clarke, The History of the Royal West African Frontier Force, 1964"
+   ],
+   "figures": [
+    {
+     "role": "No. 1, PIAT gunner, corporal of the 7th Battalion",
+     "people": "Asante from Mampong",
+     "sex": "m",
+     "age": 26,
+     "build": "strong",
+     "skin": "#4c3121",
+     "face": "broad, unshaven chin, sweat on the brow",
+     "hair": "cropped #1b1613",
+     "beard": "thin moustache",
+     "head": "Felt bush hat dyed jungle green #5a6144, brim 8 cm, turned up on the left, folded cloth band, a strip of brown scrim tucked into it",
+     "upper": [
+      "Bush shirt of open-weave cotton, jungle green #4f5a3b, bleached to #6d7454 on the shoulders, two breast pockets, sleeves rolled above the elbow",
+      "On both upper sleeves a yellow disc 6 cm #d9b02c with a black spider, head downwards; two dark green chevrons below it on the right"
+     ],
+     "lower": [
+      "Wide jungle-green trousers #4f5a3b, big pocket on the left thigh, mud-brown to the knee"
+     ],
+     "feet": "Web anklets blackened with mud, black ammunition boots #26231f, the left lace replaced by string",
+     "gear": [
+      "1937 webbing stained dark green #56603f: belt, two square pouches, crossed braces, small pack with rolled groundsheet, water bottle on the right",
+      "Matchet 60 cm in a leather sheath #5b3a24 at the left hip"
+     ],
+     "weapon": "PIAT spring bomb-thrower, 99 cm, 14.5 kg: thick steel tube painted dark green #3f4632, open half-round trough in front with one bomb in it, broad padded T-shaped shoulder piece, long two-finger trigger, single leg under the tube, canvas sleeve round the middle",
+     "fights": "Lies behind a log at fifty metres, pulls the shoulder piece in hard, one heavy trigger pull, the bomb hops out and strikes the bunker slit",
+     "moves": "rocket",
+     "condition": "Six weeks without a dry shirt, leech bites on the forearms, paint worn to steel along the trough"
+    },
+    {
+     "role": "No. 2, bomb carrier and loader, private",
+     "people": "Dagomba",
+     "sex": "m",
+     "age": 21,
+     "build": "lean",
+     "skin": "#38261b",
+     "face": "narrow, one fine slanting scar on each cheek, concentrated",
+     "hair": "shaved",
+     "beard": "none",
+     "head": "Ring of twisted green towel on the shaved head and on it a wooden bomb box 45 x 30 x 28 cm, olive #5b5c3c, rope handles, white stencil PIAT",
+     "upper": [
+      "Jungle-green shirt #4f5a3b with torn-off sleeves, collar open",
+      "Yellow disc #d9b02c with the black spider sewn on the stump of each sleeve"
+     ],
+     "lower": [
+      "Jungle-green trousers #57613f cut off at the knee"
+     ],
+     "feet": "Canvas jungle boots with rubber soles #4b5138, no socks",
+     "gear": [
+      "1937 belt with two square pouches #56603f, bush hat hanging on the back by its cord",
+      "Tube of three bombs in cardboard on a strap across the back #8a7a52",
+      "Matchet 60 cm at the left hip"
+     ],
+     "weapon": "Lee-Enfield No. 4 rifle, 113 cm, beech stock #6e4a2e, in the right hand at the balance; the left hand steadies the box",
+     "fights": "Sets the box down, lays the next bomb in the trough, then covers the gunner's left side",
+     "moves": "rifle",
+     "condition": "Shoulders rubbed by straps, mud to the thighs, box corners battered from a parachute drop"
+    }
+   ]
+  },
+  "TK": {
+   "name": "Saladin of Ghana",
+   "year": 1967,
+   "line": "Six wheels, a 76 mm gun and the shine of a feast day: Ghana's reconnaissance men roll out for the tenth Independence Day, 6 March 1967.",
+   "basis": "documented",
+   "known": "Ghana's reconnaissance units had armoured cars from independence and used the Saladin with the smaller Ferret from the 1960s on; type and measures are certain. No clear photograph of a Ghanaian car of that time was found: glossy deep bronze green is the British delivery paint; number plate, star disc and name (Okatakyie, hero) are ours in the manner of British-trained regiments. The reference picture shows the car in the museum at Cosford.",
+   "sources": [
+    "The Military Balance, lists for Ghana",
+    "User handbook, Armoured Car 76 mm Gun FV601 Saladin",
+    "globalsecurity.org, Ghana Army (reconnaissance squadrons)"
+   ],
+   "machine": {
+    "type": "Alvis Saladin FV601(C) six-wheeled armoured car",
+    "size_m": [
+     5.28,
+     2.54,
+     2.39
+    ],
+    "shape": [
+     "Short wedge-shaped nose with towing eyes; two round headlamps standing free on the front mudguards, small side lamps beside them",
+     "Driver's hatch in the middle of the sloping front plate, folded forward, three small periscopes round it",
+     "Six equal wheels 1.1 m high at equal distances, deep cross-country tread, mudguards angled down at both ends",
+     "Two square stowage boxes on each side above the middle and rear wheels, shovel, pick and tow rope strapped along the left",
+     "Low welded turret in the middle with sloping flat sides; short 76 mm barrel, thicker in a sleeve near the turret, no muzzle brake, reaching just over the nose",
+     "A cluster of six short smoke dischargers on each side of the turret front",
+     "Two roof hatches side by side, the commander's with a .30 Browning on a swinging arm; two thin aerials behind",
+     "Long flat engine deck with six louvred covers, silencer along the left rear mudguard"
+    ],
+    "colours": [
+     "deep bronze green, glossy #2c3a2b",
+     "tyres #242321, hub nuts picked out in white",
+     "brass of cable ends and lamps #ad8638",
+     "canvas gun cover rolled on the turret #6f6a4c",
+     "inside of the open hatches white #dcdacb"
+    ],
+    "marks": [
+     "Ghana flag, red, gold, green with black star, 45 x 30 cm, on the front plate",
+     "On both turret sides a gold disc 32 cm with a black five-pointed star",
+     "Name OKATAKYIE in white capitals 9 cm on the hull side",
+     "White-on-black number plate 21 GA 14 in front and behind (invented)"
+    ],
+    "weapons": [
+     "76 mm L5A1 gun",
+     "Browning .30 machine-gun beside it and one on the roof",
+     "Twelve smoke dischargers"
+    ],
+    "condition": "Polished for the parade, red dust already on the tyres and the lower hull",
+    "crew": "Commander standing in the right hatch, driver's helmet seen in the open front hatch",
+    "base": "Alvis Saladin FV601"
+   },
+   "figures": [
+    {
+     "role": "commander, sergeant of the reconnaissance squadron",
+     "people": "Asante",
+     "sex": "m",
+     "age": 30,
+     "build": "strong",
+     "skin": "#50341f",
+     "face": "square, eyes front, jaw set",
+     "hair": "cropped #1b1613",
+     "beard": "pencil moustache",
+     "head": "Black wool beret #1f1e1d pulled down to the right, small brass badge over the left eye, headphones on a steel band over it",
+     "upper": [
+      "Starched khaki drill shirt #b39c6c, sleeves in a flat fold above the elbow, three white chevrons on the right arm, collar open",
+      "Lanyard, red #b9262c, round the left shoulder"
+     ],
+     "lower": [
+      "Khaki drill trousers #b39c6c with sharp creases (hidden in the turret)"
+     ],
+     "feet": "Black boots #211f1d (hidden)",
+     "gear": [
+      "Whitened web belt #dcdacb with brass buckle, pistol holster on the right"
+     ],
+     "weapon": "Browning automatic pistol in the holster; the right hand salutes, the left holds the hatch rim",
+     "fights": "Ducks to the periscope, lays the gun with short words over the intercom",
+     "moves": "gun_crew",
+     "condition": "Spotless, sweat under the headphones"
+    }
+   ]
+  },
+  "AR": {
+   "name": "Gold Coast Battery",
+   "year": 1941,
+   "line": "From Somaliland to the cold mountains of Gondar: in November 1941 the 51st (Gold Coast) Light Battery helped to take Italy's last fortress in East Africa.",
+   "basis": "documented",
+   "known": "The 1st (Gold Coast) Light Battery became the 51st on 18 October 1940, fought in Somaliland and Abyssinia with the Gold Coast Brigade and was kept back for the siege of Gondar when the brigade went home. The 3.7-inch howitzer was the usual gun of the light batteries; a picture of this battery's own guns was not found. Jersey and hat flash are guesses (nights at 2,500 m are cold; blue and yellow were the colours of the artillery's parade jacket). The reference picture shows the same type of gun at Duxford.",
+   "sources": [
+    "Order of battle, 12th African Division 1940-41, britishmilitaryhistory.co.uk",
+    "London Gazette, Operations in East Africa 1941-43 (51st Battery kept back for Gondar)",
+    "A. Haywood and F. A. S. Clarke, The History of the Royal West African Frontier Force, 1964"
+   ],
+   "machine": {
+    "type": "QF 3.7-inch mountain howitzer on pneumatic tyres",
+    "size_m": [
+     3.8,
+     1.7,
+     1.4
+    ],
+    "shape": [
+     "Very short thick barrel of 1.1 m, screwed together in the middle, a round recoil cylinder of the same length under it",
+     "Tall narrow shield in folding parts with a cut-out for barrel and sight, top edge bent back",
+     "Box cradle with toothed elevating arcs, handwheels left and right, dial sight at the left",
+     "Two pressed steel wheels with coarse-tread tyres 90 cm across",
+     "Split trail: two riveted box legs spread in a V, 2.4 m long, spade and carrying handle at each end",
+     "Low wall of loose field stones, 60 cm high, in front and at the sides of the shield",
+     "Behind the right leg a stack of eight shells in open wooden boxes"
+    ],
+    "colours": [
+     "light stone paint #b3a27a brushed over dark green #4a5140, both seen at the edges",
+     "tyres #2a2826",
+     "bare steel at the breech #8b8a86",
+     "stones of the wall grey-brown #7d7466"
+    ],
+    "marks": [
+     "On the shield, lower right, a 20 cm square halved red over blue with a white number 3",
+     "Eleven chalk strokes on the inside of the shield"
+    ],
+    "weapons": [
+     "One 94 mm howitzer: shell of 9 kg, range about 5,500 m"
+    ],
+    "condition": "A year on the road from Kenya: paint worn by hands and ropes, stone chips, oil stains, dust in every corner",
+    "crew": "Layer at the sight, loader with a shell",
+    "base": "QF 3.7-inch mountain howitzer"
+   },
+   "figures": [
+    {
+     "role": "bombardier, gunlayer",
+     "people": "Asante from Kumasi",
+     "sex": "m",
+     "age": 25,
+     "build": "average",
+     "skin": "#50341f",
+     "face": "narrowed right eye at the sight, chapped lips",
+     "hair": "cropped #1b1613",
+     "beard": "none",
+     "head": "Khaki felt bush hat #8d7a55, brim turned up on the left, on it a small flash half blue #35507a, half yellow #d3a12a",
+     "upper": [
+      "Khaki knitted pullover #8a7448 with a hole at the elbow over a khaki drill shirt #a99467, collar outside",
+      "Two white chevrons on each upper arm"
+     ],
+     "lower": [
+      "Khaki drill shorts #a99467, wide, to the knee"
+     ],
+     "feet": "Khaki hose-tops, short puttees #877750, brown ankle boots #4b3424",
+     "gear": [
+      "1937 web belt #a89a70 with a leather case for the dial sight at the back"
+     ],
+     "weapon": "No weapon in hand: left hand on the elevating wheel, right on the traversing wheel; his rifle leans against the stone wall",
+     "fights": "Kneels on the left, follows the aiming post, lifts one hand when laid",
+     "moves": "gun_crew",
+     "condition": "Hands black with oil, knees grey with stone dust"
+    },
+    {
+     "role": "loader",
+     "people": "Dagomba",
+     "sex": "m",
+     "age": 23,
+     "build": "strong",
+     "skin": "#38261b",
+     "face": "one fine slanting scar on each cheek, breath seen in the cold",
+     "hair": "shaved",
+     "beard": "none",
+     "head": "Khaki knitted cap #8a7448 rolled to a tight round rim",
+     "upper": [
+      "Khaki drill shirt #a99467, sleeves rolled, grey blanket #6d6a62 worn like a shawl and tied crosswise on the back"
+     ],
+     "lower": [
+      "Khaki drill shorts #a99467, patched"
+     ],
+     "feet": "Leather sandals with a heel strap #6b4428, bare shins",
+     "gear": [
+      "Matchet in a leather sheath at the left hip",
+      "Leather hand pads on a cord"
+     ],
+     "weapon": "One 3.7-inch shell in both arms: 33 cm long, yellow-buff #c2a050 with a red and a green ring, brass fuze #ad8638",
+     "fights": "Pushes the shell home with the fist, slams the breech, turns away with the ears covered",
+     "moves": "gun_crew",
+     "condition": "Lean from half rations, blanket singed at one corner"
+    }
+   ]
+  },
+  "BB": {
+   "name": "Osei Tutu",
+   "year": 1914,
+   "line": "What if the founder of Asante had given his name to the longest battleship afloat? Her seven turrets are called after the seven days, as every Asante child is.",
+   "basis": "what-if",
+   "known": "The type is HMS Agincourt, begun for Brazil, sold to Turkey, seized by Britain in August 1914: the only battleship with seven turrets, which her British crew called Sunday to Saturday. The Akan day names on our turrets are therefore only a small step. Name, crest, flag and paint are ours. The reference picture shows HMS Neptune, which has five turrets; a free picture of the right ship is named below.",
+   "sources": [
+    "R. Hough, The Big Battleship, 1966",
+    "Conway's All the World's Fighting Ships 1906-1921"
+   ],
+   "picture": {
+    "file": "File:HMS Agincourt H89142.jpg",
+    "licence": "Public domain",
+    "author": "P. W. Yeatman, US Navy",
+    "why": "the right ship with seven turrets; the present picture is HMS Neptune with five"
+   },
+   "machine": {
+    "type": "Dreadnought battleship of the HMS Agincourt type",
+    "size_m": [
+     204.7,
+     27.1,
+     9.1
+    ],
+    "shape": [
+     "Very long low hull with a nearly straight bow; forecastle deck for two thirds of the length, then one step down",
+     "Seven twin 12-inch turrets on the centre line: two forward, the second raised behind the first",
+     "Round conning tower, narrow three-storey bridge, tall tripod foremast with a round spotting top",
+     "First of two tall, slim, equal funnels",
+     "Between the funnels two turrets back to back at deck level, one firing forward, one aft",
+     "Second funnel, then a tripod mainmast with wireless yards",
+     "Aft three turrets: the first raised to fire over the second, the last alone on the lower quarterdeck",
+     "Ten 6-inch guns along each side, most of them in recesses of the hull below the forecastle deck",
+     "Boats in cradles beside the funnels, two boat cranes; rounded stern with a gilded scroll"
+    ],
+    "colours": [
+     "hull and upperworks medium grey #7a7f80",
+     "turret roofs dark grey #4f5455",
+     "decks teak #b19a70",
+     "waterline black #26241f, below it red-brown #7a2f28",
+     "on the first funnel a band 1.6 m high of maroon #7d2430, gold #d3a12a and green #2f6a3e blocks set like a chessboard"
+    ],
+    "marks": [
+     "On both sides of the bow two crossed gilded state swords 3 m long on a maroon oval",
+     "On each turret side in brass letters 45 cm high the Akan names of the days, from bow to stern: KWASI, KWADWO, KWABENA, KWAKU, YAW, KOFI, KWAME (Sunday to Saturday)",
+     "On the bridge front a brass plate: KUM APEM A APEM BEBA",
+     "On the stern OSEI TUTU in brass letters 60 cm; at the staff the invented state flag, maroon with gold porcupine"
+    ],
+    "weapons": [
+     "Fourteen 12-inch guns in seven twin turrets",
+     "Twenty 6-inch guns",
+     "Ten 3-inch guns",
+     "Three torpedo tubes under water"
+    ],
+    "condition": "Ready for the review: awnings furled, brass bright, thin brown smoke, a little rust at the hawse pipes",
+    "crew": "About forty seen: sailors in white frocks and trousers with a maroon cap ribbon along the rail, officers in white on the bridge, on the quarterdeck a chief's party under one maroon and gold umbrella",
+    "base": "HMS Agincourt (1914, ex Rio de Janeiro)"
+   }
+  },
+  "SU": {
+   "name": "Tano",
+   "year": 1944,
+   "line": "What if the great river of the west had lent its name to a submarine: narrow, green and as patient as the crocodiles that lie along its banks.",
+   "basis": "what-if",
+   "known": "The type is the British S class of the later war years; the reference photograph shows HMS Stonehenge in 1943, lost in the Indian Ocean in March 1944. Dark green was really used for boats in eastern waters. Name, crocodile and flag are ours. Tano is also the name of a revered river god: only the river and its animals are shown, nothing of his shrine.",
+   "sources": [
+    "Conway's All the World's Fighting Ships 1922-1946",
+    "Imperial War Museum photographs of S-class submarines"
+   ],
+   "machine": {
+    "type": "British S-class submarine, third group",
+    "size_m": [
+     66.1,
+     7.2,
+     4.5
+    ],
+    "shape": [
+     "Sharp raked bow with a bulge for the six torpedo tubes, rows of oblong flooding holes along the upper hull",
+     "Two forward hydroplanes folded up against the hull near the bow",
+     "Narrow slatted deck, 3-inch gun on a round platform in front of the tower",
+     "Wire from the bow over the tower to the stern, with insulators",
+     "Low rounded conning tower, open bridge with a spray screen, two periscope standards and a radar mast behind them",
+     "20 mm gun on a round railed platform behind the bridge",
+     "Swelling ballast tanks along both sides, widest amidships",
+     "Deck falling gently to a pointed stern, one torpedo tube under the after deck; two screws, rudder, after hydroplanes"
+    ],
+    "colours": [
+     "hull and tower dark river green #3a4a3c",
+     "deck black-green #2a322b",
+     "on the tower sides a band of paler green #6b7c58 cut in triangles like the ridge of a crocodile's back",
+     "waterline black #1f1f1d, below it red-brown #6e2f28"
+    ],
+    "marks": [
+     "Cast brass crocodile 90 cm long on both sides of the tower, head forward",
+     "TANO in brass letters 22 cm below it",
+     "Invented state flag, maroon with gold porcupine, on a short staff behind the bridge"
+    ],
+    "weapons": [
+     "Six 21-inch torpedo tubes in the bow, one in the stern, thirteen torpedoes in all",
+     "One 3-inch gun",
+     "One 20 mm Oerlikon"
+    ],
+    "condition": "Home from patrol: salt streaks, rust below the flooding holes, green paint worn off where men walk",
+    "crew": "Nine seen: officer in a white cap and two lookouts on the bridge, six sailors in blue shirts and khaki shorts on the fore deck coiling a rope",
+    "base": "British S-class submarine (third group)"
+   }
+  },
+  "BI": {
+   "name": "Gold Coast Moth",
+   "year": 1939,
+   "line": "What if Achimota College had run a flying school in 1939? Its Tiger Moth is called Fafanto, butterfly, and wears the black star before any flag did.",
+   "basis": "what-if",
+   "known": "The Gold Coast had no aircraft of its own; Takoradi became a great air base in 1940 and Ghana's air force began in 1959. The black star was known on the coast from Marcus Garvey's Black Star Line of 1919. The machine is the de Havilland DH.82A of the reference picture; racks for eight 20-lb bombs were really made for Tiger Moths in 1940. School, paint and name are ours; the sign on the fin is the adinkra butterfly.",
+   "sources": [
+    "A. J. Jackson, De Havilland Aircraft since 1909, 1987",
+    "Adinkra sign fafanto (butterfly)"
+   ],
+   "machine": {
+    "type": "de Havilland DH.82A Tiger Moth, two-seat trainer",
+    "size_m": [
+     7.29,
+     8.94,
+     2.68
+    ],
+    "shape": [
+     "Two-blade wooden propeller, narrow cowling over a four-cylinder engine hanging upside down, long exhaust pipe along the left side",
+     "Two wings of equal span, both swept back, the upper one set forward; on each side only one pair of struts between them and crossed wires",
+     "Fuel tank like a thick piece of wing in the middle of the upper wing",
+     "Two open cockpits one behind the other, small windscreens, padded leather rims, let-down doors",
+     "Flat fabric sides, rounded plywood top",
+     "Fin and rudder in one curved leaf shape, tailplane braced by struts",
+     "Divided undercarriage with two small wheels, tail skid",
+     "Rack with eight small bombs in two rows under the rear cockpit"
+    ],
+    "colours": [
+     "fuselage and tail trainer yellow #d8a227",
+     "cowling, struts, wheel legs and a line along the top black #1f1d1b",
+     "wings aluminium dope #b7b8b3, outer 90 cm yellow",
+     "propeller varnished wood #7a4a2a with brass tips",
+     "bombs dark green #3c4634"
+    ],
+    "marks": [
+     "Black five-pointed star, 60 cm, on both sides behind the rear cockpit, and 100 cm under each lower wing",
+     "Black adinkra butterfly 35 cm on the fin",
+     "FAFANTO in black capitals 10 cm below the front cockpit"
+    ],
+    "weapons": [
+     "Eight 20-lb (9 kg) bombs"
+    ],
+    "condition": "Lovingly kept: red dust along the lower wing roots, oil streak under the engine, one square patch on the left upper wing",
+    "crew": "Instructor in front, pupil behind: brown leather helmets #5a3d28, goggles, white overalls; the pupil's scarf is yellow and green strip cloth and blows over the edge",
+    "base": "de Havilland DH.82A Tiger Moth"
+   }
+  },
+  "M3": {
+   "name": "Workers' Brigade",
+   "year": 1962,
+   "line": "Nkrumah's answer to jobless cities: young men and women in uniform who drilled at dawn and then built roads, camps and state farms all over the country.",
+   "basis": "texts",
+   "known": "Founded in 1957 as the Builders Brigade, called Workers Brigade by October 1961; some fifty camps with drill, building and farm work. Uniforms were issued and their cost was debated in parliament, but no description or picture of them was found: khaki drill, the common cloth of Ghana's services, is a guess, as are hat, boots, neckerchief and badge. Arming rests on one former member's memory of rifle practice, so he carries an old army rifle. No party signs.",
+   "sources": [
+    "J. S. Ahlman, A New Type of Citizen: Youth, Gender and Generation in the Ghanaian Builders Brigade, Journal of African History 53, 2012",
+    "P. Hodge, The Ghana Workers Brigade, British Journal of Sociology 15, 1964"
+   ],
+   "with": "Round aluminium headpan 55 cm #a9abaa on the ground with six oil-palm seedlings 40 cm high #4f7a3a in black earth, a short-handled hoe leaning on it",
+   "figures": [
+    {
+     "role": "section leader of a farm camp near Kumasi",
+     "people": "Asante",
+     "sex": "m",
+     "age": 22,
+     "build": "average",
+     "skin": "#573726",
+     "face": "open, proud half-smile, sweat on the temples",
+     "hair": "cropped, neat side parting shaved in #1b1613",
+     "beard": "none",
+     "head": "Wide hat of plaited straw #c9a764, flat crown, brim 11 cm, band 3 cm of red #b9262c, gold #e3b022 and green #1f6b3c",
+     "upper": [
+      "Khaki drill shirt #b0986a, short sleeves turned up once, collar open, two pleated breast pockets, brown buttons, dark with sweat between the shoulders",
+      "Green neckerchief #1f6b3c, narrow, knotted in front",
+      "On the left pocket a round cloth badge 6 cm: white cogwheel on green, crossed hoe and cutlass in gold",
+      "Two green chevrons on the right sleeve"
+     ],
+     "lower": [
+      "Khaki drill trousers #a68f62, wide, tucked into the boots, both knees red with earth"
+     ],
+     "feet": "Black rubber boots #232220 to below the knee, coated with red mud #a3573a",
+     "gear": [
+      "Web belt #a89a70 with one pouch and an enamel mug",
+      "Long-handled spade across the back, its earth-polished blade #9a9a96 above the left shoulder, held by a cord",
+      "Cotton shoulder bag, checked blue and white, with the midday meal"
+     ],
+     "weapon": "Worn Short Lee-Enfield rifle Mark III, 113 cm, stock #5a3a26 with dents, no bayonet, canvas sling",
+     "fights": "Drops the spade, kneels behind the earth bank he has just thrown up, fires slowly and carefully as on the practice range",
+     "moves": "rifle",
+     "condition": "Uniform washed thin, creases ironed in for the morning parade and already lost by noon"
+    }
+   ]
+  },
+  "MG": {
+   "name": "Vickers of the Gold Coast",
+   "year": 1953,
+   "line": "Red fez, red sash and a water-cooled gun older than its crew: the last years of the Gold Coast Regiment before it became the Ghana Regiment in 1957.",
+   "basis": "documented",
+   "known": "Red fez with the palm-tree badge, red sash and khaki shorts are documented as parade dress of the Royal West African Frontier Force, the Vickers as gun of its machine-gun platoons. That the crew keeps the fez on while firing, as in a display before visitors at Kumasi in the coronation year 1953, is our choice, so that they differ from the green and khaki men. The reference picture shows only the gun.",
+   "sources": [
+    "Headdress of the Royal West African Frontier Force, militarysunhelmets.com",
+    "A. Haywood and F. A. S. Clarke, The History of the Royal West African Frontier Force, 1964"
+   ],
+   "machine": {
+    "type": "Vickers .303 medium machine-gun Mark I on tripod Mark IVB",
+    "size_m": [
+     1.5,
+     1.0,
+     0.75
+    ],
+    "shape": [
+     "Thick ribbed water jacket 72 cm long with a cone-shaped flash guard at the muzzle",
+     "Square steel gun body behind it with raised leaf sight",
+     "Two upright wooden grips with the thumb trigger between them",
+     "Brass crosshead and toothed arc with a handwheel under the gun",
+     "Heavy tripod: two short legs forward, one long leg back",
+     "Rubber hose from the jacket to a square water can on the ground",
+     "Canvas belt with 250 brass rounds running from a wooden box on the right through the gun, empty belt hanging left"
+    ],
+    "colours": [
+     "jacket and tripod dark bronze green #3b4434, worn to steel on the legs",
+     "gun body blued black #2b2c2d",
+     "brass parts and cartridges #ad8638",
+     "belt pale canvas #c9bd98",
+     "ammunition box olive #5b5c3c"
+    ],
+    "weapons": [
+     "Vickers .303-inch, about 500 rounds a minute"
+    ],
+    "condition": "Thirty-five years old, cleaned daily, paint gone on every edge",
+    "base": "Vickers .303 Mk I on tripod Mk IVB"
+   },
+   "figures": [
+    {
+     "role": "No. 1, gunner, lance corporal",
+     "people": "Frafra from the north",
+     "sex": "m",
+     "age": 28,
+     "build": "strong",
+     "skin": "#38261b",
+     "face": "broad, fine upright scars on the temples, one eye closed",
+     "hair": "shaved",
+     "beard": "none",
+     "head": "Red felt fez #9e2a25, 12 cm high, black tassel at the back, brass badge #ad8638 in front: palm tree over a scroll RWAFF",
+     "upper": [
+      "Khaki drill shirt #b09a6a, sleeves in a flat fold above the elbow, one white chevron on each arm",
+      "Red woollen sash #a52e28, 14 cm wide, under the belt"
+     ],
+     "lower": [
+      "Khaki drill shorts #b09a6a with sharp creases, a hand above the knee"
+     ],
+     "feet": "Khaki hose-tops #8d7a55 with red garter tabs, short puttees, black ankle boots #211f1d",
+     "gear": [
+      "Web belt #c2b58c with brass buckle",
+      "Asbestos glove for the hot barrel tucked into the belt"
+     ],
+     "weapon": "Sits behind the gun, legs either side of the long tripod leg, both hands on the grips, thumbs on the trigger",
+     "fights": "Short bursts, taps the gun sideways with the heel of the hand",
+     "moves": "mgun",
+     "condition": "Starched and polished, dust only on boots and seat"
+    },
+    {
+     "role": "No. 2, belt feeder, private",
+     "people": "Ewe",
+     "sex": "m",
+     "age": 20,
+     "build": "lean",
+     "skin": "#4c3121",
+     "face": "smooth, tongue between the teeth",
+     "hair": "cropped #1b1613",
+     "beard": "none",
+     "head": "Red felt fez #9e2a25 with black tassel falling forward as he bends, brass palm-tree badge",
+     "upper": [
+      "Khaki drill shirt #b09a6a, sleeves in a flat fold",
+      "Red woollen sash #a52e28"
+     ],
+     "lower": [
+      "Khaki drill shorts #b09a6a"
+     ],
+     "feet": "Khaki hose-tops #8d7a55 with red garter tabs, short puttees, black boots #211f1d",
+     "gear": [
+      "Web belt #c2b58c, spare lock of the gun in a leather wallet on it"
+     ],
+     "weapon": "Kneels at the right, both hands guide the cartridge belt level into the gun; a second box stands by his knee",
+     "fights": "Feeds, swaps the box, refills the water can from a bottle",
+     "moves": "mgun",
+     "condition": "As new, one knee grass-green"
+    }
+   ]
+  },
+  "SO": {
+   "name": "Ghana Commando",
+   "year": 1960,
+   "line": "In July 1960 Ghana's soldiers were among the first blue helmets in the Congo. Their country was three years old and sent its best men to keep another's peace.",
+   "basis": "documented",
+   "known": "Ghanaian and Tunisian troops were the first to land at Leopoldville in mid-July 1960; in August Ghana had 2,400 men there. 'Commando' is the name of the game slot: Ghana had no such unit yet, so this is a sergeant who leads a battalion's patrol platoon. British jungle-green dress, web gear and the Sterling fit the Ghana Army of the time; helmets and helmet liners painted blue on the spot are typical of the first UN weeks. Which helmet his battalion had is not certain. The reference picture shows a Ghanaian soldier of 2025.",
+   "sources": [
+    "H. T. Alexander, African Tightrope, 1965 (by the commander of the Ghana Army)",
+    "globalsecurity.org, Ghana Army history (Congo)"
+   ],
+   "figures": [
+    {
+     "role": "sergeant, leader of a patrol platoon, Ghana Regiment, Leopoldville",
+     "people": "Asante",
+     "sex": "m",
+     "age": 28,
+     "build": "strong",
+     "skin": "#4c3121",
+     "face": "calm, level look, small scar on the chin",
+     "hair": "cropped #1b1613",
+     "beard": "pencil moustache",
+     "head": "Helmet liner of the American M1 pattern, painted light blue #6c9bc4 by brush, white letters UN 6 cm on front and sides, brown leather chin strap over the front edge",
+     "upper": [
+      "Jungle-green bush shirt #55603f, sleeves rolled tight above the elbow, four pockets, open collar with a light blue scarf #6c9bc4 folded inside",
+      "Three white chevrons on the right sleeve; dark green shoulder title GHANA in gold letters #e3b022",
+      "Light blue armband 10 cm #6c9bc4 with white UN on the left arm"
+     ],
+     "lower": [
+      "Jungle-green trousers #55603f, large pocket on the left thigh, tucked in"
+     ],
+     "feet": "Web anklets #5f6644, black boots with rubber soles #211f1d",
+     "gear": [
+      "1944 pattern webbing in dark green #4f5a40: belt, two flat pouches with magazines, light braces, small pack",
+      "Toggle rope 180 cm with wooden handle, coiled round the waist #b8a67e",
+      "Matchet 60 cm in a canvas sheath on the right hip",
+      "Map case of clear plastic and canvas at the left hip, two smoke grenades on the braces"
+     ],
+     "weapon": "Sterling L2A3 9 mm sub-machine gun, 48 cm folded and 69 cm with the butt out, black crackle paint #26282a, perforated barrel casing, curved 34-round magazine sticking out to the left, web sling",
+     "fights": "Moves along walls, fires two rounds at a time from the shoulder, signals with the flat hand rather than shouting",
+     "moves": "rifle",
+     "condition": "Second week in a strange city: shirt creased and sweated, blue paint already scratched, boots polished all the same"
+    }
+   ]
+  },
+  "HE": {
+   "name": "Wessex of Ghana",
+   "year": 1967,
+   "line": "Two twin-turbine Wessex reached Ghana about 1966, while the new Volta lake was swallowing its valley, its roads and more than seven hundred villages.",
+   "basis": "documented",
+   "known": "Two Westland Wessex Mk 53, G-630 and G-631 (makers' numbers WA503 and WA504), came about 1966 and were later sold to Bristow. No picture in Ghanaian service was found: white and grey with orange-red panels is the usual finish of unarmed helicopters of those years and a guess; roundel and fin flag are as on Ghana's preserved MB-326. Rescue work over the lake is likely, not proved; door gun and rocket pods were fitted to British Wessex and are invented here. The reference picture shows a Royal Navy rescue machine.",
+   "sources": [
+    "helis.com production list, WA503 and WA504",
+    "D. James, Westland Aircraft since 1915, 1991"
+   ],
+   "machine": {
+    "type": "Westland Wessex Mk 53 with two coupled Gnome turbines",
+    "size_m": [
+     14.7,
+     17.1,
+     4.9
+    ],
+    "shape": [
+     "Big blunt nose hanging down like a chin, round air intake in the middle, one wide exhaust pipe low on each side",
+     "Cockpit high above and behind the nose, large panes, side windows bulging out",
+     "Deep cabin below it with a sliding door 1.2 m wide on the right side, square windows",
+     "Rescue hoist on a short arm above the door",
+     "Rounded hump behind the rotor mast, falling away to the tail",
+     "Four-blade main rotor 17.1 m across, blades drooping at rest",
+     "Slim tail boom turning up into a thick pylon, four-blade tail rotor at its top on the left side, a small straight tailplane low on the pylon on both sides",
+     "Fixed wheels: two in front on slanting struts, one on a long leg under the tail"
+    ],
+    "colours": [
+     "upper half white #e4e3db",
+     "lower half light grey #9da2a3",
+     "nose cap and a 1.2 m band round the tail boom orange-red #d9502a",
+     "line 18 cm wide between white and grey in red #b9262c, gold #e3b022 and green #1f6b3c",
+     "rotor blades dark grey #3b3d3e with yellow tips"
+    ],
+    "marks": [
+     "Roundel red, yellow, green, 60 cm, on both sides behind the door",
+     "Flag with the black star, 60 x 40 cm, on the tail pylon",
+     "G630 in black, 30 cm, on the tail boom; GHANA AIR FORCE in black capitals above the cabin windows"
+    ],
+    "weapons": [
+     "One 7.62 mm machine-gun on a swinging arm in the right-hand door",
+     "One pod of 2-inch rockets on a bracket at each side"
+    ],
+    "condition": "Working machine: soot behind both exhausts, red dust under the belly, orange paint chalky",
+    "crew": "Two pilots in white helmets and pale blue overalls, a winchman sitting in the open door with his legs outside",
+    "base": "Westland Wessex (twin-engined: HC.2, HU.5, Mk 50 series)"
+   }
+  },
+  "DD": {
+   "name": "GNS Kromantse",
+   "year": 1967,
+   "line": "Named after Kormantin, whose fort Asante took in 1807. Built by Vosper: 500 tons, a 4-inch gun and a three-barrelled mortar against submarines.",
+   "basis": "documented",
+   "known": "Kromantse (F17) and her sister Keta (F18) were built in Britain, commissioned in 1964 and 1965, and were the largest ships of the young navy; size and weapons are certain. The place of the Squid mortar before the bridge and details of the mast are drawn from descriptions of the class and should be compared with a photograph. In 1964-65 the flag still had a white middle band, so she is shown in 1967. The reference picture shows a former American buoy tender of the Ghana Navy in 2005.",
+   "sources": [
+    "Jane's Fighting Ships 1967-68",
+    "Conway's All the World's Fighting Ships 1947-1995"
+   ],
+   "machine": {
+    "type": "Vosper corvette of the Kromantse class",
+    "size_m": [
+     53.9,
+     8.7,
+     4.0
+    ],
+    "shape": [
+     "Raked bow with a slight flare, forecastle deck reaching two thirds of the length",
+     "One long-barrelled 4-inch gun in an open-backed shield on the forecastle",
+     "Behind it, close before the bridge, the three short thick barrels of the Squid mortar side by side",
+     "Block-shaped bridge with a row of large square windows, open upper bridge behind a canvas screen",
+     "Tall lattice mast with a broad curved radar aerial and a small one above",
+     "One low broad funnel with a sloping top",
+     "Boat under davits on each side of the funnel",
+     "Deckhouse aft with a single 40 mm Bofors gun",
+     "Low quarterdeck with rails, flat stern"
+    ],
+    "colours": [
+     "hull and upperworks light grey #9aa3a5",
+     "decks dark grey-green #4c5653",
+     "funnel top and waterline black #1f1f1d",
+     "below water red-brown #7a2f28",
+     "awning over the quarterdeck pale canvas #d4cbb0"
+    ],
+    "marks": [
+     "F17 in black, 1.6 m high, on both sides of the bow and small on the stern",
+     "KROMANTSE in raised letters on the stern",
+     "On the bridge front a round badge 60 cm: a gold fort tower on green (invented)",
+     "At the stern the naval ensign: white with a red cross, the flag of Ghana in the corner"
+    ],
+    "weapons": [
+     "One 4-inch (102 mm) gun",
+     "One 40 mm Bofors gun",
+     "One Squid three-barrelled 305 mm anti-submarine mortar"
+    ],
+    "condition": "Smart small ship in the tropics: rust weeping from the anchor and the scuppers, fresh grey patches",
+    "crew": "Fourteen seen: sailors in white shorts, white round-necked shirts and white caps, officers in white with long socks, two men at the Bofors in blue working shirts and steel helmets",
+    "base": "Vosper Mk 1 corvette (Kromantse class)"
+   }
+  },
+  "CR": {
+   "name": "Sika Dwa",
+   "year": 1962,
+   "line": "What if HMS Theseus, sent to the breakers in 1962, had steamed to Takoradi instead and flown the black star over a deck full of Sea Furies?",
+   "basis": "what-if",
+   "known": "The type is the Colossus-class carrier of the reference picture, HMS Theseus off Japan in 1951; she went to the breakers in 1962. Ghana's navy had existed since 1959, with small ships, but great plans. Ghana flew Whirlwind helicopters, no Sea Furies. Deck letters follow the picture. Sika Dwa means Golden Stool: only the words are used; the stool itself is never shown on the ship.",
+   "sources": [
+    "Conway's All the World's Fighting Ships 1947-1995",
+    "D. Hobbs, British Aircraft Carriers, 2013"
+   ],
+   "machine": {
+    "type": "Light fleet carrier of the British Colossus class",
+    "size_m": [
+     211.8,
+     24.4,
+     7.1
+    ],
+    "shape": [
+     "Straight flight deck from bow to stern, square front edge over a flared bow, rounded down at the stern",
+     "One catapult track at the left front edge",
+     "Two square lifts on the centre line, one forward, one aft",
+     "Nine arrester wires across the after half, crash barriers amidships",
+     "Island on the right side amidships: bridge in three steps, one flat-sided funnel leaning slightly outward, tripod mast with radar aerials",
+     "Open galleries along both sides under the deck edge with single 40 mm guns and boats",
+     "Tall plated hull with a row of round openings, cranes behind the island",
+     "On the after deck ten Sea Furies with folded wings in two rows, in front of the island two Whirlwind helicopters"
+    ],
+    "colours": [
+     "hull and island light grey #8f999c",
+     "flight deck dark slate #474d4e with worn tyre tracks",
+     "deck lines white and yellow #e3b022",
+     "below water red-brown #7a2f28",
+     "Sea Furies dark green #434d3a above, pale grey #b3b8b6 below",
+     "Whirlwinds white with orange-red nose #d9502a"
+    ],
+    "marks": [
+     "SIKA DWA in white letters 5 m high across the fore part of the flight deck, read from the left side",
+     "On the forward lift a black five-pointed star 8 m across on a gold disc #e3b022",
+     "Across the rounded after end of the deck a painted band 3 m deep of gold, green #1f6b3c, red #b9262c and black blocks like strip weaving",
+     "Roundels red, yellow, green on all aircraft",
+     "Naval ensign of Ghana at the stern: white with a red cross, national flag in the corner"
+    ],
+    "weapons": [
+     "Sixteen single 40 mm Bofors guns",
+     "Ten Hawker Sea Fury FB.11 fighter-bombers",
+     "Two Westland Whirlwind helicopters"
+    ],
+    "condition": "Refitted after five years laid up: new paint over old dents, soot down the funnel side",
+    "crew": "About sixty seen: deck crews in khaki shorts with red, yellow or green pullovers, sailors in white lining the bow, a brass band beside the island",
+    "base": "Colossus-class light fleet carrier"
+   }
+  },
+  "FI": {
+   "name": "MB-326 of Ghana",
+   "year": 1972,
+   "line": "Two-seat Aermacchis taught Ghana's pilots to fly jets from the mid-1960s and could carry guns and rockets. One still stands before the old fort of Kumasi.",
+   "basis": "documented",
+   "known": "Nine MB-326F were ordered in 1965. Camouflage and marks are copied from two preserved aircraft: G706 (tan and dark olive green, black serial, roundel red-yellow-green without a star, flag with the black star on the fin) and G707 at the museum in Kumasi fort. The paint of the first years may have been different, hence the date 1972. Gun pods and rockets are the usual load of this type. The reference picture is an Australian machine in trainer colours.",
+   "sources": [
+    "Photographs of G706 and G707, Wikimedia Commons",
+    "airport-data.com and airhistory.net, serials of the Ghana Air Force"
+   ],
+   "picture": {
+    "file": "File:Aermacchi MB-326 G706.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "LudwigJoelAdjete",
+    "why": "a real Ghanaian aircraft in its own camouflage; the present picture is Australian"
+   },
+   "machine": {
+    "type": "Aermacchi MB-326F, two-seat jet trainer and light attack aircraft",
+    "size_m": [
+     10.65,
+     10.56,
+     3.72
+    ],
+    "shape": [
+     "Short rounded nose with a small light, long one-piece canopy over two seats one behind the other",
+     "Air intakes in the roots of the wings, close to the body",
+     "Straight, slightly tapering wings set at mid height, thick at the root",
+     "Large cigar-shaped fuel tanks fixed on both wing tips",
+     "Round smooth body, jet pipe ending under the tail",
+     "Low triangular fillet in front of an upright, square-topped fin; tailplane low on the fin's foot",
+     "Short three-wheel undercarriage, doors open on the ground",
+     "Under each wing two pylons: inside a gun pod, outside a rocket pod"
+    ],
+    "colours": [
+     "upper sides in broad wavy fields of tan #b58a55 and dark olive green #4e5543",
+     "under side light grey #a9adab",
+     "tip tanks green in the middle, tan at nose and tail",
+     "small white lamp in the green nose, wing leading edges bare metal #a7a8a5",
+     "seats and inside black-grey #2c2d2e"
+    ],
+    "marks": [
+     "G706 in black, 45 cm, on the rear body",
+     "Roundel 55 cm behind the wing: red outside, yellow, green centre, no star; also on the upper wings",
+     "Flag of Ghana with black star, 50 x 32 cm, on both sides of the fin",
+     "Yellow and black RESCUE plate and two small red-edged white triangles below the canopy"
+    ],
+    "weapons": [
+     "Two pods with one 7.7 mm machine-gun each",
+     "Two pods with six 80 mm rockets each"
+    ],
+    "condition": "Sun-bleached: tan gone pale on the upper sides, soot at the jet pipe, chipped paint on the steps",
+    "crew": "Pilot and instructor in white helmets with dark visors, olive overalls, orange life vests",
+    "base": "Aermacchi MB-326 (two-seat)"
+   }
+  },
+  "BM": {
+   "name": "Il-18 Raider",
+   "year": 1963,
+   "line": "Ghana Airways really bought eight Ilyushin airliners. What if one had gone to war: black below, her airline stripe still on, the homeward-looking sankofa on her nose?",
+   "basis": "what-if",
+   "known": "The eight Il-18 of Ghana Airways (1960-61) are real; a photograph of Nkrumah's visit to Poland shows the white roof, the band through the windows and the black name AIRWAYS. A bomber version never flew, but the Soviet navy's Il-38, built from the same airliner, had bomb bays before and behind the wing. Bays, glazed bomb-aimer's tub, tail guns and night paint are ours. Sankofa, the bird that looks back ('go back and fetch it'), is an adinkra sign. The project's picture shows a Vickers Valentia flying boat of 1921 and has nothing to do with this aircraft.",
+   "sources": [
+    "Y. Gordon and D. Komissarov, Ilyushin Il-18/-20/-22, 2004",
+    "File:K. Nkrumah w Polsce.jpg, Wikimedia Commons"
+   ],
+   "picture": {
+    "file": "File:K. Nkrumah w Polsce.jpg",
+    "licence": "Public domain",
+    "author": "Centralna Agencja Fotograficzna",
+    "why": "shows part of a real Ghana Airways Il-18; the present picture is a British flying boat of 1921"
+   },
+   "machine": {
+    "type": "Ilyushin Il-18 four-engined turboprop airliner converted to a night bomber",
+    "size_m": [
+     35.9,
+     37.4,
+     10.17
+    ],
+    "shape": [
+     "Pointed round nose with a black radar cap, under it a glazed tub for the bomb aimer",
+     "Cockpit with a stepped row of panes, long tube-shaped body with round windows",
+     "Wide straight wings set low on the body, slightly raised towards the tips",
+     "Four slim engine pods sitting on top of the wings, four-blade propellers 4.5 m across with pointed spinners",
+     "Two long bomb bays in the belly, before and behind the wing, doors half open",
+     "Tall fin with a long low fillet in front, tailplane at its foot",
+     "Tail end cut off and replaced by a glazed gunner's post with two 23 mm guns",
+     "Wheels folding into the inner engine pods, four on each main leg"
+    ],
+    "colours": [
+     "belly, lower sides and under wings night black #1e2022 up to the window line",
+     "roof white, sprayed over with broken patches of olive green #56603f so that the white #e4e3db shows through",
+     "along the windows the old airline stripe in red #b9262c, gold #e3b022 and green #1f6b3c",
+     "fin gold #e3b022",
+     "propeller blades black with yellow tips"
+    ],
+    "marks": [
+     "Black five-pointed star 2.4 m high on both sides of the gold fin",
+     "Above the windows the ghost of the painted-out black letters GHANA AIRWAYS",
+     "On the left side of the nose a white sankofa bird 90 cm, head turned back, and below it a row of seven small white moons for night flights",
+     "Roundel red, yellow, green 1.5 m on the rear body and upper wings"
+    ],
+    "weapons": [
+     "Twenty-four 250 kg bombs in two bays",
+     "Two 23 mm guns in the tail, turret of the Il-28 bomber"
+    ],
+    "condition": "Black paint dull and scuffed round the bomb doors, soot fans on top of the wings, airline polish still gleaming where the green has worn off",
+    "crew": "Two pilots seen in the cockpit in leather helmets, bomb aimer behind the lower panes, tail gunner",
+    "base": "Ilyushin Il-18"
+   }
+  }
+ }
+}

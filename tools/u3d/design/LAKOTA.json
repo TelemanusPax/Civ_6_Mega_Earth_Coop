@@ -1,0 +1,1829 @@
+{
+ "civ": "LAKOTA",
+ "style": {
+  "colours": [
+   "vermilion, Chinese trade pigment #b23a2a",
+   "red stroud (trade cloth) #8c2522",
+   "indigo stroud, almost black #1f2a44",
+   "earth red, iron oxide #8a3b2a",
+   "yellow ochre #c4923a",
+   "blue-green paint #3f7d78",
+   "slate blue paint #4a6a85",
+   "white clay #e2dccd",
+   "charcoal #1d1b1a",
+   "white-dressed skin #dccbaa, smoked buckskin #a9814f, rawhide #d3bd8c",
+   "buffalo hair #3b281b, otter fur #4a3222",
+   "beads: white #f0ebe0, sky blue #86aec9, cobalt #23417d, greasy yellow #d8b13f, rose red #a52a32, bottle green #2f5e46",
+   "quills: red #a8392b, yellow #d3a437, white #e8e0cc, purple-black #3a2a38",
+   "golden eagle feathers white #ebe6da with dark tips #35291f",
+   "trade brass #b28f45, German silver #b9b8b0"
+  ],
+  "emblems": [
+   "Robe rosette: a quilled disc of rings, from the centre red, white, ochre, dark blue. On the what-if machines PR, SU, BI and CR it is the national mark instead of a star",
+   "Feathered circle of men's painted robes: two or three rings of long feather-shaped diamonds round a plain centre",
+   "Lane-stitch beadwork: stepped triangles, forks, boxes and crosses on a white or sky-blue ground",
+   "War-record marks: open hand, horseshoe-shaped hoof prints (horses taken), short coup strokes, lightning zigzag, hail spots, ring round the eye",
+   "Ledger drawing: flat riders in profile on long-necked running horses in red, blue, yellow and black",
+   "Thunderbird with hourglass body, stepped wings and the head turned to one side"
+  ],
+  "faces": "Teton Lakota of the seven bands (Sicangu, Oglala, Miniconjou, Hunkpapa, Itazipco, Sihasapa, Oohenunpa): tall and lean, men about 1.73 m, high cheekbones, strong and often hooked nose, narrow dark brown eyes, skin #8a5638 to #a56c48. Hair straight and black #17130f, grey only in old age; beard and often eyebrows plucked. Men about 1800: head shaved but for a plaited tuft on the crown. 1830-1880: long hair parted in the middle, two braids wrapped in otter fur or red cloth, a thin scalp-lock braid that carries the feathers, parting painted red; loose for thunder dreamers and Ghost Dancers. Women: two braids in front, red parting. Policemen and soldiers: cropped short. Vary age, nose and mouth; not every man looks like Sitting Bull.",
+  "ground": {
+   "default": "grass",
+   "SC": "dry",
+   "BO": "dry",
+   "CA": "river",
+   "FR": "river",
+   "PR": "river",
+   "IR": "river",
+   "LI": "dry",
+   "CU": "snow",
+   "FC": "dry",
+   "M2": "dry",
+   "IN": "sand",
+   "AT": "mud",
+   "TK": "dry",
+   "AR": "mud",
+   "BB": "sea",
+   "SU": "sea",
+   "BI": "air",
+   "M3": "snow",
+   "MG": "stone",
+   "SO": "jungle",
+   "HE": "air",
+   "DD": "sea",
+   "CR": "sea",
+   "FI": "air",
+   "BM": "air"
+  },
+  "patterns": "Until about 1840 flat porcupine quillwork and big pony beads (3-4 mm; sky blue, white, black) in plain bars and blocks. From about 1855 small seed beads in lane stitch: parallel ridged rows about 1 cm wide. Men's robes: feathered circle or pictures of deeds; women's robes: box and border. Parfleches (rawhide envelopes): long diamonds and hourglasses with thin blue-black outlines, fields in red, blue, yellow, green, bare rawhide between. Drawings: flat, in profile, no ground line, horses with small heads and hook-shaped hooves. Lettering on later machines: plain US block capitals or stencils, Lakota words small and hand-painted.",
+  "avoid": "No pipes, medicine bundles, altars, buffalo skulls, eagle staffs, sun-dance things, no copies of real shields or real ghost shirts: every painted design here is our own. War bonnets only on CV and CU. No totem poles, Navajo patterns, Mohawk crests, tomahawk throwing, cartoon chief heads. No woven geometric blankets before 1895, no hair-pipe breastplates before about 1860, no sky-blue seed-bead ground before about 1855, no repeating rifles before 1866. No scalps, no dead soldiers, no blood or holes in the ghost shirt. The heyoka is a sacred calling: no clown mask, no slapstick. Misleading reference pictures: SC is a Kainai (Blackfoot) chief, MM and PS show dress of 1870-1891, IN shows Pima, Pawnee, Chitimacha and Navajo soldiers in 1943, M3 is a Cheyenne."
+ },
+ "units": {
+  "SC": {
+   "name": "Wolf Scout",
+   "year": 1866,
+   "line": "The tuŋwéya goes ahead under a wolf's skin, howls what he has seen and lets a trade mirror talk from hill to hill.",
+   "basis": "texts",
+   "known": "Scouts of Lakota war parties in wolf hides: Densmore (plates 'Men in costume of scouts' and 'Headdress of wolf hide'); returning scouts howled like wolves (Wissler 1912). Catlin painted hunters under wolf skins on the upper Missouri in 1832. In 1866 the garrison of Fort Phil Kearny watched signals by mirror and flag on the ridges. Guessed: charcoal round the eyes, finger-combed clay, how the skin is tied. The reference picture is a Kainai (Blackfoot) chief: do not copy his quilled shirt or the lock over the nose.",
+   "sources": [
+    "F. Densmore, Teton Sioux Music, BAE Bulletin 61, 1918 (chapters on war parties)",
+    "C. Wissler, Societies and Ceremonial Associations in the Oglala Division of the Teton-Dakota, AMNH 1912",
+    "G. Catlin, Buffalo Hunt under the Wolf-skin Mask, 1832-33",
+    "D. Brown, Fort Phil Kearny, 1962"
+   ],
+   "picture": {
+    "file": "File:George Catlin - Buffalo Hunt under the Wolf-skin Mask - 1985.66.414 - Smithsonian American Art Museum.jpg",
+    "licence": "public domain by age (painted 1832-33); file page not opened, check before use",
+    "author": "George Catlin",
+    "why": "shows how the whole wolf skin is worn over head and back; the present picture is a Blackfoot chief"
+   },
+   "with": "Optional: one lean, wolf-grey camp dog #7d776b, 55 cm at the shoulder, a small pack of spare moccasins on its back, keeping low behind him",
+   "figures": [
+    {
+     "role": "scout of a war party",
+     "people": "Oglala Lakota",
+     "sex": "m",
+     "age": 22,
+     "build": "wiry",
+     "skin": "#935d3d, face, chest and arms rubbed with white clay #d9d2c0",
+     "face": "narrow, sharp cheekbones, eyes half closed against the light; white clay on the whole face, eye sockets rubbed with charcoal #2a2725 back to the ears like a wolf's mask",
+     "hair": "black, loose to the shoulder blades, tied at the nape so that nothing swings",
+     "beard": "none",
+     "head": "Mask of a grey wolf drawn over the crown like a hood: muzzle juts 10 cm over his forehead, nose black, lower jaw cut away, eye holes sewn half shut, ears stiffened with rawhide and standing 9 cm; fur grizzled grey #8a8378 with black-tipped guard hairs #2f2b27, cheeks cream #cfc4ad. No feather",
+     "upper": [
+      "The rest of the whole wolf skin hangs from the mask down the back to the knees, 1.3 m long, 45 cm wide, flanks buff #b39f7f, black saddle along the spine, tail 40 cm swinging at the calves",
+      "Forelegs of the skin crossed on the breast and knotted, claws left on; the belt runs over the skin in the small of the back so that it stays put when he crawls",
+      "Bare torso: white clay put on wet and combed with the fingers so that it looks like fur; cracked at elbows and neck"
+     ],
+     "lower": [
+      "Breechcloth of indigo stroud #1f2a44 with white selvedge, 30 cm wide, front flap to mid-thigh, back flap tucked up",
+      "Crawling leggings of smoked buckskin #8f6b42, hip to ankle, greased dark at the knees, no beads, cut fringe 5 cm along the side seam"
+     ],
+     "feet": "Old moccasins of smoked hide with rawhide soles, no ornament, ankle flaps tied with a thong; a second pair hangs from the belt",
+     "gear": [
+      "Bow case and quiver in one piece of buffalo calf hide, hair outside #5a3b24, slung low across the back under the wolf skin, twelve arrows with hawk and turkey fletching and red shaft bands",
+      "Trade mirror 8 x 12 cm in a flat cottonwood frame with handle, 26 cm long, hanging from the left wrist",
+      "Butcher knife in a plain rawhide sheath at the left, small bag of wasná (pounded meat and fat) at the right",
+      "Braided rawhide rope wound twice round the waist, for the horse he hopes to bring home"
+     ],
+     "weapon": "Short Plains bow of ash backed with sinew, double-curved, 108 cm, two-ply sinew string; arrow 62 cm with a trade-iron point of 5 cm held on the grip",
+     "fights": "Comes up on one knee out of the grass, looses two arrows fast, drops flat and runs off bent double",
+     "moves": "bow",
+     "condition": "Four days out: grass seeds in the fur, clay sweated off at the throat, scratched shins"
+    }
+   ]
+  },
+  "MM": {
+   "name": "Trade Gun Warrior",
+   "year": 1804,
+   "line": "Bad River, September 1804: robe over the shoulder, gun cocked, skunk skins trailing from his heels. Lewis and Clark paid tobacco to get past men like him.",
+   "basis": "texts",
+   "known": "Dress after Clark's journal of 26 September 1804 (hawk's feather with quills falling back, grease and coal, robes, 'badly armed with fuseis') and the Biddle edition of 1814 (shaved head with plaited tuft, white-dressed robe with rattling quills, antelope leggings with hair tufts, skunk skins at the heels). Gun after surviving Northwest guns. Guessed: the pictures on the robe and the tack rows, which become common a little later. The reference picture is Spotted Tail about 1875-80 in a trade coat: useful for the face only.",
+   "sources": [
+    "Journals of the Lewis and Clark Expedition, 25-28 September 1804, lewisandclarkjournals.unl.edu",
+    "N. Biddle (ed.), History of the Expedition, 1814",
+    "C. E. Hanson, The Northwest Gun, 1955",
+    "J. C. Ewers, Plains Indian Painting, 1939"
+   ],
+   "figures": [
+    {
+     "role": "warrior of Black Buffalo's band",
+     "people": "Sicangu (Brulé) Lakota",
+     "sex": "m",
+     "age": 28,
+     "build": "strong",
+     "skin": "#8f5b3c",
+     "face": "broad cheekbones, high-bridged nose, plucked eyebrows; grease and charcoal #262220 from the lower lip over chin and throat, and on both forearms to the elbow",
+     "hair": "scalp shaved smooth except for a round tuft on the crown, grown long and plaited into two thin braids that fall over the right shoulder to the breast, ends bound with red-dyed skin",
+     "beard": "none",
+     "head": "One tail feather of a red-tailed hawk #a4552f with a black bar, its quill wrapped with red and white porcupine quills, tied to the tuft so that it falls backwards; coil of brass wire #b28f45 in each ear lobe",
+     "upper": [
+      "Robe of a whole buffalo cow skin, 2.0 x 1.7 m, hair inside #3b281b and curling out at the edges, skin side dressed white #dccbaa; it lies on the left shoulder, runs under the right arm and is held by the belt, hem at mid-calf; right shoulder and arm bare for the gun",
+      "Painted on the robe his deeds in earth red #8a3b2a, charcoal #1d1b1a and ochre #c4923a: two rows of running horses and men with guns, 15 cm high, flat and in profile",
+      "Across the robe a quilled band 7 cm wide, red with narrow white bars and three rosettes of 12 cm; along the lower edge quill-wrapped thongs with deer hooves that rattle when he walks",
+      "Two strings of sky-blue glass beads #5f8fb5 as big as peas"
+     ],
+     "lower": [
+      "Girdle of elk skin, 2.5 cm wide",
+      "Breechcloth of indigo stroud #1f2a44, 30 cm wide, white selvedge, flaps to mid-thigh",
+      "Leggings of antelope skin #cdb487, hip to ankle, side seam left as a 5 cm flap, tufts of black hair every 6 cm down the seam, thong garter below the knee"
+     ],
+     "feet": "Moccasins of buffalo skin with the hair inside, soles of thick elk rawhide; a whole skunk skin, black #1c1a19 with white stripe #e9e4d8, 45 cm long, is fixed to each heel and drags behind",
+     "gear": [
+      "Cow-horn powder horn 26 cm, scraped thin, wooden plug with brass tacks, on a thong from the left shoulder to the right hip",
+      "Flat shot pouch of deerskin 18 x 20 cm with a red quilled stripe and 12 cm fringe, vent pick of brass wire",
+      "Butcher knife in a rawhide sheath in the back of the girdle"
+     ],
+     "weapon": "Northwest trade gun by Barnett of London, about 1800: flintlock smoothbore of 24 bore (.58), barrel 107 cm, overall 147 cm, breech octagonal then round; dark stock #4f3322 almost to the muzzle, flat brass butt plate, brass side plate cast as a serpent, big iron trigger guard, sitting fox in a ring stamped on the lock; two rows of brass tacks along the butt; hickory ramrod",
+     "fights": "Fires from the shoulder, pours powder by eye, spits the next ball from his cheek into the barrel and thumps the butt on the ground",
+     "moves": "musket",
+     "condition": "Robe clean for the visitors, grey only at the hem; stock black from grease and hands"
+    }
+   ]
+  },
+  "PS": {
+   "name": "Lance Bearer",
+   "year": 1844,
+   "line": "The Crow Owner plants his raven lance and has sworn not to step back from it; his young friend loads the trade gun behind the shield.",
+   "basis": "texts",
+   "known": "Wissler (1912) describes the two short lances of the Crow Owners (Kȟaŋǧí Yuhá): shaft covered with otter skin and crow feathers, neck and head of a crow beside the blade, eagle and owl feathers at the other end, the bearers in sashes, faces black; in the attack they thrust the lance into the ground and stayed until a friend pulled it out. Densmore (1918): raven-skin collars, shirt sleeves untied before a fight. Blanket capotes and trade guns as painted by Catlin, Bodmer and Miller 1832-37. Guessed: lengths, trimming of the sash, feathers in the hair. The shield cover is our own design, not a copy. The reference picture, Kicking Bear in 1891, shows much later dress (no breastplate, no cotton shirt here).",
+   "sources": [
+    "C. Wissler, Societies and Ceremonial Associations in the Oglala Division of the Teton-Dakota, AMNH 1912",
+    "F. Densmore, Teton Sioux Music, 1918",
+    "A. J. Miller, watercolours of Fort Laramie and the Oglala, 1837"
+   ],
+   "figures": [
+    {
+     "role": "lance bearer of the Crow Owners society",
+     "people": "Oglala Lakota",
+     "sex": "m",
+     "age": 31,
+     "build": "strong",
+     "skin": "#8c5738",
+     "face": "whole face black with charcoal and grease #1d1b1a, eyes and teeth white in it, deep lines beside the mouth",
+     "hair": "two braids to the belt wrapped in strips of otter fur #4a3222, thin scalp-lock braid at the crown, parting painted red",
+     "beard": "none",
+     "head": "Two raven tail feathers #17181c crossed at the back of the head, one golden eagle feather, white #ebe6da with dark tip, standing up between them",
+     "upper": [
+      "War shirt of two deerskins, poncho cut, open at the sides, leg ends of the skins left hanging to the knee, the whole rubbed with earth red #a0553c",
+      "Sleeves untied from wrist to shoulder and thrown back: both arms bare, the sleeve flaps fly",
+      "Quilled strips 6 cm wide over the shoulders, yellow ground #d3a437 with red bars, edged with 15 cm buckskin fringe",
+      "Collar of a whole raven skin, black with blue gloss #1b1e26, beak on the breast, wings spread on the collarbones",
+      "Sash of red stroud #8c2522, 25 cm wide, over the right shoulder and under the left arm, the end 1.2 m long and trailing on the ground behind him, set with black crow feathers: the badge of the men who may not retreat"
+     ],
+     "lower": [
+      "Breechcloth of indigo stroud #1f2a44 to the knee",
+      "Leggings of deerskin #cdb487 with six black cross bars painted from knee to ankle, side fringe 10 cm"
+     ],
+     "feet": "Moccasins of smoked skin #a9814f, rawhide soles, one red quilled stripe along the instep",
+     "gear": [
+      "Shield 46 cm across on the left forearm, hung from the neck by a strap: smoked bull-neck rawhide 8 mm thick, slightly domed, in a thin buckskin cover; lower two thirds ochre #c4923a, upper third blue-black #2a3342, a wavy red line between them; five hawk feathers on a strip of red stroud along the lower rim",
+      "Double-edged trade dagger 30 cm in a rawhide sheath with brass tacks on the belt"
+     ],
+     "weapon": "Short society lance 1.75 m: ash shaft 3 cm thick, wholly covered with otter fur #4a3222 and rows of black crow feathers; leaf-shaped trade-iron blade 33 x 4.5 cm lashed on with sinew; neck and head of a raven tied on beside the blade; at the other end one eagle feather and a bunch of barred brown owl feathers #8a6b47",
+     "fights": "Thrusts overhand and low, takes blows on the shield; when it matters he rams the blade into the ground and fights round it with the dagger until a friend pulls it out",
+     "moves": "spear_shield",
+     "condition": "Paint fresh, lance fur combed, shirt hem dark from horse sweat"
+    },
+    {
+     "role": "gunner at his side",
+     "people": "Sicangu Lakota",
+     "sex": "m",
+     "age": 19,
+     "build": "lean",
+     "skin": "#97613f",
+     "face": "smooth, wide-set eyes; a vermilion band #b23a2a three fingers wide across both eyes from ear to ear",
+     "hair": "loose down the back to the belt, two thin braids at the temples threaded through brass tubes",
+     "beard": "none",
+     "head": "One eagle feather #ebe6da worn flat to the right; the hood of the coat hangs down the back",
+     "upper": [
+      "Capote made from a white trade blanket #ddd5c0: knee-length, wrapped over in front, no buttons, pointed hood with a tassel, one indigo bar 9 cm wide #25304f above the hem and round each cuff, cut fringe on the shoulder seams",
+      "Strip of red stroud #8c2522 wound twice round the waist as a sash, ends hanging at the left",
+      "No shirt under it, one string of blue beads"
+     ],
+     "lower": [
+      "Leggings of red stroud #8c2522 with the white selvedge as an outer flap",
+      "Skin breechcloth, hardly seen"
+     ],
+     "feet": "Smoked moccasins #a9814f with two quilled stripes, buffalo-hair stuffing showing at the ankle",
+     "gear": [
+      "Powder horn and otter-skin shot pouch on crossed thongs",
+      "Small iron hatchet in the sash, head 14 cm"
+     ],
+     "weapon": "Northwest gun from the American Fur Company store: flintlock .58, barrel 91 cm, overall 132 cm, brass serpent side plate, cross of brass tacks #b28f45 on the butt, cracked wrist mended with rawhide sewn on wet, hickory ramrod",
+     "fights": "Kneels behind the planted lance, fires past the shield, reloads from the mouth",
+     "moves": "musket",
+     "condition": "Capote grey at cuffs and seat, powder burn on the right sleeve"
+    }
+   ]
+  },
+  "M1": {
+   "name": "Camp Defender",
+   "year": 1833,
+   "line": "The lodge belongs to the woman, and so does its defence: a stone maul, a knife and a dog that has never liked strangers.",
+   "basis": "documented",
+   "known": "Dress, painted robe and tacked belt after Bodmer's portrait of a Teton woman (upper Missouri, 1833), Catlin (Fort Pierre, 1832) and early two-skin dresses in museums; a maul like this lay beside every hearth. Women fought for the camp in several fights; best known is Moving Robe Woman, Hunkpapa, in 1876. Guessed: this moment, the robe used as a shield. The reference picture is Sitting Bull in 1885; he is too famous and too late for a camp guard of the musket age.",
+   "sources": [
+    "K. Bodmer, watercolours of 1833, Joslyn Art Museum",
+    "G. Catlin, portraits at Fort Pierre, 1832",
+    "J. R. Walker, Lakota Society, ed. DeMallie, 1982"
+   ],
+   "picture": {
+    "file": "File:Sioux Tipi by Karl Bodmer 1833.jpg",
+    "licence": "public domain by age (1833); file page not opened, check before use",
+    "author": "Karl Bodmer",
+    "why": "a camp drawn on the spot in the year of this unit; the present picture is Sitting Bull in 1885"
+   },
+   "with": "A heavy wolf-like camp dog, dark grey #5a554d with pale legs, 60 cm at the shoulder, hackles up, travois strap still round its chest",
+   "figures": [
+    {
+     "role": "mistress of a lodge",
+     "people": "Sicangu Lakota",
+     "sex": "f",
+     "age": 33,
+     "build": "woman",
+     "skin": "#9a6544",
+     "face": "broad, strong jaw, angry eyes; a round vermilion spot #b23a2a on each cheek",
+     "hair": "black, parted in the middle, two braids in front of the shoulders to the breast, ends bound with strings of blue beads; parting painted red",
+     "beard": "none",
+     "head": "Bare; three small brass rings #b28f45 in each ear with a loop of blue and white beads",
+     "upper": [
+      "Two-skin dress of elk hide #cbb083, straight, to the middle of the calf; the top of the skins folded over to a yoke like a small cape, open sleeves to the elbow",
+      "On the yoke, front and back, three bands of pony beads, each 2 cm wide, in blocks of sky blue #6f9fc0 and white #f0ebe0",
+      "Side seams and wavy hem with cut fringe 12 cm, tin cones at the hem",
+      "Her buffalo robe folded double and rolled round the left forearm as a shield, skin side out, showing part of the box-and-border painting in red #8a3b2a, black #1d1b1a and ochre #c4923a, the end hanging to the knee"
+     ],
+     "lower": [
+      "Knee leggings of smoked skin #a9814f with four quilled bands in red and white, tied below the knee"
+     ],
+     "feet": "Soft moccasins with a round red quilled spot on the instep, ankle flaps tied",
+     "gear": [
+      "Belt of harness leather 7 cm wide set with three rows of brass tacks, long end hanging to the knee",
+      "On the belt: butcher knife in a painted rawhide sheath 24 cm, quilled awl case, small bag for flint and steel",
+      "Digging stick of fire-hardened chokecherry, 95 cm, pushed through the belt behind"
+     ],
+     "weapon": "Stone maul for tent pegs and marrow bones: egg-shaped granite head 15 cm #7d7a74 with a pecked groove, rawhide shrunk round groove and ash handle in one piece, 70 cm long, wrist loop",
+     "fights": "Catches the blow with the rolled robe and swings the maul from the shoulder",
+     "moves": "axe",
+     "condition": "Straight from work: ash and grease on the front of the dress, sleeves pushed back, one braid half undone"
+    }
+   ]
+  },
+  "BO": {
+   "name": "Fort Laramie Gun",
+   "year": 1854,
+   "line": "In 1854 Lieutenant Grattan's cannon hit nothing but the tips of the lodge poles. What if the Sicangu had kept the bigger one and learned to aim lower?",
+   "basis": "what-if",
+   "known": "Real: on 19 August 1854 Grattan's detail left Fort Laramie with a 12-pounder field howitzer and a mountain howitzer; both fired too high and the whole detail died. (Some accounts write 'Napoleon', a gun that did not exist before 1857.) What became of the guns is not clearly recorded; here the Sicangu keep the big one (the small type is the FC unit, from another place and year). Rawhide repairs, parfleche boxes, paint and drill are our own idea. The reference picture shows the small mountain howitzer: build the larger field howitzer here.",
+   "sources": [
+    "WyoHistory.org, The Grattan Fight: Prelude to a Generation of War",
+    "US Ordnance Manual, 1850 (howitzer Model 1841 and its carriage)",
+    "P. N. Beck, The First Sioux War, 2004"
+   ],
+   "machine": {
+    "type": "US 12-pounder field howitzer Model 1841 on the light field carriage (that of the 6-pounder), without limber",
+    "size_m": [
+     3.3,
+     1.95,
+     1.45
+    ],
+    "shape": [
+     "Bronze tube 149 cm long over all, bore 11.7 cm: straight and plain, narrow band at the muzzle, slim chase, thicker cylindrical part behind the trunnions, round knob at the breech, no handles",
+     "Two wheels of 14 spokes, 145 cm high, slightly dished, iron tyres 6 cm wide, hubs with iron bands",
+     "Wooden cheeks and one solid oak trail, iron trunnion caps with chained keys, elevating screw with a four-armed handle under the breech",
+     "Trail reaching 2.2 m behind the axle: lunette ring at the end, two pointing rings with a wooden handspike standing in them; tin sponge bucket under the axle, rammer hooks on the left cheek",
+     "Split trail and one cracked spoke mended the Lakota way: sleeves of buffalo rawhide 20 cm wide, sewn on wet with sinew and dried hard as iron, yellowish and half transparent",
+     "On the axle, left and right of the tube, two painted parfleche boxes with lids, 45 x 30 x 25 cm, for powder bags and canister",
+     "Muzzle stopper carved from cottonwood with a tail of red-dyed horsehair, 40 cm, hanging by its cord below the muzzle",
+     "Painted along both cheeks a row of seven small tipis with broken pole tips: the only hits the gun scored in 1854"
+    ],
+    "colours": [
+     "bronze brown-gold #8a6f3c, darker at breech and muzzle #5c4a2c",
+     "carriage in faded US olive #5d6040, bare grey wood where the paint is gone #8d8168",
+     "ironwork #26262a",
+     "rawhide #d3bd8c",
+     "parfleche red #8a3b2a, blue #3a5a7d, yellow #c4923a",
+     "red horsehair #9a2f28"
+    ],
+    "marks": [
+     "'U.S.' engraved on top of the tube, maker and year on the trunnions",
+     "Seven tipis in charcoal outline with red doors",
+     "No flag"
+    ],
+    "weapons": [
+     "One smoothbore howitzer: 4 kg shell or canister, to about 980 m"
+    ],
+    "condition": "Grass stains on the spokes, soot round vent and muzzle, paint chipped to the wood on the trail",
+    "crew": "Two men, see figures",
+    "base": "US 12-pounder field howitzer M1841"
+   },
+   "figures": [
+    {
+     "role": "gunner with the linstock",
+     "people": "Sicangu Lakota",
+     "sex": "m",
+     "age": 36,
+     "build": "average",
+     "skin": "#8f5a3b",
+     "face": "pock-marked cheeks, calm, squinting along the tube; three ochre lines #c4923a on the chin",
+     "hair": "two braids to the belt wrapped in red cloth",
+     "beard": "none",
+     "head": "Soldier's dark blue forage cap of 1839 #22293a, wide flat top, leather visor turned to the back, two eagle feathers stuck upright in the band",
+     "upper": [
+      "Infantry fatigue jacket of sky-blue kersey #7d93ad, waist-length, low standing collar edged with white worsted lace, nine brass eagle buttons, worn open, sleeves cut off at the elbow",
+      "Bare chest, choker of dentalium shells #e6dfcc with brass beads"
+     ],
+     "lower": [
+      "Breechcloth of red stroud #8c2522 to the knee, white selvedge",
+      "Skin leggings #c2a273 with side fringe of 15 cm, two black bars above the ankle"
+     ],
+     "feet": "Moccasins with rawhide soles and a blue-white beaded stripe on the instep",
+     "gear": [
+      "Soldier's black cross belt with the round brass eagle plate, buckled round the waist",
+      "Powder horn, leather thumb stall for the vent on a string round the neck",
+      "Priming wire stuck through the cap"
+     ],
+     "weapon": "Linstock: forked ash stick 90 cm with a smouldering twist of cotton match wound round it; butcher knife in the belt",
+     "fights": "Sights along the tube, turns the screw two rounds down and lights the vent",
+     "moves": "gun_crew",
+     "condition": "Powder-black hands, jacket faded at the shoulders, one button missing"
+    },
+    {
+     "role": "loader with the rammer",
+     "people": "Sicangu Lakota",
+     "sex": "m",
+     "age": 19,
+     "build": "lean",
+     "skin": "#986241",
+     "face": "young, lips pressed together, eyelids red #b23a2a",
+     "hair": "front hair tied in a knot above the forehead out of the way, the rest loose on the back",
+     "beard": "none",
+     "head": "No feather yet; tufts of brown buffalo wool #4d3623 in both ears against the noise",
+     "upper": [
+      "Bare torso, shoulders rubbed with earth red #8a3b2a",
+      "Soldier's canvas haversack #cfc6ae, grey with dirt, on the left hip, full of grass wads"
+     ],
+     "lower": [
+      "Breechcloth of smoked skin #a9814f",
+      "Soldier's sky-blue trousers #7d93ad cut into leggings the Plains way: seat cut out, each leg tied to the belt by a thong"
+     ],
+     "feet": "Plain moccasins #8f6b42",
+     "gear": [
+      "Knife at the belt",
+      "Spare shell in a rawhide sling on the back"
+     ],
+     "weapon": "Rammer and sponge on one ash staff 1.9 m: wooden rammer head at one end, at the other a cap of curly buffalo hide #3b281b instead of the lost sheepskin",
+     "fights": "Swabs, rams, jumps clear of the wheel",
+     "moves": "gun_crew",
+     "condition": "Soot to the elbows, sweat on the red paint"
+    }
+   ]
+  },
+  "CA": {
+   "name": "Bull Boat",
+   "year": 1840,
+   "line": "One buffalo bull, a basket of willow and a woman with a paddle: the lightest vessel on the Missouri ferries the whole house across in an hour.",
+   "basis": "texts",
+   "known": "Bull boats are documented for the Mandan, Hidatsa and Arikara by Catlin and Bodmer (the reference picture, by Bodmer and not Catlin, shows theirs); Lakota families made the same hide tubs for river crossings, known from texts only. Guessed: two boats in tow, the load, the lance as a mast.",
+   "sources": [
+    "K. Bodmer, Mih-Tutta-Hang-Kusch, Mandan Village, 1833-34",
+    "G. Catlin, Letters and Notes, 1841",
+    "R. B. Hassrick, The Sioux, 1964"
+   ],
+   "with": "Optional: a dun pony #a9855a swimming ahead with the tow rope round its neck, only head, neck and wet back above the water",
+   "machine": {
+    "type": "Two round bull boats (hide tubs) tied one behind the other",
+    "size_m": [
+     4.3,
+     1.9,
+     0.6
+    ],
+    "shape": [
+     "Front boat: round bowl 1.9 m across and 58 cm deep, nearly flat below, sides rising steeply; one bull hide with the hair outside, sleek and black where wet, shaggy neck wool on the leading side",
+     "Frame seen inside and at the rim: sixteen peeled willow rods 3 cm thick crossing at right angles, lashed with rawhide at every crossing; double willow hoop as gunwale, the hide folded over it and laced every 8 cm",
+     "The bull's tail, 45 cm with its tassel, left on the hide at the back: the tow rope is tied to it",
+     "In front kneels the paddler and draws a short paddle (1.3 m) towards herself; behind her the gunner sits on a rolled robe",
+     "Rope of braided buffalo hair, 60 cm free, to the second boat: same build, 1.8 m across, riding 10 cm deeper",
+     "Load of the second boat: folded lodge cover, two painted rawhide envelopes 60 x 38 cm, a rawhide cylinder with long fringe, an iron kettle, a puppy and a small child looking over the rim",
+     "Lance of 2.4 m standing upright in the load like a mast: red cloth streamer 1.2 m long, three eagle feathers, below it a shield in a plain buckskin cover"
+    ],
+    "colours": [
+     "hide with hair #3b281b, wet #1f1611",
+     "willow #b89a68",
+     "lodge cover #c6b088, smoke-brown #6b4a2e at the top",
+     "parfleche rawhide #d3bd8c with fields of red #8a3b2a, blue #3a5a7d, yellow #c4923a, green #3f6b4a",
+     "streamer red stroud #8c2522"
+    ],
+    "marks": [
+     "No flag: the lance with its red streamer is the owner's sign"
+    ],
+    "weapons": [
+     "One Northwest trade gun (barrel 91 cm) and a bow in the gunner's hands; the boat itself is unarmed"
+    ],
+    "condition": "Dripping, hide sagging between the rods, two patches sewn with sinew and sealed with tallow",
+    "crew": "Woman of 35 in a skin dress #cbb083 with blue-white beaded yoke, sleeves wet; man of 24, bare torso, two braids, one feather, gun held high; child of five",
+    "base": ""
+   }
+  },
+  "FR": {
+   "name": "Missouri Keelboat",
+   "year": 1811,
+   "line": "Whoever passed the Teton villages paid toll in powder and cloth. This keelboat stayed: Sicangu guns on the roof, their French in-laws at the poles.",
+   "basis": "texts",
+   "known": "Missouri keelboats are well described: Clark's drawings of 1804, Brackenridge on Manuel Lisa's boat of 1811 (mast, main and top sail, swivel on the bow, two brass blunderbusses), Chittenden (18-21 m long, cabin, running boards). In September 1804 the Teton really stopped the American boats at the Bad River, and Spanish and American flags hung in their council lodge. That they kept and sailed such a boat, and the painted sail, are our guess. The reference picture is an Ohio keelboat of the same type; it lacks mast and gun.",
+   "sources": [
+    "Journals of the Lewis and Clark Expedition, 25-28 September 1804",
+    "H. M. Brackenridge, Views of Louisiana, 1814 (journal of 1811)",
+    "H. M. Chittenden, The American Fur Trade of the Far West, 1902"
+   ],
+   "machine": {
+    "type": "Missouri keelboat of the fur trade",
+    "size_m": [
+     19.8,
+     4.7,
+     0.75
+    ],
+    "shape": [
+     "Carvel-built oak hull on a real keel, pointed at both ends, sides 1.2 m high, heavy rubbing strake all round, stem post with an iron ring",
+     "Foredeck 3.5 m long: forked oak post with the swivel gun, coil of the towing line (cordelle) as thick as a thumb, four rowing benches, oars lashed along the side",
+     "Mast 9.2 m, stepped just in front of the cabin, two shrouds a side; yard of 6 m with a square sail 5.6 x 5.2 m, small rolled topsail above it",
+     "Cargo box (cabin) 11 m long, 3.3 m wide, walls 1.3 m above the deck, horizontal boards, low curved roof under tarred canvas; door in front, three shuttered loopholes on each side",
+     "Passe-avant: running board 40 cm wide along each side with wooden cleats; here the men walk aft leaning on 4 m poles",
+     "Steersman's stand at the after end of the roof with a 7 m steering oar in a crutch",
+     "Sicangu additions: painted robe hung over the cabin door, bales of robes and beaver as a breastwork on the roof, strips of buffalo meat drying on a line between mast and stern post"
+    ],
+    "colours": [
+     "hull tarred oak #3b2f24, upper strake weathered #877155",
+     "cabin boards washed with earth red #8e4a33",
+     "roof canvas black-brown #35302a",
+     "sail hemp #d6caae with the painting in charcoal #1d1b1a, earth red #8a3b2a, ochre #c4923a",
+     "new rope #b39b6b",
+     "drying meat #6a2c26"
+    ],
+    "marks": [
+     "On the sail the feathered circle of a man's robe, 3.4 m across: three rings of long feather diamonds, alternately black and red, round an ochre centre",
+     "At the masthead a white flag with the ragged red Burgundy cross, gift of Spanish traders; at the stern the flag with 15 stars and 15 stripes handed over by Clark in 1804"
+    ],
+    "weapons": [
+     "Iron swivel gun in a yoke on the bow post: half-pounder, bore 5 cm, barrel 90 cm",
+     "Two brass-barrelled blunderbusses on swivels at the after corners of the cabin",
+     "Trade guns of the men"
+    ],
+    "condition": "Hard-used: planks scraped by snags, mud to the rubbing strake, sail patched in two places with deerskin",
+    "crew": "Nine: three Sicangu in buffalo robes on the roof with trade guns; four men at the poles, two Canadian boatmen in red woollen caps #9a2f28 and striped shirts, two Lakota in breechcloths; a steersman, son of a French trader and a Lakota mother, in a white hooded blanket coat; a boy at the swivel",
+    "base": ""
+   }
+  },
+  "PR": {
+   "name": "Missouri Raider",
+   "year": 1863,
+   "line": "In 1863 a boat of gold miners fired on the camps at Heart River and got no farther. What if the Hunkpapa had kept it instead of burning it?",
+   "basis": "what-if",
+   "known": "Real: a mackinaw boat with some twenty miners and their gold dust was destroyed near Heart River and Burnt Creek (by today's Bismarck) in summer 1863; accounts differ on the day, on whether Hunkpapa or Yanktonai fought, and on whether the miners really had a small cannon. Boat type after descriptions of Missouri mackinaws (flat, double-ended, 12-15 m, built for one trip downstream). Invented: the whole refit, but only from things every camp had: lodge covers, buffalo hides, lodge poles, rawhide. The reference picture is a plain drawing of a keelboat, a different type.",
+   "sources": [
+    "State Historical Society of North Dakota, textbook unit on the fight at Heart River",
+    "Prairie Public, Dakota Datebook: Lost Treasure at the Mouth of Heart River, 1863",
+    "H. M. Chittenden, History of Early Steamboat Navigation on the Missouri River, 1903 (mackinaws)"
+   ],
+   "machine": {
+    "type": "Mackinaw boat of the Montana gold miners, rebuilt as a raider",
+    "size_m": [
+     12.2,
+     3.1,
+     0.4
+    ],
+    "shape": [
+     "Flat-bottomed and pointed at both ends, hull of whip-sawn pine planks 4 cm thick; sides 90 cm high amidships, rising to 1.4 m at bow and stern; no keel, no cabin",
+     "Stem wrapped with a strip of buffalo mane 1 m long that hangs to the water like a beard",
+     "Short foredeck 1.6 m; on a log bed lashed with rawhide the miners' little iron cannon",
+     "Along both sides from bow to stern a breastwork of ten stiff buffalo hides, 1.3 m high, laced to willow uprights, skin side out and painted with one running fight, gaps between them as loopholes: the boat looks like a floating painted robe",
+     "Mast of three lodge poles tied together at the top, 5.6 m high, feet on the two gunwales and the bottom; on it half a lodge cover as a triangular sail, pale below, black with old smoke at the top, the two smoke flaps streaming like pennants",
+     "Four 4.2 m sweeps on thole pins, two a side, through slots below the hides",
+     "Amidships a sand box with a small fire and a kettle; behind it a bull boat turned upside down over the powder",
+     "Stern: 5 m steering oar in a forked post, a second bull boat in tow"
+    ],
+    "colours": [
+     "pine planks grey #857b68",
+     "hides #cdb287, scorched edges #a98358",
+     "figures in charcoal #1d1b1a, earth red #8a3b2a, blue-green #3f7d78, ochre #c4923a",
+     "sail #c9b489 fading to smoke black #3a2b20 at the top",
+     "buffalo mane #3b281b"
+    ],
+    "marks": [
+     "On the hides 24 riders, 35 cm high, on red, blue-green, ochre and black horses, chasing a boat that spits fire",
+     "Open red hand, 40 cm, on each side of the bow",
+     "Robe rosette 70 cm on the sail: rings of red, white, ochre and dark blue #1f2a44"
+    ],
+    "weapons": [
+     "One iron boat gun, about 2-pounder, barrel 75 cm, loaded with gravel and scrap",
+     "Percussion trade rifles and bows behind the hides"
+    ],
+    "condition": "Bullet holes in the planks plugged with rawhide and tallow, hides drum-tight and rain-spotted",
+    "crew": "Eight Hunkpapa in breechcloth and leggings, hair in braids, red or black face paint; steersman in a miner's black felt hat #1f1c1a with one eagle feather; gunner kneeling in the bow",
+    "base": ""
+   }
+  },
+  "LI": {
+   "name": "Hunkpapa Rifleman",
+   "year": 1876,
+   "line": "On 25 June 1876 the soldiers struck the Hunkpapa circle first. A quarter of an hour later they learned how fast a brass-framed Winchester fires.",
+   "basis": "documented",
+   "known": "Clothes after Gardner's photographs of Hunkpapa and other Lakota men in 1872 and Barry's portraits. From the reference picture (Walking Shooter, 1872) comes the folded print kerchief round the brow with thin stripped quills that end in long horsehair; his beaded skin shirt is formal dress, in the heat of this fight a calico shirt is right. Cartridge cases found on the Little Bighorn battlefield prove many Henry and Winchester 1866 rifles in Lakota and Cheyenne hands. Guessed: this man's paint and the exact pairing of pieces.",
+   "sources": [
+    "A. Gardner, delegation portraits, 1872, US National Archives",
+    "D. D. Scott, R. A. Fox, M. A. Connor, D. Harmon, Archaeological Perspectives on the Battle of the Little Bighorn, 1989",
+    "S. Vestal, Sitting Bull, 1932"
+   ],
+   "figures": [
+    {
+     "role": "warrior on foot at the edge of his camp circle",
+     "people": "Hunkpapa Lakota",
+     "sex": "m",
+     "age": 24,
+     "build": "lean",
+     "skin": "#935c3b",
+     "face": "long, hooked nose, tight lips; vermilion #b23a2a from the hairline to the cheekbones, ochre #c4923a below, three white finger strokes on each cheek",
+     "hair": "two braids to the waist wrapped in strips of red stroud, scalp-lock braid, parting painted red",
+     "beard": "none",
+     "head": "Kerchief of printed cotton, mustard yellow #c29a45 with a small brown pattern, folded to a band 6 cm wide round the brow, knot over the left ear; behind it one golden eagle feather dyed red #9a2f28 (he has been wounded) and two long thin stripped quills tipped with 25 cm of black horsehair, arching forward over the head",
+     "upper": [
+      "Trade shirt of madder-red calico #8f2b2a with small white sprigs, band collar, four shell buttons, cut full, worn loose to mid-thigh, sleeves pushed to the elbow",
+      "Breastplate of bone hair pipes over the shirt: two columns of 28 tubes, each 10 cm #e9e1cc, leather strips between, brass beads down the middle, disc of German silver #b9b8b0 at the throat; tied at neck and waist"
+     ],
+     "lower": [
+      "Breechcloth of indigo stroud #1f2a44 to the knee, two rows of yellow ribbon #d0a53a above the hem",
+      "Leggings of the same stroud with wide side flap, beaded strip 6 cm: white ground #f0ebe0 with cobalt #23417d and red stepped triangles"
+     ],
+     "feet": "Moccasins with hard rawhide soles and a beaded border two fingers high, white with red and green blocks",
+     "gear": [
+      "Cartridge belt of saddle leather #6b4327 with 40 loops of copper-cased cartridges",
+      "Beaded knife sheath 24 cm with tin cones at the right hip",
+      "War club through the back of the belt: white quartz head pointed at both ends, 15 cm, handle 75 cm covered with rawhide, tuft of horsehair at the end"
+     ],
+     "weapon": "Winchester Model 1866 carbine, .44 rimfire, round barrel 51 cm, overall 99 cm; receiver and butt plate of yellow gunmetal #c09a4a, walnut #5b3822; a line of brass tacks round the butt, strip of red cloth in the saddle ring",
+     "fights": "Runs from cottonwood to cottonwood, kneels, works the lever without lowering the butt",
+     "moves": "rifle",
+     "condition": "Valley dust on sweat, shirt dark between the shoulder blades, powder smear on the right cheek"
+    }
+   ]
+  },
+  "CV": {
+   "name": "Akicita Rider",
+   "year": 1876,
+   "line": "Chosen from the warrior societies, three black stripes on the right cheek: the akíčhita kept order in camp and on the hunt, and broke the 7th Cavalry at the Greasy Grass.",
+   "basis": "documented",
+   "known": "Walker (1917): three upright black stripes on the right cheek as the badge of a camp marshal. Wissler (1912): a head akíčhita received black stripes on the face, a war bonnet and a special club when he was chosen; Kit Foxes went painted yellow with red over the mouth. Densmore (1918): kit-fox skin round the neck, head in front, tail behind. Horse paint, bobbed tails and tack: drawings of the battle by Red Horse (1881) and Amos Bad Heart Bull, museum pieces of the 1870s. Guessed: the form of the club, and all of it together on one man in battle. Russell's painting (1903) is good for movement, not for detail.",
+   "sources": [
+    "J. R. Walker, The Sun Dance and Other Ceremonies of the Oglala, 1917, and Lakota Society, 1982",
+    "C. Wissler, Societies and Ceremonial Associations in the Oglala Division, 1912",
+    "Red Horse, drawings of the Little Bighorn, 1881, National Anthropological Archives",
+    "A. Bad Heart Bull and H. Blish, A Pictographic History of the Oglala Sioux, 1967"
+   ],
+   "figures": [
+    {
+     "role": "head akíčhita (camp marshal) from the Kit Fox society, Tȟokȟála",
+     "people": "Oglala Lakota",
+     "sex": "m",
+     "age": 29,
+     "build": "strong",
+     "skin": "#8c5738; torso, arms and face painted yellow ochre #c4923a",
+     "face": "straight nose, mouth open in a shout; face yellow, red #b23a2a over mouth and chin, on the right cheek three upright black stripes #1d1b1a, each 1 cm wide, from below the eye to the jaw",
+     "hair": "two braids to the belt wrapped in otter fur #4a3222 with red cloth ends",
+     "beard": "none",
+     "head": "Eagle-feather bonnet without trailer, swept back like an open fan: 32 golden eagle tail feathers, white #ebe6da with dark tips #35291f, each foot wrapped in red stroud #8c2522, each tip with a tuft of yellow horsehair; beaded brow band 4 cm, white ground with cobalt and red steps; ermine tubes and red ribbons beside the ears, one long stripped plume standing in the middle",
+     "upper": [
+      "Bare painted torso",
+      "Skin of a kit fox round the neck, sandy orange #b5743f with white belly, head on the breast, tail behind the shoulder, edged with red cloth and four brass bells",
+      "Armlets of German silver #b9b8b0, 5 cm wide, above both elbows, with long red ribbons"
+     ],
+     "lower": [
+      "Breechcloth of red stroud #8c2522 to below the knee, white selvedge",
+      "Skin leggings tinted yellow #c9a35c, beaded strip 7 cm wide with sky-blue ground #86aec9 and white, red and cobalt steps, fringe of 20 cm that flies when he rides"
+     ],
+     "feet": "Moccasins beaded round the sole and over the instep, sky-blue ground with red and white blocks",
+     "gear": [
+      "Winchester Model 1873 carbine in a fringed buckskin case 1 m long with beaded ends, slung at the left side of the saddle, butt forward",
+      "Club of his office through the back of the belt: flat hardwood 62 cm, saw-toothed along one edge, brass tacks, wrist loop (form guessed)",
+      "Quirt with elk-antler handle 32 cm, two rawhide lashes and beaded band, hanging from the right wrist",
+      "Cartridge belt with 40 loops over the breechcloth"
+     ],
+     "weapon": "Lance 2.7 m: ash shaft 2.8 cm wrapped with bands of otter fur, blade made of the last 45 cm of a cavalry sabre bound on with rawhide and red stroud; eight eagle feathers in a row along one side, so that they stand out like a comb at the gallop",
+     "fights": "Comes in at full gallop, hangs on the far side of the horse, thrusts low with the lance, wheels away and comes again",
+     "moves": "rider",
+     "mount": {
+      "animal": "horse",
+      "colour": "Bay pinto: big red-brown patches #7a3f22 on white #e9e2d4, mane and tail black and white, lean, 1.44 m at the withers. War paint: red ring #b23a2a round the right eye; blue-green lightning #3f7d78 from the withers down the left foreleg to the hoof; three red horseshoe marks on the white of the left croup (horses taken); red open hand on the right shoulder; four black bars across the nose (coups)",
+      "tack": [
+       "War bridle: braided buffalo-hair rope with two half hitches round the lower jaw, one rein, the loose end coiled and tucked under the rider's belt",
+       "Pad saddle of buckskin stuffed with grass and hair, 50 x 38 cm, beaded rosettes in the four corners, rawhide girth, bent-wood stirrups covered with rawhide",
+       "Saddle blanket of hide with a beaded border 8 cm wide on three sides, white ground with cobalt, red and green boxes, fringe below",
+       "Breast strap of red stroud with twelve brass hawk bells",
+       "Eagle feather tied in the forelock"
+      ],
+      "armour": "",
+      "tail": "bobbed up for war: knotted short, bound with red stroud, two feathers"
+     },
+     "condition": "Paint fresh from the morning; horse dark with sweat at neck and flanks, dust to the hocks"
+    }
+   ]
+  },
+  "CU": {
+   "name": "Red Cloud's Bonnet Rider",
+   "year": 1866,
+   "line": "Red Cloud won his war: in 1868 the Army gave up the forts on the Bozeman Trail. This bonnet's trailer swept the snow behind the men who did it.",
+   "basis": "documented",
+   "known": "The trailer after the photograph of He Dog, Oglala, 1877 (reference picture; his has one row of feathers, others had two) and bonnets in museums; war shirts painted blue above and yellow below, with quilled strips and hair fringe, survive in several collections from Red Cloud's time. Captured sabres are common in hide and ledger drawings. Hand and hoof print on white horses: mark of the White Horse Riders (Densmore). Horse masks are known among the Sioux from the early 19th century, most survivors date from about 1900. Guessed: all of it on one rider, the pattern of the mask; the shield is our own design.",
+   "sources": [
+    "Photograph of He Dog, 1877",
+    "F. Densmore, Teton Sioux Music, 1918",
+    "NMAI, A Song for the Horse Nation (Lakota horse masks and tack)",
+    "D. Brown, Fort Phil Kearny, 1962 (21 December 1866)"
+   ],
+   "figures": [
+    {
+     "role": "war leader among Red Cloud's Oglala, 21 December 1866",
+     "people": "Oglala Lakota",
+     "sex": "m",
+     "age": 38,
+     "build": "strong",
+     "skin": "#885336",
+     "face": "heavy brows, deep folds beside the nose; earth red #8a3b2a from the cheekbones down, a thin white line along its upper edge",
+     "hair": "two braids wrapped in otter fur, the rest loose on the nape",
+     "beard": "none",
+     "head": "War bonnet with double trailer: crown of 30 golden eagle tail feathers standing high and slightly back, white #ebe6da with dark tips #35291f, red stroud cuffs and white down at the foot, red horsehair on the tips; behind it two rows of 36 feathers each on a red stroud strip 20 cm wide and 1.9 m long, hanging to the horse's hocks and lifted by the wind; brow band of red and yellow quills, ermine tubes at the temples",
+     "upper": [
+      "War shirt of two mountain-sheep skins, poncho cut, open sides, leg ends of the skins hanging to the knee; upper half painted slate blue #4a6a85, lower half yellow ochre #c4923a, the border soft",
+      "Quilled strips 8 cm wide over the shoulders and down the sleeves, red ground #a8392b with white and purple-black blocks; from their edges locks of black horsehair 18 cm, each foot wrapped with yellow quills",
+      "Triangular neck flap of red stroud front and back with a quilled edge",
+      "Against the cold a buffalo robe, hair inside #3b281b, belted round the hips and spread over the horse's loins"
+     ],
+     "lower": [
+      "Leggings of deerskin rubbed yellow #c7a566 with black cross bars, the same quilled strip and hair fringe",
+      "Breechcloth of indigo stroud #1f2a44"
+     ],
+     "feet": "Winter moccasins #8f6b42, hair inside, high tops wound with thongs",
+     "gear": [
+      "Shield 48 cm on the left arm: rawhide in a buckskin cover, midnight blue #24304a with twelve scattered white dots and a narrow ochre edge (our own winter-sky design), red cloth trailer with six feathers",
+      "Knife in a rawhide sheath with brass tacks",
+      "Short quirt of braided rawhide at the wrist"
+     ],
+     "weapon": "Captured US cavalry sabre Model 1840: curved blade 90 cm, brass three-bar guard #b28f45, leather gone from the grip; strip of red stroud and one eagle feather tied to the guard; no scabbard",
+     "fights": "Rides along the enemy's line to draw its fire, the trailer flying straight out behind, then turns in with the sabre",
+     "moves": "rider",
+     "mount": {
+      "animal": "horse",
+      "colour": "Grey-white gelding #d9d4c8 with darker legs and muzzle #8c867c, heavy-boned, 1.50 m, thick winter coat. Paint: red open hand #a5342a on the right shoulder, blue hoof prints #3b5f86 in two rows on the croup, red stripes round the forelegs",
+      "tack": [
+       "Face mask of red stroud #8c2522 from the ears to above the nostrils, eye holes edged with white quillwork, five brass discs down the nose, bunch of raven feathers between the ears",
+       "Captured iron curb bit with black leather reins",
+       "Frame saddle of cottonwood and elk antler covered with rawhide, low horn in front and behind, over a folded indigo blanket with white selvedge; bent-wood stirrups",
+       "Crupper strap with quilled tabs and tin cones"
+      ],
+      "armour": "none but the cloth mask",
+      "tail": "tied up in a club with blue cloth, two eagle feathers"
+     },
+     "condition": "Frost on the horse's muzzle, snow clods at the hooves, sabre rusty near the guard, feathers freshly smoothed"
+    }
+   ]
+  },
+  "FC": {
+   "name": "Captured Mountain Howitzer",
+   "year": 1868,
+   "line": "They called it the gun that shoots twice. Left behind on the Bozeman Trail in 1868, it got a mane, a tail and a red ring round its one eye.",
+   "basis": "what-if",
+   "known": "Real: mountain howitzers stood in the forts of the Bozeman Trail 1866-68; after the soldiers left in August 1868 the Lakota and Cheyenne burned the forts. 'Shoots twice' (the shell bursts after the shot) is the name told from those years. What-if: one gun stays behind. The paint is our own idea, using the real marks of a war pony. The reference picture shows the same gun on the larger prairie carriage; build the small pack carriage with 96 cm wheels, so that it differs from the BO gun.",
+   "sources": [
+    "US Ordnance Manual, 1861 (mountain howitzer Model 1841)",
+    "Fort Laramie National Historic Site, howitzer page",
+    "M. Carrington, Absaraka, Home of the Crows, 1868"
+   ],
+   "machine": {
+    "type": "US 12-pounder mountain howitzer Model 1841 on its small pack carriage with shafts",
+    "size_m": [
+     1.9,
+     0.95,
+     0.97
+    ],
+    "shape": [
+     "Very short bronze tube, 94 cm over all, bore 11.7 cm, only 100 kg: thick breech part, slightly thinner chase, narrow muzzle band, plain round knob",
+     "Two small wheels of 96.5 cm with twelve spokes and narrow iron tyres; the gun reaches only to a man's hip",
+     "Carriage of one heavy oak stock with two low cheeks, trail ending in an iron-shod tip, elevating screw below the knob",
+     "Pair of light shafts 1.9 m long, hooked to the trail for one pony; in position they lie on the grass beside the gun",
+     "Dressed like a war pony: red ring round the muzzle, hail spots on the cheeks, hoof prints along the trail, a mane of black horsehair tufts 12 cm long on the upper edge of the trail and a whole horse tail at its end",
+     "Strip of red stroud and two hawk feathers knotted to the left trunnion cap",
+     "Army ammunition chest, 80 x 35 x 30 cm, open beside the wheel: eight iron shells on wooden sabots; its lid covered with spotted calf hide"
+    ],
+    "colours": [
+     "bronze polished by hands #9a7b42",
+     "carriage slate blue #4a6a85 on the left side, yellow ochre #c4923a on the right side",
+     "hail spots white #e2dccd, muzzle ring and hoof prints vermilion #b23a2a",
+     "ironwork #2a2a2c",
+     "horsehair #1a1715"
+    ],
+    "marks": [
+     "Hail spots 3-5 cm, loosely scattered; five horseshoe-shaped prints on the trail for the five Army horses taken with it",
+     "'U.S.' on the tube, half polished away"
+    ],
+    "weapons": [
+     "One smoothbore howitzer: 4 kg shell with time fuse to about 900 m, or canister with 148 musket balls"
+    ],
+    "condition": "Paint fresh, bronze bright where hands touch it, sage twigs in the spokes",
+    "crew": "Two men, see figures",
+    "base": "US 12-pounder mountain howitzer M1841"
+   },
+   "figures": [
+    {
+     "role": "gunner with the lanyard",
+     "people": "Oglala Lakota",
+     "sex": "m",
+     "age": 42,
+     "build": "heavy",
+     "skin": "#8b5638",
+     "face": "round, broad nose, amused eyes, first grey hairs; black circle #1d1b1a round the left eye",
+     "hair": "two thick braids wrapped in red cloth",
+     "beard": "none",
+     "head": "Army dress hat of 1858 (Hardee hat), black felt #1f1d1c, left brim hooked up with the brass eagle, the crown cut out and stuffed with split hawk feathers that burst from the top",
+     "upper": [
+      "Dark blue Army frock coat #232b3f, one row of nine brass buttons, light blue piping at the collar, brass shoulder scales still on, sleeves slit open from shoulder to cuff, worn unbuttoned over the bare skin",
+      "Peace-medal sized disc of German silver #b9b8b0 on a thong"
+     ],
+     "lower": [
+      "Breechcloth of white blanket #ddd5c0 with one black bar",
+      "Leggings of red stroud #8c2522 with a narrow white-blue beaded strip"
+     ],
+     "feet": "Moccasins with rawhide soles, white-and-red beaded instep stripe",
+     "gear": [
+      "Beaded pouch with brass friction primers at the belt",
+      "Vent pick on a string",
+      "Butcher knife"
+     ],
+     "weapon": "Lanyard of braided sinew 1.8 m with a wooden toggle, hooked into the friction primer; revolver (Colt 1860) behind the belt",
+     "fights": "Stands well clear of the wheel, pulls with a full swing of the arm, watches for the second bang",
+     "moves": "gun_crew",
+     "condition": "Coat stiff with old rain, grease on the hat, powder on the cuffs"
+    },
+    {
+     "role": "loader",
+     "people": "Oglala Lakota",
+     "sex": "m",
+     "age": 17,
+     "build": "lean",
+     "skin": "#9b6643",
+     "face": "eager, big front teeth, no paint but a red parting",
+     "hair": "one thick braid down the back, short fringe on the forehead",
+     "beard": "none",
+     "head": "Folded band of red calico #97302c round the brow, one magpie tail feather, black with green gloss",
+     "upper": [
+      "Bare torso, necklace of brass beads #b28f45",
+      "Trade blanket, white #ddd5c0 with red #8c2522 and black bars at the ends, belted round the hips like a skirt"
+     ],
+     "lower": [
+      "Leggings of smoked skin #a9814f with short fringe"
+     ],
+     "feet": "Plain smoked moccasins, wet with dew",
+     "gear": [
+      "Short rammer with sponge, 1.2 m, stuck under the arm",
+      "Haversack of painted rawhide for the powder bags"
+     ],
+     "weapon": "In both hands a shell: iron ball of 11.5 cm #2e2e30 strapped with tin to a wooden sabot, paper fuse in the top",
+     "fights": "Runs from the chest to the muzzle, seats shell and bag with one push, crouches beside the trail",
+     "moves": "gun_crew",
+     "condition": "Soot on the forearms and one cheek"
+    }
+   ]
+  },
+  "RA": {
+   "name": "Heyoka",
+   "year": 1865,
+   "line": "He has dreamed of thunder, so he does everything the other way round: shivers in July, laughs at bullets and retreats straight into the enemy.",
+   "basis": "texts",
+   "known": "Thunder dreamers (heyókȟa) who speak and act by opposites: Walker, Densmore, Black Elk. Hail spots and lightning as their paint: texts and the drawings of Black Hawk (reference picture, 1880-81), which show a vision, not a costume. Winter robe in summer heat is told of them. Guessed: the storm-blue ground under the hail, the robe tied at the hips, the rifle. Deliberately left out: masks, ceremony, sacred stones and bundles.",
+   "sources": [
+    "J. R. Walker, Lakota Belief and Ritual, ed. DeMallie and Jahner, 1980",
+    "F. Densmore, Teton Sioux Music, 1918 (heyoka)",
+    "Black Elk and J. G. Neihardt, Black Elk Speaks, 1932",
+    "J. C. Berlo, Spirit Beings and Sun Dancers: Black Hawk's Vision of the Lakota World, 2000"
+   ],
+   "figures": [
+    {
+     "role": "thunder dreamer in battle",
+     "people": "Miniconjou Lakota",
+     "sex": "m",
+     "age": 35,
+     "build": "wiry",
+     "skin": "#8a5638 under thin storm-blue paint #46525f",
+     "face": "laughing with all his teeth, eyes wide awake; one white lightning line #e8e3d6, a finger wide, from the hairline over the left eye and cheek to the jaw",
+     "hair": "never combed, loose to the waist, one lock across the face, dusted with white clay",
+     "beard": "none",
+     "head": "No bonnet; one hawk feather #a4552f tied at the back upside down, point to the ground",
+     "upper": [
+      "Chest, back and arms: storm blue rubbed on thinly, on it hail spots of white clay #e8e3d6 from pea to plum size (1-3 cm), thick on the shoulders, fewer towards the belly; forked lightning in yellow ochre #c4923a, 3 cm wide, from each shoulder to the wrist",
+      "Buffalo robe put on the wrong way, shaggy hair outside #3b281b, in the heat of July; slipped from the shoulders and tied round the hips by its forelegs, it trails behind him like a second animal"
+     ],
+     "lower": [
+      "Breechcloth of worn, smoke-brown lodge skin #7a5a3a with torn edge",
+      "Bare legs painted like the arms: hail to the knees, yellow lightning from hip to ankle"
+     ],
+     "feet": "Thick winter moccasins with the buffalo hair outside, in midsummer",
+     "gear": [
+      "Powder horn and shot pouch worn on the back instead of the hip",
+      "Knife in a rawhide sheath, handle pointing down"
+     ],
+     "weapon": "Leman trade rifle from Lancaster, percussion, .52: full maple stock #6d4426, octagonal barrel 91 cm, overall 130 cm, brass butt plate and patch box #b28f45, brass tacks set in a zigzag; carried over the shoulder with the butt to the front",
+     "fights": "Walks backwards towards the enemy, laughing over his shoulder, spins round at twenty paces, fires, and flees straight into them",
+     "moves": "hunter",
+     "condition": "Paint cracked at the joints, dust and grass in the robe, a graze on the forearm he has not noticed"
+    }
+   ]
+  },
+  "IR": {
+   "name": "Far West",
+   "year": 1876,
+   "line": "In 1876 she raced Custer's wounded 1,140 km down the rivers in 54 hours. What if the Lakota had caught the 'fire boat' and made her their longest ledger page?",
+   "basis": "what-if",
+   "known": "Real: Far West, built Pittsburgh 1870 for the Coulson line, lost 1883; 190 x 33 ft, three boilers, two capstans, three decks, no officers' cabin ('texas') on the roof; in 1876 boiler iron was put round the pilothouse and cordwood and grain sacks along the sides, which makes her a true makeshift ironclad. What-if: taken at the mouth of the Little Bighorn. Howitzer on the bow, hides, frieze and red wheel are invented; pȟéta wáta (fire boat) is the real Lakota word for a steamer. The reference photograph shows the peaceful boat of about 1880.",
+   "sources": [
+    "J. M. Hanson, The Conquest of the Missouri, 1909",
+    "Smithsonian NMAH, model of the river steamer Far West",
+    "Wikipedia, Far West (steamship), construction"
+   ],
+   "machine": {
+    "type": "Sternwheel mountain steamboat of 1870 with improvised armour",
+    "size_m": [
+     57.9,
+     10.2,
+     0.8
+    ],
+    "shape": [
+     "Low spoon bow, freeboard only 60 cm; on the open forecastle two steam capstans, left and right, and two 10 m grasshopper spars slung from derricks to walk her over sandbars; jack staff in the middle",
+     "Mountain howitzer on its small carriage between the capstans behind a low wall of grain sacks",
+     "Main deck open at the sides between wooden posts: three boilers in front with fire doors to the bow, cordwood, engines at the stern",
+     "Breastwork round the whole main deck, man-high: split cordwood and grain sacks, hung outside with painted buffalo hides laced edge to edge",
+     "Cabin deck above: white board walls with small doors and windows, narrow gallery with thin posts and plain rail",
+     "Flat hurricane roof, two tall black chimneys side by side ahead of the pilothouse, tops 13 m above the water, iron stays between them; two thin steam pipes behind",
+     "Pilothouse: glass box 3 x 3 m on the roof, sheathed to half the height of the panes with riveted boiler iron, a slit left in front",
+     "Hog chains: iron rods running over slanting posts from bow to stern on both sides",
+     "Stern wheel 5.5 m high and 8 m wide between two heavy timbers, long wooden connecting rods from the engines"
+    ],
+    "colours": [
+     "hull tarred black-brown #332b25",
+     "upper works dirty white lead #e4dfd2",
+     "chimneys and boiler iron #1f1f20, rust edges #7a4a2c",
+     "wheel buckets by turns earth red #7d352a and bare wood #8b7a60, so that the turning wheel flickers",
+     "hides #c9ad80, roof canvas #56524c",
+     "frieze horses earth red #8a3b2a, slate blue #4a6a85, ochre #c4923a, black #1d1b1a"
+    ],
+    "marks": [
+     "Along both white cabin walls a ledger-style frieze 46 m long and 1 m high: some sixty running horses with bonneted riders, the whole summer of 1876",
+     "Below the pilothouse windows FAR WEST in black shaded capitals, under it in red PETA WATA",
+     "Red stroud streamers and feathers round both chimney tops, long red streamer at the jack staff; no US flag"
+    ],
+    "weapons": [
+     "One 12-pounder mountain howitzer on the bow",
+     "Some forty Winchester, Henry and Springfield rifles behind the sacks"
+    ],
+    "condition": "Paint blistered near the chimneys, bullet scars in the boiler iron, mud on the spars, green wood smoke",
+    "crew": "About twenty Lakota with rifles among the sacks, a boy on the roof, a pilot, son of a trader and a Lakota mother, in vest and black hat; six ponies (pinto, bay, grey) tied on the forecastle",
+    "base": ""
+   }
+  },
+  "M2": {
+   "name": "Ghost Dancer",
+   "year": 1890,
+   "line": "They danced for the return of the dead and the buffalo, in shirts no bullet was to pierce. In December 1890 some 3,000 of them held out in the Badlands.",
+   "basis": "documented",
+   "known": "Cloth, cut, colours and the kinds of figures after J. Mooney (1896) and surviving Lakota shirts. The painting here is a new one, because the real shirts are sacred (Glasgow returned one to the Lakota in 1999): do not copy the shirt in the reference picture. No weapons were carried in the dance; the rifle belongs to the weeks in the Stronghold, December 1890, which was mild and dry, without snow. Guessed: the small blue crescent, the blanket. Show him upright and grave, without holes or blood.",
+   "sources": [
+    "J. Mooney, The Ghost-Dance Religion and the Sioux Outbreak of 1890, BAE 14, 1896",
+    "J. A. Greene, American Carnage: Wounded Knee, 1890, 2014"
+   ],
+   "figures": [
+    {
+     "role": "Ghost Dancer keeping watch at the Stronghold",
+     "people": "Oglala Lakota from Pine Ridge",
+     "sex": "m",
+     "age": 27,
+     "build": "average",
+     "skin": "#8f5a3b",
+     "face": "thin from a hungry year, earnest; forehead and cheeks red #a5402e, a small slate-blue crescent #4a6a85 on the forehead",
+     "hair": "unbraided, as in the dance, loose to the waist, blown by the wind",
+     "beard": "none",
+     "head": "One eagle feather #ebe6da tied upright at the crown with a red thong",
+     "upper": [
+      "Shirt of unbleached muslin #d8cdb4, sewn with sinew and cut like the old skin war shirts: poncho body to mid-thigh, wide sleeves, open below the arms and tied with tapes, all edges cut into 8 cm fringe and rubbed with earth red #8a3b2a",
+      "Painting, our own design: deep V of slate blue #4a6a85 at the neck, front and back, with seven small stars left bare; below it one eagle with spread wings, 45 cm across, dark brown #3f2e22; a red half moon on each shoulder; a black-and-white magpie on each sleeve",
+      "An eagle feather tied at each shoulder seam",
+      "Issue blanket, grey-white #cfc7b4 with two black bars, wrapped round the hips and held by the belt against the December wind"
+     ],
+     "lower": [
+      "Leggings of the same muslin with a blue stripe down the outside and red fringe",
+      "Breechcloth of dark blue cloth #1f2a44"
+     ],
+     "feet": "Moccasins of smoked skin #a9814f with a line of blue paint instead of beads, rags wound round the ankles against the cold",
+     "gear": [
+      "Cartridge belt under the blanket, half empty",
+      "No metal ornament: the dance forbade it"
+     ],
+     "weapon": "Winchester Model 1873 rifle, .44-40, octagonal barrel 61 cm, overall 110 cm, blued steel #2c2e33, worn walnut #55361f, held low and uncocked",
+     "fights": "Stands upright where others take cover, fires slowly and only when fired at",
+     "moves": "rifle",
+     "condition": "Muslin clean, hem grey from the clay dust of the Badlands #b9a88c; gaunt, cold hands"
+    }
+   ]
+  },
+  "IN": {
+   "name": "Rough Rider of the 34th",
+   "year": 1918,
+   "line": "In 1917 the South Dakota cavalry lost its horses to the new 'Sandstorm' Division. He gave up the pony, but not the yellow hat cord.",
+   "basis": "extrapolated",
+   "known": "Real: the 2nd Squadron of the 1st South Dakota Cavalry went into the 127th Machine Gun Battalion of the 34th Division at Camp Cody, New Mexico, named 'Sandstorm Division' after its daily dust storms; many Lakota volunteered although most became citizens only in 1924. Guessed: this man, his mother's beaded hat band, goggles as his own purchase. No shoulder patch: the red bull's skull was authorised only in autumn 1918. The reference picture shows five soldiers of other nations with MacArthur in 1943: do not use its helmets and field dress.",
+   "sources": [
+    "Wikipedia, 34th Infantry Division (order of battle 1917-18) and Camp Cody",
+    "34th Infantry Division Association, history pages",
+    "T. A. Britten, American Indians in World War I, 1997"
+   ],
+   "figures": [
+    {
+     "role": "private, 127th Machine Gun Battalion, until October 1917 trooper of the 1st South Dakota Cavalry",
+     "people": "Sicangu Lakota from Rosebud",
+     "sex": "m",
+     "age": 22,
+     "build": "lean",
+     "skin": "#9a6243",
+     "face": "high cheekbones, sunburnt nose, pale ring of clean skin round the eyes where the goggles sat",
+     "hair": "black, clipped at the sides, short on top",
+     "beard": "none",
+     "head": "Campaign hat of 1911, olive-drab felt #8a7b57, high crown with four dents, flat 8 cm brim, leather strap behind the head; still the yellow cavalry cord #c99a2e with two acorns, under it a narrow beaded band, white ground with cobalt and red steps; dust goggles with round lenses in leather cups pushed up on the crown",
+     "upper": [
+      "Olive-drab flannel shirt #8c7c55, turn-down collar, two buttoned breast pockets, elbow patches, sleeves rolled below the elbow; no coat",
+      "Dark red bandanna #7e2b28 knotted behind the neck, ready to be pulled over nose and mouth",
+      "Two round aluminium identity discs on a cord"
+     ],
+     "lower": [
+      "Cotton service breeches #a08c5e, full at the thigh, laced below the knee",
+      "Russet strap leggings of the cavalry #6b3f24 instead of the infantry's canvas ones"
+     ],
+     "feet": "Russet field shoes with hobnails, grey with dust",
+     "gear": [
+      "Khaki web cartridge belt of 1910 #9b8b60 with ten pockets",
+      "Canteen in a felt-lined cover at the right hip, first-aid pouch, M1917 bayonet at the left",
+      "Haversack of 1910 with rolled shelter half and short shovel on the back"
+     ],
+     "weapon": "US rifle Model 1917 (Enfield), .30-06, barrel 66 cm, overall 117.5 cm, oiled walnut #5c3d25, big rear-sight ears over the receiver, khaki web sling",
+     "fights": "Drops on one knee, five aimed rounds without taking the butt from the shoulder, runs on bent low",
+     "moves": "rifle",
+     "condition": "New Mexico sand #c8ae82 in every fold, sweat line on the hat, leggings worn grey on the inside from the saddle he no longer has"
+    }
+   ]
+  },
+  "AT": {
+   "name": "Bazooka Team of Standing Rock",
+   "year": 1944,
+   "line": "Two cousins from Standing Rock wear the Indianhead patch. In burning Rocherath they let the Panther roll past, then aim at its engine.",
+   "basis": "extrapolated",
+   "known": "Real: bazooka teams of the 2nd 'Indianhead' Infantry Division hunted Panthers in the streets of Krinkelt-Rocherath, Belgium, 17-19 December 1944; men from Standing Rock served in nearly every US division. Launcher M1A1 and rocket bag as issued. Guessed: these two cousins, the beaded knife sheath from home, the torn bed sheet as snow cover (common that winter). The reference picture shows a training photograph of 1943 with the older M1 launcher (two hand grips, box on top): do not copy those.",
+   "sources": [
+    "C. B. MacDonald, A Time for Trumpets, 1985",
+    "US Army TM 9-294, 2.36-inch Rocket Launcher M1A1, 1943",
+    "The Institute of Heraldry, 2nd Infantry Division insignia"
+   ],
+   "figures": [
+    {
+     "role": "gunner, private first class, 38th Infantry",
+     "people": "Hunkpapa Lakota from Fort Yates, Standing Rock",
+     "sex": "m",
+     "age": 23,
+     "build": "strong",
+     "skin": "#98623f",
+     "face": "broad, wind-burnt, soot round the eyes, cracked lips",
+     "hair": "black, army cut",
+     "beard": "none",
+     "head": "M1 steel helmet #4f5138 with a small-mesh net, chin strap hanging loose, edge of a brown knitted cap showing below",
+     "upper": [
+      "Field jacket of 1941, light olive-tan #9c9270, to the hip, zip under a flap with six buttons, collar up, sleeves black with grease",
+      "On the left shoulder the Indianhead patch 9 cm high: black shield, white star, in it a red-brown Indian profile with a feather bonnet in white, blue and red",
+      "Brown high-necked sweater #6a5a3c",
+      "Half a white bed sheet #d9d8d0 knotted round the neck as a snow cape, dirty at the lower edge"
+     ],
+     "lower": [
+      "Olive-drab wool trousers #6b5b3c, wet and muddy to the knee"
+     ],
+     "feet": "Four-buckle rubber overshoes #23231f over the combat boots",
+     "gear": [
+      "Web pistol belt #8f8560 with Colt M1911A1 in a russet leather holster",
+      "Beaded knife sheath from home, 22 cm, white ground with blue and red steps, on the left hip with a butcher knife",
+      "Wool gloves with leather palms"
+     ],
+     "weapon": "2.36-inch rocket launcher M1A1 (bazooka): plain steel tube 138 cm long, 6 cm bore, olive drab #4b4d35, wooden shoulder stock and one pistol grip, wire wound round the rear end, round wire-mesh flash guard at the muzzle, small frame sights on the left",
+     "fights": "Kneels at a corner, waits for the tap on the helmet, fires, and both run before the smoke clears",
+     "moves": "rocket",
+     "condition": "Two nights without sleep: brick dust, wet snow, half-frozen mud"
+    },
+    {
+     "role": "loader, private",
+     "people": "Sihasapa Lakota from Wakpala, Standing Rock",
+     "sex": "m",
+     "age": 20,
+     "build": "lean",
+     "skin": "#a26c48",
+     "face": "narrow, ears red from cold, a strip of plaster on the chin",
+     "hair": "black, army cut",
+     "beard": "none",
+     "head": "M1 steel helmet #4f5138 daubed with white lime wash that flakes off, olive wool scarf wound over the ears",
+     "upper": [
+      "Heavy wool overcoat #6a5f42, double-breasted with two rows of brass buttons, roll collar, to the calf, the skirts buttoned back for running",
+      "The same Indianhead patch on the left shoulder"
+     ],
+     "lower": [
+      "Olive-drab wool trousers #6b5b3c",
+      "Canvas leggings #a39a75, one lace missing"
+     ],
+     "feet": "Brown service shoes #4a2f1e, soaked",
+     "gear": [
+      "Two canvas rocket bags M6 #8c8a62 crossed over the shoulders, three rockets in each, tail fins showing",
+      "Web belt with canteen, two hand grenades hooked on the coat lapels"
+     ],
+     "weapon": "Rocket M6A3 in both hands: 55 cm, blunt round nose, olive body with yellow stencil #d1b34a, fins in a ring; M1 carbine slung muzzle down on the back",
+     "fights": "Slides the rocket in from behind, hooks up the wire, taps the helmet, keeps his head down",
+     "moves": "rocket",
+     "condition": "Coat heavy with water, white flecks of lime on the shoulders"
+    }
+   ]
+  },
+  "TK": {
+   "name": "Sherman Crazy Horse",
+   "year": 1944,
+   "line": "C Company gives its tanks names with C. The sergeant from Pine Ridge chose CRAZY HORSE and gave her the chief's own war paint: hail and red lightning.",
+   "basis": "extrapolated",
+   "known": "Real: in many US tank battalions all names of a company began with its letter; the 191st Tank Battalion fought beside the 45th 'Thunderbird' Division from Italy to Provence in 1943-44 with cast-hull M4A1 tanks. Crazy Horse's paint, white hail spots on the body and a lightning streak down the face, is told by several Lakota who knew him (he died in 1877). Guessed: this tank and her crew; the tiger faces on American Shermans in Korea in 1951 show that crews got away with such things. The reference picture is a museum tank of the right general type with British numbers: leave out its name, its numbers and the long strips of track hung over the bow (only the short rack described here). Crazy Horse's descendants have gone to court against commercial use of his name: keep this tank dignified.",
+   "sources": [
+    "S. J. Zaloga, Sherman Medium Tank 1942-45, 1993",
+    "R. P. Hunnicutt, Sherman, 1978",
+    "R. G. Hardorff, The Oglala Lakota Crazy Horse, 1985 (list of Lakota accounts)"
+   ],
+   "machine": {
+    "type": "Medium tank M4A1, 75 mm gun, cast hull",
+    "size_m": [
+     5.84,
+     2.62,
+     2.74
+    ],
+    "shape": [
+     "Bolted three-piece gearbox cover in front, above it the upper hull as one smooth casting, rounded like a loaf; two bulging hoods for driver and co-driver with extra armour plates welded on, bow machine gun in a ball on the tank's right, headlights under brush guards",
+     "Eight spare track links in a rack across the bow",
+     "Low round turret with a flat stowage box at the back; 75 mm gun, tube 2.8 m, no muzzle brake, wide curved gun shield with a machine gun beside the gun",
+     "Round split hatch of the commander on the right with the heavy .50 Browning on its ring, two whip antennas at the rear of the turret",
+     "Three bogies a side with paired rubber-tyred wheels and upright springs, toothed drive wheel in front, rubber-block track 42 cm wide",
+     "Sloping engine deck with bed rolls, tarpaulin, two water cans and a crate of peaches",
+     "From the left antenna two strips of red cloth and two eagle feathers fly like the pendants of a lance"
+    ],
+    "colours": [
+     "olive drab #4b4c35, bleached #67664a on the upper surfaces",
+     "hail spots white #e6e1d4",
+     "lightning earth red #9a3b28 with a thin white edge",
+     "track rubber #3c3a36 and bare steel #7d7c78",
+     "dust of Provence #b8a582"
+    ],
+    "marks": [
+     "Hail spots 6-14 cm, irregular, scattered over bow, gun shield and turret cheeks, none in rows",
+     "One lightning zigzag, 16 cm wide, from the turret roof down the left cheek and on across the bow to the towing hook",
+     "CRAZY HORSE in white block capitals 18 cm high on both hull sides, below it small and hand-painted TASUNKE WITKO",
+     "White star 50 cm on the hull side, half painted over by the crew; small white codes on the bow: 7A 191 with a triangle left, C 12 right",
+     "Four short red coup strokes on the gun tube near the muzzle"
+    ],
+    "weapons": [
+     "75 mm gun M3, 90 rounds",
+     ".50 M2 machine gun on the turret ring, .30 machine guns beside the gun and in the bow"
+    ],
+    "condition": "Three dry weeks on the road: pale dust over everything below the turret ring, paint of the marks fresh, oil streaks on the wheels",
+    "crew": "Commander in the hatch, see figure; the driver's head and goggles just visible in his hood",
+    "base": "M4A1 Sherman, 75 mm gun M3, cast hull, vertical volute suspension"
+   },
+   "figures": [
+    {
+     "role": "tank commander, sergeant, seen from the waist up in the turret hatch",
+     "people": "Oglala Lakota from Pine Ridge",
+     "sex": "m",
+     "age": 25,
+     "build": "average",
+     "skin": "#94603d",
+     "face": "square, small smile, pale goggle marks round the eyes",
+     "hair": "black, army cut",
+     "beard": "none",
+     "head": "Tanker's helmet of pressed fibre, olive #5a5a3e, with rows of round holes, leather ear flaps #5b3b24 with earphones hanging open; goggles pushed up",
+     "upper": [
+      "One-piece overalls of green herringbone cotton #6f7350, sleeves rolled above the elbow, collar open",
+      "Red neckerchief #8a2b26, no regulation piece",
+      "Shoulder holster of russet leather #6b3f24 with the .45 pistol, field glasses on the chest, throat microphone cable"
+     ],
+     "lower": [
+      "The same overalls (hidden in the hatch)"
+     ],
+     "feet": "Combat boots (hidden)",
+     "gear": [
+      "Leather gloves #7a5230 stuck under a strap",
+      "Folded map #d8cfae"
+     ],
+     "weapon": "One hand on the grip of the .50 Browning M2 on the hatch ring",
+     "fights": "Points out the target with a flat hand, drops into the turret as the gun fires",
+     "moves": "mgun",
+     "condition": "Dust in the eyebrows, oil on the forearms, sunburnt"
+    }
+   ]
+  },
+  "AR": {
+   "name": "Long Tom",
+   "year": 1944,
+   "line": "Long Soldier was a Hunkpapa chief of Standing Rock. His namesake in Italy is seven metres of barrel and throws a 43 kg shell 23 km.",
+   "basis": "extrapolated",
+   "known": "Real: 155 mm guns M1A1 of US corps artillery fired in front of Cassino in the winter of 1944; gun crews did name their barrels. Long Soldier (Akíčhita Háŋska) gave his name to the Fort Yates district of Standing Rock. Guessed: this gun, its mixed crew with two Lakota, the painted beadwork band. The reference picture shows the gun in travelling order in a park: build it in firing position.",
+   "sources": [
+    "US Army TM 9-350, 155-mm Gun M1A1 and Carriage M1, 1942",
+    "S. J. Zaloga, US Field Artillery of World War II, 2007",
+    "Standing Rock Sioux Tribe, district history (Long Soldier)"
+   ],
+   "machine": {
+    "type": "155 mm Gun M1A1 on Carriage M1 'Long Tom', in firing position (on the road 11.0 x 2.5 x 2.6 m)",
+    "size_m": [
+     10.5,
+     5.5,
+     5.1
+    ],
+    "shape": [
+     "Barrel 7.0 m long, smooth and slowly tapering, no muzzle brake, raised to 35 degrees so that the muzzle stands 5 m above the ground",
+     "Cradle under the barrel with the long recoil cylinders; two upright balancing cylinders beside the barrel in front of the pivot",
+     "Big square breech ring with interrupted-screw breech block swung open to the right, loading tray below it",
+     "Top carriage without any shield, brass-rimmed handwheels and the panoramic sight on the left",
+     "Bottom carriage resting on its base in the mud, the two-axle bogie with eight big tyres hanging just clear of the ground",
+     "Two riveted box trails, each 5 m, spread until their ends stand 5.5 m apart, the spades dug in and wedged with logs",
+     "Behind: two-wheeled limber, shells standing in rows on planks, black cardboard powder tubes, a rammer staff of 3 m",
+     "Camouflage net with green and brown strips on four poles over the breech end"
+    ],
+    "colours": [
+     "olive drab #4a4c33",
+     "bare steel of breech and recoil slides #8b8d8c",
+     "shells olive with yellow lettering #d1b34a",
+     "net strips green #5d6340 and brown #6f5a3c",
+     "mud #7b6a52"
+    ],
+    "marks": [
+     "LONG SOLDIER in white block capitals 12 cm high along the cradle",
+     "Painted round the barrel, 1 m behind the muzzle, a band 25 cm wide like lane-stitch beadwork: white ground #e9e4d6, cobalt #23417d and red #a52a32 stepped triangles",
+     "On the left trail a tally of fire missions as short white coup strokes in rows of ten"
+    ],
+    "weapons": [
+     "One 155 mm gun: 43 kg shell to 23.2 km, one round a minute"
+    ],
+    "condition": "Barrel sooty for the last half metre, paint worn silver on handwheels and breech, wheels caked with mud",
+    "crew": "Two men shown (see figures) of a crew of fourteen",
+    "base": "155 mm Gun M1A1 Long Tom"
+   },
+   "figures": [
+    {
+     "role": "gun chief, sergeant, with the lanyard",
+     "people": "Hunkpapa Lakota from Standing Rock",
+     "sex": "m",
+     "age": 30,
+     "build": "strong",
+     "skin": "#96603e",
+     "face": "long, calm, crow's feet, cotton in the ears",
+     "hair": "black, cropped",
+     "beard": "none",
+     "head": "M1 steel helmet #4f5138 without net, chin strap hooked up over the brim",
+     "upper": [
+      "Winter combat jacket, short, olive-tan #8d7d55 with brown knitted collar and cuffs",
+      "Olive wool shirt #7d6d49, sergeant's stripes light khaki #b3a67c on both sleeves of the jacket"
+     ],
+     "lower": [
+      "Olive wool trousers #6b5b3c tucked into rubber boots"
+     ],
+     "feet": "Knee-high rubber boots #26261f, mud to the ankles",
+     "gear": [
+      "Leather gloves #7a5230",
+      "Firing table in the left hand, whistle on a cord",
+      "Watch with a narrow beaded strap in white and blue"
+     ],
+     "weapon": "Lanyard 3 m long hooked to the firing lock; no small arm at hand",
+     "fights": "Raises the arm, turns the shoulder, jerks the lanyard and watches the barrel run back",
+     "moves": "gun_crew",
+     "condition": "Tired and wet, powder smell in everything"
+    },
+    {
+     "role": "cannoneer with the shell",
+     "people": "Miniconjou Lakota from Cheyenne River",
+     "sex": "m",
+     "age": 21,
+     "build": "heavy",
+     "skin": "#a06a46",
+     "face": "round, gap between the front teeth, sweating in the cold",
+     "hair": "black, cropped",
+     "beard": "none",
+     "head": "Brown knitted wool cap #5f4c30 with short peak",
+     "upper": [
+      "Brown high-necked sweater #6a5a3c with holes at the elbows",
+      "Braces of olive web, sleeves pushed up"
+     ],
+     "lower": [
+      "Green herringbone overalls trousers #6f7350 over wool ones, wet at the knees"
+     ],
+     "feet": "Knee-high rubber boots #26261f",
+     "gear": [
+      "Leather work gloves #8a6236",
+      "Folded sack as a pad on the right shoulder"
+     ],
+     "weapon": "High-explosive shell M101 on the right shoulder: 155 mm thick, 68 cm long, 43 kg, olive with yellow lettering #d1b34a, eye bolt still in the nose",
+     "fights": "Walks the shell from the planks to the tray, steps back with the hands on the ears",
+     "moves": "gun_crew",
+     "condition": "Steaming, grease and mud on the sweater"
+    }
+   ]
+  },
+  "BB": {
+   "name": "USS South Dakota",
+   "year": 1943,
+   "line": "Named for the state that bears the Dakota name. At Santa Cruz in 1942 she claimed 26 aircraft in one day; the papers could only call her 'Battleship X'.",
+   "basis": "documented",
+   "known": "Everything about the ship is real, state of August 1943 after the Norfolk yard, as in the reference picture: overall dark blue-grey (the Navy's own history office: probably Measure 21 for her whole career), eight twin 5-inch mounts where her sisters have ten, 17 quadruple 40 mm mounts by then. Two small guesses: the row of 26 strokes on the bridge wing and the running buffalo painted by a gun crew.",
+   "sources": [
+    "DANFS, South Dakota II (BB-57), Naval History and Heritage Command",
+    "Wikipedia, USS South Dakota (BB-57)",
+    "NHHC, camouflage of BB-57 to BB-60"
+   ],
+   "machine": {
+    "type": "Battleship of the South Dakota class",
+    "size_m": [
+     207.4,
+     33.0,
+     10.7
+    ],
+    "shape": [
+     "Raked clipper-like bow with two anchors, long low forecastle with light sheer, small guns in tubs near the stem",
+     "Turrets 1 and 2, the second firing over the first: each a big flat-topped, many-sided gun house, longer than wide, with a sloping front and three long 16-inch guns",
+     "Armoured conning tower, then a compact tower with bridges, topped by the big fire-control drum with radar",
+     "One broad funnel built straight into the back of the tower: tower and funnel look like one block, the mark of this class",
+     "On each side four twin 5-inch mounts in two steps (sisters: five)",
+     "Low after superstructure with a second director drum and a thin mainmast",
+     "Many round tubs with quadruple 40 mm guns and rows of single 20 mm guns with shields along the deck edge",
+     "Turret 3 aft with three 16-inch guns",
+     "Broad quarterdeck: two catapults with Kingfisher floatplanes, crane at the stern",
+     "Smooth hull sides without portholes, slightly tucked in at deck level amidships"
+    ],
+    "colours": [
+     "hull, turrets and superstructure navy blue-grey #3f4955, salt-bleached #55606b above the waterline",
+     "wooden deck stained dull blue #4a545c",
+     "boot topping black #1f2022",
+     "below water dull red #6e2d26",
+     "gun muzzles and canvas blast bags black #26272a"
+    ],
+    "marks": [
+     "Small white 57 on both bows",
+     "US ensign at the gaff on the mainmast, signal flags at the yard",
+     "26 short white strokes on the bridge wing for the aircraft claimed at Santa Cruz",
+     "On the shield of the foremost starboard 40 mm mount a running buffalo bull, 40 cm, in white outline"
+    ],
+    "weapons": [
+     "Nine 16-inch guns in three triple turrets",
+     "Sixteen 5-inch guns in eight twin mounts",
+     "17 quadruple 40 mm Bofors, about 80 single 20 mm Oerlikon",
+     "Two catapults, three OS2U Kingfisher"
+    ],
+    "condition": "Fresh from the yard, first rust streaks below the hawse pipes, salt on the turret sides",
+    "crew": "A few sailors in dungarees and white caps on the forecastle, gunners in grey helmets at the 40 mm tubs",
+    "base": "South Dakota-class battleship"
+   }
+  },
+  "SU": {
+   "name": "Uŋktéhi",
+   "year": 1944,
+   "line": "One eye, one horn, red hair, a back like a saw: the monster that breaks the Missouri ice each spring. This one keeps its eye on a periscope.",
+   "basis": "what-if",
+   "known": "The paint follows a Teton description written down by Bushotter and printed by Dorsey (1894): a red shining thing going up the Missouri by night, one eye, a horn in the middle of the forehead, red hair, a body like a buffalo, a backbone notched like a cross-cut saw; it breaks up the ice in spring. Old bones in the bluffs of Nebraska and Dakota were taken for the monsters' own. Submarine: standard Gato class, state of 1944. The Lakota navy is invented. Uŋktéhi belongs to the old beliefs as well as to winter tales: draw it with force and respect, never as a comic; the drawing is our own, no ceremonial image is copied.",
+   "sources": [
+    "J. O. Dorsey, A Study of Siouan Cults, BAE 11, 1894, sections 114-115",
+    "N. Friedman, U.S. Submarines through 1945, 1995"
+   ],
+   "machine": {
+    "type": "Fleet submarine of the Gato class, 1944 state",
+    "size_m": [
+     95.0,
+     8.3,
+     5.2
+    ],
+    "shape": [
+     "Straight raked bow with a rounded towing eye, bow planes folded up like fins, long flat slatted deck 1.2 m above the water, row of oval flooding holes along the casing",
+     "Low cut-down conning tower at 40 percent of the length: small open bridge in front, two periscope masts and radar mast in a tall narrow frame behind it",
+     "Gun platform before the bridge with a 40 mm gun and one behind it with a 20 mm gun, pipe railings",
+     "4-inch deck gun on the deck in front of the tower",
+     "Long after deck with hatches, capstan and cleats, thin railing wires, wire from the tower to the stern",
+     "Pointed stern slipping under water, propeller guards on both sides",
+     "Painted saw back: along the whole upper edge of the casing, left and right, a row of red teeth 45 cm high and 70 cm long, biggest near the tower",
+     "Tower as the monster's head: one great eye on its front, above it the periscope frame painted as the horn"
+    ],
+    "colours": [
+     "hull and deck black #22252a, worn to grey #4b5054 at the edges",
+     "teeth, horn and monster earth red #8a3427",
+     "eye: white #e6e1d4, ring ochre #c4923a, black pupil",
+     "below water black #1b1c1f, copper-red scrapes #7a3a2a"
+    ],
+    "marks": [
+     "On the front of the tower one round eye, 90 cm across",
+     "Periscope frame banded red and black in a spiral like a twisted horn",
+     "On both tower sides the monster in ledger style, 4.5 m long: buffalo body with shaggy red hair, one horn, short legs, a long tail winding back along the bridge",
+     "Robe rosette 80 cm on both sides of the bow, rings of red, white, ochre and dark blue #1f2a44",
+     "UNKTEHI in small white capitals on the bridge rail; from the periscope frame a string of eight red-and-white pennants, one for each ship sunk"
+    ],
+    "weapons": [
+     "Ten torpedo tubes, six in the bow and four in the stern",
+     "One 4-inch deck gun, one 40 mm Bofors, one 20 mm Oerlikon"
+    ],
+    "condition": "Sixty days at sea: rust at the flooding holes, green slime at the waterline, paint of the eye renewed",
+    "crew": "Three lookouts in the frame and two officers on the bridge in grey foul-weather coats, one with a red scarf",
+    "base": "Gato class fleet submarine"
+   }
+  },
+  "BI": {
+   "name": "Curtiss Hawk of the Plains",
+   "year": 1932,
+   "line": "The 17th Pursuit Squadron dressed its Hawks as snowy owls. The Plains answer with a red-tailed hawk: rust tail, barred wings, talons on the wheels.",
+   "basis": "what-if",
+   "known": "Real: the Curtiss P-6E Hawk of 1932 and the 'Snowy Owl' paint of the 17th Pursuit Squadron with talons on the wheel covers. Real too: the 94th Pursuit Squadron of the same group flew with an Indian-head badge from 1924 to 1942, inherited from the Lafayette Escadrille and the 103rd Aero Squadron. What-if: a Lakota flight with its own hawk paint and its own drawing of the head. The reference picture is a Boeing P-12E with a round engine: build the slim Curtiss instead.",
+   "sources": [
+    "Wikipedia, Curtiss P-6 Hawk and 94th Fighter Squadron",
+    "National Museum of the US Air Force, Curtiss P-6E",
+    "P. M. Bowers, Curtiss Aircraft 1907-1947, 1979"
+   ],
+   "machine": {
+    "type": "Curtiss P-6E Hawk, single-seat biplane fighter",
+    "size_m": [
+     7.06,
+     9.6,
+     2.72
+    ],
+    "shape": [
+     "Three-blade metal propeller on a slim pointed nose that encloses a V-12 Conqueror engine; six short exhaust stubs on each side",
+     "Radiators in a smooth tunnel under the nose between the wheel legs",
+     "Two gun troughs low on the sides of the cowling",
+     "Upper wing 9.6 m, tapered with round tips, set well forward of the smaller lower wing; one N-shaped strut on each side, crossed wires",
+     "Fixed landing gear: one slim leg each side, wheels in drop-shaped covers open at the bottom",
+     "Open cockpit behind the wing with small windscreen and streamlined headrest",
+     "Oval metal fuselage narrowing to a rounded fin and rudder, tailplane with wire bracing, small tail wheel"
+    ],
+    "colours": [
+     "upper side of the fuselage hawk brown #6a4a30, belly cream #e3d6b8 with a belt of dark brown streaks below the cockpit",
+     "wings above ochre yellow #d9a22f, trailing edges and tips painted as nine overlapping flight feathers, dark brown #45301f with pale bars",
+     "fin, rudder and tailplane rust red #a4502f with one dark band and a thin cream edge",
+     "nose tip slate #3c4248 with a yellow ring behind the propeller, like beak and cere",
+     "propeller polished metal #b9bcc0, struts black"
+    ],
+    "marks": [
+     "On the wheel covers yellow toes with black talons",
+     "Robe rosette 1.1 m on the upper wing tips and below the lower wings: rings of red, white, ochre and dark blue #1f2a44",
+     "Badge 55 cm on both sides below the cockpit: Indian head in profile on a yellow disc, red-brown face with braid and swept-back bonnet, drawn by a Lakota hand",
+     "Under the windscreen in small cream letters CETAN (hawk); aircraft number 7 on the fin"
+    ],
+    "weapons": [
+     "Two .30-inch Browning machine guns firing through the propeller"
+    ],
+    "condition": "Parade-clean, oil film behind the exhausts, grass stains on the talons",
+    "crew": "Pilot in brown leather helmet and goggles, sheepskin collar, long red silk scarf",
+    "base": "Curtiss P-6E Hawk"
+   }
+  },
+  "M3": {
+   "name": "Tribal Police",
+   "year": 1905,
+   "line": "The akíčhita once kept the peace with a whip and black stripes on the cheek. His grandson does it with a nickel star, an old Army coat and a great deal of patience.",
+   "basis": "documented",
+   "known": "Real: Lakota agency police since 1879, largely drawn from former akíčhita; a star badge 8.3 cm high stamped 'U.S. / INDIAN POLICE / ROSEBUD AGENCY / S.D.' and a uniform coat of Army issue survive from the 1890s; the Indian Office bought nickel-plated Remington Model 1875 revolvers for its police in 1883; surplus sky-blue Army overcoats were handed out for years; policemen had to cut their hair. Guessed: the pairing with beaded gauntlets and the date. The reference picture is Remington's drawing of a mounted Cheyenne policeman in the 1880s.",
+   "sources": [
+    "W. T. Hagan, Indian Police and Judges, 1966",
+    "M. R. Ellis, Reservation Akicitas: The Pine Ridge Indian Police 1879-1885, South Dakota History 29, 1999",
+    "Heritage Auctions, uniform and badge of the Rosebud Sioux Indian Police, 1890s"
+   ],
+   "figures": [
+    {
+     "role": "private of the Rosebud Agency police",
+     "people": "Sicangu Lakota",
+     "sex": "m",
+     "age": 44,
+     "build": "strong",
+     "skin": "#8f5a3b",
+     "face": "weathered, heavy eyelids, deep line between the brows, looks as if he had all day",
+     "hair": "black with some grey, cut short above the ears",
+     "beard": "none",
+     "head": "Black felt hat #1e1c1b, flat 10 cm brim, crown pinched in front, narrow woven bead band in white, blue and red",
+     "upper": [
+      "Surplus mounted Army overcoat of sky-blue kersey #7f95ad: double-breasted, two rows of six brass buttons, stand-and-fall collar, to the calf, slit behind for riding",
+      "Its cape to the cuffs, thrown back over the left shoulder so that the yellow lining #c9992f shows",
+      "Nickel star #c3c6c8, 8 cm high, stamped INDIAN POLICE, pinned on the left breast of the overcoat",
+      "Under it a dark blue five-button sack coat #232c3f and a red neckerchief #8c2522"
+     ],
+     "lower": [
+      "Sky-blue kersey trousers #7f95ad, reinforced seat, stuffed into the boots"
+     ],
+     "feet": "Black riding boots #221f1d to the knee, brass spurs",
+     "gear": [
+      "Gauntlets of smoked buckskin #a9814f, cuffs 18 cm wide fully beaded: white ground, eight-pointed star in cobalt and red, fringe at the outer edge",
+      "Black leather belt over the coat with a plain brass plate, cartridge loops, handcuffs",
+      "Remington Model 1875 revolver, nickel-plated, .44-40, in a black flap holster at the right"
+     ],
+     "weapon": "Winchester Model 1892 carbine, .44-40, barrel 51 cm, overall 95 cm, blued #2b2d32, walnut #55361f, carried in the crook of the left arm",
+     "fights": "Plants his feet, calls once, then fires from the shoulder without hurry",
+     "moves": "rifle",
+     "condition": "Snow on hat and shoulders, coat neatly darned at one elbow, boots greased"
+    }
+   ]
+  },
+  "MG": {
+   "name": "Browning Crew of the 45th",
+   "year": 1952,
+   "line": "The 45th wears the thunderbird, yellow on red. On a stony ridge in Korea two Lakota feed a Browning and count the belts like winters.",
+   "basis": "extrapolated",
+   "known": "Real: the 45th 'Thunderbird' Division (Oklahoma National Guard, many Native soldiers) held ridges near the Punchbowl in autumn 1952; M1919A4, M-1951 field jackets and the first M-1952 armoured vests as issued. Patch: yellow thunderbird on a red square standing on its point (since 1939). Guessed: the two Lakota gunners and the hand-painted bird on the vest. The reference picture shows only the gun.",
+   "sources": [
+    "US Army FM 23-55, Browning Machine Guns Caliber .30",
+    "The Institute of Heraldry, 45th Infantry Division insignia",
+    "W. G. Hermes, Truce Tent and Fighting Front, 1966"
+   ],
+   "figures": [
+    {
+     "role": "gunner, corporal",
+     "people": "Itazipco (Sans Arc) Lakota from Cheyenne River",
+     "sex": "m",
+     "age": 24,
+     "build": "strong",
+     "skin": "#94603e",
+     "face": "flat cheekbones, chewing gum, eyes on the opposite ridge",
+     "hair": "black, army cut",
+     "beard": "none",
+     "head": "M1 steel helmet #4c4d36 with a strip of inner tube round it holding a few grass stalks, chin strap up",
+     "upper": [
+      "Armoured vest M-1952, olive nylon #5c6144, thick, sleeveless, zip in front, rope loops on the chest",
+      "On the back of the vest a hand-painted thunderbird 25 cm across, yellow #d9a62b on a red square #a5302a standing on its point",
+      "Field jacket M-1951 #6a6a4b with rolled cuffs; on the left shoulder the same emblem as a patch, 7 cm"
+     ],
+     "lower": [
+      "Olive cotton field trousers #6b6b4c with big side pockets, dusty knees"
+     ],
+     "feet": "Brown combat boots with two buckles #5a3a24",
+     "gear": [
+      "Web belt #7f7d58 with canteen and first-aid pouch, .45 pistol in a leather holster",
+      "Asbestos mitten for changing the barrel, grey, tied to the belt"
+     ],
+     "weapon": "Browning M1919A4 machine gun, .30-06: 96 cm long, perforated barrel jacket, box-shaped receiver, pistol grip, dark grey #3c3f40, on the low M2 tripod with three spread legs; cloth belt of 250 rounds running in from the left out of a steel box",
+     "fights": "Sits behind the gun, elbows on the knees, short bursts, taps the receiver to shift the aim",
+     "moves": "mgun",
+     "condition": "Powder-grey hands, stone dust, one sleeve torn"
+    },
+    {
+     "role": "loader and ammunition bearer, private",
+     "people": "Oohenunpa (Two Kettles) Lakota from Cheyenne River",
+     "sex": "m",
+     "age": 19,
+     "build": "lean",
+     "skin": "#a26c48",
+     "face": "boyish, narrow chin, tongue between the teeth while working",
+     "hair": "black, army cut, sticking up",
+     "beard": "none",
+     "head": "Field cap M-1951 #6a6a4b, stiff peak pushed up, wool ear flaps folded inside",
+     "upper": [
+      "Olive wool shirt #7b7148 with rolled sleeves, open neck, dog tags taped together",
+      "Two cloth ammunition belts #b7ab84 with brass cartridges #b28f45 across the chest"
+     ],
+     "lower": [
+      "Olive cotton field trousers #6b6b4c held by braces"
+     ],
+     "feet": "Brown combat boots with two buckles #5a3a24",
+     "gear": [
+      "Steel ammunition box M1A1, olive #4d5037 with yellow stencil CAL .30, one open beside the gun, one in the hand",
+      "Field glasses round the neck",
+      "Entrenching shovel on the belt"
+     ],
+     "weapon": "M2 carbine .30 with curved 30-round magazine slung on the back; both hands on the belt he feeds",
+     "fights": "Lies left of the gun, holds the belt level, points out targets with a flat hand",
+     "moves": "mgun",
+     "condition": "Sweat rings, dust on the forearms, knees scraped"
+    }
+   ]
+  },
+  "SO": {
+   "name": "Lakota Code Talker",
+   "year": 1945,
+   "line": "At school they punished him for speaking Lakota. On Luzon the Army begs him to, and nobody listening in ever understands a word.",
+   "basis": "texts",
+   "known": "Real: Lakota and Dakota radio men of the 302nd Reconnaissance Troop, 1st Cavalry Division, sent messages in their own language in the Admiralties, on Leyte and Luzon 1944-45 (among them Edmund St. John and Philip LaBlanc). Uniform, SCR-300 radio and division patch as issued. No likeness of any of them. Guessed: the cap, the yellow panel on the set, the patch worn in action. The reference picture is a Winnebago (Ho-Chunk) corporal on the Rhine in 1919: wrong war, use nothing of it.",
+   "sources": [
+    "US Senate Committee on Indian Affairs, hearing on code talkers, 2004",
+    "US Army, Native Americans in the US Army: code talkers",
+    "US Army TM 11-242, Radio Set SCR-300"
+   ],
+   "figures": [
+    {
+     "role": "radio operator, technician fifth grade, 302nd Reconnaissance Troop",
+     "people": "Miniconjou Lakota from Cheyenne River",
+     "sex": "m",
+     "age": 21,
+     "build": "wiry",
+     "skin": "#8f5a39",
+     "face": "alert, thin, sunken cheeks from malaria tablets and heat, lips at the mouthpiece",
+     "hair": "black, army cut, wet",
+     "beard": "none",
+     "head": "Soft cap of green herringbone cotton #6f7350, short round peak turned up, sweat-dark; no helmet, because the handset must fit the ear",
+     "upper": [
+      "Jacket of green herringbone cotton #6f7350, faded to #8a8b68 on the shoulders, two big breast pockets, sleeves cut off above the elbow",
+      "On the left shoulder the 1st Cavalry Division patch, 13 cm high: yellow shield #d9a92e, black diagonal bar, black horse's head",
+      "Wide webbing straps of the radio over both shoulders, towel round the neck #a9a88a"
+     ],
+     "lower": [
+      "Trousers of the same green cotton with side pockets, wet to the thigh, tied at the ankle"
+     ],
+     "feet": "Brown combat boots with two buckles #54361f, soaked and muddy",
+     "gear": [
+      "Radio set SCR-300 on the back: olive steel box #4d5037, 43 x 30 x 15 cm with battery case below, 17 kg, knobs under a lid on top; thin whip antenna 3 m, bending as he moves",
+      "Handset on a rubber cord at the left ear",
+      "Signal panel of bright yellow cloth #e0b52c, 60 x 40 cm, tied over the back of the set so that own aircraft can see him",
+      "Machete M1942 in a canvas sheath at the left hip, two canteens, waterproof map case"
+     ],
+     "weapon": "M1 carbine, .30, 90 cm, walnut #5b3a22, 15-round magazine, two-magazine pouch on the stock, held in the right hand",
+     "fights": "Kneels behind a palm trunk, talks and points, fires one-handed when he must, moves before the mortar shells come",
+     "moves": "rifle",
+     "condition": "Mud, leaf cuts on the forearms, set wiped dry as carefully as a child"
+    }
+   ]
+  },
+  "HE": {
+   "name": "H-13 Sioux",
+   "year": 1966,
+   "line": "The Army named this helicopter after the Sioux. A crew chief from Pine Ridge took the hint and painted his like a war pony.",
+   "basis": "extrapolated",
+   "known": "Real: OH-13S Sioux scouts of the 1st Squadron, 9th Cavalry, in Vietnam 1965-68, armed with two 7.62 mm machine guns; naming Army helicopters after Native peoples became the custom. Guessed: the war-pony marks and the feather painting on the tail rotor; pony marks follow Lakota horse paint. The reference picture is a preserved civil-built Bell 47 in British Army colours: use the shape, not the marks.",
+   "sources": [
+    "Wikipedia, Bell H-13 Sioux",
+    "US Army study of scout helicopter loads, 1966 (AD0377139)",
+    "Stars and Stripes, Pilots face Viet Cong in bubble, 1966"
+   ],
+   "machine": {
+    "type": "Bell OH-13S Sioux (Bell 47G-3B), armed scout",
+    "size_m": [
+     9.9,
+     11.32,
+     2.84
+    ],
+    "shape": [
+     "Clear round bubble cabin like a fishbowl, doors left off, bench for three, instrument box on a thin column between the pilots' knees",
+     "Open engine behind the cabin with all pipes, belts and the round turbocharger visible",
+     "Two barrel-shaped fuel tanks high on both sides behind the cabin",
+     "Rotor mast with two broad blades (11.3 m) and, crosswise below them, the stabiliser bar with a weight at each end",
+     "Triangular open lattice tail boom of steel tubes",
+     "Small tailplane, tail rotor of 1.8 m with a tubular guard loop round its lower half",
+     "Two tube skids, cross tubes, small ground wheels",
+     "One machine gun on each side on a cross tube ahead of the skid leg, curved feed chutes from flat ammunition boxes"
+    ],
+    "colours": [
+     "matt olive drab #4b4d38",
+     "bubble clear with a green tint, frame black #222321",
+     "engine aluminium #9b9d9c and rusty exhaust #6e4a35",
+     "pony marks white #e6e1d4, red #a5342a, ochre #c4923a",
+     "rotor blades dark olive above, black below, yellow tips #d9a92e"
+    ],
+    "marks": [
+     "Left tank: three red horseshoe prints; right tank: an open red hand",
+     "White ring 8 cm wide painted round the landing light, the pony's ring round the eye",
+     "Ochre lightning zigzag along the lower tube of the lattice boom from cabin to tail",
+     "The two tail-rotor blades painted as eagle feathers, white with dark brown tips #35291f",
+     "UNITED STATES ARMY and SIOUX in small white letters on the tanks, crossed sabres in yellow on the battery box"
+    ],
+    "weapons": [
+     "Two 7.62 mm M60C machine guns fixed forward",
+     "Observer's own M16 rifle and smoke grenades hung on the frame"
+    ],
+    "condition": "Red dust on the bubble's lower half, oil streaks on the lattice, one patched bullet hole in the right tank",
+    "crew": "Pilot and observer in olive jungle clothes, white helmets with dark visors, armoured vests under the seat straps",
+    "base": "Bell 47G (H-13 Sioux)"
+   }
+  },
+  "DD": {
+   "name": "USS Sioux",
+   "year": 1953,
+   "line": "Five guns and two torpedo mounts make seven, and seven are the Lakota bands: on board USS Sioux each mount carries the name of one of them.",
+   "basis": "what-if",
+   "known": "What-if: no US destroyer was called Sioux, only a fleet tug (ATF-75); but Canada's destroyer HMCS Sioux really fought off Korea in 1950-55. Ship: standard Fletcher class in Korean War paint. Hull number 549 belonged to a Fletcher ordered in 1940 and cancelled, so no real ship is copied. The seven names, the crest and the painted band are invented. The reference picture is an Allen M. Sumner-class ship with twin guns: build single guns and two funnels of the Fletcher.",
+   "sources": [
+    "N. Friedman, U.S. Destroyers: An Illustrated Design History, 1982",
+    "R. F. Sumrall, Sumner-Gearing-Class Destroyers, 1995 (for comparison)",
+    "Canadian Navy, HMCS Sioux ship history"
+   ],
+   "machine": {
+    "type": "Destroyer of the Fletcher class",
+    "size_m": [
+     114.8,
+     12.1,
+     5.4
+    ],
+    "shape": [
+     "Straight raked stem, flush deck without a step from bow to stern, two anchors",
+     "Two single 5-inch guns in closed boxy gun houses on the forecastle, the second one level higher",
+     "Low square bridge with open wings, gun director with radar dish on top, tripod foremast with yard and radar 'bedspring'",
+     "Two flat-sided funnels with a slight rake, black caps",
+     "One five-tube torpedo mount behind each funnel",
+     "Midship deckhouse with pairs of 40 mm guns in round tubs, boats and rafts at the sides",
+     "Aft two single 5-inch guns on the long after deckhouse and one below them on the main deck near the stern",
+     "Depth-charge racks on the stern, throwers along the after deckhouse"
+    ],
+    "colours": [
+     "haze grey #8d9499",
+     "decks dark grey #4b5157",
+     "boot topping and funnel caps black #1f2022",
+     "below water dull red #6e2d26",
+     "crest and band white #e9e4d6, cobalt #23417d, red #a52a32, ochre #c4923a"
+    ],
+    "marks": [
+     "549 in white with black shading, 1.6 m high, on both bows, small on the stern with the name SIOUX",
+     "On both sides of the front funnel a crest 1.8 m across: white disc with a red pony at full gallop and a rider with lance, in ledger style",
+     "Round the bridge front below the windows a band 40 cm high like lane-stitch beadwork: white ground, cobalt and red stepped triangles",
+     "Names in white capitals 25 cm high on the five gun houses: OGLALA, SICANGU, HUNKPAPA, MINICONJOU, ITAZIPCO; on the two torpedo mounts: SIHASAPA, OOHENUNPA",
+     "US ensign, long commission pennant"
+    ],
+    "weapons": [
+     "Five single 5-inch/38 guns",
+     "Ten 21-inch torpedo tubes in two mounts",
+     "Ten 40 mm guns in five twin mounts, seven 20 mm",
+     "Depth charges"
+    ],
+    "condition": "Smart, with rust weeping from the hawse pipes and scuppers, muzzles blackened by shore bombardment",
+    "crew": "Sailors in blue working clothes and white caps, a lookout on the bridge wing, signalman at the flag bags",
+    "base": "Fletcher class destroyer"
+   }
+  },
+  "CR": {
+   "name": "USS Wright of the Plains",
+   "year": 1952,
+   "line": "A carrier needs a prairie: her flight deck is painted like a robe, the quilled band for a centre line, and a herd of Corsairs in pony colours grazes on it.",
+   "basis": "what-if",
+   "known": "Ship: real light carrier USS Wright (CVL-49, Saipan class, in service 1947-56), shape and size exact. What-if: she sails for a Lakota nation. The deck design is that of a painted and quilled buffalo robe: a long band with four rosettes across the middle, feathers round the edge; it is a man's everyday robe pattern, not a sacred one. The aircraft wear the marks of war ponies.",
+   "sources": [
+    "Wikipedia, Saipan-class aircraft carrier",
+    "N. Friedman, U.S. Aircraft Carriers, 1983",
+    "J. C. Ewers, Plains Indian Painting, 1939 (robe patterns)"
+   ],
+   "machine": {
+    "type": "Light aircraft carrier of the Saipan class",
+    "size_m": [
+     208.4,
+     23.4,
+     8.5
+    ],
+    "shape": [
+     "Slim cruiser-like hull with raked bow, the flight deck standing on posts above the open forecastle",
+     "Flat straight flight deck 180 m long, up to 35 m wide with galleries, square at both ends, two square lifts on the centre line, two catapult tracks at the bow",
+     "Small narrow island on the starboard side, about a third of the length from the bow: bridge, tripod mast with big radar frame",
+     "Behind it on the starboard edge the small funnels, bent outward, and a second tall pole mast with radio aerials",
+     "Crane folded at the deck edge in front of the island",
+     "Tubs with quadruple 40 mm guns at bow and stern, twin mounts in galleries just below the deck edge",
+     "Whip aerials and safety nets along the deck",
+     "Parked on the after deck ten gull-winged F4U Corsairs with folded wings"
+    ],
+    "colours": [
+     "hull and island haze grey #8d9499",
+     "flight deck weathered planks #a39479",
+     "deck band red #8c2f26 with rosettes in red #b23a2a, white #e9e4d6, ochre #c4923a and dark blue #1f2a44",
+     "feather border charcoal #2a2826 and white",
+     "Corsairs in four horse colours: bay #6b3a22, black #232225, buckskin yellow #c39a54, grey-white #cfcac0"
+    ],
+    "marks": [
+     "Along the centre line of the deck a red band 3 m wide with four rosettes of 8 m, evenly spaced; pilots use it to line up",
+     "Round the deck edge a border of long black-and-white feather diamonds, each 3 m",
+     "49 in white with black shading on both bows and on the island",
+     "Each Corsair with a red hand or horseshoe prints on the rear fuselage and a small robe rosette on wings and sides",
+     "Name on the stern: WRIGHT OF THE PLAINS"
+    ],
+    "weapons": [
+     "Five quadruple and eleven twin 40 mm Bofors",
+     "About forty aircraft, ten Corsairs shown"
+    ],
+    "condition": "Tyre marks and oil stains across the painted deck, rust below the galleries",
+    "crew": "Deck crews in coloured jerseys (yellow, blue, red), pilots in a row before the island",
+    "base": "Saipan-class light carrier"
+   }
+  },
+  "FI": {
+   "name": "Thunderbird Mustang",
+   "year": 1949,
+   "line": "Twenty-five Mustangs and a Medal of Honor ace made the South Dakota Air Guard in 1946. Its wolf, the Lobo, still flies from Sioux Falls.",
+   "basis": "documented",
+   "known": "Real: 175th Fighter Squadron, South Dakota Air National Guard, founded by Joe Foss at Sioux Falls in 1946 with F-51D Mustangs, nickname Lobos; a photograph of about 1949 shows tail number 473223 and the lettering SDAK ANG, and an anniversary jet of 2021 repeated the three red tail stripes of its first Mustangs. Guessed: exact place of badge and lettering, red spinner, and the thunderbird on the nose, added because of the unit's name here. The reference picture is a wartime P-51 of the 361st Fighter Group: ignore its yellow nose and B7-R codes.",
+   "sources": [
+    "DVIDS, South Dakota Air National Guard F-51 Mustang, about 1949",
+    "Vintage Aviation News, commemoration for Joe Foss and the 175th Fighter Squadron",
+    "Wikipedia, 175th Fighter Squadron"
+   ],
+   "machine": {
+    "type": "North American F-51D Mustang",
+    "size_m": [
+     9.83,
+     11.28,
+     4.17
+    ],
+    "shape": [
+     "Four-blade propeller with pointed spinner, long smooth nose with twelve exhaust stubs in two rows, small air intake under the spinner",
+     "Clear teardrop canopy, armoured headrest, radio behind it",
+     "Straight tapered low wing with square tips and a small forward kink at the root, three gun ports in each leading edge, landing light",
+     "Deep radiator scoop under the belly, its mouth below the rear half of the wing",
+     "Slim rear fuselage, small fin fillet, square-cut fin and rudder",
+     "Inward-folding main wheels, retractable tail wheel",
+     "Rails for three 5-inch rockets under each outer wing"
+    ],
+    "colours": [
+     "bare metal #b9bcc0 with darker and lighter panels",
+     "anti-glare panel in front of the windscreen olive #4a4b34",
+     "spinner and tail stripes red #a32a2a",
+     "lettering black #1d1d1f",
+     "thunderbird dark blue #23344f with ochre lightning #d9a22f"
+    ],
+    "marks": [
+     "Three red stripes, each 15 cm, straight across fin and rudder; tail number 473223 in black below them",
+     "SDAK ANG in black capitals on the rear fuselage, FF-223 in large black letters on the fuselage sides",
+     "National star with red-barred wings on the fuselage and wings",
+     "Under the windscreen on the left the squadron's badge, 45 cm: snarling grey wolf's head on a blue disc with white rim",
+     "On both sides of the nose, over the exhausts, a thunderbird 1.6 m across: hourglass body, stepped wings, zigzag lightning from the beak"
+    ],
+    "weapons": [
+     "Six .50-inch Browning machine guns in the wings",
+     "Six 5-inch rockets for gunnery camp"
+    ],
+    "condition": "Polished, exhaust stains back to the wing root, bare paint-chipped walkway",
+    "crew": "Pilot in brown leather flying helmet with earphones and dark goggles, white parachute harness over an olive flying suit",
+    "base": "North American P-51D/F-51D Mustang"
+   }
+  },
+  "BM": {
+   "name": "Flying Fortress of Rapid City",
+   "year": 1944,
+   "line": "Her crew learned to bomb over the Badlands near Rapid City. Her tail guns sit in a 'Cheyenne' turret: old allies guard the Lakota's back again.",
+   "basis": "extrapolated",
+   "known": "Real: B-17 crews trained at Rapid City Army Air Base from 1942; the 398th Bomb Group did so in 1943-44 before it went to Nuthampstead, England (black triangle with white W, red band down the fin from June 1944, squadron code 3O). The late tail turret was named after Cheyenne, Wyoming. The practice range in the Badlands was land taken from Pine Ridge families in 1942. Guessed: this aircraft, its nose painting and the tally with red hands; its serial is one beyond the last Boeing-built B-17G, so no real crew is copied. The reference picture is a preserved aircraft in other markings.",
+   "sources": [
+    "398th Bomb Group Memorial Association, identification of 398th B-17s",
+    "Wikipedia, 398th Bombardment Group and Ellsworth Air Force Base",
+    "R. A. Freeman, The Mighty Eighth, 1970"
+   ],
+   "machine": {
+    "type": "Boeing B-17G Flying Fortress",
+    "size_m": [
+     22.66,
+     31.62,
+     5.82
+    ],
+    "shape": [
+     "Clear plexiglass nose with bombsight, chin turret with two guns below it, one gun in each cheek window",
+     "Stepped windscreen, top turret with two guns right behind the cockpit",
+     "Four radial engines with round cowlings and three-blade propellers on a broad tapered wing with round tips",
+     "Ball turret with two guns under the belly behind the wing, staggered waist windows with one gun each",
+     "Round tapering fuselage, long fin fillet growing into the huge rounded fin",
+     "Broad tailplane; rounded 'Cheyenne' tail turret with two guns below the rudder",
+     "Main wheels half visible under the inner engines when raised, small tail wheel"
+    ],
+    "colours": [
+     "bare metal #b4b7ba, panels of different brightness",
+     "anti-glare panel and inner sides of the engine cowlings olive #4a4b34",
+     "fin band red #a32a2a",
+     "de-icing strips on wings and tail black #1f1f21",
+     "nose painting brown #5a3a24, earth red #8a3b2a, white, ochre #c4923a"
+    ],
+    "marks": [
+     "Black triangle with white W at the top of the fin, below it 339509 and the call letter T; red band 2 m wide down the fin before the rudder",
+     "3O and T in black on the rear fuselage, white star on blue disc with white bars",
+     "Nose painting on the left side, 2.2 m long: buffalo bull at full gallop with spread eagle wings, in ledger style, above it TATANKA KINYAN (flying bull) in white-edged red capitals",
+     "Behind it 24 small yellow bombs, and three small red open hands for the fighters shot down"
+    ],
+    "weapons": [
+     "Thirteen .50-inch Browning machine guns",
+     "Up to 2.7 tonnes of bombs on long flights"
+    ],
+    "condition": "Oil streaks behind all engines, flak patches of new metal, soot at the turrets",
+    "crew": "Ten men; pilots in the cockpit, waist gunner in brown sheepskin jacket and yellow life vest",
+    "base": "Boeing B-17G Flying Fortress"
+   }
+  }
+ }
+}

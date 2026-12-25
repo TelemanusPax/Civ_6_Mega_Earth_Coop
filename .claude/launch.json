@@ -1,0 +1,61 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "showcase",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8737",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "build/showcase"
+      ],
+      "port": 8737
+    },
+    {
+      "name": "units",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8738",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "build/unit-showcase"
+      ],
+      "port": 8738
+    },
+    {
+      "name": "lead",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8739",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "build/u3d"
+      ],
+      "port": 8739
+    },
+    {
+      "name": "men",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8740",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "build/men-showcase"
+      ],
+      "port": 8740
+    }
+  ]
+}

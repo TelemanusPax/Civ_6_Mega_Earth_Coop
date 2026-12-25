@@ -1,0 +1,1962 @@
+{
+ "civ": "ETHIOPIA",
+ "style": {
+  "colours": [
+   "shamma white #ece6d8 (hand-spun cotton, warm, never a bleached white)",
+   "field-washed white #d8cdb6",
+   "madder red of the shamma border #a5322e",
+   "barley gold #d9a928",
+   "highland green #3f7a3a",
+   "lion-mane tawny #a87b43 with dark tips #4a3422",
+   "gelada-fur brown-black #3a2e26",
+   "hide shield brown #5b3f2a",
+   "worn silver #c4c4bd",
+   "red tufa of the Gondar castles #9c5040",
+   "Guard khaki #8b7a52"
+  ],
+  "emblems": [
+   "State emblem: crowned lion walking to the left, one forepaw raised with a staff and three ribbons; royal and imperial seal, used on caps, ships' bows and flags",
+   "Gondar standards about 1770 (Bruce): staff with a hollow metal ball, below it a narrow swallow-tailed silk stripe; infantry flags in two bands of yellow, white, red or green; the black horse of the king: a yellow lion below a white star on red",
+   "Before 1897: three SEPARATE long pennants on one staff, red at the top, yellow, green at the bottom",
+   "1897-1914 tricolour with red on top; from 1914 green on top, yellow, red (imperial version with the crowned lion in the centre)",
+   "Cockade on the right side of the sun helmet: red-yellow-green before 1936, green-yellow-red after 1941",
+   "Air force roundel 1946-1974: green outer ring, yellow ring, red centre with a yellow six-pointed star of which three rays are longer; rudder in equal horizontal stripes green, yellow, red from the top",
+   "Naval ensign 1955-1974: British-style blue ensign with the green-yellow-red lion flag in the upper hoist corner",
+   "Ship and gun names in Amharic letters: ንጉሥ Negus, ምኒልክ Menelik, ላሊበላ Lalibela, አክሱም Axum, ኢትዮጵያ Ethiopia, ምጽዋ Massawa, ቃኘው Kagnew, ንስረ መኮንን Nesre Makonnen"
+  ],
+  "faces": "Highland Amhara and Tigrayans: skin light brown #8a6244 to dark brown #5a3c2a, long oval faces, narrow straight noses, large eyes. Warriors until about 1880 wear 5 to 11 tight plaits from brow to nape, shining with butter; after that short woolly hair, often under a white head-cloth, with moustache and short chin beard. Yejju and other Oromo: often taller, short full beard. Coast people of Massawa, Dahlak and the Danakil shore: dark #4a3226, lean, white turbans. Weyto boatmen of Lake Tana: very dark #45301f, wiry. Soldiers 1930-1970: hair cropped, clean-shaven or a thin moustache, 18 to 35 years. Patriots 1936-41: hair and beard uncut, a ball 40 cm wide.",
+  "ground": {
+   "default": "dry",
+   "SC": "stone",
+   "MM": "mud",
+   "PS": "grass",
+   "BO": "stone",
+   "CA": "river",
+   "FR": "sea",
+   "PR": "sea",
+   "LI": "stone",
+   "CU": "grass",
+   "FC": "stone",
+   "RA": "stone",
+   "IR": "sea",
+   "M2": "grass",
+   "IN": "grass",
+   "AT": "stone",
+   "TK": "mud",
+   "AR": "snow",
+   "BB": "sea",
+   "SU": "sea",
+   "BI": "air",
+   "SO": "mud",
+   "HE": "air",
+   "DD": "sea",
+   "CR": "sea",
+   "FI": "air",
+   "BM": "air"
+  },
+  "patterns": "Shamma: two loom widths of hand-spun cotton sewn side by side, about 4 x 2 m, with one woven red band near the lower edge (narrow for all, 20-40 cm wide = jano, a mark of rank); it is folded, crossed and girded in many ways. Silver work: small beads, filigree, pierced plates riveted in rays on dark velvet. Leather: red-dyed goatskin with blind-tooled lines and small lozenges. Gondar architecture: round towers with egg-shaped domes, round arches framed in red tufa, crenellations. Painted ornament for the what-if ships: interlaced bands and steps in red, yellow, green and blue-black on cream, as on woven baskets. Lettering: Amharic, bold with short serifs, Latin letters below it from the 20th century.",
+  "avoid": "The sword on the left hip: Ethiopians wear shotel and sabre on the RIGHT, so that the shield arm is free. European stirrups on light horse: a small iron ring takes only the big toe. Shoes or boots on common soldiers before 1941: the men, even the Imperial Guard, went barefoot. Green at the top of the flag before 1914; the modern flag with the blue disc and star; the red star of the years after 1974. Bright new white, face paint, grass skirts, leopard-print costume, reggae cliches. Processional crosses, icons, altar tablets or church umbrellas as decoration; crosses on ships. Portraits of the emperor. Fascist emblems on captured Italian equipment: scratch them off."
+ },
+ "units": {
+  "SC": {
+   "name": "Shifta",
+   "year": 1880,
+   "line": "Outlaw, rebel, now and then a king in the making: the shifta lived among the cliffs with a captured Egyptian rifle and knew every goat path of the frontier.",
+   "basis": "texts",
+   "known": "A highland outlaw of the Tigray-Mareb frontier about 1880. The rifle is certain: thousands of Egyptian Remingtons were captured at Gundet (1875) and Gura (1876). Hair pin and bushy hair come from the reference portrait, which shows an Afar of the lowlands and is only a stand-in, but highland youths wore the same. The complete set of clothes is put together from several travellers' pictures; the repair on the rifle is invented.",
+   "sources": [
+    "M. Parkyns, Life in Abyssinia, 1853",
+    "R. Pankhurst, An Introduction to the History of the Ethiopian Army, 1967",
+    "S. McLachlan, Armies of the Adowa Campaign 1896, 2011 (Remington rifles, brown and cream shammas)"
+   ],
+   "figures": [
+    {
+     "role": "outlaw on the look-out",
+     "people": "Tigrayan highlander",
+     "sex": "m",
+     "age": 27,
+     "build": "wiry",
+     "skin": "#6a4630",
+     "face": "narrow, high cheekbones, eyes half closed against the sun, dusty lips, thin scar through the left eyebrow",
+     "hair": "gofere: loose bushy mass standing 14 cm out all round, black #211a16 with sun-reddened tips #5a3a24, a wooden hair pin 25 cm long stuck in from the left so that 10 cm look out",
+     "beard": "thin tuft on the chin, no moustache",
+     "head": "Bare; a cotton band 3 cm wide #c9b48f round the brow holds the hair back",
+     "upper": [
+      "Shamma of hand-woven cotton, once white, dyed earth brown #a08358 with bark so that it does not shine on the rocks: folded lengthwise to 40 cm, laid over the left shoulder, crossed on the back, wound twice round the waist and knotted at the right hip; both arms free, one end 50 cm long hangs behind",
+      "Faded madder edge stripe #8c3f33, 4 cm wide, seen on the shoulder fold and on the hanging end",
+      "Chest bare on the right side, a plain dark blue neck cord #26324a"
+     ],
+     "lower": [
+      "Cotton trousers to a hand below the knee #b9a27c, narrow on the calf, left knee torn, seat patched with darker cloth #8d7a5a"
+     ],
+     "feet": "Sandals with a sole of three layers of cowhide #6b4a2e, toe loop and ankle strap; bare dusty shins with old thorn scratches",
+     "gear": [
+      "Belt of brown cowhide #5b3a24, 8 cm wide, with 24 sewn loops, 15 of them filled with fat brass cartridges #b08d4a (11.43 mm, 6 cm long)",
+      "Goatskin bag with the black-and-white hair outside #2a2420, 35 x 25 cm, high on the back on a rawhide strap from the right shoulder: roast barley",
+      "Gourd bottle 18 cm in a net of plaited leather at the left hip"
+     ],
+     "weapon": "Egyptian Remington rolling-block rifle, 128 cm long, three iron bands, dark walnut stock #4a3020, grey worn steel #6f6c66; a shrunk rawhide sleeve 8 cm long repairs the wrist of the stock, no sling",
+     "other": [
+      "Curved knife 35 cm in a red-brown leather sheath #7a3b28 at the RIGHT hip, horn grip"
+     ],
+     "fights": "Drops on one knee behind a stone, one careful shot; cocks the hammer, rolls the breech block back with the thumb, takes a cartridge from the belt",
+     "moves": "hunter",
+     "condition": "Months in the rocks: cloth thin and dust-coloured, knees grey, but the rifle oiled. Resting pose: rifle across both shoulders behind the neck, wrists hooked over it"
+    }
+   ]
+  },
+  "MM": {
+   "name": "Tewodros's Musketeer",
+   "year": 1868,
+   "line": "On Good Friday 1868 Emperor Tewodros's gunmen ran down from Fahla to the plain of Arogi, matchlocks and muskets against British breech-loaders and rockets.",
+   "basis": "texts",
+   "known": "Battle of Arogi below Magdala, 10 April 1868, in the mud after a thunderstorm. British reports count about 3000 men with percussion guns, 1000 with matchlocks and the rest with spears; plaited greased hair, red-bordered shammas and shields are described and drawn. Surviving matchlocks from Ethiopia are Arab or Indian work. The cane-tube cartridge belt is from travellers' texts. The reference picture shows Dogali (1887), a later battle. Guess: the exact number of tubes and hoops.",
+   "sources": [
+    "C. R. Markham, A History of the Abyssinian Expedition, 1869",
+    "T. J. Holland and H. M. Hozier, Record of the Expedition to Abyssinia, 1870",
+    "M. Parkyns, Life in Abyssinia, 1853",
+    "R. Pankhurst, Firearms in Ethiopian History, Ethiopia Observer 1962"
+   ],
+   "figures": [
+    {
+     "role": "gunman (neftenya) of the emperor",
+     "people": "Amhara of Begemder",
+     "sex": "m",
+     "age": 31,
+     "build": "strong",
+     "skin": "#744d35",
+     "face": "broad brow, straight nose, powder grains in the right cheek, eyes narrowed over the smoking match",
+     "hair": "seven tight plaits from the brow to the nape, black #1e1814, shining with butter, the ends knotted together in the neck",
+     "beard": "moustache and a short pointed chin beard",
+     "head": "Bare plaits; a strip of scarlet silk #b3282d, 4 cm wide, tied round the temples, the ends 20 cm long behind: gift for bravery",
+     "upper": [
+      "Shamma of heavy white cotton #e6dfcf with one woven crimson band #9b2d30, 30 cm wide (jano, mark of the emperor's men): girded for battle, folded to a thick roll, wound three times round waist and hips, the end thrown over the LEFT shoulder so that the crimson band runs diagonally over chest and back",
+      "Right shoulder, arms and half the chest bare, wet from rain"
+     ],
+     "lower": [
+      "White cotton trousers #ddd3bd to the middle of the calf, wide at the thigh, close below the knee, mud to the shin #6a4d38"
+     ],
+     "feet": "Barefoot, thick soles, mud between the toes",
+     "gear": [
+      "Belt (zenar) of red-dyed goatskin #8a3b2a, 12 cm high, over the shamma roll, with 14 upright cane tubes #c2a56a, each one powder charge, stoppered with cotton",
+      "Priming horn of a gazelle, 15 cm, brass nozzle, on a cord at the left",
+      "Ball pouch of brown leather #5b3a24, 10 cm",
+      "Coil of cotton match #cbbd98 round the left wrist, both ends glowing #d8602a",
+      "Forked rest stick of olive wood, 120 cm, held together with the gun"
+     ],
+     "weapon": "Long matchlock of Arab-Indian make, 165 cm over all, round iron barrel 122 cm #59544d, slim dark stock #3e2a1c bound with eight brass hoops #b08d4a, small flared butt, iron S-shaped match holder that dips forward into a side pan with a swinging lid",
+     "other": [
+      "Shotel on the RIGHT side: sickle-curved double-edged blade, 95 cm over all, black horn hilt without guard, scabbard of red leather #8f3428, stuck through the belt with the hilt forward"
+     ],
+     "fights": "Kneels, lays the barrel in the forked stick, blows on the match, fires in a cloud of white smoke; at close quarters hooks the shotel over the edge of a shield",
+     "moves": "musket",
+     "condition": "Soaked by the hailstorm: cloth heavy and dark at the folds, mud splashes to the hip, crimson band bleeding a little pink into the white"
+    }
+   ]
+  },
+  "PS": {
+   "name": "Gondar Spearman",
+   "year": 1770,
+   "line": "The king's household foot, March 1770: every shred of scarlet on lance or gun stood for an enemy slain, and James Bruce watched them march into Gondar.",
+   "basis": "texts",
+   "known": "Entry of Ras Mikael's army into Gondar, 10 March 1770, seen by James Bruce: scarlet shreds on lances and firelocks, one for each man killed; household infantry of 8000 in companies named after palace rooms (Anbasa Bet, lion's house), 2000 of them with matchlocks; standards with a hollow ball. Shield and curved sword as in the museum photograph (19th-century pieces, same type). The striped Indian tunic is taken from Gondar wall paintings; which company wore what is not recorded, the lion mane for the lion's house is our guess.",
+   "sources": [
+    "J. Bruce, Travels to Discover the Source of the Nile, vol. 3, 1790 (household troops, standards, triumphal entry)",
+    "Gondar paintings of about 1730-1760 (striped and flowered Indian cloth)",
+    "Shotel and silver-mounted shield, museum photograph on the reference sheet"
+   ],
+   "figures": [
+    {
+     "role": "spearman of the Anbasa Bet, the lion's house",
+     "people": "Amhara of Gondar",
+     "sex": "m",
+     "age": 34,
+     "build": "strong",
+     "skin": "#7a5238",
+     "face": "long, calm, heavy eyelids, deep lines beside the mouth",
+     "hair": "nine thin plaits under the headdress, ends hanging 8 cm in the neck",
+     "beard": "full but short, black",
+     "head": "Fillet of red silk #a5322e, 5 cm wide, from which lion-mane hair #a87b43 with dark tips #4a3422 stands up and out 15 cm all round like a crown of rays: only for men who have killed a lion",
+     "upper": [
+      "Tunic to the knee of Indian cotton-silk, lengthwise stripes 3 cm wide, brick red #a8442f and yellow #d8b25a, narrow neck slit closed with one silver ball, sleeves tight to the wrist, open 25 cm at the sides",
+      "White cotton girdle #e9e1cd, more than 10 m long, wound to a firm roll 16 cm high from hips to ribs, fringed end hanging at the left",
+      "Short shoulder cape of black fleece #2b2420, 35 cm deep, with two silver discs #c4c4bd at the throat"
+     ],
+     "lower": [
+      "White cotton drawers #ddd3bd to mid-calf, tight at the hem"
+     ],
+     "feet": "Barefoot, soles grey with road dust",
+     "gear": [
+      "Round hide shield (gasha), 54 cm across, cone 14 cm deep, on the left arm by a hide grip: face covered with violet-black velvet #2c2030, eight pierced silver plates riveted in rays, silver boss with a knob, rim of alternating silver and black pieces, a tuft of lion mane 25 cm long hanging from the lower edge",
+      "Silver cuff (bitewa) 12 cm long, engraved with rows of dots, on the right forearm: royal reward for bravery"
+     ],
+     "weapon": "Thrusting spear 215 cm in the right hand: polished bamboo shaft #b08b4f, leaf-shaped iron blade 42 cm with a strong midrib, spiral iron butt 30 cm; five scarlet cloth shreds #c02a2a, 12 cm long, tied below the blade",
+     "other": [
+      "Second lighter spear 170 cm, held behind the shield with the left hand",
+      "Shotel 95 cm on the RIGHT side, dark horn hilt, cinnamon-red leather scabbard #8a3e26 with a flared end"
+     ],
+     "fights": "Throws the light spear at fifteen paces, then stabs overhand from behind the shield",
+     "moves": "spear_shield",
+     "condition": "Dressed for the triumph: washed white girdle, polished silver, dust only on feet and hems, one fresh cut in the shield velvet"
+    },
+    {
+     "role": "matchlock man of Ras Mikael",
+     "people": "Tigrayan",
+     "sex": "m",
+     "age": 24,
+     "build": "lean",
+     "skin": "#674630",
+     "face": "sharp, thin nose, proud smile",
+     "hair": "bushy, combed out 8 cm, a bone pin 15 cm across the back of the head",
+     "beard": "first thin moustache",
+     "head": "Bare, a white muslin strip #ece6d8 2 cm wide round the brow",
+     "upper": [
+      "Bare chest and arms, well greased",
+      "Shamma #dcd2bb with a narrow red edge #9b2d30, 5 cm, folded and wound round the waist as a thick belt, one end drawn between the legs and tucked in behind, the other over the left shoulder"
+     ],
+     "lower": [
+      "Short wide cotton drawers to the knee #cdbf9f"
+     ],
+     "feet": "Barefoot",
+     "gear": [
+      "Red leather belt #8a3b2a with twelve cane powder tubes #c2a56a and a flint-and-steel pouch",
+      "Cow-horn powder flask 22 cm with an iron ring at the right hip",
+      "Glowing match #cbbd98 wound round the left forearm",
+      "Forked rest stick 125 cm with an iron point, in the left hand"
+     ],
+     "weapon": "Turkish-Arab matchlock, 158 cm, heavy octagonal barrel #55504a, plain walnut stock #4a3020 with a five-sided butt and six brass bands #b08d4a; three scarlet shreds #c02a2a tied round the barrel behind the muzzle",
+     "other": [
+      "Broad crooked knife 40 cm in a hide sheath at the right hip"
+     ],
+     "fights": "Plants the fork, lays the barrel in it, fires; steps back behind the spearman to load",
+     "moves": "musket",
+     "condition": "Home after the winter campaign and the battle of Fagitta: powder-black fingers and cheek, dusty hem"
+    }
+   ]
+  },
+  "BO": {
+   "name": "Sebastopol",
+   "year": 1868,
+   "line": "Cast in 1867 by missionary craftsmen who had never made a gun, then dragged to Magdala over a road the emperor helped to build with his own hands.",
+   "basis": "documented",
+   "known": "The mortar itself still lies at Magdala; the reference photograph of about 1900 and a colour photograph of 2021 show it exactly (there it is rolled on its side, one trunnion pointing up). It weighs about 7 tons (NOT seventy, as the short note says) and threw a ball of about half a ton. Diameter 0.95 m, length 1.4 m and bore 0.5 m are measured from the photograph and agree with weight and ball. Hundreds of men hauled it on a wagon built by the emperor's European artisans. Guess: every detail of the wagon, for no picture of it exists.",
+   "picture": {
+    "file": "File:Sebastopol, the original artillery mortar of Emperor Tewodros II.jpg on Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "author": "Asrade",
+    "why": "sharp colour view of the original: mouth, rings, mould seam and trunnion"
+   },
+   "sources": [
+    "Photograph 'Sebastopol Wello', about 1900 (reference sheet)",
+    "Colour photograph of the original at Magdala, Asrade, 2021, Wikimedia Commons",
+    "The Autobiography of Theophilus Waldmeier, 1886",
+    "H. Blanc, A Narrative of Captivity in Abyssinia, 1868",
+    "R. Pankhurst, writings on Tewodros's foundry at Gafat"
+   ],
+   "machine": {
+    "type": "Bronze siege mortar on a timber hauling wagon",
+    "size_m": [
+     3.8,
+     2.1,
+     1.5
+    ],
+    "shape": [
+     "Barrel: a short fat drum, 1.40 m long, 0.95 m across, lying almost level with the mouth 12 degrees up",
+     "Mouth: flat face with a wall 22 cm thick, a raised rounded lip at the outer edge, bore 0.51 m wide and black inside",
+     "One broad flat ring directly behind the lip, a pair of round rings at mid-length, one wide band before the breech; between them the wall is plain and shows fine turning and casting marks",
+     "Closed flat breech with a rounded edge, touch-hole with a small square pan on top 12 cm before the rear edge",
+     "Two plain round trunnions close to the breech end, thick stubs 32 cm across and 25 cm long, resting on the wagon beams under forged iron straps with square nuts",
+     "A fine raised mould seam runs along the whole barrel on both sides, over the rings and across the end of each trunnion; a fist-sized chip is broken from the edge of the bore",
+     "Wagon: two side beams of juniper 32 x 32 cm, 3.4 m long, adze marks visible, joined by four cross timbers and iron cramps; a block of olive wood under the front of the barrel",
+     "Four solid plank wheels, 95 cm high and 13 cm thick, three boards each with iron tyre and big nail heads, on fixed timber axles with iron pins",
+     "Hauling ropes of plaited ox-hide 5 cm thick: two run forward from iron rings on the beams, two backward to brake downhill, each with wooden cross-bars for the men, coiled ends lying on the ground",
+     "Beside the right front wheel two cast balls 0.49 m across, one on a plank skid; stones wedged under the wheels"
+    ],
+    "colours": [
+     "bronze brown-green #75663f",
+     "worn bronze on lip and rings #a98a4c",
+     "bore #1c1a15",
+     "juniper beams #7d5a3c, end grain #9b7650",
+     "iron straps and tyres #4b433b, rusty #7a4a2f",
+     "ox-hide ropes #8b6a45",
+     "iron balls #45403a"
+    ],
+    "marks": [
+     "No inscription, no crest: the barrel is bare. Only chalk-white mason's lines of the founders on one beam"
+    ],
+    "weapons": [
+     "0.51 m muzzle-loading smooth-bore mortar, one ball of about 500 kg"
+    ],
+    "condition": "One year old after six months on the road: bronze scratched and dusty, wheels split at the edges and mended with rawhide, beams stained with butter used as grease",
+    "crew": "gunner at the touch-hole, one of the Gafat craftsmen at the front wheel; hundreds of haulers are only suggested by the ropes",
+    "base": ""
+   },
+   "figures": [
+    {
+     "role": "gunner of the emperor",
+     "people": "Amhara",
+     "sex": "m",
+     "age": 38,
+     "build": "strong",
+     "skin": "#6e4932",
+     "face": "round, sweat on the brow, one eye shut from smoke",
+     "hair": "five thick plaits, buttered",
+     "beard": "short, some grey",
+     "head": "White cotton strip #ece6d8 wound twice round the brow",
+     "upper": [
+      "Shirt of striped silk, green #4f7446 and cream #e6d9b0, stripes 2 cm, knee-long, stand-up neck: the emperor's reward to a favourite",
+      "Shamma #e6dfcf with crimson band #9b2d30, wound round the hips as a roll"
+     ],
+     "lower": [
+      "White cotton trousers #d8cdb6 to mid-calf"
+     ],
+     "feet": "Barefoot",
+     "gear": [
+      "Leather powder bag #6b4a2e at the belt",
+      "Coil of match round the neck"
+     ],
+     "weapon": "Linstock: olive-wood staff 150 cm with an iron claw holding a glowing match #d8602a",
+     "other": [
+      "Shotel in a red scabbard #8f3428 at the RIGHT hip"
+     ],
+     "fights": "Reaches out at full arm's length to the touch-hole, turns his face away, runs",
+     "moves": "gun_crew",
+     "condition": "Greasy hands, bronze dust on the shirt, hem torn"
+    },
+    {
+     "role": "craftsman of the Gafat foundry",
+     "people": "German-Swiss mission artisan",
+     "sex": "m",
+     "age": 36,
+     "build": "lean",
+     "skin": "#c98f6d",
+     "face": "worried, sunburnt nose, deep lines",
+     "hair": "light brown, uncut, over the ears",
+     "beard": "full brown beard to the collar bone",
+     "head": "Wide straw hat #c8ab6c, frayed brim 10 cm, black ribbon",
+     "upper": [
+      "Worn black cloth coat #33302d, patched elbow, two buttons left, over a linen shirt #d9d0ba",
+      "Leather apron #7a5535 burnt with small holes"
+     ],
+     "lower": [
+      "Ethiopian white cotton trousers #d3c8ae, tied at the ankle"
+     ],
+     "feet": "Old laced boots #4a3626, re-soled with hide",
+     "gear": [
+      "Folding rule in the apron pocket",
+      "Rag tied round the left hand"
+     ],
+     "weapon": "Iron crowbar 140 cm, used to turn the wheel",
+     "other": [],
+     "fights": "Does not fight: levers the wagon, wedges stones under the wheels",
+     "moves": "gun_crew",
+     "condition": "Months of road-building, sun-bleached shoulders, tar and butter on the apron"
+    }
+   ]
+  },
+  "CA": {
+   "name": "Tankwa",
+   "year": 1620,
+   "line": "Papyrus bundles, bark rope and a bamboo pole: such boats carried soldiers, monks and grain over Lake Tana for centuries, and fishermen still lash them today.",
+   "basis": "documented",
+   "known": "Present-day tankwas of Lake Tana, a CNRS picture record (1 m for children, up to 12 m for the largest with a dozen passengers), a Science Museum model and the reference photograph from Gorgora; Jesuit letters of the 1620s name the same reed boats when Emperor Susenyos held court at Gorgora. The keel pole is eucalyptus today, but that tree came only about 1895, so here it is juniper. Guess: the soldier passenger and his load.",
+   "sources": [
+    "CNRS image library, Lake Tana papyrus boats",
+    "Science Museum Group, model of a tankwa, object co41713",
+    "Photograph A. Savin, Lake Tana at Gorgora, 2018 (reference sheet)",
+    "Jesuit reports of M. de Almeida and P. Paez, about 1620-1640"
+   ],
+   "machine": {
+    "type": "Large papyrus cargo and passenger boat",
+    "size_m": [
+     8.5,
+     1.3,
+     1.1
+    ],
+    "shape": [
+     "Bow: slender horn of bound stalks, curving up 1.1 m above the water, wrapped tight for its last 40 cm and cut off blunt",
+     "Hull like a long spindle: two big side rolls of dried papyrus, 28 cm thick amidships, tapering to a wrist's breadth at both ends",
+     "Floor of six thinner bundles side by side, laid over a straight unpeeled juniper pole that serves as keel",
+     "Lashings of twisted papyrus bark and fig bast every 25 cm along the whole boat, dark rings that bite into the rolls",
+     "Second raised lining inside: loose stalks 20 cm deep on which people and load stay dry, its cut ends sticking out at bow and stern",
+     "Stern lower than the bow, 60 cm above the water, a short stub of the keel pole looking out",
+     "Load amidships: two goatskin sacks of grain, one round black clay jar 45 cm in a ring of straw, a coil of net with stone sinkers",
+     "No mast, no rudder, no thwarts, no metal at all"
+    ],
+    "colours": [
+     "dry papyrus #c2a56a",
+     "old stalks #8d7343",
+     "waterline soaked dark #57482d",
+     "fresh green-yellow stalks of a repair near the bow #8f9a4a",
+     "bark rope #6e5434",
+     "goatskin #3a2e26",
+     "clay jar #2f2a27"
+    ],
+    "marks": [],
+    "weapons": [
+     "none; the soldier's two spears and shield"
+    ],
+    "condition": "Two months old, half its life: rolls swollen and black at the waterline, a few stalks frayed and hanging, ankle-deep damp inside",
+    "crew": "Bow boatman kneeling and passenger sitting on the load, see figures; at the stern a second Weyto boatman, 20 years old, standing with bent knees, same goatskin apron, pushing with a second bamboo pole",
+    "base": ""
+   },
+   "figures": [
+    {
+     "role": "bow boatman",
+     "people": "Weyto of Lake Tana",
+     "sex": "m",
+     "age": 40,
+     "build": "wiry",
+     "skin": "#45301f",
+     "face": "deep-lined, grey stubble, looking far ahead",
+     "hair": "cropped, grey at the temples #6a645c",
+     "beard": "stubble",
+     "head": "Bare",
+     "upper": [
+      "Bare, sinewy"
+     ],
+     "lower": [
+      "Brown tanned goatskin apron #6b4a2e to mid-thigh, knotted at the left hip"
+     ],
+     "feet": "Barefoot, kneeling on one knee",
+     "gear": [
+      "Cord with one blue glass bead #2f5f8f round the neck",
+      "Fish spear with three iron points lying beside him"
+     ],
+     "weapon": "Bamboo pole 320 cm, 5 cm thick, honey yellow #b9974e, both ends split flat: dipped left and right in turn like a double paddle",
+     "other": [],
+     "fights": "Does not fight",
+     "moves": "staff",
+     "condition": "Wet forearms, cracked soles, dried mud on the shins"
+    },
+    {
+     "role": "passenger, spearman of the emperor",
+     "people": "Amhara",
+     "sex": "m",
+     "age": 26,
+     "build": "average",
+     "skin": "#744d35",
+     "face": "ill at ease on the water, one hand on the roll",
+     "hair": "plaits to the nape",
+     "beard": "thin moustache",
+     "head": "Bare",
+     "upper": [
+      "White shamma #e6dfcf with red edge #9b2d30, 6 cm, drawn up to the chin over both shoulders against the morning cold"
+     ],
+     "lower": [
+      "Cotton drawers to the knee #d3c8ae"
+     ],
+     "feet": "Barefoot, sitting on a grain sack",
+     "gear": [
+      "Round plain hide shield 50 cm #5b3f2a leaning against his knee"
+     ],
+     "weapon": "Two spears 190 cm, dark wood, leaf blades #77756f, upright in the right hand",
+     "other": [],
+     "fights": "Throws from the boat when it touches the shore",
+     "moves": "spear",
+     "condition": "Damp hem, otherwise clean"
+    }
+   ]
+  },
+  "FR": {
+   "name": "Massawa Frigate",
+   "year": 1702,
+   "line": "If Gondar had kept its harbour: a Surat-built frigate with castle turrets at her stern and the red border of the shamma on every sail.",
+   "basis": "what-if",
+   "known": "Emperor Iyasu I quarrelled with the governor of Massawa over the trade and received the French doctor Poncet in 1699; he never owned a ship. Idea: he hires Gujarati shipwrights, who then built such vessels in teak. The hull is a real light frigate of about 1700, the size of a British 24-gun sixth rate. Lion and star flag, hollow-ball standards and two-coloured streamers come from Bruce's description of the Gondar army (1770); towers, domes and red arches from the castles of Gondar. The reference picture is a French galley and only a stand-in.",
+   "sources": [
+    "J. Bruce, Travels, vol. 3 (standards)",
+    "C. J. Poncet, A Voyage to Aethiopia, 1709",
+    "Fasil Ghebbi, Gondar (architecture)",
+    "Plans of British sixth rates of about 1700"
+   ],
+   "machine": {
+    "type": "Light frigate of 24 guns, about 1700, teak-built at Surat",
+    "size_m": [
+     35.0,
+     9.2,
+     4.0
+    ],
+    "shape": [
+     "Beakhead with three curved rails and the figurehead: a gilded crowned lion, 2 m high, left forepaw raised with a short staff from which three painted wooden ribbons fly back, red, yellow, green",
+     "Bowsprit 14 m with a small upright sprit topmast and a square spritsail below",
+     "Hull bluff at the bow, sides leaning inward above the water; two heavy black wales; one closed gun deck with ten square ports a side, lids open and red inside",
+     "Forecastle and quarterdeck low, waist open with the ship's boat on the hatch and gratings; rail with turned posts",
+     "Painted band 70 cm high along the upper sides, stem to stern: interlaced ribbon pattern in red, yellow, green and blue-black on cream",
+     "Quarter galleries built as small round Gondar towers: white lime-plastered walls, three round-arched windows each framed in red, crenellated ring and an egg-shaped dome with a gilded knob",
+     "Stern: a row of five round-arched windows framed in red, above it a gilded walking lion in relief between two blind towers, one big domed lantern of pierced brass in the middle and two smaller",
+     "Fore and main mast square-rigged in three parts, main truck 34 m above water; mizzen with one long lateen yard in the manner of the Red Sea",
+     "Sails of cream Indian cotton in vertical cloths; along the foot of each course and topsail one woven red border 1.2 m high, like the red band of a shamma",
+     "Tops round, black, with railings; shrouds with ratlines, tarred dark brown; two bower anchors at the bow"
+    ],
+    "colours": [
+     "oiled teak #6a462c",
+     "wales and blacking #26211d",
+     "gun-deck stripe ochre #c49a4a",
+     "port linings and inner bulwarks madder red #9b3a2b",
+     "cream band #e2d3ab",
+     "gilding #c9a13f",
+     "plaster white of the towers #e4dcc8, arches #9c5040",
+     "sail #e3d8bb, red border #a5322e",
+     "white lime and tallow below the waterline #cfc6ae"
+    ],
+    "marks": [
+     "Stern staff: red flag 4 x 2.5 m with a yellow walking lion under a white star",
+     "Fore truck: swallow-tailed streamer 6 m, half yellow half green, below a gilded hollow ball",
+     "Main truck: streamer half white half red",
+     "Name on the stern below the windows in Amharic letters: ምጽዋ (Massawa), yellow on black"
+    ],
+    "weapons": [
+     "20 bronze 6-pounder cannon on the gun deck, muzzles showing",
+     "4 bronze 3-pounders on the quarterdeck",
+     "6 swivel guns on the rails"
+    ],
+    "condition": "First monsoon behind her: salt bleaching on the teak, red borders slightly faded, weed line at the water",
+    "crew": "Some thirty seen on deck: coast sailors with bare dark backs, white waist-cloths and turbans; six matchlock men in white with red-banded shammas at the waist rail; on the quarterdeck an officer with a lion-mane fillet and a red velvet cape",
+    "base": "24-gun sixth-rate frigate, about 1700-1745"
+   }
+  },
+  "PR": {
+   "name": "Red Sea Sambuk",
+   "year": 1840,
+   "line": "Low, fast and at home among the reefs: the sambuks of Dahlak and the Danakil shore carried pearls, pilgrims and, on dark nights, boarding parties.",
+   "basis": "documented",
+   "known": "Red Sea sambuks were drawn and measured by Paris about 1838-40 and photographed up to 1936 (reference picture); the hull hardly changed. Raiding from small sailing craft along the southern Red Sea is reported all through the 19th century. The coast belonged to Dahlak, Afar and Saho seamen who traded with the highland kingdom. Guess: the exact boat, her pair of swivel guns, the painted triangles and the striped streamer.",
+   "sources": [
+    "E. Paris, Essai sur la construction navale des peuples extra-europeens, 1841-43",
+    "A. Moore, Craft of the Red Sea and the Gulf of Aden, The Mariner's Mirror, 1920",
+    "C. Hawkins, The Dhow, 1977",
+    "Photograph Dr. Hecker, Dhau, about 1936 (reference sheet)"
+   ],
+   "machine": {
+    "type": "Sambuk, two-masted lateen dhow with transom stern",
+    "size_m": [
+     19.0,
+     4.8,
+     1.8
+    ],
+    "shape": [
+     "Long raking stem, curved like a sabre, ending in a small upright knob 1.3 m above the rail; low narrow bow",
+     "Sweeping sheer: lowest amidships with only 70 cm of freeboard, rising in one line to the stern",
+     "Hull of teak planks edge to edge over closely set frames, iron nails with cotton-packed heads in rows; two rubbing strakes",
+     "High narrow transom stern, slightly raked, carved with a border of rosettes and two false windows; rudder on iron pintles, worked by a yoke with rope tackles",
+     "Short poop deck over a low cabin, open rail of turned posts, an awning pole; at the side a small wooden seat-box hanging over the water",
+     "Waist open, matting screens of palm leaf 60 cm high lashed along the rails, cargo hatch, clay fire-box, wooden water tank",
+     "Main mast raking forward, 13 m, with a heavy halyard block; one huge lateen yard 21 m of three spars lashed together; short mizzen mast near the stern with a small lateen",
+     "Main sail of cotton, narrow cloths sewn slantwise, forward corner cut short (settee), lines of reef cords; bellied to starboard",
+     "Dug-out canoe 4 m towed astern; four-armed grapnel anchor on the bow"
+    ],
+    "colours": [
+     "teak darkened with shark oil #5a3b25",
+     "bare wood on the rubbing strakes #8a6540",
+     "white lime and tallow below the waterline #d3cbb6",
+     "triangles at bow and stern white #e0d9c5 and blue-green #3f7674",
+     "sail grey-cream #d6c9a6 with two newer cloths #e8dfc6",
+     "coir ropes #9a7a4c"
+    ],
+    "marks": [
+     "Plain red flag of the Red Sea trade #a8322c on a pole at the stern, 1.6 m",
+     "At the peak of the yard a cotton streamer 3 m long, striped lengthwise red, yellow, green"
+    ],
+    "weapons": [
+     "Two bronze swivel guns with 5 cm bore on posts at the break of the poop",
+     "One old iron 4-pounder on a block carriage in the waist",
+     "Boarding men with spears, matchlocks and curved Afar daggers"
+    ],
+    "condition": "Hard-used: oil black in the seams, sail patched, ropes frayed, white bottom scraped by coral",
+    "crew": "Fourteen seen: lean dark men, bare chests, checked or white waist-cloths #d9ccb0, small white caps or turbans; the helmsman squats on the poop; three crouch with round hide shields behind the matting",
+    "base": ""
+   }
+  },
+  "M1": {
+   "name": "Chewa Levy",
+   "year": 1543,
+   "line": "Garrison farmers who held their land in return for a spear: at Wayna Daga in 1543 they and a few Portuguese ended the war of Imam Ahmad Gran.",
+   "basis": "texts",
+   "known": "The chewa were regiments settled on the land. Alvares (1520s) says that common people wore sheepskins and hides, the soldiers carried two spears and a shield, very few had mail or swords; the battle of Wayna Daga was fought on 21 February 1543. No picture of a common soldier of that time exists; hide shield, spears and sheepskin are drawn after 19th-century pieces of the same simple kind. The reference picture is Ras Alula in 1887, a great lord, and does not show such a man.",
+   "sources": [
+    "F. Alvares, The Prester John of the Indies (1520-26), Hakluyt Society 1961",
+    "M. de Castanhoso, The Portuguese Expedition to Abyssinia 1541-43",
+    "R. Pankhurst, An Introduction to the History of the Ethiopian Army, 1967"
+   ],
+   "figures": [
+    {
+     "role": "young garrison farmer called to the field",
+     "people": "Amhara peasant of Dembiya",
+     "sex": "m",
+     "age": 19,
+     "build": "lean",
+     "skin": "#5f4130",
+     "face": "open, frightened and proud, large eyes, a front tooth missing",
+     "hair": "short woolly, dusty black #2a2320",
+     "beard": "none",
+     "head": "Band of cowhide with the brown hair on #6b4a2e, 3 cm wide, tied behind",
+     "upper": [
+      "One whole sheepskin with the long fleece outside, cream brown #a98a5f with a black-brown patch #3a2e26, over the left shoulder and back; both forelegs knotted on the chest, a hind leg and the fat tail swing at the left thigh",
+      "Right shoulder and arm bare",
+      "Neck cord of plain blue cotton #26324a"
+     ],
+     "lower": [
+      "Coarse unbleached cotton cloth #c7b78f, 60 cm wide, wound round the hips like a kilt to just above the knee, belted with a twisted hide thong"
+     ],
+     "feet": "Barefoot, grey dust to the calf, cracked heels",
+     "gear": [
+      "Small skin bag of roasted barley at the right hip",
+      "Half gourd #b08b4f as a drinking bowl, hanging behind",
+      "Short iron knife, wooden sheath bound with bark, under the thong"
+     ],
+     "weapon": "Throwing spear 180 cm: straight olive-wood shaft, still showing knots #7d5a3c, narrow leaf blade 24 cm of dark forged iron #56524c, spiral iron butt 15 cm",
+     "other": [
+      "Second identical spear held upright behind the shield",
+      "Round shield 52 cm on the left arm: one thick piece of ox hide #5b3f2a, hammered into a low cone with a knob, three pressed rings, wavy rim; no metal at all"
+     ],
+     "fights": "Runs in, throws one spear, crouches behind the shield, stabs with the other",
+     "moves": "spear_shield",
+     "condition": "Ten days on foot, fleece matted with burrs, hide shield scratched, spear blades freshly ground bright at the edge"
+    }
+   ]
+  },
+  "LI": {
+   "name": "Adwa Rifleman",
+   "year": 1896,
+   "line": "He walked barefoot from Shewa to Adwa for four months, and on 1 March 1896 he helped to break an Italian army before noon.",
+   "basis": "documented",
+   "known": "Photographs and prints of the 1890s, Italian and Ethiopian accounts: no uniform, but shirt, narrow trousers and a white, cream or brown shamma with a red border; most men with breech-loading rifles; lesser warriors with headdresses of gelada-baboon fur. Italian Vetterlis had been sold to Menelik in the 1880s, more were captured at Amba Alagi on 7 December 1895. Before 1897 the three colours were flown as separate pennants, red at the top (green came to the top only in 1914). Guess: size of the pennants and that such a staff stands beside this one man.",
+   "sources": [
+    "S. McLachlan, Armies of the Adowa Campaign 1896, 2011",
+    "The Graphic, 11 April 1896 (reference sheet)",
+    "Wikipedia, Flag of Ethiopia (pennants, order of 1897 and 1914)",
+    "R. Pankhurst, An Introduction to the History of the Ethiopian Army, 1967"
+   ],
+   "figures": [
+    {
+     "role": "rifleman of Emperor Menelik's centre",
+     "people": "Shewan Amhara",
+     "sex": "m",
+     "age": 32,
+     "build": "average",
+     "skin": "#704b34",
+     "face": "wide cheekbones, shouting, white teeth, powder smear on the lip",
+     "hair": "short, woolly, hidden by the fur",
+     "beard": "moustache and short black chin beard",
+     "head": "Headdress of gelada-baboon fur: hide band 4 cm with straight brown-black hair #3a2e26 with rusty tips #7a5538, 14 cm long, standing round brow and temples like a dark sun, tied behind with a red ribbon #a5322e",
+     "upper": [
+      "Shirt (kamis) of white cotton #ece6d8 to just above the knee, narrow stand-up collar with one thread knot, tight sleeves, side slits 25 cm",
+      "Shamma #f0e9da with a red border #a8302c, 12 cm wide: folded lengthwise to 30 cm, crossed flat on the chest from both shoulders, wound round the waist and knotted at the back, so that the red border draws a big X on the breast"
+     ],
+     "lower": [
+      "White cotton trousers #e2dac6, wide at the thigh, skin-tight from below the knee to the ankle, ten small creases above the foot"
+     ],
+     "feet": "Barefoot, ochre dust #b08a5c to the shin",
+     "gear": [
+      "Cartridge belt (zenar) of brown cowhide #6b4428, 9 cm wide, over the shamma: 28 loops with brass rounds #b08d4a, 10.4 mm",
+      "Round hide shield 54 cm #4f3626 with four plain brass strips crossing at the boss, slung on the BACK by its grip",
+      "Small leather bag with bread and pepper at the left hip"
+     ],
+     "weapon": "Italian Vetterli rifle model 1870, 134 cm long, walnut stock #5b3a24, two barrel bands, round steel receiver with a straight turned-down bolt; captured, the leather sling replaced by a strip of red-bordered cotton",
+     "other": [
+      "Shotel on the RIGHT side, 95 cm, horn hilt, scabbard of wine-red leather #7c2f2c with a round brass end"
+     ],
+     "with": "A bamboo staff 280 cm with a brass ball, planted in the stones at his left: three separate long triangular silk pennants one below the other, each 130 x 28 cm, red #b8322c at the top, yellow #d9a928, green #3f7a3a at the bottom",
+     "fights": "Fires standing or from behind a rock, black-powder smoke; reloads single rounds from the belt; draws the shotel for the last rush",
+     "moves": "line",
+     "condition": "Clean shirt put on for the battle, as for a feast; sweat on the back, one sleeve torn, right shoulder black from the powder"
+    }
+   ]
+  },
+  "CU": {
+   "name": "Yejju Heavy Horse",
+   "year": 1771,
+   "line": "Yejju lords rode into Gondar in June 1771 with the silver horn of victory on the brow, on tall Dongola horses with brass faces and a spike.",
+   "basis": "texts",
+   "known": "Two sources by James Bruce are joined. The rider's head and pelt are his portrait of Woodage Asahel, who led Yejju and Maitsha horsemen in 1771: lattice-worked fillet with the kirn, a silver-gilt cone about 10 cm long worn in reviews after a victory. The heavy harness is his description of the mailed black horse of Gondar at the same time: long mail, copper helmet with black horsehair, brass horse mask with a five-inch spike, iron chain bridle, quilted cotton cover, Moorish saddle, stirrups for the whole foot, 14-foot pike, small axe. Guess: that Yejju nobles rode in such harness, taken over after Ras Mikael's defeat; colours of cover and tassels.",
+   "sources": [
+    "J. Bruce, Woodage Asahel wearing ceremonial headband, Yale Center for British Art B1977.14.8771 (reference sheet)",
+    "J. Bruce, Travels, vol. 4, 1790, pp. 116-118 (mailed horse) and vol. 3 (the kirn, the black-horse banner)",
+    "Silver-mounted shields and lembd capes in museum collections"
+   ],
+   "figures": [
+    {
+     "role": "Yejju nobleman of the household horse",
+     "people": "Yejju Oromo",
+     "sex": "m",
+     "age": 34,
+     "build": "strong",
+     "skin": "#6b452f",
+     "face": "strong hooked nose, full lower lip, one raised eyebrow, looks down on the crowd",
+     "hair": "dense short curls, black #1e1916",
+     "beard": "curled moustache and short curly full beard",
+     "head": "Victory fillet: band 6 cm wide of dark red silk #8f2a2a with a silver-thread lattice and small silver studs, tied behind, two ends 45 cm long; in the middle of the brow the kirn, a silver-gilt cone #c9ab5a, 10 cm long, on a small crown-shaped foot, pointing forward and up",
+     "upper": [
+      "Coat of riveted iron mail #75736c with sleeves to the elbow, split before and behind, falling on horseback to a hand above the ankle, edge row of brass rings",
+      "Lion pelt #a87b43 with the dark mane #4a3422 lying round the shoulders like a collar, both forepaws with claws hanging on the chest, held by a square silver clasp 9 cm #c4c4bd; twelve small silver drops sewn along the lower edge",
+      "Under it a shirt of yellow silk #d2a640, seen at neck and forearms"
+     ],
+     "lower": [
+      "White cotton trousers #ddd3bd, only the ankle seen below the mail"
+     ],
+     "feet": "Thin slippers of red leather #8f3428 without heels, whole foot inside the stirrup",
+     "gear": [
+      "Round hide shield 60 cm on the left arm: blue-black velvet, silver plates in eight rays, long silver spike on the boss, strip of lion mane below",
+      "Copper helmet #a8623c with a crest of black horsehair and a silver star on the front, hanging from the saddle bow at the left"
+     ],
+     "weapon": "Pike 420 cm of light wood #9b7a4c, four-edged iron head 25 cm, iron butt spike, small swallow-tailed silk stripe half yellow half white below the head; carried upright from the right stirrup",
+     "other": [
+      "Small axe with a 70 cm handle stuck in the saddle girth under the right thigh",
+      "Straight broadsword in a red sheath under the left thigh"
+     ],
+     "fights": "Charges knee to knee with the pike under the arm, then uses the axe",
+     "moves": "rider",
+     "condition": "Oiled mail, polished silver for the entry; dust of the plain on the lower half, one torn quilt square",
+     "mount": {
+      "animal": "horse",
+      "colour": "black Dongola stallion #1f1b1a, 158 cm at the withers, broad white blaze #e6dfcf, four white stockings to the knee",
+      "tack": [
+       "Bridle of iron chain with a long curb bit, red wool tassel #a5322e under the chin",
+       "High Moorish saddle, front and back boards 25 cm high, covered with red goatskin #8a3b2a and rows of silver nails",
+       "Broad box-shaped brass stirrups #b08d4a holding the whole foot, short leathers",
+       "Breast collar with nine red and yellow wool tassels 16 cm long and small round bells; crupper with three more"
+      ],
+      "armour": "Brass plates on cheeks and face #b8924a, joined by rings, with an iron spike 13 cm on the forehead; quilted cotton cover from ears to tail and down to the knees, 3 cm thick, stitched in squares of 12 cm, undyed white #d9ccb0 and indigo blue #35455f like a chequer, edged red",
+      "mane": "hidden under the quilted neck cover, the forelock bound upright behind the spike",
+      "tail": "long, black, full, tied high with a red woollen band"
+     }
+    }
+   ]
+  },
+  "FC": {
+   "name": "Hotchkiss at Adwa",
+   "year": 1896,
+   "line": "Light enough for mules and quicker than the Italian batteries: Menelik's little Hotchkiss guns were dragged up the hills round Adwa by hand.",
+   "basis": "documented",
+   "known": "All accounts of Adwa (1 March 1896) name small quick-firing Hotchkiss guns beside Krupps and guns taken from the Egyptians in 1875-76; calibre mostly given as 37 mm, perhaps six pieces, longer in range than the Italian mountain guns. The gun shown is the common Hotchkiss light mountain gun of the reference picture, built by the Paris firm in 37 and 42 mm. The emperor's artillery was led by Bäjirond Balcha. Guess: which of the Hotchkiss patterns stood at Adwa, and the dress of the gunners, for whom no uniform is reported.",
+   "sources": [
+    "S. McLachlan, Armies of the Adowa Campaign 1896, 2011 (artillery)",
+    "Hotchkiss gun, photograph on the reference sheet",
+    "Wikipedia, Battle of Adwa (42 guns)"
+   ],
+   "machine": {
+    "type": "Hotchkiss light mountain gun, single barrel, breech-loading",
+    "size_m": [
+     2.3,
+     1.0,
+     0.95
+    ],
+    "shape": [
+     "Barrel: slim steel tube 1.19 m long, smooth and slightly tapering, no muzzle ring, rear third thicker and square at the breech",
+     "Breech block sliding out to the right, worked by a short curved lever with a ball end",
+     "Brass tangent sight on the right side of the breech, small blade foresight on the muzzle",
+     "Trunnions resting high in two flat steel cheeks that run back and join as a narrow trail, three round lightening holes in each",
+     "Elevating screw with a small four-armed brass hand wheel under the breech",
+     "Trail ends in an iron shoe with a ring and a wooden handspike 70 cm long",
+     "Two wooden wheels 0.92 m high, twelve slim spokes, iron tyre, bronze hub, set 0.85 m apart; a rope from each wheel to the trail checks the recoil",
+     "No shield. Beside the left wheel an open wooden mule box with twenty small shells, noses up, and the pack saddle lying upside down"
+    ],
+    "colours": [
+     "barrel dark blued steel #45474a",
+     "carriage French olive grey #6b6b55, worn to bare metal at the edges",
+     "wheels same grey, spokes chipped to wood #a3825a",
+     "brass #b08d4a",
+     "shell cases brass, iron shells #3f3d3a",
+     "box pine #a9895e"
+    ],
+    "marks": [
+     "Maker's plate on the left cheek",
+     "A strip of red-yellow-green cotton, 40 cm, knotted to the trail ring"
+    ],
+    "weapons": [
+     "37 mm rifled gun, shell and case loaded in one piece, about 12 aimed rounds a minute"
+    ],
+    "condition": "Four months on mule back: dents, dust in the grease, muzzle and breech clean and shining",
+    "crew": "gunner and loader, see figures",
+    "base": "Hotchkiss 1.65-inch / 37 mm light mountain gun"
+   },
+   "figures": [
+    {
+     "role": "gun layer",
+     "people": "Shewan Oromo",
+     "sex": "m",
+     "age": 30,
+     "build": "strong",
+     "skin": "#694630",
+     "face": "broad, one eye closed, tongue between the teeth",
+     "hair": "short, covered",
+     "beard": "moustache, short full beard",
+     "head": "White muslin head-cloth #ece6d8 wound tight, knot in the nape, ends 15 cm",
+     "upper": [
+      "Shirt of green silk #4d7a4a, knee-long, gift from the emperor's wardrobe, sleeves pushed up",
+      "Sleeveless waistcoat of black cloth #2a2826 edged with yellow braid #c9a13f, open",
+      "White shamma #e9e1cd with red border rolled round the waist"
+     ],
+     "lower": [
+      "White cotton trousers #ddd3bd, tight below the knee, knees brown from kneeling"
+     ],
+     "feet": "Barefoot",
+     "gear": [
+      "Leather pouch with friction tubes at the belt",
+      "Cotton rag over the shoulder, black with grease"
+     ],
+     "weapon": "Right hand on the breech lever, left on the elevating wheel",
+     "other": [
+      "Sabre with a D-guard in a red leather scabbard #8f3428 at the RIGHT hip, pushed behind him"
+     ],
+     "fights": "Kneels behind the breech, lays by sight, pulls the lanyard, jumps clear of the wheel",
+     "moves": "gun_crew",
+     "condition": "Silk dark with sweat, smoke on the face"
+    },
+    {
+     "role": "loader",
+     "people": "Shewan Amhara",
+     "sex": "m",
+     "age": 17,
+     "build": "boy",
+     "skin": "#785037",
+     "face": "eager, ears sticking out",
+     "hair": "cropped, one tuft left on the crown",
+     "beard": "none",
+     "head": "Bare",
+     "upper": [
+      "Short sleeveless cotton shirt #ddd3bd to the hip",
+      "Shamma #d8cdb6 crossed on the back, both ends tied on the chest, arms free"
+     ],
+     "lower": [
+      "Cotton shorts to the knee #cdbf9f"
+     ],
+     "feet": "Barefoot, bandage of red rag #a5322e round the left foot",
+     "gear": [
+      "Two shells with brass cases #b08d4a in the crook of the left arm"
+     ],
+     "weapon": "One shell held ready in the right hand",
+     "other": [],
+     "fights": "Runs bent low between mule box and breech",
+     "moves": "gun_crew",
+     "condition": "Dusty to the hips"
+    }
+   ]
+  },
+  "RA": {
+   "name": "Bäjirond Sharpshooter",
+   "year": 1896,
+   "line": "A rifle from the emperor's own treasury and a perch above the wells of Mekelle: in January 1896 nobody in the Italian fort drank without his leave.",
+   "basis": "extrapolated",
+   "known": "Bäjirond means royal treasurer, here Balcha Safo, who led the emperor's guns and gunners at the siege of Mekelle (December 1895 to January 1896), where the Ethiopians held the springs below the fort under rifle fire. A few Lebel rifles with smokeless powder were in the best hands. The black wool cape with a stiff point on the right shoulder, the white head-cloth and the crossed belts are in photographs of 1890-1900. Guess: that Balcha's marksmen carried the Lebel; the reference print shows the battle of Adwa only in general.",
+   "sources": [
+    "S. McLachlan, Armies of the Adowa Campaign 1896, 2011 (Lebel, siege of Mekelle)",
+    "R. Pankhurst, An Introduction to the History of the Ethiopian Army, 1967",
+    "Photographs of Shewan soldiers in capes, 1890-1905"
+   ],
+   "figures": [
+    {
+     "role": "marksman on a rock above the springs",
+     "people": "Gurage from Shewa",
+     "sex": "m",
+     "age": 29,
+     "build": "lean",
+     "skin": "#5f4130",
+     "face": "still, long jaw, crow's feet, a stem of grass between the teeth",
+     "hair": "short, covered",
+     "beard": "thin moustache, chin tuft",
+     "head": "White muslin head-cloth #ece6d8 drawn flat over the skull to the eyebrows, tied behind, two ends 25 cm",
+     "upper": [
+      "Bernos: cape of thick black wool #24211f, to the calf, collar 6 cm, closed on the chest with a black silk cord and two loops, over the RIGHT shoulder a stiff upright point 14 cm high, the mark of this cape; thrown back over the left arm so that the white shows",
+      "White cotton shirt #e6dfcf, knee-long",
+      "Narrow white shamma with red edge #a5322e wound round the waist"
+     ],
+     "lower": [
+      "White cotton trousers #ddd3bd, tight from knee to ankle"
+     ],
+     "feet": "Barefoot, toes gripping the rock",
+     "gear": [
+      "Two cartridge bandoliers of dark red leather #6e2f27 crossed on the chest, 30 loops each, slim brass 8 mm rounds #c09a55",
+      "Field glasses with brass tubes, taken from an Italian officer at Amba Alagi, on a cord",
+      "Water gourd 15 cm at the back"
+     ],
+     "weapon": "French Lebel rifle model 1886, 131 cm, dark walnut #4a3020, bright steel receiver #8d8a84, long thin barrel, rear sight leaf raised; lies in a fork of two stones; a strip of white cotton round the wrist of the stock",
+     "other": [
+      "Knife 30 cm at the RIGHT hip"
+     ],
+     "fights": "Lies or kneels, one shot and no smoke to betray him, waits a long time, changes the rock",
+     "moves": "sniper",
+     "condition": "Clean rifle, grey rock dust on elbows and cape, lips cracked by the cold night"
+    }
+   ]
+  },
+  "IR": {
+   "name": "Negus",
+   "year": 1885,
+   "line": "What if the treaty of 1884 had brought Emperor Yohannes a warship as well as free trade at Massawa: the turret ship once called Abyssinia, straight from Bombay.",
+   "basis": "what-if",
+   "known": "The Hewett treaty of June 1884 promised Yohannes IV free transit through Massawa; Italy took the port in 1885 and he never had a ship. The real ship is HMS Abyssinia (launched 1870 at Cubitt Town, breastwork monitor, harbour guard of Bombay until 1903), named after the campaign of 1868. Hull, turrets, guns and measures are hers; the white breastwork with the red shamma band, funnel rings, lions and crew are our design. The reference picture (USS Monitor) shows only a cousin with one turret.",
+   "sources": [
+    "HMS Abyssinia (1870), standard ship lists (Conway's All the World's Fighting Ships 1860-1905)",
+    "Engravings of HMS Abyssinia and her near-sister Magdala; hull of HMVS Cerberus, the same school of design",
+    "Hewett treaty, 3 June 1884"
+   ],
+   "machine": {
+    "type": "Breastwork monitor with two twin turrets",
+    "size_m": [
+     68.6,
+     12.8,
+     4.45
+    ],
+    "shape": [
+     "Upright plain stem without figurehead; main deck flat, wide and only about 1 m above the sea, awash in any swell",
+     "Broad iron deck plates, anchor on a sloping bed at the bow, capstan, low hatch covers, chain rails on thin stanchions",
+     "In the middle half of the ship the oval armoured breastwork, a riveted wall 2.4 m high with rounded ends, narrower than the hull",
+     "At each end of the breastwork a round turret 6.5 m across, showing about 2.5 m above the breastwork deck, vertical riveted plates, two oval gun ports side by side, flat top with a grating",
+     "Between the turrets a narrow deckhouse carrying the raised hurricane deck, which overhangs like a long table on thin posts",
+     "Forward on it the oval armoured conning tower with slits and an open steering bridge",
+     "One tall oval funnel amidships with a steam pipe, four cowl ventilators",
+     "One plain mast behind the funnel, 22 m, with a small round fighting top, no sails",
+     "Four boats in davits high on both sides of the hurricane deck, white canvas awnings on ridge ropes over both turrets as shade against the Red Sea sun",
+     "Rounded low stern with a flagstaff"
+    ],
+    "colours": [
+     "hull black #242220 with a yellow line 15 cm wide #c49a4a at the deck edge",
+     "breastwork and deckhouse white #ddd6c4",
+     "one red band 60 cm wide #a5322e along the upper edge of the breastwork, like the border of a shamma",
+     "turrets dark red-brown #6a3a30 with black gun muzzles",
+     "funnel buff #c39b62 with three rings red, yellow, green, 50 cm each",
+     "decks teak #a88a5e",
+     "bottom red oxide #7a2f28"
+    ],
+    "marks": [
+     "On each turret, between the ports, a gilded cast-iron lion walking left, 90 cm high",
+     "Name ንጉሥ in brass Amharic letters 40 cm high on the front of the deckhouse",
+     "At the masthead three separate long pennants, red, yellow, green, 7 m",
+     "At the stern the red flag with the yellow lion and white star of the old Gondar horse guard, 5 m"
+    ],
+    "weapons": [
+     "Four 10-inch (254 mm) 18-ton muzzle-loading rifled guns, two in each turret, short fat muzzles",
+     "Four Nordenfelt four-barrel 1-inch machine guns on the hurricane deck"
+    ],
+    "condition": "Fifteen years old but newly painted; rust weeps from the hawse holes and rivet lines, salt crust on the low deck",
+    "crew": "About twenty seen: seamen from Massawa in white cotton shirts and knee trousers with a red sash, barefoot, white skull caps; four gunners with bare chests at the turret; two officers in white shirts with red-banded shammas and black capes; an old Bombay engineer in blue serge at the ventilator",
+    "base": "Breastwork monitor HMS Abyssinia / Cerberus type"
+   }
+  },
+  "M2": {
+   "name": "Kitet Levy",
+   "year": 1895,
+   "line": "When the great drum beat the kitet, every house sent someone: this grandfather from cold Menz brought his spear, his sickle and a month of roasted barley.",
+   "basis": "texts",
+   "known": "Menelik's call to arms of 17 September 1895 told the strong to come with their strength and the weak with their prayers; the kitet was read in market places while war drums (negarit) were beaten, and one herald even stood on an upturned drum. The farmers of high, cold Menz wore dark blankets of their own sheep's wool, very unlike the white cotton elsewhere. Guess: the sheepskin cap and the combination of gear. The reference picture (a parade in 1936) shows Italian colonial troops and must not be used.",
+   "sources": [
+    "S. McLachlan, Armies of the Adowa Campaign 1896, 2011 (kitet, drums, provisions)",
+    "D. N. Levine, Wax and Gold, 1965 (life and wool of Menz)",
+    "R. Pankhurst, An Introduction to the History of the Ethiopian Army, 1967"
+   ],
+   "figures": [
+    {
+     "role": "old farmer of the last call",
+     "people": "Amhara of Menz",
+     "sex": "m",
+     "age": 62,
+     "build": "old",
+     "skin": "#6c4a35",
+     "face": "hollow cheeks, bright eyes, net of wrinkles, a missing lower tooth",
+     "hair": "white wool #d6d0c4, cut short",
+     "beard": "full short white beard #ddd8cc",
+     "head": "Low round cap of dark brown sheepskin, fleece outside #3a2c22",
+     "upper": [
+      "Banna: heavy blanket cloak of undyed dark brown wool #43332a, hairy surface, 2.6 x 1.7 m, with three cream stripes #cbbb98, each 3 cm, near both ends: laid over the left shoulder, under the right arm, pinned on the shoulder with a long iron thorn, to the middle of the calf",
+      "Below it a much-washed cotton shirt #cfc3a6 to the knee, both elbows darned"
+     ],
+     "lower": [
+      "Cotton trousers to the knee #bfb08e, frayed"
+     ],
+     "feet": "Barefoot, wide toes, heels like bark",
+     "gear": [
+      "Goat-leather bag #6b4a2e with a drawstring, 40 cm, full of roasted barley, on the back",
+      "Small horn #8a7a5c with red pepper and a gourd of butter at the belt",
+      "Toothed harvest sickle, 30 cm blade, stuck through the belt behind"
+     ],
+     "weapon": "His grandfather's spear, 215 cm: shaft black-brown from many hands #46301f, broad leaf blade 34 cm with a file-sharpened edge, iron ring and long butt spike",
+     "other": [
+      "Round shield 50 cm of hippopotamus hide #4d3a2c on the left arm, wavy rim, an old split closed with rawhide stitches"
+     ],
+     "with": "The negarit beside him: a war drum shaped like a kettle, 60 cm across and 50 cm high, hollowed from one block #6e4a2e, ox-hide head laced with zigzag thongs, a bent stick lying on it",
+     "fights": "Holds his ground behind the shield, short stabs from below",
+     "moves": "spear_shield",
+     "condition": "Fresh from the field: earth on the shins, burrs in the wool, blade newly ground"
+    }
+   ]
+  },
+  "IN": {
+   "name": "Kebur Zabagna",
+   "year": 1935,
+   "line": "The emperor's guard: Belgian drill, lion's mane and bare feet. At Maychew in 1936 its battalions made the last great attack.",
+   "basis": "documented",
+   "known": "Dress parade in Addis Ababa, 1935. The reference photograph shows Guard officers with peaked caps whose crown is covered with lion mane, a wide white band and epaulettes of lion mane; in the crowd behind them the men wear the same cap and the same shoulder manes. Belgian instructors trained the Guard from 1930; Eisenstaedt photographed the bare feet of the emperor's soldiers in 1935. Officers wore laced boots, gold cords and white gloves: not this man. Guess: colour of the band edging and the pattern of the pouches.",
+   "sources": [
+    "Photograph 'ETH Imperial guardsmen' (reference sheet; date on it is wrong, it is of the 1930s)",
+    "A. Eisenstaedt, A Soldier's Feet, Ethiopia, 1935",
+    "D. Nicolle, The Italian Invasion of Abyssinia 1935-36, Osprey 1997",
+    "List of Ethiopian weapons 1935-36 (FN Mauser models 1924 and 1930)"
+   ],
+   "figures": [
+    {
+     "role": "corporal of the Imperial Guard on parade",
+     "people": "Shewan of an Amhara and Oromo family, picked for his height",
+     "sex": "m",
+     "age": 25,
+     "build": "average",
+     "skin": "#6b4630",
+     "face": "long, serious, chin drawn in",
+     "hair": "cropped",
+     "beard": "thin trimmed moustache",
+     "head": "Stiff peaked cap 10 cm high, slightly wider at the top: khaki cloth, white band 5 cm #e9e3d4 with a thin red cord above and a green one below, black shining peak 6 cm #1f1d1b, black strap under the jaw; the whole crown covered with upright lion mane #a87b43, tips #4a3422, 12 cm long, swept backward; brass lion badge 4 cm in front",
+     "upper": [
+      "Tunic of khaki wool serge #8b7a52: stand-up collar 5 cm, seven brass buttons in front, two pleated breast pockets with scalloped flaps, two large pockets on the skirt, length to the fork, two narrow yellow stripes of a corporal above each cuff",
+      "On both shoulders thick crescent rolls of lion mane #a87b43, 10 cm high, 22 cm long, hanging over the sleeve top: the outline of the unit",
+      "Edge of the collar piped with a thin twisted cord, green #3f7a3a, yellow #d9a928 and red #b8322c"
+     ],
+     "lower": [
+      "Khaki breeches #857450, moderately full at the thigh",
+      "Khaki cloth puttees #93835d from knee to ankle, wound outward, tied below the knee"
+     ],
+     "feet": "Barefoot, dark dusty feet below the neat puttees",
+     "gear": [
+      "Waist belt of brown leather #6e4728, 5 cm, two rows of holes, brass frame buckle",
+      "Two triple cartridge pouches of brown leather, Belgian pattern, one each side of the buckle",
+      "Leather strap from the right shoulder to the belt",
+      "Bayonet 38 cm in a black steel scabbard on a brown frog"
+     ],
+     "weapon": "FN Mauser short rifle model 1930, 7.92 mm, 110 cm, light walnut stock #7a4f30, two bands, blued steel #3a3c40, brown leather sling; bayonet fixed on parade",
+     "other": [
+      "Small gold ring in the right ear, sign of a hunter of big game"
+     ],
+     "fights": "Drilled volley and rapid fire kneeling, then the bayonet",
+     "moves": "line",
+     "condition": "Brushed and polished; only the feet show the red dust #a3674a of the parade field"
+    }
+   ]
+  },
+  "AT": {
+   "name": "Oerlikon Team",
+   "year": 1936,
+   "line": "A handful of Swiss 20 mm guns was nearly all Ethiopia had against an air force; near his field headquarters the emperor himself manned one during a raid.",
+   "basis": "texts",
+   "known": "March 1936, rocks below the emperor's cave headquarters near Korem. Lists of 1935 give Oerlikon 20 mm guns to the northern armies and the Guard, and the emperor is reported to have served an anti-aircraft gun during a bombing raid. The gun could also pierce the thin plates of the small Italian CV 33 tanks. Shown is the Oerlikon S on its tripod field mount, the type sold abroad in the 1930s. Guess: which mount came to Ethiopia, and the exact dress of the crew, put together from photographs of Guardsmen and of the emperor's household men. The reference picture is a ship's gun of 1942 on a pedestal: right barrel and magazine family, wrong mount.",
+   "sources": [
+    "Wikipedia, Ethiopian order of battle in the Second Italo-Ethiopian War (Oerlikon guns)",
+    "G. L. Steer, Caesar in Abyssinia, 1936",
+    "D. Nicolle, The Italian Invasion of Abyssinia 1935-36, Osprey 1997"
+   ],
+   "machine": {
+    "type": "20 mm Oerlikon S automatic cannon on tripod field mount",
+    "size_m": [
+     2.4,
+     1.7,
+     1.5
+    ],
+    "shape": [
+     "Barrel 1.40 m, thin and smooth, slightly thicker muzzle; its rear third hidden in a round two-part spring casing as thick as an arm",
+     "Receiver: plain rectangular steel box 60 cm long with a cocking hook below",
+     "Curved box magazine for 15 rounds standing upright on the receiver, leather carrying strap",
+     "Two padded half-ring shoulder rests and two grips with the trigger at the rear end",
+     "Ring sight 18 cm across on a post above the magazine, bead at the front",
+     "Pivot head on a short column, raised for firing at aircraft, with a clamp lever",
+     "Three tubular legs spread wide, each with a flat spade foot; one leg wedged with stones",
+     "Two light spoked wheels with solid rubber tyres, 60 cm high, taken off and leaning on a boulder; towing handle beside them",
+     "Two open wooden boxes with four spare magazines each, a scatter of empty brass cases"
+    ],
+    "colours": [
+     "gun steel blue-black #34363a",
+     "mount field grey-green #5f6650 with bright scratches",
+     "shoulder pads brown leather #6e4728",
+     "wheels #5f6650, tyres #2b2927",
+     "boxes pine #a3835a",
+     "cases brass #b08d4a"
+    ],
+    "marks": [
+     "Maker's plate on the receiver, serial number stamped",
+     "No emblem"
+    ],
+    "weapons": [
+     "20 x 110 mm cannon, 280 rounds a minute, tracer and armour-piercing shell"
+    ],
+    "condition": "Oiled inside, dust outside, paint worn from the leg tubes by three months on mule and lorry",
+    "crew": "gunner and loader, see figures",
+    "base": "Oerlikon 20 mm S, field mount of the 1930s"
+   },
+   "figures": [
+    {
+     "role": "gunner of the Imperial Guard",
+     "people": "Oromo from Shewa",
+     "sex": "m",
+     "age": 28,
+     "build": "strong",
+     "skin": "#5f3f2c",
+     "face": "looking up, jaw tight, white squint lines round the eyes",
+     "hair": "cropped",
+     "beard": "clean-shaven",
+     "head": "Khaki peaked field cap #83734c, soft crown, black peak, small brass lion; round dust goggles with brown leather sides pushed up above the peak",
+     "upper": [
+      "Double-breasted greatcoat of olive-brown wool #5f5637, to the knee, two rows of five brass buttons, collar turned up, sleeves rolled once; hangs open below the belt",
+      "Khaki tunic #8b7a52 with stand-up collar underneath"
+     ],
+     "lower": [
+      "Khaki breeches #857450, puttees #93835d"
+     ],
+     "feet": "Barefoot on the rock",
+     "gear": [
+      "Brown leather belt with one double pouch",
+      "Oil can on a hook at the belt"
+     ],
+     "weapon": "Leans with both shoulders into the rests of the Oerlikon, right hand on the trigger grip",
+     "other": [],
+     "fights": "Swings with his whole body, short bursts of three",
+     "moves": "gun_crew",
+     "condition": "Unshaven dawn after a bombing: ash on the coat, burnt hole in the skirt"
+    },
+    {
+     "role": "loader from the emperor's household men",
+     "people": "Amhara of Shewa",
+     "sex": "m",
+     "age": 35,
+     "build": "average",
+     "skin": "#7a5238",
+     "face": "round, moustache, mouth open calling the direction",
+     "hair": "short under the cloth",
+     "beard": "moustache and full short beard",
+     "head": "White muslin head-cloth #ece6d8, knot behind",
+     "upper": [
+      "White cotton shirt #e6dfcf to the knee",
+      "Cape (bernos) of dark blue wool #26304a with stiff right shoulder point, thrown back, lining of the collar red #8f2a2a",
+      "Cartridge belt of brown leather #5f3d27 over the shirt, 30 loops with fat brass 11 mm rounds #b08d4a"
+     ],
+     "lower": [
+      "White trousers #ddd3bd, tight below the knee"
+     ],
+     "feet": "Barefoot",
+     "gear": [
+      "Rifle slung on the back: old Gras carbine, 118 cm",
+      "Sabre in a red scabbard #8f3428 at the RIGHT hip"
+     ],
+     "weapon": "Full 15-round magazine #34363a in both hands, lifted toward the gun",
+     "other": [],
+     "fights": "Pulls the empty magazine off, sets the new one, points at the aircraft",
+     "moves": "gun_crew",
+     "condition": "White cloth yellow with smoke, hem dusty"
+    }
+   ]
+  },
+  "TK": {
+   "name": "Fiat 3000 of the Negus",
+   "year": 1928,
+   "line": "In September 1928 this little tank rolled up to the palace mausoleum and a coup against Ras Tafari was over; a month later he was crowned Negus.",
+   "basis": "documented",
+   "known": "Ethiopia bought three or four Fiat 3000 model 1921 between 1925 and 1930; one stood in Ras Tafari's forces when the palace guard rose in Addis Ababa in September 1928. These early tanks had two machine guns; the tank in the reference picture is the later model B with a 37 mm gun, so copy hull and tracks from it but not the gun. No good photograph of Ethiopian markings was found: the lion and the numeral on the turret, the pennant and the crewman's scarf are our guess.",
+   "sources": [
+    "Wikipedia, 1928 Ethiopian coup attempt",
+    "Tanks Encyclopedia, Fiat 3000",
+    "Wikipedia, List of Second Italo-Ethiopian War weapons of Ethiopia (four model 1921)"
+   ],
+   "machine": {
+    "type": "Fiat 3000 model 1921 light tank",
+    "size_m": [
+     4.29,
+     1.67,
+     2.19
+    ],
+    "shape": [
+     "Two large front idler wheels rising above the bow, solid discs with a riveted rim, tracks climbing steeply in front",
+     "Narrow riveted bow between them: sloped plate with a two-leaf driver's door and a vision slit, tow hooks below, one round headlamp on the left",
+     "Track frames with a long top rail, five chutes that let the mud fall out, small road wheels hidden behind a plate",
+     "Track links 25 cm wide with one flat rib each; toothed drive sprocket with spokes low at the rear",
+     "Turret behind the driver, riveted, eight-sided and slightly tapering, double door at the back, low mushroom ventilator on top",
+     "Gun mount in the turret front: two 6.5 mm machine-gun barrels side by side in one rectangular block, 12 cm apart",
+     "Long sloping engine deck with louvres, silencer on the right, starting crank behind",
+     "Tail skid of bent plates and tubes to cross ditches, with a tool roll and a coil of rope tied on"
+    ],
+    "colours": [
+     "Italian grey-green #6b7060, chalky and sun-bleached on top #7d8170",
+     "tracks brown steel #5a4a3c with red-brown mud #7a4a34",
+     "rivets and edges rubbed to metal #6f6c66",
+     "crowned lion on the turret yellow #d9b04a"
+    ],
+    "marks": [
+     "On each side of the turret a hand-painted crowned lion walking left, 32 cm long, yellow",
+     "On the turret door a white numeral 1, 25 cm",
+     "Tricolour pennant green-yellow-red, 60 x 40 cm, on a thin rod at the tail"
+    ],
+    "weapons": [
+     "Two SIA 6.5 mm machine guns side by side, 120 cartridge clips inside"
+    ],
+    "condition": "Three years old, run a few hours a month: paint dull, exhaust brown with rust, rainy-season mud up to the track rail",
+    "crew": "commander in the open turret, driver hidden behind the slit",
+    "base": "Fiat 3000 (Italian Renault FT type)"
+   },
+   "figures": [
+    {
+     "role": "commander and gunner in the turret",
+     "people": "Amhara from Harar",
+     "sex": "m",
+     "age": 24,
+     "build": "lean",
+     "skin": "#785037",
+     "face": "narrow, excited, oil on the cheek",
+     "hair": "cropped",
+     "beard": "thin moustache",
+     "head": "Brown leather crash helmet #6a4229 with a padded ring round the brow and ear flaps, strap open",
+     "upper": [
+      "Khaki drill jacket #9a8a5f with four brass buttons and turn-down collar",
+      "White cotton scarf (netela) #ece6d8 with a narrow red edge #a5322e, wound twice round the neck, one end over the shoulder"
+     ],
+     "lower": [
+      "Khaki breeches #857450 (hidden)"
+     ],
+     "feet": "Barefoot (hidden)",
+     "gear": [
+      "Whistle on a cord",
+      "Mauser pistol in a wooden holster on a strap at the right side"
+     ],
+     "weapon": "One hand on the open turret door, the other pointing forward",
+     "other": [],
+     "fights": "Ducks inside and swings the turret with his shoulder",
+     "moves": "gun_crew",
+     "condition": "Sweat, oil and rust stains on the drill"
+    }
+   ]
+  },
+  "AR": {
+   "name": "Kagnew Battery",
+   "year": 1953,
+   "line": "Far from any sun: gunners of the Imperial Guard's Kagnew Battalion in the Korean winter, beside the howitzer that covered their patrols.",
+   "basis": "extrapolated",
+   "known": "The Kagnew battalions served with the US 32nd Infantry, 7th Division, 1951-53, in American clothing and with American arms; the third arrived in April 1953, the second spent the winter of 1952-53 on the hills west of Chorwon. They were infantry with mortars and recoilless rifles and had no howitzer battery: the 105 mm guns behind them were American. An Ethiopian crew trained at such a gun is our extension (at home the Guard later had the same howitzer). On arrival they wore British battledress and pale sun helmets with the tricolour cockade; the helmet hanging on the shield remembers that. The painted gun name is a guess.",
+   "sources": [
+    "K. Skordiles, Kagnew: The Story of the Ethiopian Fighters in Korea, 1954",
+    "D. Abebe, The Emperor's Own, 2019",
+    "militarysunhelmets.com, Ethiopian Sun Helmets in the Korean War, 2020 (photographs)",
+    "US Army technical manual for the 105 mm howitzer M2A1"
+   ],
+   "machine": {
+    "type": "105 mm howitzer M2A1 on carriage M2A2",
+    "size_m": [
+     5.9,
+     3.6,
+     1.6
+    ],
+    "shape": [
+     "Short thick barrel, 2.3 m, plain muzzle without brake, raised to 40 degrees",
+     "Recoil cylinder above and long recoil sleigh below the barrel, bright piston rods",
+     "Heavy square breech ring with sideways sliding block and handle on the right",
+     "Two-part shield of flat sloping plates, left and right of the barrel, top flaps folded down, notch for the sight on the left",
+     "Panoramic telescope and brass hand wheels on the left, elevating wheel on both sides",
+     "Two pneumatic combat tyres 9.00-20 with chevron tread on steel disc wheels",
+     "Two box-section trails spread at 60 degrees, folding spades hammered into the frozen earth, lifting handles",
+     "Horseshoe wall of sandbags two high, white with snow, behind it stacked black shell tubes and an open crate",
+     "Camouflage net with white rags on four poles at one side, rolled back for firing"
+    ],
+    "colours": [
+     "olive drab #4b4c34, frost-dulled",
+     "steel rods #8d8f8c",
+     "tyres #2a2a28",
+     "shells olive with yellow lettering #c9a53a, brass cases #b08d4a",
+     "sandbags #8a7c5e under snow #e8eaea",
+     "red oxide on the spade edges #7a3f2c"
+    ],
+    "marks": [
+     "Name ቃኘው (Kagnew) painted by hand in pale yellow #d8c27a on the left side of the barrel, letters 14 cm high",
+     "White US registration number small on the trail, no national star on the shield",
+     "On the right shield edge hangs a pale sun helmet #ddd2b4 with a round green-yellow-red cockade 4 cm on its right side"
+    ],
+    "weapons": [
+     "105 mm howitzer, range about 11 km, two to four rounds a minute"
+    ],
+    "condition": "In position for weeks: soot at the muzzle, ice in the wheel wells, paint worn off the trail handles",
+    "crew": "gunner and loader, see figures",
+    "base": "105 mm howitzer M2A1 / M101"
+   },
+   "figures": [
+    {
+     "role": "gunner at the lanyard",
+     "people": "Amhara, Imperial Guard",
+     "sex": "m",
+     "age": 26,
+     "build": "average",
+     "skin": "#6b4630",
+     "face": "breath in clouds, frost on the brows, a grin",
+     "hair": "cropped",
+     "beard": "clean-shaven",
+     "head": "Pile cap of olive cloth #5a5a40 with grey-brown artificial fur #7a6a52 on the turned-up front and the ear flaps, flaps down; small brass lion badge in the fur",
+     "upper": [
+      "Long hooded parka M1951, olive green #55583d, to the knee, fur-edged hood on the back, drawstring at the waist, front half unzipped",
+      "Khaki wool shirt and a thick undyed white wool scarf #ddd6c2 from home, one end hanging out",
+      "Black mitten shells with wool inners #2b2a28"
+     ],
+     "lower": [
+      "Olive field trousers #55573c over wool trousers, tied at the ankle"
+     ],
+     "feet": "Bulky black insulated rubber boots #2a2927 (the so-called Mickey Mouse boots), snow to the ankle",
+     "gear": [
+      "Pistol belt with first-aid pouch and canteen"
+     ],
+     "weapon": "Lanyard in the right hand, body turned away",
+     "other": [
+      "On the left upper arm the red-and-black hourglass patch of the 7th Division and a curved green tab with ETHIOPIA in yellow"
+     ],
+     "fights": "Pulls the lanyard, opens the breech, steam and smoke",
+     "moves": "gun_crew",
+     "condition": "Greasy cuffs, snow on the knees"
+    },
+    {
+     "role": "loader",
+     "people": "Oromo, Imperial Guard",
+     "sex": "m",
+     "age": 21,
+     "build": "strong",
+     "skin": "#54392a",
+     "face": "wide, concentrated, scarf over the chin",
+     "hair": "cropped",
+     "beard": "none",
+     "head": "M1 steel helmet #4d5038 without cover over a knitted olive cap, chin strap hooked up at the back",
+     "upper": [
+      "Field jacket M1951 #5c5e42 with a pile liner showing grey-brown at the collar, elbows muddy",
+      "Knitted olive scarf #6b6a48"
+     ],
+     "lower": [
+      "Snow over-trousers of white cotton #e2e3de, smeared, over the field trousers"
+     ],
+     "feet": "Shoepacs: brown leather legs #5b3c28 on black rubber feet",
+     "gear": [
+      "Wool gloves with leather palms #7a5a3a"
+     ],
+     "weapon": "105 mm shell with brass case, 79 cm long, 18 kg, on both forearms",
+     "other": [
+      "7th Division patch and ETHIOPIA tab on the left arm"
+     ],
+     "fights": "Swings the shell to the breech and rams it with the fist",
+     "moves": "gun_crew",
+     "condition": "Steaming, one glove finger burnt"
+    }
+   ]
+  },
+  "BB": {
+   "name": "Menelik",
+   "year": 1932,
+   "line": "What if the ships Ras Tafari could see at Stockholm in 1924 had come home with him: a Swedish-built coast battleship under the lion of Menelik.",
+   "basis": "what-if",
+   "known": "Ras Tafari toured Europe in 1924, Stockholm included, and later asked Sweden for officers to train his cadets. Ethiopia had no coast and no navy. The real ship is the Swedish Sverige class, here as HSwMS Drottning Victoria about 1930 with two upright funnels and tripod mast: small enough for a small state, with real battleship guns. Paint, crest, bands and names are ours. The reference picture shows the Italian Dante Alighieri, a much larger ship.",
+   "sources": [
+    "Sverige-class coastal defence ships: Conway's All the World's Fighting Ships 1906-1921",
+    "The Autobiography of Emperor Haile Selassie I (journey of 1924, Swedish officers of 1934)"
+   ],
+   "machine": {
+    "type": "Coastal battleship of the Swedish Sverige class",
+    "size_m": [
+     120.9,
+     18.6,
+     6.5
+    ],
+    "shape": [
+     "Rounded ice-breaking bow without ram, high forecastle deck, two anchors each side",
+     "Forward main turret: large, low, rounded gun-house with two long 28 cm guns",
+     "Behind and above it a smaller twin turret with two 15 cm guns",
+     "Round armoured conning tower, on it the stepped bridge with a rangefinder arm, behind it a strong tripod mast with fire-control top and yard",
+     "Two equal upright oval funnels close together with caps, searchlight platforms between them, boats on both sides under two crane posts",
+     "Along each side amidships three small single 15 cm turrets on the upper deck, set in shallow recesses",
+     "Aft bridge with a second conning tower and a light pole mast with gaff",
+     "Break of deck, then on the lower quarterdeck the aft main turret with two 28 cm guns",
+     "Short rounded stern with a carved and gilded lion shield and a stern walk rail"
+    ],
+    "colours": [
+     "hull and upperworks light stone grey #a9a898",
+     "turret roofs and decks between the houses dark grey #5a5d5c",
+     "main decks teak #b0935f",
+     "waterline black #26241f",
+     "bottom red-brown #7a2f28",
+     "on both funnels three bands 90 cm wide, green #3f7a3a, yellow #d9a928, red #a5322e",
+     "gilding #c9a13f"
+    ],
+    "marks": [
+     "Bow ornament on both sides: gilded crowned lion walking forward on a dark green oval, 2.4 m",
+     "Name ምኒልክ on the stern in brass Amharic letters 60 cm high, below it MENELIK",
+     "At the gaff the green-yellow-red flag with the golden lion",
+     "A step-pattern frieze as on Aksumite walls, cream #e2d3ab, 40 cm high, painted round the conning tower"
+    ],
+    "weapons": [
+     "Four 283 mm Bofors guns in two twin turrets",
+     "Eight 152 mm guns: one twin turret forward, six single turrets at the sides",
+     "Four single 75 mm anti-aircraft guns on the superstructure beside the funnels"
+    ],
+    "condition": "Spotless for the review at Massawa: awnings half rigged, brass bright, a little soot behind the funnels",
+    "crew": "About twenty-five seen: sailors in white tropical shirts and trousers with a green-yellow-red cap ribbon, some barefoot; two Swedish instructors in white caps on the bridge; a guard of six men with lion-mane caps at the gangway",
+    "base": "Sverige-class coastal battleship (HSwMS Drottning Victoria about 1930)"
+   }
+  },
+  "SU": {
+   "name": "Lalibela",
+   "year": 1943,
+   "line": "What if the prize had stayed in the Red Sea: Galileo Galilei, captured off Aden in 1940, sails again as Lalibela from free Massawa.",
+   "basis": "what-if",
+   "known": "The Italian submarine Galileo Galilei of the Massawa flotilla was really captured by HMS Moonstone on 19 June 1940 and used by the Royal Navy as a training boat (P 711). Idea: after the liberation of 1941 the British hand her over to the emperor. Hull, guns and measures are hers; the reference picture shows her on the slip in 1934. Name, band and colours are ours. The band copies the stepped beam-end pattern of old Aksumite and Lalibela walls as architecture only: no crosses.",
+   "sources": [
+    "Archimede-class submarine, standard ship lists (Conway's 1922-1946)",
+    "Photograph of the launch of Galileo Galilei, 1934 (reference sheet)",
+    "Royal Navy reports on the capture, June 1940"
+   ],
+   "machine": {
+    "type": "Italian Archimede-class ocean submarine",
+    "size_m": [
+     70.5,
+     6.9,
+     4.1
+    ],
+    "shape": [
+     "High sharp bow, raked and slightly hollow, with two torpedo doors a side showing in calm water and an anchor recess",
+     "Long narrow casing deck with rows of drain slots, wooden slats down the middle, folding rails",
+     "Bulging saddle tanks along the middle two thirds of each side, rounded like cushions, top just above water",
+     "100 mm deck gun forward of the tower on a round platform, barrel fore-and-aft",
+     "Large long conning tower, rounded in front, with a closed glazed steering shelter, three windows, and a higher step behind",
+     "Two periscope standards of unequal height, a direction-finder ring, a jackstay to the bow and one to the stern",
+     "Open platform at the rear of the tower with two 13.2 mm machine guns on pillar mounts",
+     "Second 100 mm gun aft of the tower on a lower platform",
+     "Stern falling to a low flat tail, propeller guards and the top of the rudder awash"
+    ],
+    "colours": [
+     "hull and tower pale sand grey #a8a48f",
+     "deck slats dark grey #4c4d49",
+     "saddle tanks stained with rust #8a5a3c",
+     "waterline black #26241f",
+     "tower band tufa red #9c5040 with cream steps #e2d3ab"
+    ],
+    "marks": [
+     "Band 80 cm high round the foot of the tower: a row of square beam ends and recessed steps in cream on red",
+     "ላሊበላ in cream Amharic letters 60 cm high on both sides of the tower, below it LALIBELA 25 cm",
+     "Small green-yellow-red flag with the lion on the staff behind the tower",
+     "Brass plate with a walking lion under the steering windows"
+    ],
+    "weapons": [
+     "Eight 533 mm torpedo tubes, four at the bow and four at the stern",
+     "Two 100 mm deck guns",
+     "Two 13.2 mm machine guns on the tower"
+    ],
+    "condition": "Nine years old, twice repaired: dented casing forward, patched splinter holes on the tower from 1940, salt streaks",
+    "crew": "Six seen: a commander in khaki with a white cap at the periscope, a British chief petty officer, two look-outs in white shirts and shorts, two men with bare feet at the forward gun, one with a white cotton scarf against the sun",
+    "base": "Archimede-class submarine (Galileo Galilei)"
+   }
+  },
+  "BI": {
+   "name": "Potez 25 of Ethiopia",
+   "year": 1935,
+   "line": "Nesre Makonnen, Eagle of Makonnen: one of a handful of Potez biplanes on which the empire's first pilots learned to fly from the race course of Addis Ababa.",
+   "basis": "documented",
+   "known": "The first Potez 25 reached Addis Ababa on 18 August 1929, flown by Andre Maillet; the machines bore names: 1 Nesre Tafari, 2 Nesre Asfa Wossen, 3 Nesre Makonnen, with white numerals. Early state: a lion and an inscription on the fuselage and no stripes. Late state, shown here: lion and inscription painted out, rudder with equal horizontal stripes green, yellow, red; never mix the two. Nesre Tafari crashed in January 1934, so number 3 is built. Guess: the dark green paint (usual for French export Potez), the engine version and the small tricolour bars under the wings, which other Ethiopian aircraft carried.",
+   "sources": [
+    "Flags of the World, Ethiopia: aircraft marking (Insignia magazine)",
+    "Azur-FRROM decal sheet 03 and Blue Rider sheets for Ethiopian Potez 25 (names and numerals)",
+    "Potez 25 in the Musee de l'Air (reference sheet)"
+   ],
+   "machine": {
+    "type": "Potez 25 A2 two-seat reconnaissance and light bomber biplane",
+    "size_m": [
+     9.1,
+     14.1,
+     3.6
+    ],
+    "shape": [
+     "Two-blade wooden propeller with small metal spinner plate, directly behind it a round honeycomb radiator that fills the blunt nose",
+     "Engine cowling of metal panels with rows of louvres; three rows of cylinders, the middle row under a long hump, short exhaust stubs along both sides",
+     "Upper wing much longer and deeper than the lower one, slight sweep, rounded tips, ailerons on the upper wing only",
+     "One wide-spaced N-shaped strut on each side, leaning outward, and four short struts over the fuselage; few crossed wires",
+     "Two open cockpits close together, small windscreen in front; ring mount for twin machine guns round the rear one",
+     "Slab-sided fabric fuselage narrowing to the tail, footsteps and a lacing line on the left side",
+     "Large rounded fin and rudder, tailplane braced by two struts each side",
+     "Tall undercarriage of two separate N-legs, big wheels with disc covers, no axle between them; wooden tail skid",
+     "Racks for small bombs under the lower wing"
+    ],
+    "colours": [
+     "fabric dark green #4d5640, faded on top #636a50",
+     "engine panels bare metal #a3a49e, oil streaks behind the exhausts #2f2c28",
+     "rudder stripes green #3f7a3a, yellow #d9a928, red #b8322c from the top",
+     "propeller varnished wood #7a4f2c with brass tip edges",
+     "struts grey #7b7f7a",
+     "wheel discs green with a red ring"
+    ],
+    "marks": [
+     "White numeral 3, 90 cm high, on both fuselage sides behind the rear cockpit",
+     "Under each lower wing tip a rectangle of three equal bars green, yellow, red, 120 x 60 cm",
+     "Maker's name POTEZ 25 in small white letters at the foot of the fin"
+    ],
+    "weapons": [
+     "Twin 7.7 mm Lewis guns on the rear ring",
+     "One fixed 7.7 mm Vickers gun beside the engine",
+     "Up to four 50 kg bombs, usually none"
+    ],
+    "condition": "Six years old, often patched: lighter green fabric squares on wing and flank, dust of Jan Meda field in every seam",
+    "crew": "Pilot in brown leather coat, helmet and goggles with a white scarf; behind him an Ethiopian observer in khaki tunic and leather helmet, one hand on the gun ring",
+    "base": "Potez 25"
+   }
+  },
+  "M3": {
+   "name": "Arbegnoch",
+   "year": 1938,
+   "line": "Many swore not to cut their hair until the country was free. For five years the patriots held the gorges of Gojjam and Shewa with captured guns.",
+   "basis": "documented",
+   "known": "Photographs of Ethiopian patriots of 1936-41: hair and beard grown into a huge ball, crossed cartridge belts, white home-spun shirt and trousers, shamma, pieces of Italian clothing, bare feet; arms mostly taken from the enemy. The reference picture (Passo Uarieu) shows Italian soldiers and not patriots: do not copy it. Guess: the exact mixture on this man; every Italian badge is torn off.",
+   "sources": [
+    "R. Pankhurst, The Ethiopian Patriots, 1936-41, Ethiopia Observer",
+    "Photographs of patriots in the Imperial War Museum, 1941",
+    "A. Sbacchi, Legacy of Bitterness, 1997",
+    "List of Ethiopian weapons 1935-36 (captured Carcano, Breda, Beretta)"
+   ],
+   "figures": [
+    {
+     "role": "patriot of the Blue Nile gorge",
+     "people": "Amhara of Gojjam",
+     "sex": "m",
+     "age": 37,
+     "build": "wiry",
+     "skin": "#5e3f2d",
+     "face": "burning eyes in a small face between hair and beard, deep furrows, a healed splinter scar on the left cheek",
+     "hair": "uncut for two years: a dense dark ball standing 20 cm out all round #1f1915, brownish at the outside #4a3426, bits of straw in it",
+     "beard": "bushy full beard down to the collar bone, a few grey threads",
+     "head": "Bare: the hair is his headdress; a wooden comb with four long teeth stuck in at the right",
+     "upper": [
+      "White cotton shirt #d8cdb6 to the knee, smoke-grey at the hem, side slits, the right shoulder patched with sacking #a08d66",
+      "Over it an Italian khaki drill jacket #9a8a62 (sahariana), sleeves cut off at the elbow, darker spots where the badges were",
+      "Shamma #cfc3a6 with a dark red edge #8c2f2a, rolled like a rope from the left shoulder to the right hip"
+     ],
+     "lower": [
+      "Tight white cotton trousers #cfc3a6, mud to the knee, strips of bark cloth wound round the shins"
+     ],
+     "feet": "Barefoot, red clay #8f4a32 to the ankle",
+     "gear": [
+      "Two crossed bandoliers over the jacket: one home-made of dark goatskin #4a3324 with 40 loops of slim 6.5 mm rounds, one Italian of grey-green cloth #6b7060 with six flat clip pockets",
+      "Italian leather belt pouch pair #7a5a3a in front",
+      "Two small bright red Italian hand grenades #b8261f with brass lever, hooked on the bandolier: his colour accent",
+      "Captured aluminium water bottle in a grey-green cloth cover"
+     ],
+     "weapon": "Carcano cavalry carbine model 1891, 92 cm, folding bayonet under the barrel opened, short walnut stock #6a452c, sling of plaited hide",
+     "other": [
+      "Shotel on the RIGHT side in a black mended scabbard #2b2521",
+      "Cow horn 30 cm on a cord at the left, to call the band"
+     ],
+     "fights": "Ambush from above: fires a clip, throws a grenade, runs in with the bayonet",
+     "moves": "rifle",
+     "condition": "Two years in caves and gorges: thin, everything smoked, mended and wet, but the bolt of the carbine shines"
+    }
+   ]
+  },
+  "MG": {
+   "name": "Hotchkiss of the Guard",
+   "year": 1936,
+   "line": "Strip after strip: the Guard's machine-gun company at Maychew, 31 March 1936, in sun helmets and bare feet on a freezing mountain morning.",
+   "basis": "documented",
+   "known": "Battle of Maychew, 31 March 1936, 2400 m high, attack before dawn; the Guard had a machine-gun company and Hotchkiss model 1914 guns are in all lists. Sun helmets of Wolseley shape with a red-yellow-green cockade on the right side were used from the 1930s. The reference picture shows the small Benet-Mercie of 1909 and is wrong for this gun. Guess: helmet colour, rolled blankets and the mix of headgear in the crew.",
+   "sources": [
+    "Wikipedia, Battle of Maychew and List of Second Italo-Ethiopian War weapons of Ethiopia",
+    "militarysunhelmets.com, Haile Selassie I and the Wolseley Helmet, 2012",
+    "French manual for the Hotchkiss model 1914",
+    "D. Nicolle, The Italian Invasion of Abyssinia 1935-36, Osprey 1997"
+   ],
+   "machine": {
+    "type": "Hotchkiss model 1914 machine gun on tripod model 1916",
+    "size_m": [
+     1.45,
+     0.9,
+     1.0
+    ],
+    "shape": [
+     "Air-cooled barrel with five thick ring-shaped cooling fins at its rear third, plain and thin in front, small blade sight",
+     "Round gas tube below the barrel with a ribbed regulator at its front end",
+     "Flat rectangular receiver with a feed opening on the left and a slot on the right",
+     "Pistol grip of brass with a curved trigger, small brass shoulder plate behind",
+     "Feed strip of sheet metal for 24 rounds, half pushed in from the left, an empty one falling out at the right",
+     "Tripod with one long rear leg carrying a round seat and two short front legs with claw feet, brass elevating wheel",
+     "Two open wooden ammunition boxes with strips in rows, wet cloth and oil can on the lid"
+    ],
+    "colours": [
+     "gun steel #3b3d40, cooling rings burnt straw and blue #6a5a48",
+     "brass grip and wheel #b08d4a",
+     "tripod grey-green #6a7056",
+     "boxes #7d6a48 with white lettering",
+     "cartridges brass #c09a55 with copper points"
+    ],
+    "marks": [
+     "Maker's inscription on the receiver",
+     "On the ammunition boxes a stencilled white walking lion, 10 cm"
+    ],
+    "weapons": [
+     "8 mm machine gun, about 450 rounds a minute"
+    ],
+    "condition": "Hot from an hour of fire: steam from the wet cloth, brass cases in a heap",
+    "crew": "gunner and loader, see figures",
+    "base": "Hotchkiss model 1914 machine gun"
+   },
+   "figures": [
+    {
+     "role": "gunner, sergeant of the Guard",
+     "people": "Oromo of Shewa",
+     "sex": "m",
+     "age": 29,
+     "build": "strong",
+     "skin": "#5c3d2b",
+     "face": "square, calm, eyes along the sight",
+     "hair": "cropped",
+     "beard": "moustache",
+     "head": "Sun helmet of Wolseley shape, pale khaki #c9ba94, wide brim, khaki cloth band in four folds, brass lion badge 5 cm in front, on the right side a round cockade 4 cm red outside, yellow, green centre; strap under the chin",
+     "upper": [
+      "Khaki wool tunic #8b7a52 with stand-up collar, four pockets, seven brass buttons, three yellow stripes above the cuffs",
+      "Rolled grey-brown blanket #7a6f5c over the left shoulder, tied at the right hip"
+     ],
+     "lower": [
+      "Khaki breeches #857450",
+      "Khaki puttees #93835d, dew-dark"
+     ],
+     "feet": "Barefoot, toes dug into the turf, pale dust on the soles",
+     "gear": [
+      "Brown leather belt with a revolver holster at the right"
+     ],
+     "weapon": "Sits on the rear seat of the tripod, right hand on the brass pistol grip, left on the elevating wheel",
+     "other": [],
+     "fights": "Bursts of eight, taps the gun sideways",
+     "moves": "mgun",
+     "condition": "Powder streaks on the cheek, dust on the helmet, one knee torn"
+    },
+    {
+     "role": "loader",
+     "people": "Amhara of Shewa",
+     "sex": "m",
+     "age": 19,
+     "build": "lean",
+     "skin": "#7a5238",
+     "face": "young, teeth clenched, breath visible",
+     "hair": "cropped",
+     "beard": "none",
+     "head": "Khaki side cap #83734c, worn on the right ear, small brass lion; below it a strip of white cotton bandage with a brown stain",
+     "upper": [
+      "Khaki tunic #8b7a52, two buttons open",
+      "White shamma #e0d6bf with a red edge #a5322e wrapped round chest and neck against the cold, ends tucked into the belt"
+     ],
+     "lower": [
+      "Khaki breeches #857450, puttees half unwound on the left"
+     ],
+     "feet": "Barefoot",
+     "gear": [
+      "Two leather cartridge pouches",
+      "Canvas bag #8a7c5a with spare strips"
+     ],
+     "weapon": "Feed strip with 24 rounds in both hands, held level at the left side of the gun; his Mauser lies behind him",
+     "other": [],
+     "fights": "Lies on his left hip, pushes the strips in, slaps the gunner's shoulder at the last one",
+     "moves": "gun_crew",
+     "condition": "Dew-wet, grass stains, fingers black"
+    }
+   ]
+  },
+  "SO": {
+   "name": "Kagnew Veteran",
+   "year": 1953,
+   "line": "The Kagnew men went out at night, left no comrade behind and, it is said, never lost a prisoner: the quiet specialists of no man's land in Korea.",
+   "basis": "documented",
+   "known": "US Army photograph of 1953 with two men of the Kagnew Battalion (reference sheet): steel helmet, zipped armoured vest over the field shirt, M2 carbine with two long magazines taped together, hand grenade on the chest, pistol holster on the right, laced brown boots. Third Kagnew Battalion with the US 7th Division near Pork Chop Hill, May 1953. Hourglass patch of the division is certain, the curved ETHIOPIA tab is usual for the contingent. Guess: burnt cork, the mesh on the helmet, the small lion badge and the colours, for the picture is black and white.",
+   "sources": [
+    "US Army photograph 'Ethiopian Soldiers Korean War', 1953 (reference sheet)",
+    "K. Skordiles, Kagnew, 1954",
+    "D. Abebe, The Emperor's Own, 2019",
+    "US Army Center of Military History, accounts of Ethiopian patrols (S. L. A. Marshall, Pork Chop Hill, 1956)"
+   ],
+   "figures": [
+    {
+     "role": "leader of a night patrol",
+     "people": "Amhara, Imperial Guard",
+     "sex": "m",
+     "age": 27,
+     "build": "wiry",
+     "skin": "#5f402d",
+     "face": "high cheekbones, watchful smile, burnt cork in broad strokes on brow and nose",
+     "hair": "cropped",
+     "beard": "thin black moustache",
+     "head": "M1 steel helmet #4d5038, dull and scratched, covered with a small-mesh net #5b5a40 with a few strips of brown burlap, chin strap fastened",
+     "upper": [
+      "Armoured vest M1952 of olive nylon #5a5b43, sleeveless, to the waist, front zip under a flap, thick smooth plates, laces at both sides, two flat pockets with snap flaps; a brass lion badge 3 cm pinned on the left pocket flap",
+      "Field jacket M1951 #63644a below it, collar up, cuffs buttoned",
+      "Two fragmentation grenades #4a4e36 hung by their levers high on the vest, yellow ring at the neck"
+     ],
+     "lower": [
+      "Olive cotton field trousers #5d5c42 with cargo pockets tied down by a bootlace round each thigh so that nothing rustles",
+      "Trousers bloused over the boots, wet and black to the knee"
+     ],
+     "feet": "Laced combat boots of russet leather #5b3a26, blackened with soot",
+     "gear": [
+      "Webbing pistol belt #7a7550 with two carbine magazine pouches, field dressing, canteen in its cover",
+      "Pistol M1911 in a brown leather holster #5a3a26 at the right hip",
+      "Coil of white marking tape and wire cutters at the back of the belt",
+      "Small torch with a red lens hanging from the vest"
+     ],
+     "weapon": "M2 carbine, 90 cm, walnut stock dulled with mud #5a4028, two curved 30-round magazines taped head to tail, sling removed",
+     "other": [
+      "Left upper arm: red-and-black hourglass patch of the 7th Division, above it a green curved tab ETHIOPIA in yellow letters #d9b84a: his only bright colour",
+      "Trench knife M3 on the left calf"
+     ],
+     "fights": "Crawls, listens, a grenade first, then short bursts from the hip; the last man counts everybody back in",
+     "moves": "rifle",
+     "condition": "Back at dawn from the valley: mud, one torn sleeve, dried rain on the vest, very tired eyes"
+    }
+   ]
+  },
+  "HE": {
+   "name": "Alouette of the Emperor",
+   "year": 1966,
+   "line": "A French mountain helicopter for an emperor with a mountain empire: it reached in minutes what a mule train reached in days.",
+   "basis": "extrapolated",
+   "known": "Six SA 316 Alouette III came from France in the middle of the 1960s; the roundel of the Imperial Air Force and the stripes are documented. The reference picture is the smaller Alouette II of another country: the open lattice tail there is wrong here, the Alouette III has a closed tail boom. No picture of the emperor's own machine was found, so the festive paint in white and dark green with a gold line, the lion on the door and the number are our guess; the military machines were probably plain olive.",
+   "sources": [
+    "ACIG.org, history of the Ethiopian Air Force (six SA 316 from France, middle of the 1960s)",
+    "Flags of the World, Ethiopia: aircraft marking",
+    "Sud Aviation, drawings of the SE 3160 Alouette III"
+   ],
+   "machine": {
+    "type": "Sud Aviation SE 3160 / SA 316B Alouette III",
+    "size_m": [
+     10.0,
+     11.0,
+     3.0
+    ],
+    "shape": [
+     "Rounded cabin like a drop, wide glazed nose of curved panels with thin frames, glass down to the feet",
+     "Large sliding door on each side, front door with a drop-shaped window; seven seats in two rows",
+     "Three-wheel fixed undercarriage: nose wheel on a thin leg, two main wheels on outrigger tubes with shock struts",
+     "Uncovered turbine lying on the cabin roof behind the rotor mast: round air intakes, pipes, short exhaust pipe pointing backward and up",
+     "Three-blade main rotor, 11 m across, with visible hinges and thin stay rods between the blade roots",
+     "Closed conical tail boom, smooth, round in section",
+     "Small horizontal tailplane with two oval end plates",
+     "Three-blade tail rotor on the right side with a thin hoop as guard below",
+     "Rescue winch arm above the left door, folding step below the right door"
+    ],
+    "colours": [
+     "upper half and roof ivory white #e9e4d6",
+     "belly, tail boom and end plates dark green #2f4b36",
+     "dividing line gold-yellow 8 cm #c9a13f",
+     "engine bare metal #8f908b with burnt brown exhaust #6a5038",
+     "rotor blades grey #5f6462 with yellow tips",
+     "seats red leather #7a2a28"
+    ],
+    "marks": [
+     "Roundel 60 cm on both sides of the tail boom: green ring, yellow ring, red centre with a yellow six-pointed star with three long rays",
+     "On the sliding doors a golden crowned lion walking forward, 45 cm",
+     "Three equal stripes green, yellow, red on the oval end plates",
+     "White number 803 on the boom, ETHIOPIA and ኢትዮጵያ in small white letters below the rotor mast"
+    ],
+    "weapons": [
+     "None on the emperor's machine; the game may show rockets from a light rack of six tubes on each side, olive"
+    ],
+    "condition": "Washed for a state visit, red highland dust only on wheels, belly and lower glass",
+    "crew": "Pilot in a pale grey flying suit with a white helmet, beside him an aide of the Guard in khaki with a peaked cap; rear seats empty",
+    "base": "Alouette III (SE 3160 / SA 316)"
+   }
+  },
+  "DD": {
+   "name": "HMIES Ethiopia",
+   "year": 1966,
+   "line": "A seaplane tender from Lake Washington became the flagship at Massawa: school of the young navy's officers and host of the emperor's Navy Days.",
+   "basis": "documented",
+   "known": "Ex USS Orca (AVP-49), Barnegat class, lent by the United States in January 1962, pennant A 01, flagship and training ship until 1991. A photograph taken off San Francisco in December 1961 shows her as modified for the transfer; the wartime dazzle paint of the reference picture was long gone and two of its three visible 5-inch guns had been removed. Ship lists of the 1970s give one 5-inch gun and five 40 mm guns. The naval ensign was a British-style blue ensign with the Ethiopian flag. Guess: position of the 40 mm mounts, the awning and the Amharic name at the stern.",
+   "sources": [
+    "US Navy history and Naval Historical Center photographs of USS Orca (AVP-49), 1944-61",
+    "Jane's Fighting Ships, 1970s, Ethiopia",
+    "Flags of the World / Wikipedia: War ensign of Ethiopia 1955-1974"
+   ],
+   "machine": {
+    "type": "Barnegat-class small seaplane tender used as flagship and training frigate",
+    "size_m": [
+     94.7,
+     12.5,
+     4.1
+    ],
+    "shape": [
+     "Raked flared bow with one long forecastle deck that runs back over two thirds of the ship, anchor high on each side",
+     "One closed 5-inch gun-house on the forecastle, square with rounded corners, barrel 4.8 m; behind it an empty round platform",
+     "Tall block of bridge decks, four levels, open wing platforms, a director tower with a small dish on top",
+     "Slim tripod-braced mast with a flat rectangular lattice radar, a yard with signal halyards and a short topmast",
+     "One upright narrow funnel with a flat cap directly behind the mast",
+     "Long deckhouse with two motor launches in davits on each side and life-raft drums",
+     "Raised gun platform aft with a four-barrelled 40 mm mount in a waist-high tub, one single 40 mm forward of it on the centre line",
+     "Break of deck, then a low open quarterdeck that once served seaplanes, with a lattice boom crane on the right side",
+     "Square-cut stern with rounded corners, ensign staff"
+    ],
+    "colours": [
+     "hull and upperworks light navy grey #9aa2a2",
+     "decks dark grey #4c5254",
+     "funnel cap and mast top black #26282a",
+     "waterline black, bottom red-brown #7a2f28",
+     "awning white canvas #e6e2d6",
+     "boats white with a varnished rail"
+    ],
+    "marks": [
+     "A 01 on both bows in white letters 2 m high with a black shadow",
+     "On the funnel sides a round badge 1.4 m: dark blue disc, golden walking lion over two white waves",
+     "ኢትዮጵያ and ETHIOPIA in raised letters across the stern",
+     "At the stern the blue ensign with the green-yellow-red lion flag in the upper corner next to the staff"
+    ],
+    "weapons": [
+     "One 5-inch (127 mm) 38-calibre gun forward",
+     "Five 40 mm Bofors: one quadruple, one single mount"
+    ],
+    "condition": "Twenty-two years old and polished by cadets: smooth thick paint, faint rust lines under the anchors, bright brass bell",
+    "crew": "About twenty seen: cadets in white cotton sailor suits and round white caps along the rail, an officer in white shorts and long white stockings on the bridge wing, a Guard sentry in khaki at the ladder",
+    "base": "Barnegat-class seaplane tender (USS Orca, AVP-49)"
+   }
+  },
+  "CR": {
+   "name": "Axum",
+   "year": 1958,
+   "line": "What if the emperor's Fireflies had gone to sea: Ethiopia really flew these naval fighters, only the ship was missing.",
+   "basis": "what-if",
+   "known": "In 1951 and 1954 the Imperial Air Force received more than twenty Fairey Firefly naval fighters, from Britain and from the Canadian fleet, serials from 601; since 1952 the empire had the coast of Eritrea, and since 1955 a navy. Idea: a laid-up British light fleet carrier of the Colossus class, the ship these aircraft were made for and which several small navies bought, comes to Massawa. The reference picture shows the unfinished Italian Aquila. Livery, badge and names are ours; the aircraft and their markings are real, their paint is assumed to be as delivered.",
+   "sources": [
+    "ACIG.org, history of the Ethiopian Air Force (Fireflies, serials 601-619)",
+    "Colossus class: Conway's All the World's Fighting Ships 1947-1995",
+    "Stela and stepped walls of Aksum (motif of badge and frieze)"
+   ],
+   "machine": {
+    "type": "British Colossus-class light fleet carrier",
+    "size_m": [
+     211.8,
+     24.4,
+     7.1
+    ],
+    "shape": [
+     "Straight rectangular flight deck 210 m long, rounded down at the stern, square front edge carried on posts above an open bow with two anchors",
+     "One catapult track on the left of the bow, two square lifts on the centre line, ten arrester wires across the after half",
+     "Island on the right side a little forward of the middle: long narrow house, open bridge, funnel leaning outward in its middle, tripod mast with radar dishes in front of the funnel, light pole mast behind",
+     "Gun tubs and crew galleries hanging along both deck edges, nets below them, folded radio masts",
+     "Tall plain hull side with a row of large rolled-shutter openings, boats in recesses under the deck, two rubbing strakes",
+     "Open quarterdeck under the round-down with the ship's bell and awning rails",
+     "On deck: six Fairey Fireflies with folded wings in two rows aft, one with spread wings on the catapult; one yellow tractor and a crane",
+     "Firefly: long nose with a deep chin radiator, elliptic wings, pilot over the wing edge and an observer in a separate rear cockpit"
+    ],
+    "colours": [
+     "hull light grey #a3a9a6",
+     "flight deck dark grey-green #4a5250 with worn wheel tracks #5f6663, white centre dashes",
+     "island grey with white bridge front #ddd9cc",
+     "funnel top black, below it three bands green #3f7a3a, yellow #d9a928, red #a5322e",
+     "bottom red-brown #7a2f28",
+     "Fireflies dark sea grey #4c545a above, pale sky green #b3bfa2 below"
+    ],
+    "marks": [
+     "White letters AX, 9 m high, at the after end of the deck",
+     "Pennant A 02 on the island in white with black shadow",
+     "አክሱም and AXUM on the stern in brass",
+     "Badge on the island front: grey carved stela with false windows on a blue disc in a gold rope ring, 2 m",
+     "Blue ensign with the green-yellow-red lion flag at the mast",
+     "Fireflies: imperial roundel green, yellow, red with the yellow star, rudder striped green, yellow, red, black numbers 601 to 607"
+    ],
+    "weapons": [
+     "Four fourfold 2-pounder pom-pom mounts in round tubs, two before and behind the island, two on the left deck edge",
+     "Eight single 40 mm Bofors in edge tubs",
+     "About twenty-five Fireflies"
+    ],
+    "condition": "Fresh from a refit: new paint, only the arrester wires and the catapult end greasy and scorched",
+    "crew": "Deck men in khaki shorts with coloured jackets, green, yellow and red by duty, and cloth caps; a landing officer with two yellow paddles; officers in white on the island",
+    "base": "Colossus-class light fleet carrier; aircraft Fairey Firefly FR.1"
+   }
+  },
+  "FI": {
+   "name": "Saab B17 of Ethiopia",
+   "year": 1950,
+   "line": "Count von Rosen brought them from Sweden from 1947 on: rugged dive bombers in which the emperor's young air force learned its trade.",
+   "basis": "documented",
+   "known": "Forty-six or forty-seven Saab B 17A went to Ethiopia from November 1947 and stayed in use into the 1960s; a photograph of 13 January 1950 at Harar Meda shows the emperor on the wing of number 316. Roundel of 1946 and rudder stripes are documented. No colour picture was found: the olive green and blue-grey are the Swedish delivery finish, as on the preserved aircraft of the reference picture (Swedish crowns and code must go). Guess: yellow spinner and lion on the cowling.",
+   "sources": [
+    "airhistory.net, Saab B 17A 316, Harar Meda, 13 January 1950",
+    "ACIG.org, history of the Ethiopian Air Force (46 delivered)",
+    "Flags of the World, Ethiopia: aircraft marking",
+    "Saab B17-20, photograph on the reference sheet"
+   ],
+   "machine": {
+    "type": "Saab B 17A two-seat dive bomber",
+    "size_m": [
+     9.8,
+     13.7,
+     4.0
+    ],
+    "shape": [
+     "Short round cowling for a 14-cylinder Twin Wasp radial, ring of cooling flaps behind it, three-blade propeller with a pointed spinner",
+     "Long greenhouse canopy with many frames over pilot and rear gunner, sitting back to back, aerial mast leaning forward behind the pilot",
+     "Straight tapered wings with rounded tips, set low, slight upward bend outside the undercarriage",
+     "Under each wing a long boat-shaped fairing into which the wheel leg folds backward; its big door plates stand across the wind as dive brakes when lowered",
+     "Smooth oval metal fuselage with a shallow bomb recess below and a fork that swings the bomb clear of the propeller",
+     "Tall rounded fin with a short fillet, tailplane set low on the fuselage, small tail wheel",
+     "Racks for four light bombs under each wing, gun muzzle in each wing edge"
+    ],
+    "colours": [
+     "upper sides dark olive green #494d37, a little chalky",
+     "undersides light blue-grey #93a3a8",
+     "spinner yellow #d9a928",
+     "exhaust stains brown-black #2d2925",
+     "canopy frames olive",
+     "wheel wells bare metal #9b9d98"
+    ],
+    "marks": [
+     "Roundels 90 cm above and below both wings and on the fuselage: green ring, yellow ring, red centre with yellow six-pointed star, three rays longer",
+     "Rudder in three equal horizontal stripes green #3f7a3a, yellow, red #b8322c",
+     "White number 316, 60 cm high, behind the fuselage roundel",
+     "Small golden lion on a dark shield on the left cowling side"
+    ],
+    "weapons": [
+     "Two 13.2 mm machine guns in the wings",
+     "One 8 mm machine gun at the rear seat",
+     "One 500 kg bomb in the recess, eight 50 kg bombs under the wings"
+    ],
+    "condition": "Third year in Africa: sun-faded top, red dust along the belly, bright metal at the wing walk",
+    "crew": "Pilot in a pale flying suit with leather helmet, a young Ethiopian; gunner behind him facing aft",
+    "base": "Saab B 17A"
+   }
+  },
+  "BM": {
+   "name": "Canberra of Ethiopia",
+   "year": 1968,
+   "line": "Four second-hand Canberras from Britain gave Addis Ababa the longest reach in the Horn of Africa.",
+   "basis": "documented",
+   "known": "Four former RAF Canberra B.2 were overhauled as B.52 and delivered in 1968 with the numbers 351 (ex WH638), 352 (ex WK104), 353 (ex WJ971) and 354 (ex WD990); crews trained with the RAF in the same year. Roundel and stripes are documented for the Imperial Air Force. The camouflage could not be confirmed: dark green and dark sea grey over light grey is what the maker and the RAF used in 1968. The pylons under the wings and the lion are our guess. The reference picture is an RAF trainer in one plain blue-grey colour.",
+   "sources": [
+    "ACIG.org, history of the Ethiopian Air Force (numbers 351-354 and former RAF serials)",
+    "PPRuNe, Training Ethiopian Canberra pilots at RAF Manby and Bassingbourn",
+    "Flags of the World, Ethiopia: aircraft marking"
+   ],
+   "machine": {
+    "type": "English Electric Canberra B.52 (refurbished B.2)",
+    "size_m": [
+     19.96,
+     19.51,
+     4.75
+    ],
+    "shape": [
+     "Round fuselage like a cigar, glazed bomb-aimer's nose cone with one flat window",
+     "Large fixed one-piece bubble canopy on the centre line; the pilot sits under its left half, two navigators sit hidden in the dark cabin behind him",
+     "Very broad short wings, straight in the middle part and strongly tapered outside, rounded tips",
+     "One slim round jet engine pod in the middle of each wing, pointed bullet in the intake, long tail pipe behind the wing",
+     "Wing-tip fuel tanks like long drops",
+     "Bomb bay with two long doors below, landing light under the left wing",
+     "Tailplane set low with upward bend, one broad fin with a swept front edge and a cut-off top",
+     "Undercarriage with twin nose wheels and single main wheels"
+    ],
+    "colours": [
+     "upper sides in large wavy fields dark green #3f4c3a and dark sea grey #575c60",
+     "undersides light grey #aab0ae",
+     "nose cone frames and radio panels matt black #232527",
+     "jet pipes burnt metal #7a6a58",
+     "tip tanks grey-green like the wing"
+    ],
+    "marks": [
+     "Roundels on the wings, 1.2 m, and on the rear fuselage, 75 cm: green, yellow, red with yellow six-pointed star",
+     "On the fin a rectangle of three horizontal stripes green #3f7a3a, yellow #d9a928, red #b8322c, 90 x 60 cm",
+     "White number 351 on the rear fuselage, 45 cm",
+     "Under the cockpit on the left a small golden crowned lion"
+    ],
+    "weapons": [
+     "Six 1000-pound bombs in the bay",
+     "One pylon under each outer wing for a 1000-pound bomb or a rocket pod"
+    ],
+    "condition": "Newly overhauled: even satin paint, exhaust soot on the pods, dust on the wheels",
+    "crew": "Pilot under the canopy in white helmet, face mask and pale blue suit",
+    "base": "English Electric Canberra B.2"
+   }
+  }
+ }
+}

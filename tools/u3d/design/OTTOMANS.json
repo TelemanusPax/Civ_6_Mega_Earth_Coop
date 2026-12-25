@@ -1,0 +1,1750 @@
+{
+ "civ": "OTTOMANS",
+ "style": {
+  "colours": [
+   "Ottoman flag red #b3242a",
+   "madder felt red #9c2f26",
+   "crimson silk #a83250",
+   "saffron yellow silk #d8b13a",
+   "indigo cotton #35507a",
+   "lacivert (navy broadcloth) #232b45",
+   "Iznik turquoise #2f7f82",
+   "gilt copper (tombak) #c9993a",
+   "white felt #ece6d8",
+   "black lambskin #1c1a19",
+   "Ottoman khaki 1909-18 #857b58",
+   "Republic khaki wool #7d6f4e",
+   "maroon beret #5b1a27",
+   "olive drab #4b4a2f"
+  ],
+  "emblems": [
+   "until about 1790: one or three plain white or gold crescents on red, no star",
+   "1793-1844: crescent with an eight-pointed star, from 1844: crescent with a five-pointed star, white on red",
+   "tughra (the sultan's cipher) cast or engraved on guns and gilt on ships' sterns until 1922",
+   "arms of 1882 (trophy of flags under a turban) in brass on the Hamidiye fur cap",
+   "aircraft 1915-18: black square with white edge; 1923-72: red square with white edge, tail red with white crescent and star; from 1972: red-white-red roundel",
+   "çintamani: three balls and paired wavy stripes"
+  ],
+  "faces": "15th-16th century household troops (solaks, gunners) come mostly from Balkan Christian families: fair to olive skin #d0a07c to #bb8660, brown, reddish or grey hair, head shaved under the cap but for one long lock on the crown, moustache; only veterans and solaks wear a full beard. Azaps, akıncıs, sipahis: Turks of Anatolia and Rumelia, #b9855c to #c89468, black hair. 19th century: cropped hair, strong moustache, elderly reservists with full beard; Albanian, Kurdish and Circassian faces differ. 1914-18: sunburnt #a9744c, clipped or drooping moustache. Republic: privates clean-shaven with cropped heads #c08e68. Ages 19 to 46.",
+  "ground": {
+   "default": "dry",
+   "SC": "grass",
+   "PS": "stone",
+   "BO": "mud",
+   "M1": "stone",
+   "LI": "sand",
+   "CV": "dry",
+   "CU": "dry",
+   "FC": "dry",
+   "RA": "grass",
+   "M2": "snow",
+   "IN": "dry",
+   "AT": "grass",
+   "TK": "dry",
+   "AR": "dry",
+   "M3": "stone",
+   "MG": "sand",
+   "SO": "stone",
+   "CA": "sea",
+   "FR": "sea",
+   "IR": "sea",
+   "BB": "sea",
+   "SU": "sea",
+   "DD": "sea",
+   "CR": "sea",
+   "BI": "air",
+   "FI": "air",
+   "BM": "air",
+   "HE": "air"
+  },
+  "patterns": "Silk and velvet: until about 1550 ogival lattice, split-leaf (rumi) and lotus (hatayi) scrolls, cloud bands, çintamani; tulip, carnation, hyacinth and rose only after that. Gilding and engraving: rumi (split leaf) and hatayi (lotus) scrolls. Shields: spirals of cane wound with coloured silk. 19th-century jackets: arabesques of black, red or gold braid. Kilims: stepped medallions in red, indigo, black, ivory. Zeybek scarves: tiny needle-lace flowers (oya). Lettering in Arabic script and eastern digits until November 1928, Latin capitals afterwards.",
+  "avoid": "Fez as uniform before 1828; star beside the crescent before the 1790s, five-pointed star before 1844; red squares in the World War, black squares in the Republic, red-white roundels before 1972. No Koran verses, no names of God or caliphs, no Zulfikar sword, no hand on flags, armour or hulls: use plain crescents and scrollwork, script only as an unreadable relief. No captives, severed heads or burning villages with akıncı, bashi-bazouk or Hamidiye. No jewelled turbans on common men, no cartoon scimitars. The crosses on the stand-in galley (CA) belong to the Knights of Malta, the swastika on the stand-in He 111 to the Luftwaffe: never copy them."
+ },
+ "units": {
+  "SC": {
+   "name": "Akıncı",
+   "year": 1529,
+   "line": "Unpaid border riders who lived on what they took. In 1529, while Vienna was besieged, akıncı bands of the Mihaloğlu swept as far as the river Enns.",
+   "basis": "documented",
+   "known": "Akıncı beys in the Süleymanname (1558, our picture) wear armour, silk and plumed turbans. Common raiders appear in Nuremberg woodcuts of 1529-30 with plain coat, bow, sabre and light lance. Red caps marked troops outside the Sultan's household, white caps the household. The eagle wing and the wolf skin are borrowed from the deli, the daredevils of the same border beys, drawn by Nicolas de Nicolay at Edirne in 1551. Colours of the coat are a guess. He is shown dismounted because the scout goes on foot.",
+   "sources": [
+    "Süleymanname, Topkapı Palace Library H.1517 (1558)",
+    "Nicolas de Nicolay, Navigations et peregrinations orientales (1568), plate of the 'Delly'",
+    "Broadsheets by Erhard Schoen and Niklas Stoer, Nuremberg 1529-30",
+    "Codex Vindobonensis 8626 (c. 1590)"
+   ],
+   "figures": [
+    {
+     "role": "akıncı scout, dismounted",
+     "people": "Turk of Rumelia, from Plevna",
+     "sex": "m",
+     "age": 28,
+     "build": "wiry",
+     "skin": "#bd8860",
+     "face": "narrow, hooked nose, deep-set dark eyes, old sabre scar over the left eyebrow",
+     "hair": "shaven, one long black lock hidden under the cap",
+     "beard": "long black moustache with hanging ends, three days of stubble",
+     "head": "Tall soft cap (kızıl börk) of madder felt #9c2f26, 26 cm, tip folded back; a narrow white cotton turban #e6dfce wound three times round the lower edge; on the left a brass socket with five brown eagle feathers #5b4a3a, 30 cm, raked back",
+     "upper": [
+      "Shirt of raw linen #d2c7ac, narrow standing neck",
+      "Quilted coat (dolama) of indigo cotton #35507a to mid-thigh, seven braid loops and knots of red wool down to the waist, long tight sleeves, front corners tucked up into the sash so that the ochre lining #b98536 shows",
+      "Grey wolf skin #8b8274 over the left shoulder, forepaws knotted on the breast, tail hanging behind",
+      "Wide madder wool sash #8f3a2a"
+     ],
+     "lower": [
+      "Full trousers (şalvar) of undyed brown wool #75603f, stuffed into the boots"
+     ],
+     "feet": "Knee-high soft boots of ochre goat leather #b98a45, pointed toe, flat sole without a raised heel, small U-shaped iron plate #5f5c57 under the heel, short iron prick spurs",
+     "gear": [
+      "On the back a round cane shield (kalkan), 58 cm, wound in rings of crimson, straw and black thread, iron boss #6d6a64; nailed to its face a spread eagle wing 50 cm long that stands up behind the right shoulder",
+      "Red leather quiver on the right hip with 24 reed arrows, grey fletching; empty bow case on the left",
+      "Coil of black horsehair rope for river crossings, small leather bag with flint and dried meat"
+     ],
+     "weapon": "Turkish composite bow, 112 cm strung, dark lacquered back #2b211b, horn belly, in the left hand with two spare arrows",
+     "other": [
+      "Sabre (kılıç) with 80 cm blade widened at the tip, black shagreen scabbard with iron mounts, hung edge down on the left",
+      "Straight knife in the sash"
+     ],
+     "fights": "Runs bent low, stops, shoots two quick arrows, then draws the sabre",
+     "moves": "bow",
+     "condition": "Weeks in the saddle: dust on the shoulders, horse grease inside the thighs, coat bleached at the seams"
+    }
+   ],
+   "with": "His horse, if there is room: small dark-bay Rumelian gelding #4a2f20, 140 cm, plain saddle with high wooden pommel, faded red felt cloth, tail tied in a knot, reins over the scout's arm. Leave it out rather than make it stiff."
+  },
+  "PS": {
+   "name": "Solak Guard",
+   "year": 1574,
+   "line": "Solak means left-handed: the archers on the Sultan's right drew with the other hand so as never to turn their backs on him, and waded rivers at his stirrup.",
+   "basis": "documented",
+   "known": "Solak: Lambert de Vos painted two of them in Istanbul in 1574 (our picture): cap, plume, bow, tucked-up coat and colours are copied from it. The four solak companies (60th to 63rd of the janissaries, 400 men) walked round the Sultan's horse together with the peyks, runners with gilt caps who carried gilt axes and halberds; Nicolay (1551) describes them and Istanbul museums keep later caps and halberds. So the pike of this pair is a peyk. Quiver, halberd ornament and the peyk's cloth pattern are chosen from objects of the same time.",
+   "sources": [
+    "Lambert de Vos, Bremen State and University Library, ms. Or. 9, fol. 34r (1574)",
+    "Nicolas de Nicolay, Navigations (1568), chapters on the solaks and peyks",
+    "Hünername miniatures by Nakkaş Osman (1584-88), Topkapı Palace",
+    "Gilt copper peyk caps and halberds, Topkapı Palace Museum and Askeri Müze, Istanbul"
+   ],
+   "figures": [
+    {
+     "role": "pike: peyk, halberdier of the Sultan's escort",
+     "people": "Persian in the palace service (Nicolay says the peyks came from Persia)",
+     "sex": "m",
+     "age": 24,
+     "build": "lean",
+     "skin": "#c99c78",
+     "face": "long, straight nose, dark brown eyes, a runner's hollow cheeks",
+     "hair": "black, shaven under the cap",
+     "beard": "thin black moustache",
+     "head": "Cap of gilt copper (tombak) #c9993a, 24 cm, steep cone with rounded top, chased with overlapping scales, crimson felt lining showing 1 cm at the rim; in the front socket an upright tuft of black heron feathers #211d1c, 28 cm",
+     "upper": [
+      "White linen shirt #efe9dc",
+      "Under-coat with long tight sleeves of green silk #3f7a5a, tiny buttons from elbow to wrist",
+      "Short-sleeved knee-length coat of crimson silk #9b2536 woven with gold çintamani #c89a3f (three balls and two wavy stripes, repeat 18 cm), eight gold buttons to the waist, both front corners tucked into the girdle"
+     ],
+     "lower": [
+      "Tight crimson hose-trousers (çakşır) #8d2430"
+     ],
+     "feet": "Low yellow goat-leather shoes #cfa04a with pointed toes and iron-shod heels",
+     "gear": [
+      "Girdle of linked gilt plates 6 cm wide with a dagger, walrus-ivory hilt #e0d3b4, gilt scabbard",
+      "Folded white kerchief hanging from the girdle"
+     ],
+     "weapon": "Gilt halberd, 215 cm: half-moon axe blade 24 cm wide pierced with leaf scrolls, back hook, 32 cm four-edged spike; shaft wound with crimson velvet and studded with gilt nails, red and gold silk tassel below the head",
+     "other": [],
+     "fights": "Holds the haft low, stabs, then hooks and chops",
+     "moves": "pike",
+     "condition": "Parade-clean, hem splashed with road dust"
+    },
+    {
+     "role": "shot: solak archer",
+     "people": "Bosnian, old janissary",
+     "sex": "m",
+     "age": 42,
+     "build": "strong",
+     "skin": "#d3a381",
+     "face": "broad and calm, deep lines beside the mouth",
+     "hair": "shaven under the cap",
+     "beard": "full red-brown beard #8a5230, 8 cm, combed, with moustache",
+     "head": "Tall cap (üsküf), 38 cm: gold-embroidered band #cf9a34, 17 cm high, above it white felt #ece6d8 pressed into a saddle-shaped crest with the back higher; gilt socket in front with a fan of white heron plumes 34 cm tall and 20 cm wide at the top, and a small curl of black feathers beside it",
+     "upper": [
+      "Shirt of white gauze #f0ebdf, so long that it shows below the coat to mid-calf",
+      "Under-coat with long tight sleeves of crimson silk #a83250",
+      "Sleeveless-looking satin coat (kaftan) of saffron yellow #d8b13a to the knee, ten small buttons to the waist, its long empty sleeves hanging down behind; front corners turned up into the belt, crimson lining showing"
+     ],
+     "lower": [
+      "Crimson silk trousers #b03340, narrow from knee to ankle"
+     ],
+     "feet": "Low slip-on shoes of sky-blue leather #3b78a0, pointed toe, flat iron-shod heel, cut below the ankle bone; the narrow red trouser legs run into them",
+     "gear": [
+      "Crimson silk sash with a short straight dagger",
+      "Flat quiver of red velvet with gilt rosettes on the right hip, 20 arrows with white swan feathers #e9e4d8"
+     ],
+     "weapon": "Turkish composite bow, 112 cm strung, black lacquered back with gold leaf scrolls #1f1a17, horn belly #7b6a4a, red silk grip; held in the left hand, horn ring on the right thumb (he walks on the Sultan's left; only the men on the Sultan's right shot left-handed)",
+     "other": [
+      "On the march the bow hangs over the left elbow, two arrows in the hand"
+     ],
+     "fights": "Turns the body sideways, draws with the thumb to the ear, looses fast",
+     "moves": "bow",
+     "condition": "Spotless silk with real folds and sheen, shoes scuffed"
+    }
+   ]
+  },
+  "BO": {
+   "name": "Great Bombard",
+   "year": 1464,
+   "line": "Cast in two halves that screw together, it threw a stone ball of 300 kilos. In 1807, over 340 years old, guns of this kind still hit British ships in the Dardanelles.",
+   "basis": "documented",
+   "known": "The gun survives: cast by Munir Ali in Recep 868 (spring 1464), given to Queen Victoria in 1866, now at Fort Nelson: 5.18 m, 16.8 t, bore 63.5 cm. Its flanges with lever sockets, rings and ornament band are copied from it. The proportion of the two halves is measured from photographs only. The timber bed, the wall of baulks behind and the oil jar follow the reports on the siege of 1453 (Kritovoulos, Doukas). Dress of the gunner is taken from late 15th-century miniatures; no picture of a topçu of 1464 exists.",
+   "sources": [
+    "Dardanelles Gun, Royal Armouries, Fort Nelson (XIX.164)",
+    "Kritovoulos, History of Mehmed the Conqueror, on casting and firing the great gun",
+    "Askeri Müze, Istanbul: other 15th-century bombards"
+   ],
+   "machine": {
+    "type": "Two-piece bronze siege bombard (Dardanelles Gun, Munir Ali 1464) on a timber bed",
+    "size_m": [
+     7.4,
+     2.3,
+     1.8
+    ],
+    "shape": [
+     "The gun alone: 5.18 m long, 1.06 m thick, one straight drum almost without taper, muzzle a hand higher than the breech",
+     "Muzzle: flat ring face with walls 21 cm thick round a 63.5 cm bore; behind the lip a 14 cm band of raised leaf scrolls and a narrow band of raised script, suggested only and not readable",
+     "Front half, about 3.1 m: smooth drum with three groups of raised rings, each one thick round moulding between two thin ones",
+     "Both ends of both halves carry a toothed collar: two flanges 8 cm thick and 18 cm apart, joined by 16 square posts; the gaps are the sockets for the levers that screwed the gun together",
+     "Joint: two toothed collars face to face, a finger-wide gap with coarse screw thread",
+     "Rear half, about 2.1 m, same thickness outside, two ring groups, flat breech disc with a round boss, touch hole on top near the rear in a shallow square pan",
+     "Bed of squared oak baulks 35 cm thick with four hollowed cross-saddles, wedges under the front one, eight turns of 5 cm hemp rope over the barrel",
+     "Recoil stop behind the breech: stacked baulks 1.4 m high, six driven stakes, packed with boulders and earth",
+     "On the ground: three chiselled stone balls of 62 cm on straw, one more in a rope net on a carrying pole, two 1.8 m ash levers, 4 m rammer, clay jar of oil for the hot barrel"
+    ],
+    "colours": [
+     "new bronze #a6763a, rubbed edges #c79a55, brown skin in the recesses #6e4f30 (museum green #6d8f7c is five centuries of weather: only a trace)",
+     "oak #7d6243",
+     "hemp #a8946a",
+     "marble and granite balls #bdb8aa",
+     "powder soot #2a2725 round muzzle and touch hole"
+    ],
+    "marks": [
+     "Ornament and script band at the muzzle only; one small red pennon #b3242a with a white crescent on a stake"
+    ],
+    "weapons": [
+     "One stone ball of about 300 kg, range 1.5 to 2 km, seven to fifteen shots a day"
+    ],
+    "condition": "Newly cast and already fired: soot, oil streaks, splintered saddles, trampled mud",
+    "crew": "one master gunner is enough; see figure",
+    "base": ""
+   },
+   "figures": [
+    {
+     "role": "master gunner (topçu ustası)",
+     "people": "Ottoman from Serbia",
+     "sex": "m",
+     "age": 46,
+     "build": "strong",
+     "skin": "#b98159",
+     "face": "broad, singed eyebrows, soot in the wrinkles, wool plugs in the ears",
+     "hair": "shaven",
+     "beard": "short full beard, brown turning grey #6a5a4a",
+     "head": "White cotton turban #e4dccb wound loosely round a quilted madder-red cap #9a3a2c, tail hanging on the neck",
+     "upper": [
+      "Linen shirt #cfc4a8, sleeves rolled above the elbow",
+      "Rust-brown wool coat #8a4b2b to the knee, six cloth knots to the waist, front corners tucked into the sash, undyed lining",
+      "Leather apron #6b4a30 from breast to knee with burnt holes"
+     ],
+     "lower": [
+      "Loose indigo cotton trousers #3d5570 gathered below the calf"
+     ],
+     "feet": "Low brown leather shoes #5a3d28 over linen wrappings",
+     "gear": [
+      "Moss-green wool sash #4c6a4a with knife and brass priming horn",
+      "Iron vent pricker and a bundle of slow match"
+     ],
+     "weapon": "Linstock: 130 cm ash staff with forked iron head and a glowing hemp match",
+     "other": [],
+     "fights": "Sights along the barrel, steps aside, touches the match to the pan at arm's length and turns away",
+     "moves": "gun_crew",
+     "condition": "Sweat, soot and bronze dust, hem burnt"
+    }
+   ]
+  },
+  "CA": {
+   "name": "Galleon of Piri Reis",
+   "year": 1552,
+   "line": "Admiral and map-maker Piri Reis was past eighty when he led the Suez fleet to Muscat and Hormuz in 1552. The timber of its ships had crossed the desert on camels.",
+   "basis": "texts",
+   "known": "Our picture is a galley of the Knights of Malta, the enemy: copy neither its hull and oars nor its crosses. Piri Reis left Suez in April 1552 with about 25 galleys, a few sailing warships and transports (kalyon, barça) and 850 soldiers. No drawing of these ships survives. Hull and rig follow Mediterranean galleons of 1530-1560 and the sailing ships drawn in Matrakçı Nasuh's campaign books and on Piri Reis's maps; striped sails, painted stern, lanterns and crescent flags follow Ottoman miniatures of the fleet. The exact pattern is ours.",
+   "sources": [
+    "Piri Reis, map of 1513 and Kitab-ı Bahriye (1526)",
+    "Matrakçı Nasuh, Süleymanname with the fleet of 1543, Topkapı Palace H.1608",
+    "Katip Çelebi, Tuhfetü'l-Kibar (1656), on the Hormuz campaign",
+    "Svat Soucek, Piri Reis and Turkish Mapmaking after Columbus"
+   ],
+   "machine": {
+    "type": "Three-masted sailing warship (kalyon) of the Suez squadron, about 350 tons",
+    "size_m": [
+     33.0,
+     8.6,
+     3.6
+    ],
+    "shape": [
+     "Beak in galley fashion, 4 m long, slightly rising, painted red with a gilt knob; no human or animal figurehead",
+     "Bowsprit with a small square spritsail furled under it",
+     "Forecastle one deck high, square front with two gun ports for the long bow guns",
+     "Foremast raked a little forward: square course and small square topsail",
+     "Carvel hull with four heavy wales, round belly, strong tumblehome, six square gun ports a side with red insides, lids tied up",
+     "Low open waist with gratings; round cane shields in turquoise, red and yellow hung along the rail",
+     "Mainmast 27 m above the water: big square course with three broad vertical red stripes, square topsail, round top with a railing",
+     "Mizzen mast far aft with a lateen sail on a long yard of two spars lashed together, leech cut in a clean curve",
+     "Quarterdeck and one narrow higher poop with a hooped tent frame like a galley's, awning of red and cream stripes",
+     "Flat stern: painted panel with gilt split-leaf scrolls and lotus blossoms, two small windows with wooden lattice, three gilt copper lanterns with onion caps on the rail",
+     "Stern rudder with iron tiller; skiff towed behind"
+    ],
+    "colours": [
+     "oiled oak and pine #6b4a2e, tarred wales #2e2620",
+     "tallowed bottom #cfc6ae",
+     "beak, rails, port insides #a5342a",
+     "stern panel turquoise #2f7f82 with gilding #c99a3c",
+     "cotton sails #ddd0b2, stripes #a63c30",
+     "rigging #5a4a38"
+    ],
+    "marks": [
+     "Stern staff: large red swallow-tailed flag #b3242a with three white crescents",
+     "Main top: long green pennant #3f6b45 with one gold crescent for the admiral of Egypt",
+     "Fore and mizzen: red-and-yellow streamers 6 m long; no star, no script"
+    ],
+    "weapons": [
+     "Two long bronze basilisks through the bow",
+     "Six bronze culverins (kolunburna, 9 cm) a side",
+     "Two stone-throwers under the poop",
+     "Ten swivels (prangı) on the rails"
+    ],
+    "condition": "Red Sea sun: paint chalky, salt lines, one sail patched, weed at the waterline",
+    "crew": "Helmsman, a white-bearded captain in white turban and dark green coat on the poop, a dozen azaps with red caps at the rail",
+    "base": "three-masted galleon of c. 1550"
+   },
+   "picture": {
+    "file": "File:Barbarossa fleet wintering in Toulon 1543.jpg",
+    "licence": "Public domain (16th century)",
+    "author": "Matrakçı Nasuh",
+    "why": "An Ottoman fleet of Piri Reis's own time painted by an Ottoman officer; the present picture is a galley of the Knights of Malta with crosses on its flags"
+   }
+  },
+  "FR": {
+   "name": "Mahmudiye",
+   "year": 1854,
+   "line": "128 guns and some 1,200 men on three decks: for years the largest warship afloat. She came home from the siege of Sevastopol with the honour title Gazi.",
+   "basis": "documented",
+   "known": "Photograph of the old ship dressed with flags in the Golden Horn (our picture): black hull, white gun strakes, plain yards. Launched on 30 November 1828 at the Imperial Arsenal to plans of Mehmet Kalfa and Mehmet Efendi. New research gives 65.43 x 18.19 m, older books 76 x 21 m. Gun list of 1829 and the roaring lion figurehead are recorded. Stern carving and draught are guessed from ship models in the Istanbul Naval Museum. Moment: the allied bombardment of Sevastopol, 17 October 1854.",
+   "sources": [
+    "Photograph, 19th century (our picture)",
+    "Wikipedia, Mahmudiye (ship): measures, gun list, crew",
+    "David Porter, Constantinople and its Environs (1835)",
+    "Istanbul Naval Museum, models and figureheads"
+   ],
+   "machine": {
+    "type": "Three-decked sailing ship of the line, 128 guns",
+    "size_m": [
+     65.4,
+     18.2,
+     8.0
+    ],
+    "shape": [
+     "Steep bowsprit with jib-boom and flying jib-boom, about 32 m beyond the bow, dolphin striker below",
+     "Figurehead: roaring gilt lion 3 m high rising from the scroll of the open beakhead, three curved head rails a side",
+     "High bluff bow, two hawse holes a side, heavy catheads with wooden-stocked anchors",
+     "Three full gun decks, each with 17 square ports a side, lids black outside and red inside, hanging open; a fourth row of 13 ports on forecastle and quarterdeck: 64 guns a side",
+     "Strong tumblehome; hammock nettings with white canvas covers along the whole rail",
+     "Fore, main and mizzen mast, each in three pieces with round-fronted tops, main truck 58 m above the water; four square sails a mast, gaff spanker on the mizzen, three jibs",
+     "Black shrouds with ratlines spread by wide channels above the middle-deck ports",
+     "Square stern with three rows of windows, two open stern walks, closed quarter galleries, gilt garlands and a green oval with the gilt tughra of Mahmud II",
+     "Boats on quarter and stern davits, white with a red line; entry port with ladder on the middle deck",
+     "Coppered bottom, deep rudder"
+    ],
+    "colours": [
+     "hull black #1c1c1d",
+     "gun strakes white #e6e2d6",
+     "lids inside and gun carriages red ochre #8c2f24",
+     "masts varnished pine #b58a52, yards black",
+     "deck #c3ab82",
+     "copper #7d5138, green at the waterline #6f8f7e",
+     "gilding #c89c3e",
+     "sails #e3dac4"
+    ],
+    "marks": [
+     "Stern: red ensign #b3242a, 9 x 6 m, white crescent and five-pointed star",
+     "Same flag smaller at the fore; plain red admiral's flag at the main"
+    ],
+    "weapons": [
+     "Lower deck 34 guns of 11 okka (31-pounders)",
+     "Middle deck 32 of 11 okka and two of 18 okka (50-pounders)",
+     "Upper deck 34 of 9 okka (25-pounders)",
+     "Quarterdeck and forecastle 26 of 14 okka (40-pounders)"
+    ],
+    "condition": "Flagship order, but powder smoke has greyed the white strakes above the ports; two shot holes plugged with oak",
+    "crew": "Sailors in red fez, short dark blue jacket and white trousers along the rail and in the tops",
+    "base": "three-decker ship of the line, 120-130 guns"
+   }
+  },
+  "M1": {
+   "name": "Azap",
+   "year": 1522,
+   "line": "Azap means bachelor: unmarried village lads, one from every twenty or thirty houses, paid by their neighbours for one campaign and sent first against the walls.",
+   "basis": "texts",
+   "known": "The levy (one man for 20 to 30 households, unmarried, for one campaign), the place in front of the guns and the red cap come from texts. Our picture (Weigel 1703, copied from a 16th-century costume book) is the sea-going azap, an archer on the galleys: cap with the bag hanging behind, feather, sash and tucked-up coat are taken from it; he wears tight hose and low soft boots there. Bare knees, rawhide shoes, hooked spear, shield, hoe and undyed cloth are extrapolated for a poor foot soldier in the trenches of Rhodes, summer and autumn 1522.",
+   "sources": [
+    "Christoph Weigel / Caspar Luyken, 'Ein Schütz auf den Türkischen Galeeren' (1703)",
+    "Cesare Vecellio, Habiti antichi et moderni (1590/98), galley archer (azap)",
+    "Colin Imber, The Ottoman Empire 1300-1650, chapter on the army",
+    "David Nicolle, Armies of the Ottoman Turks 1300-1774 (Osprey)"
+   ],
+   "figures": [
+    {
+     "role": "conscript azap with spear and shield",
+     "people": "Turk from a village near Karaman",
+     "sex": "m",
+     "age": 19,
+     "build": "lean",
+     "skin": "#bf8a62",
+     "face": "round and boyish, peeling sunburnt nose, eager eyes",
+     "hair": "black, cropped, ears free",
+     "beard": "first dark down on the upper lip",
+     "head": "Plain cap of madder-red felt #a03a2b, 20 cm, edge turned up 4 cm all round, soft top falling to the back like a bag; no turban; one speckled cock's feather stuck in the fold",
+     "upper": [
+      "Raw linen shirt #cfc3a5, open neck, sleeves pushed above the elbow",
+      "Short-sleeved coat of undyed brown-grey homespun #7c6a55 to the knee, tied with three cords on the breast, front corners tucked into the sash, frayed hem",
+      "Sash of faded green cotton #6b7a52, three turns"
+     ],
+     "lower": [
+      "Wide linen drawers #d5cab0 to just below the knee"
+     ],
+     "feet": "Çarık: one-piece rawhide shoes with the hair outside #8a6b4a, thongs wound over strips of brown wool to mid-calf",
+     "gear": [
+      "Rolled goat-hair blanket #4a4038 across the back on a rope",
+      "Calabash water bottle #a5803f on the left hip",
+      "Short iron digging hoe through the back of the sash",
+      "Cloth bag of ship's biscuit"
+     ],
+     "weapon": "Spear, 220 cm: ash shaft #9a7b52, narrow leaf head 22 cm with one downward hook at the socket for tearing down gabions and riders",
+     "other": [
+      "Round cane shield 55 cm on the left arm: rings of undyed, red #9b3a30 and blue #4a6484 wool, plain iron boss",
+      "Butcher's knife, 30 cm blade, wooden grip, in the sash"
+     ],
+     "fights": "Runs shouting, shield high, stabs and hooks",
+     "moves": "spear_shield",
+     "condition": "White limestone dust to the knee, sweat rings on the shirt, one shoe mended with string"
+    }
+   ]
+  },
+  "LI": {
+   "name": "Nizam-ı Cedid",
+   "year": 1799,
+   "line": "Selim III drilled a European army out of sight of the Janissaries. In 1799 its bayonets helped to beat Bonaparte at Acre; in 1807 a Janissary revolt destroyed it.",
+   "basis": "documented",
+   "known": "The print after Octavien Dalvimart (drawn about 1798) shows this man; cut, colours and the side of every belt follow it (crossbelt from the left shoulder to the right hip, sabre at the left). Its curved bayonet is taken as a drawing mistake for the straight triangular socket bayonet of the French musket. Moment: May 1799, breach of Acre, where Sidney Smith praised the thousand men of the 'Chifflik' regiment (Levend Çiftliği barracks). Pouch, buckle badge and musket model are deduced from the French instructors and French-pattern muskets made for the corps.",
+   "sources": [
+    "Octavien Dalvimart, The Costume of Turkey (London 1802; reprint 1813, our picture)",
+    "Letters of Sir Sidney Smith from Acre, May 1799",
+    "Stanford J. Shaw, Between Old and New: The Ottoman Empire under Selim III"
+   ],
+   "figures": [
+    {
+     "role": "private, regiment of Levend Çiftliği",
+     "people": "Turk from an Anatolian village",
+     "sex": "m",
+     "age": 23,
+     "build": "strong",
+     "skin": "#c69069",
+     "face": "square jaw, dark eyes, lips black from biting cartridges",
+     "hair": "shaven to the edge of the cap",
+     "beard": "black moustache with upturned points",
+     "head": "Tall cap (barata) of scarlet felt #b3262a: stiff cylinder 17 cm high with a flat top, from which a soft bag 35 cm long falls over the right ear to the shoulder",
+     "upper": [
+      "White cotton shirt, only a line at the neck",
+      "Tight hip-length jacket of scarlet wool #b02a2c without collar, neckline and cuffs edged with 2 cm of dark blue #2b3a5c; right front crosses over the left and closes on the left side of the breast with six small covered buttons"
+     ],
+     "lower": [
+      "Very full breeches of mid-blue cotton #44618a, gathered and overhanging at the knee, from there skin-tight like gaiters to the ankle, two dark blue stripes round the hem"
+     ],
+     "feet": "Bare ankles in flat red goat-leather slippers #a3262a with pointed toes",
+     "gear": [
+      "White buff belt #e8e2d2, 7 cm, from the left shoulder to a black leather cartridge box #1f1c1a, 20 x 13 cm, on the right rear hip",
+      "White waist belt with a square brass plate #c69a45 bearing an engraved crescent",
+      "Bayonet scabbard of black leather with brass tip on the waist belt at the left, just in front of the sabre"
+     ],
+     "weapon": "French-pattern flintlock musket Model 1777, 152 cm, walnut stock #5d3d27, three iron bands, bright lock and barrel #a7a9a8; triangular socket bayonet, 38 cm blade, fixed",
+     "other": [
+      "Short curved sabre at the left, black scabbard with brass chape, brass stirrup hilt"
+     ],
+     "fights": "Stands in line, fires by command, charges with the bayonet",
+     "moves": "line",
+     "condition": "Third week of the siege: pale stone dust on blue cloth, powder stains on the right cheek, white belts greyed"
+    }
+   ]
+  },
+  "CV": {
+   "name": "Hamidiye Rider",
+   "year": 1898,
+   "line": "Kurdish tribesmen in the Sultan's irregular regiments, led by their own chiefs and nicknamed 'tin-plate men' after the brass badge on their caps: superb riders, and dreaded in the villages they passed.",
+   "basis": "documented",
+   "known": "Lynch photographed a regiment at Gumgum (Varto) in 1898: small grey horses, lambskin and fur caps, embroidered coats, long rifles, no two men alike. He also reports the nickname tenekeli, 'tin-plate man', for the brass cap badge. The regulations of the 1890s speak of grey coat, grey trousers with a narrow red stripe and a fur cap with the imperial arms, varied by region; Circassian riders wore the cherkeska with cartridge tubes. This man wears the regulation cap and the long coat with cartridge tubes, with his own sash, dagger and saddle rugs. The rifle is taken to be the Peabody-Martini of the army stores. The regiments took part in the massacres of Armenians in 1894-96: show a border patrol, no plunder, no trophies.",
+   "sources": [
+    "H. F. B. Lynch, Armenia: Travels and Studies, vol. 2 (1901), our picture",
+    "Wikipedia, Hamidiye (cavalry), on regulations and uniform",
+    "Janet Klein, The Margins of Empire: Kurdish Militias in the Ottoman Tribal Zone",
+    "Abdülhamid II albums, Library of Congress"
+   ],
+   "figures": [
+    {
+     "role": "rider",
+     "people": "Kurd of the Cibran tribe",
+     "sex": "m",
+     "age": 34,
+     "build": "lean",
+     "skin": "#b98560",
+     "face": "long, high cheekbones, heavy black brows, wind-burnt",
+     "hair": "black, to the collar",
+     "beard": "heavy drooping black moustache",
+     "head": "Cap (kalpak) of black curly lambskin #1c1a19, 17 cm, slightly wider at the top, crown of dark red cloth with gilt braid cross; in front a stamped brass badge 6 cm wide with the Ottoman arms",
+     "upper": [
+      "High-collared under-tunic of madder cotton #8f2f29 with brass regimental number on the collar",
+      "Slate-grey cherkeska #5c6168 to below the knee, fitted waist, flared skirt with back slit, wide sleeves folded back to show red lining; on each breast a row of nine cartridge tubes with white bone caps #ddd3bd; red shoulder straps",
+      "Broad flowered wool sash in red, black and yellow #a4362d, 22 cm high"
+     ],
+     "lower": [
+      "Loose grey wool trousers #6a6d6e with a narrow red stripe, inside the boots"
+     ],
+     "feet": "Black knee boots of soft leather, no spurs",
+     "gear": [
+      "Brown leather cartridge belt #6b4529 across the left shoulder",
+      "Curved Kurdish dagger (khanjar) with horn hilt and silver-tipped scabbard in the sash"
+     ],
+     "weapon": "Curved cavalry sabre, 84 cm blade, black leather scabbard #26211e with silver bands, brass knuckle-bow",
+     "other": [
+      "Peabody-Martini rifle Model 1874, 125 cm, walnut stock #5a3c28, two iron bands, loading lever behind the trigger guard, brown leather sling, slung across the back: butt at the left hip, muzzle over the right shoulder"
+     ],
+     "fights": "Gallops past, fires from the saddle, then cuts with the sabre (kit: sabre)",
+     "moves": "rider",
+     "condition": "Coat skirt grey with steppe dust, elbows shiny, cap fur matted",
+     "mount": {
+      "animal": "horse",
+      "colour": "small Kurdish-Arab grey, 146 cm: flea-bitten white-grey #c9c5bb, dark muzzle and knees #6d6a66, mane darker grey, falling to the right",
+      "tack": [
+       "Bridle of brown leather #5b3d28 with red wool tassels and a row of blue glass beads #3a6fa0, Turkish curb bit, reins of braided wool",
+       "Saddle with high wooden pommel and cantle, covered with red felt #8f2f29, rolled brown cloak strapped behind",
+       "Saddle rug: kilim in red #8c2e2a, indigo #2e3d5c, black and ivory with stepped medallions, long tassels swinging below the belly",
+       "Woven double saddlebag (heybe) behind the rider's legs",
+       "Breast strap with seven silver discs",
+       "Broad iron shovel stirrups, used instead of spurs"
+      ],
+      "armour": "",
+      "tail": "long and loose to the hocks"
+     }
+    }
+   ]
+  },
+  "CU": {
+   "name": "Sipahi",
+   "year": 1514,
+   "line": "The Sultan gave him the taxes of a village, and he paid for them in war with his own horse, armour and men. At Chaldiran in 1514 the richest of them rode horses cased in steel.",
+   "basis": "documented",
+   "known": "Turban helmets, mail-and-plate coats, arm guards, knee plates and horse armour with the mark of the Ottoman arsenal survive in many museums and date from about 1450 to 1520. The registers demand horse armour (geçim) only from holders of rich fiefs, so this is one of the wealthy few. Our picture (1598) shows the later pointed helmet, the bow case and the dyed horse tail. 'Painted' shields are in truth cane wound with coloured silk. Ornament is the split-leaf and lotus scrollwork of about 1500; tulips and carnations came half a century later. Lance colours and the crimson coat are chosen.",
+   "sources": [
+    "Turban helmets, mail-and-plate shirts and horse armour from the St Irene arsenal: Askeri Müze and Topkapı Palace, Istanbul; Metropolitan Museum, New York; Stibbert Museum, Florence",
+    "Asafi (Dal Mehmed Çelebi), Şecaatname, copy of 1598 (our picture)",
+    "David Nicolle, Armies of the Ottoman Turks 1300-1774 (Osprey)"
+   ],
+   "figures": [
+    {
+     "role": "rider",
+     "people": "Turk of Rumelia, fief holder",
+     "sex": "m",
+     "age": 36,
+     "build": "strong",
+     "skin": "#c08c67",
+     "face": "only eyes, brows and the bridge of the nose are seen between helmet and mail",
+     "hair": "shaven",
+     "beard": "black beard under the mail",
+     "head": "Turban helmet, 34 cm: bulbous steel skull #8f9294 swirling in 24 slanting flutes to a small spire with a red silk tassel; two eyebrow cut-outs, sliding nasal bar; silver-inlaid scrollwork band #c9c6ba; curtain of fine mail hung from the rim, closed over the face below the eyes",
+     "upper": [
+      "Crimson silk coat #8e2233 with gold ogival pattern, seen as sleeves to the elbow and as a skirt to the knee",
+      "Mail-and-plate shirt #7e8183 over it to mid-thigh: on breast and belly four columns of overlapping steel plates 8 x 5 cm joined by mail, engraved borders gilt, three buckles down the front, back the same",
+      "Steel arm guards (kolçak) hinged at the wrist, silver-inlaid, with mail mitts"
+     ],
+     "lower": [
+      "Full trousers of dark green silk #37543f",
+      "Mail leggings with a round domed knee plate 12 cm wide and splints down the shin"
+     ],
+     "feet": "Boots of yellow goat leather #c2933f, pointed toe, iron heel, long spurs",
+     "gear": [
+      "Wide sword belt with gilt fittings: bow case of crimson velvet on the left, quiver with 20 arrows on the right, both embroidered with gold split-leaf scrolls"
+     ],
+     "weapon": "Lance, 330 cm: light fir shaft painted red #a2302b, four-edged steel head 24 cm, below it a red-and-white swallow-tailed pennon 50 cm and a ruff of black horsehair",
+     "other": [
+      "Round cane shield 62 cm on the left arm: silk-wound rings with red split-leaf scrolls #a2302b and white three-ball çintamani on turquoise #2f8087, fluted steel boss with gilt rosette",
+      "Sabre (kılıç) with widened tip in black scabbard on the left",
+      "Six-flanged mace under the right thigh"
+     ],
+     "fights": "Charges with couched lance, turns away, comes back with mace or sabre (kit: lancer)",
+     "moves": "rider",
+     "condition": "Oiled steel with rust freckles in the rings, dust of the Persian march on silk and velvet",
+     "mount": {
+      "animal": "horse",
+      "colour": "black Turcoman stallion #1f1c1b, 153 cm, dry head carried high, white star seen between the plates",
+      "tack": [
+       "Bridle with gilt copper studs, curb bit, crimson silk reins",
+       "Deep saddle with high pommel and cantle, crimson velvet #7c1f2b with gilt edges, iron stirrups with broad gilt foot plates",
+       "Crimson felt lining showing as a 3 cm edge below all plates",
+       "Hanging throat tassel of red-dyed horsehair with gilt ball, 45 cm"
+      ],
+      "armour": "Full horse armour (geçim) in steel #868a8c: head piece in one ribbed plate to the nostrils with hinged cheeks, flanged eye guards, gilt border; neck, breast, sides and crupper of rows of plates 6 x 4 cm joined by mail, every fourth row gilt copper #c9993a, hanging to a hand's breadth above knees and hocks, slit at the shoulders so that the forelegs swing free",
+      "tail": "black, bound up in a tight knot with a crimson silk ribbon #8e2233; not dyed, because henna shows only on light horses"
+     }
+    }
+   ]
+  },
+  "FC": {
+   "name": "Topçu",
+   "year": 1877,
+   "line": "At Plevna in 1877 some seventy guns, most of them steel breech-loaders from Krupp, stood behind earth walls and helped to hold the road over the Balkans for almost five months.",
+   "basis": "documented",
+   "known": "Our picture (Brindisi 1855) shows bombardiers of the old army before 1826: not usable. In 1877 the foot artillery dressed like the regular infantry: dark blue tunic with red collar and shoulder straps, blue trousers in high boots, red fez, black leather. Krupp 4-pounders and heavier 8.7 cm guns (100 ordered in 1875) armed the field batteries. The shells get the older lead jacket, because copper bands came into use only about 1876 (an assumption). Piping, buttons and pouch are guessed from photographs of the 1880s; carriage colour is Krupp's usual blue-grey.",
+   "sources": [
+    "Vislardica, Turkish army of 1877 (uniforms, Krupp guns)",
+    "William von Herbert, The Defence of Plevna 1877 (1895)",
+    "Captured Ottoman Krupp guns in Pleven and in the National Military Museum, Bucharest",
+    "Abdülhamid II albums, Library of Congress (artillery, 1880-1893)",
+    "bulgarianartillery.it, Krupp 87 mm field gun M. 1873 (weights, shell, range; 100 ordered by Turkey in 1875)"
+   ],
+   "machine": {
+    "type": "Krupp 8.7 cm steel breech-loading field gun (German 9 cm C/73 pattern)",
+    "size_m": [
+     3.7,
+     1.85,
+     1.45
+    ],
+    "shape": [
+     "Slim steel barrel 2.10 m long, rear half thicker (shrunk-on jacket), straight muzzle without swell, trunnions in the middle",
+     "Breech: square block cut through sideways by a round-backed sliding wedge with a T-shaped locking handle on the left",
+     "Tangent sight in the breech ring, bead foresight on the right trunnion shoulder",
+     "Two flat riveted steel cheeks, parallel in front, converging to the trail; elevating screw with small handwheel between them",
+     "Two wooden wheels of 1.40 m with 12 spokes, metal nave and iron tyre 7 cm wide",
+     "Axle with two iron seats and foot rests for gunners, one left, one right of the barrel",
+     "Trail with handspike socket, two lifting handles, chain for the drag shoe and a flat iron shoe under its end, no spade; no shield, no recoil brake: the gun rolls back a metre or two at every shot",
+     "Beside the wheel: sponge-rammer, leather water bucket, open pine chest with six pointed lead-jacketed shells, two wicker gabions filled with earth"
+    ],
+    "colours": [
+     "barrel browned steel #3b3633, wedge bright #9a9c9b",
+     "carriage and wheels blue-grey #5c6a70 worn to bare steel and wood",
+     "iron tyres and chains #2b2b2c",
+     "shells: iron nose #55575a, body in a grey lead jacket #85888a with four raised rings, brass fuze #b48f47",
+     "gabions #8d7650"
+    ],
+    "marks": [
+     "Engraved tughra of Sultan Abdülaziz in a wreath on top of the barrel",
+     "FRIED. KRUPP ESSEN 1875 and a number on the breech face"
+    ],
+    "weapons": [
+     "8.7 cm rifled breech-loader, 6.4 kg common shell, range 5.2 km, two or three rounds a minute"
+    ],
+    "condition": "Months in a redoubt: yellow clay on wheels and trail, oiled breech, scorched muzzle",
+    "crew": "two gunners, see figures",
+    "base": "Krupp 9 cm field gun C/73"
+   },
+   "figures": [
+    {
+     "role": "firing number (right of the gun)",
+     "people": "Turk from Bursa",
+     "sex": "m",
+     "age": 29,
+     "build": "average",
+     "skin": "#bd8862",
+     "face": "lean, narrowed eyes, cotton in the ears",
+     "hair": "dark brown, cropped",
+     "beard": "brown moustache, unshaven chin",
+     "head": "Red felt fez #9b2623, 14 cm, soft and slightly crushed, dark blue tassel #232b45 hanging to the shoulder",
+     "upper": [
+      "Tunic of dark blue wool #232b45 to the hip, nine brass buttons, low standing collar and shoulder straps red #a12a2a, red piping down the front and round the plain cuffs"
+     ],
+     "lower": [
+      "Dark blue trousers #262e48, wide at the thigh, in the boots"
+     ],
+     "feet": "Black leather boots #211e1c to below the knee, clay on the soles",
+     "gear": [
+      "Black waist belt with brass plate (crescent and star), small black pouch for friction tubes, vent pricker on a chain"
+     ],
+     "weapon": "Lanyard: 2 m hemp cord with iron hook and wooden toggle, held taut in the right hand",
+     "other": [
+      "Short artillery sword with brass hilt in black scabbard, left hip"
+     ],
+     "fights": "Hooks in the friction tube, leans away, pulls on command",
+     "moves": "gun_crew",
+     "condition": "Clay on knees and elbows, collar open"
+    },
+    {
+     "role": "loader (left of the gun)",
+     "people": "Turk from Konya",
+     "sex": "m",
+     "age": 24,
+     "build": "strong",
+     "skin": "#b57d57",
+     "face": "round, sweating, teeth clenched",
+     "hair": "black, cropped",
+     "beard": "small black moustache",
+     "head": "Red fez #9b2623 with a grey cotton cloth #b8b0a0 bound round it as a sweat band, tassel tucked in",
+     "upper": [
+      "White cotton shirt #e0d9c8 with thin blue stripes, sleeves rolled up",
+      "Dark blue sleeveless waistcoat #2b3350 with black braid edge and a row of small ball buttons, open",
+      "Red wool sash #98302a, four turns"
+     ],
+     "lower": [
+      "Dark blue trousers #262e48 in the boots"
+     ],
+     "feet": "Black boots #211e1c to below the knee",
+     "gear": [
+      "Leather shell bag hanging open on the left side"
+     ],
+     "weapon": "Pointed 8.7 cm shell, 22 cm long, iron nose, grey lead jacket #85888a with four raised rings, held in both arms; sponge-rammer leaning at the wheel",
+     "other": [],
+     "fights": "Runs up with the shell, pushes it in, slams the wedge, jumps clear of the wheel",
+     "moves": "gun_crew",
+     "condition": "Black hands, sweat, powder smears on the shirt"
+    }
+   ]
+  },
+  "RA": {
+   "name": "Bashi-Bazouk",
+   "year": 1854,
+   "line": "The name means 'leaderless'. Volunteers without pay or uniform, hung with knives and pistols, they fought for booty, and even their own generals feared them.",
+   "basis": "documented",
+   "known": "Follows Gérôme's painting of 1881 (green silk headcloth, embroidered waistcoat, salmon silk sleeves, white kilt), which shows an Albanian; he painted from bought costumes. The same dress and arms are confirmed by photographs of the 1850s and by museum pieces. Moment: camp of Shumla on the Danube front, summer 1854. Gun and yatagan are described from surviving Albanian weapons.",
+   "sources": [
+    "Jean-Léon Gérôme, Bashi-Bazouk Chief (1881), our picture",
+    "James Robertson, photographs of bashi-bazouks, 1854-55",
+    "Robert Elgood, The Arms of Greece and her Balkan Neighbours in the Ottoman Period",
+    "Metropolitan Museum: yatagans, Albanian and Balkan guns"
+   ],
+   "figures": [
+    {
+     "role": "Arnaut (Albanian) irregular",
+     "people": "Albanian from Dibra",
+     "sex": "m",
+     "age": 38,
+     "build": "strong",
+     "skin": "#b77f58",
+     "face": "hawk nose, hollow cheeks, level, amused look, deep crease between the brows",
+     "hair": "black, shaved above the forehead, long and loose at the back",
+     "beard": "big black moustache, chin stubble",
+     "head": "Small red fez #8f2a26 almost hidden by a large silk scarf #3b7350, bottle green with small yellow and white spots, twisted three times round it into a high untidy roll; ends with 12 cm fringe on the left shoulder, blue silk tassel behind",
+     "upper": [
+      "Shirt of salmon-pink silk #c4876c, very wide sleeves falling open at the elbow",
+      "Waistcoat of black velvet #211d1e edged with brown fur and covered with couched gold braid #b98f3e, open on the breast",
+      "Short jacket of dark red broadcloth #7a2526 with gold arabesques, worn over the left shoulder with empty sleeves"
+     ],
+     "lower": [
+      "Fustanella: white cotton kilt #e6dfcf to the knee, some 200 narrow pleats, tallow-stained and frayed at the hem",
+      "White felt leggings #d9d0bc to above the knee, black braid down the back seam, red woven garters"
+     ],
+     "feet": "Shoes of red leather #93332a with upturned toe, flat sole and laced instep, no pompon",
+     "gear": [
+      "Weapon belt (silahlık) of red leather, 20 cm high with five flaps, over a sash of red and yellow striped silk",
+      "In the belt: two long flintlock pistols with silver-covered stocks and ball butts, a yatagan with eared walrus-ivory hilt in embossed silver scabbard #b5b2a8, two smaller knives, iron ramrod with knob",
+      "Three embossed silver cartridge boxes on a strap at the back, pipe stem and tobacco pouch"
+     ],
+     "weapon": "Albanian long gun (tançica), 160 cm: slender barrel with twelve pierced brass bands, flintlock, stock sheathed completely in embossed brass #b08a45, thin T-shaped butt curved like a crutch",
+     "other": [],
+     "fights": "Drops on one knee, fires one careful shot, slings the gun and draws the yatagan",
+     "moves": "hunter",
+     "condition": "Splendid from afar, worn near by: grease on the kilt, burnt powder on the right sleeve"
+    }
+   ]
+  },
+  "IR": {
+   "name": "Mesudiye",
+   "year": 1876,
+   "line": "Built on the Thames with twelve ten-inch guns in an armoured box amidships. Rebuilt in 1903 and sunk by a submarine in 1914, she fought on: her new 15 cm guns were salvaged for a shore battery.",
+   "basis": "documented",
+   "known": "Photograph of 1894 (our picture): black hull with a pale rail, three masts, two low funnels under harbour covers between fore and main mast. Distances between masts and funnels are measured from it. Size, armour, guns and barque rig are known from Thames Ironworks data. Moment: autumn 1876, flagship of the Black Sea squadron with full sailing rig, so yards and sails are added to the photograph. Funnel colour and stern ornament are guessed. The guns saved from the wreck in 1914 were the 15 cm guns of the rebuilding, not the ten-inch guns of this model. Beware: after the rebuilding at Genoa (1899-1903) she was a grey turret ship and looked completely different.",
+   "sources": [
+    "US Office of Naval Intelligence photograph, 1894 (our picture)",
+    "Wikipedia, Ottoman ironclad Mesudiye",
+    "Langensiepen and Güleryüz, The Ottoman Steam Navy 1828-1923"
+   ],
+   "machine": {
+    "type": "Central-battery ironclad, iron hull, barque rig, single screw",
+    "size_m": [
+     101.0,
+     18.0,
+     7.9
+    ],
+    "shape": [
+     "Ram bow: stem curving forward below the water to an iron spur; short bowsprit with jib-boom",
+     "Short raised forecastle with two 7-inch guns firing ahead through square ports beside the stem",
+     "Long, high, nearly straight black side with a pale painted hammock rail on top and a line of small round scuttles fore and aft",
+     "Central battery, about 34 m long, between foremast and mainmast: a side is pierced by four large square ports in the flat wall and one more in each slanting corner, where the hull steps inward so that the end guns can fire along the ship; iron lids hinged at the top",
+     "Foremast and mainmast each with three square yards and a round top; mizzen, 24 m behind the mainmast, with gaff and boom only",
+     "Two low round funnels 11 m and 19 m before the mainmast, two rows of ventilator cowls",
+     "Narrow flying bridge across the deck behind the funnels, small round armoured conning tower below it",
+     "Poop with skylights, a double steering wheel and the 7-inch stern gun",
+     "Rounded overhanging stern with a row of cabin windows, an iron stern walk and a gilt crescent and star",
+     "Eight boats on davits, anchors stowed on sloping boards at the bow"
+    ],
+    "colours": [
+     "hull black #1b1b1c",
+     "rail and boats off-white #d8d3c6",
+     "funnels pale buff #b89f6c with black tops",
+     "masts varnished #b28a52, yards black",
+     "deck pine #b39a70",
+     "below water red-brown #6e3328",
+     "sails #ddd5c0, half furled"
+    ],
+    "marks": [
+     "Stern: red ensign #b3242a, 7 x 4.5 m, white crescent and five-pointed star",
+     "Red admiral's flag with crescent and star at the main"
+    ],
+    "weapons": [
+     "Twelve 10-inch (254 mm) 18-ton Armstrong muzzle-loading rifles, six a side in the battery",
+     "Three 7-inch (178 mm) muzzle-loading rifles, two forward, one aft"
+    ],
+    "condition": "Nearly new, coal dust on deck, rust tears under scuppers and anchor boards",
+    "crew": "Sailors in red fez, dark blue blouse and trousers; officers in long dark blue frock coats on the flying bridge",
+    "base": ""
+   }
+  },
+  "M2": {
+   "name": "Redif",
+   "year": 1877,
+   "line": "Fathers of families, called back to the colours. On 9 November 1877 they and the townspeople drove the Russians out of the Aziziye redoubts, then held Erzurum through a winter of snow and typhus.",
+   "basis": "documented",
+   "known": "The tall pointed hood of the Ottoman greatcoat, blue uniform with red collar, fez, belly cartridge box and the older Snider rifle of many reserve battalions are recorded for 1877; our picture (Dembitzki, Grivitsa 1877) shows blue jackets, red fezzes and headcloths from the Romanian side. Coat length, buttons, scarf and home-made footwear are extrapolated from winter descriptions. Moment: the blockaded town in December 1877; the snow set in only in the days after the night fight for the Aziziye redoubts (8 to 9 November), so that fight itself must not be shown in snow.",
+   "sources": [
+    "Henryk Dembitzki, Storming of the Grivitsa redoubt (1881), our picture",
+    "Vislardica, Turkish army of 1877",
+    "Plastic Soldier Review, set M066, discussion of the 1877 greatcoat and equipment",
+    "Ian Drury, The Russo-Turkish War 1877 (Osprey)",
+    "Wikipedia, Battle of Erzurum (1877), on the snowstorm after the assault"
+   ],
+   "figures": [
+    {
+     "role": "reservist in winter kit",
+     "people": "Turk from Erzurum",
+     "sex": "m",
+     "age": 39,
+     "build": "average",
+     "skin": "#b9845f",
+     "face": "weathered, crow's feet, red nose and cheeks from the frost",
+     "hair": "dark brown, cropped",
+     "beard": "full dark beard with grey streaks #4a3f37, frost on the moustache",
+     "head": "Red felt fez #8a2622, 14 cm, dark blue tassel; over it the pointed hood of the greatcoat, pushed back so that the front half of the fez shows, point standing 20 cm above the crown",
+     "upper": [
+      "Dark blue tunic #27314f with red collar #9a2b2a, only collar and cuffs seen",
+      "Greatcoat of felted grey-brown wool #6f675c to mid-calf, single row of six horn buttons, wide sleeves with turned-back cuffs, hood edged with black braid",
+      "Long scarf of undyed knitted wool #cbbfa6 crossed on the breast and held by the belt"
+     ],
+     "lower": [
+      "Wide dark blue trousers #27314f tied below the knee"
+     ],
+     "feet": "Rawhide shoes (çarık) #7d6144 over thick white wool stockings #d6cdb9, thongs crossed up to the knee, straw poking out, snow packed between",
+     "gear": [
+      "Black leather belt with brass crescent-and-star plate, square black cartridge box on the belly, bayonet frog on the left",
+      "White canvas haversack #cfc7b2 on a strap over the right shoulder",
+      "Flat tin canteen on a cord, rolled brown blanket on the back"
+     ],
+     "weapon": "Snider breech-loading rifle (converted three-band Enfield), 140 cm, walnut stock #5a3c28, brass butt plate, triangular socket bayonet 43 cm fixed",
+     "other": [
+      "Strip of sheepskin tied round the lock against the frost"
+     ],
+     "fights": "Fires over the parapet, thumbs the breech open, goes in with the bayonet",
+     "moves": "rifle",
+     "condition": "Hem iced and heavy, patched left elbow, snow on hood and shoulders"
+    }
+   ]
+  },
+  "IN": {
+   "name": "Mehmetçik",
+   "year": 1915,
+   "line": "Mehmetçik, 'little Mehmet', is what Turks call their soldier. On 25 April 1915 the 57th Regiment threw itself against the landing at Arıburnu and helped to hold the ridge at a terrible price.",
+   "basis": "documented",
+   "known": "Uniform of 1909 with the wound cloth helmet (kabalak), leather equipment and Mauser are known from museum pieces and many photographs; our picture shows the same dress on gunners in Palestine. Shade of the khaki varied from olive to nearly yellow. Moment: 57th Regiment, 19th Division, ridge above Arıburnu, 25 April 1915.",
+   "sources": [
+    "Library of Congress, Matson collection (our picture)",
+    "Tunca Örses and Necmettin Özçelik, I. Dünya Savaşı'nda Türk Askeri Kıyafetleri 1914-1918",
+    "Edward J. Erickson, Gallipoli: The Ottoman Campaign",
+    "Çanakkale and Istanbul military museums, uniforms and Mauser rifles"
+   ],
+   "figures": [
+    {
+     "role": "infantry private",
+     "people": "Turk of Thrace, near Tekirdağ",
+     "sex": "m",
+     "age": 22,
+     "build": "lean",
+     "skin": "#a9744c",
+     "face": "calm brown eyes, cracked lips, peeling nose",
+     "hair": "black, cropped to stubble",
+     "beard": "thin black moustache",
+     "head": "Kabalak #8d8260: khaki cloth wound in two crossing bands over a wicker frame, low dome, the folds forming a short peak in front and behind; no badge",
+     "upper": [
+      "Tunic of 1909, greenish khaki wool #857b58, stand-and-fall collar, six dull brass buttons, two breast pockets with pointed flaps, sleeves too long and turned back once"
+     ],
+     "lower": [
+      "Khaki breeches #80764f, full at the thigh, patch on the right knee",
+      "Puttees of grey-khaki wool #7a735c, wound unevenly from ankle to knee"
+     ],
+     "feet": "Brown hobnailed ankle boots #5d4029, right sole tied on with string",
+     "gear": [
+      "Brown leather belt #6a4a2e with brass crescent-and-star plate, two sets of three cartridge pouches, neck strap",
+      "Canvas bread bag #b3a684 and felt-covered water bottle on the right hip, short spade and bayonet scabbard on the left",
+      "Greatcoat rolled in tent cloth like a horseshoe from the left shoulder to the right hip"
+     ],
+     "weapon": "Turkish Mauser Model 1903, 7.65 mm, 124 cm, walnut stock with pistol grip #6b4629, bolt handle straight; long sword bayonet with hooked guard and 52 cm blade fixed",
+     "other": [],
+     "fights": "Kneels, fires five aimed rounds, charges with the bayonet",
+     "moves": "rifle",
+     "condition": "First day of the landing: thorn scratches on the hands, yellow dust, one pocket flap torn off"
+    }
+   ]
+  },
+  "AT": {
+   "name": "Boys Rifle Team",
+   "year": 1942,
+   "line": "Neutral but on guard: conscripts in the bunkers of Thrace waited in 1942 for German tanks that never came. A British Boys rifle weighed 16 kilos and kicked its gunner like a horse.",
+   "basis": "extrapolated",
+   "known": "Britain armed Turkey from 1939 on. That Boys rifles came with this aid is repeated by collectors, but it is missing from the usual lists of Turkish arms and no photograph with a Turkish crew was found, so the team is an assumption; our picture shows British soldiers. Turkish dress around 1940 is described as khaki wool tunic with four bone buttons, breeches and leggings, soft visored cap, French Adrian-type helmet, dark brown leather, grey greatcoat with two rows of six metal buttons. British helmets reached the infantry only by 1943. Place: Çakmak Line west of Istanbul, March 1942.",
+   "sources": [
+    "Pendraken forum, 'WW2 Turkish uniform colour' (quoting the Army Museum's uniform album)",
+    "War Office photograph of the Boys rifle, 1938 (our picture)",
+    "British manual 'Anti-Tank Rifle' (Small Arms Training, vol. I, pamphlet 5)"
+   ],
+   "figures": [
+    {
+     "role": "gunner",
+     "people": "Turk from Sivas",
+     "sex": "m",
+     "age": 21,
+     "build": "strong",
+     "skin": "#bb8762",
+     "face": "broad cheekbones, short nose, jaw set",
+     "hair": "cropped to 3 mm",
+     "beard": "clean-shaven",
+     "head": "French Adrian-pattern steel helmet, matt olive #5b5f45, low comb, peaks front and back, stamped crescent-and-star badge, brown leather chin strap",
+     "upper": [
+      "Khaki wool tunic #7d6f4e, stand-and-fall collar, four large bone buttons, two breast pockets",
+      "Thick felt pad #8c8672 sewn on the right shoulder"
+     ],
+     "lower": [
+      "Khaki wool breeches #766849"
+     ],
+     "feet": "Brown leather leggings #4a3324 and brown laced ankle boots",
+     "gear": [
+      "Dark brown leather belt with two triple pouches and shoulder straps #4a3324",
+      "Bread bag #8f7d5c on the right hip"
+     ],
+     "weapon": "Boys anti-tank rifle Mk I, .55 inch, 157 cm, 16 kg: long thin barrel with round muzzle brake, T-shaped front monopod, five-round box magazine on top, sights offset to the left, sprung butt with rubber pad and rear hand grip; blackened steel #2f3232 and green-grey body #4f5346",
+     "other": [],
+     "fights": "Behind the rifle on its leg, braces, one heavy kick, works the bolt",
+     "moves": "mgun",
+     "condition": "Damp wool, mud on elbows and knees"
+    },
+    {
+     "role": "helper, corporal with field glass",
+     "people": "Turk from Trabzon",
+     "sex": "m",
+     "age": 27,
+     "build": "lean",
+     "skin": "#c48f6a",
+     "face": "beaked nose, grey-green eyes, watchful",
+     "hair": "brown, cropped",
+     "beard": "clean-shaven",
+     "head": "Soft visored field cap of khaki wool #786a4a, ear flaps folded up and buttoned over the front, cloth-covered peak, small brass crescent and star",
+     "upper": [
+      "Grey wool greatcoat #777770 to mid-calf, double-breasted, two rows of six brass buttons, wide turned-down collar raised at the neck, two red corporal's chevrons #a02a2a on the upper sleeve, front skirt corners hooked back"
+     ],
+     "lower": [
+      "Khaki breeches #766849 with khaki puttees"
+     ],
+     "feet": "Brown laced boots #4f3624, muddy",
+     "gear": [
+      "Dark brown belt with pouches over the coat",
+      "Two green canvas satchels #5c5f45 with Boys magazines crossed over the breast"
+     ],
+     "weapon": "Spare five-round Boys magazine, blackened steel #2f3232, in the right hand, the left steadies the open satchel; Turkish Mauser rifle, 124 cm, slung on the back",
+     "other": [
+      "Prismatic field glass 6 x 30, black #1f2021, on a neck strap over the coat"
+     ],
+     "fights": "Points out the target, changes the magazine on top of the rifle",
+     "moves": "mgun",
+     "condition": "Coat hem dark with wet grass"
+    }
+   ]
+  },
+  "TK": {
+   "name": "Renault FT of Turkey",
+   "year": 1930,
+   "line": "Turkey's first tanks: a handful of two-man French Renaults, bought in 1928 to teach the infantry gunnery school at Maltepe how to fight with tanks, and against them.",
+   "basis": "documented",
+   "known": "Purchase in 1928 and use as training tanks at the Infantry Gunnery School in Maltepe (Istanbul) are recorded; sources differ between a few and twenty. No clear picture of a Turkish one was found: colour, number and crescent panel are guesses after French export paint and Turkish vehicles of the 1930s. Our picture is the museum tank in Brussels: right shape, wrong paint (French four-colour camouflage). Whether Turkey received the round cast turret of the picture or the riveted eight-sided one is not known.",
+   "sources": [
+    "Renault FT, Brussels Army Museum (our picture)",
+    "Wikipedia, Renault FT (operators)",
+    "military-review.com, early history of Turkish armoured forces"
+   ],
+   "machine": {
+    "type": "Renault FT light tank with 37 mm gun, round cast turret",
+    "size_m": [
+     5.0,
+     1.74,
+     2.14
+    ],
+    "shape": [
+     "Two very large front wheels of laminated wood with steel rims, standing higher than the nose; tracks 34 cm wide with flat plates",
+     "Narrow riveted box hull between the tracks, sloping nose, driver's hatch of one flap with three vision slits and two side doors",
+     "One-man turret of round cast armour, slightly conical, mushroom ventilation dome on top, two-leaf door in the rear wall standing open",
+     "Short 37 mm Puteaux gun in a round shield on the turret front",
+     "Side frames: coil spring above, beam with nine small rollers below, six return rollers, mud chutes",
+     "Engine box behind the turret with louvred side doors, silencer on the right, toolbox on the left",
+     "Curved steel tail skid 1 m long, crank handle at the back",
+     "Shovel, pickaxe and tow chain strapped to the sides"
+    ],
+    "colours": [
+     "dark khaki-green #4f5238, brushed on by hand",
+     "tracks rusty brown #5f4a3a, cleats bright steel",
+     "bare wood and steel on the rims of the front wheels",
+     "inside of doors ivory #d9d2bd"
+    ],
+    "marks": [
+     "Red panel #b3242a, 30 x 20 cm, with white crescent and star on both turret sides",
+     "White number 3, 25 cm high, on the hull side below the turret and on the tail"
+    ],
+    "weapons": [
+     "37 mm Puteaux SA 18 L/21 gun"
+    ],
+    "condition": "School tank: clean paint with scratches, summer dust in the running gear, oil under the engine box",
+    "crew": "driver inside, commander in the open rear door of the turret, see figure",
+    "base": "Renault FT"
+   },
+   "figures": [
+    {
+     "role": "commander and gunner, sitting on the open rear door of the turret, seen from the belt upwards behind the dome",
+     "people": "Turk from Istanbul, sergeant instructor",
+     "sex": "m",
+     "age": 30,
+     "build": "average",
+     "skin": "#c08e68",
+     "face": "narrow, squinting, pale rings round the eyes left by the goggles",
+     "hair": "dark brown, short",
+     "beard": "clean-shaven",
+     "head": "Brown leather crash helmet #5b3d27 with padded front rim and neck flap, dust goggles pushed up",
+     "upper": [
+      "Khaki tunic #7d6f4e of the Republic, stand-and-fall collar, four bone buttons",
+      "Short dark brown leather jacket #43301f, open, small brass crescent and star on the collar"
+     ],
+     "lower": [
+      "Khaki breeches #766849"
+     ],
+     "feet": "Black leather leggings and boots #221f1d (not seen)",
+     "gear": [
+      "Pistol holster #5b3d27, whistle on a cord"
+     ],
+     "weapon": "Signal flags, one red #a9282a and one white, in the right hand",
+     "other": [],
+     "fights": "Drops into the turret, lays and fires the 37 mm gun",
+     "moves": "gun_crew",
+     "condition": "Oil on the cuffs, dust in the face except round the eyes"
+    }
+   ]
+  },
+  "AR": {
+   "name": "Dardanelles Howitzer",
+   "year": 1915,
+   "line": "On 18 March 1915 howitzers like this, hidden in the hills and moved after every shoot, harried the battleships in the Dardanelles until the mines sent them home.",
+   "basis": "documented",
+   "known": "Our picture is the famous posed photograph of Corporal Seyit with a shell at the 24 cm coast gun of Rumeli Mecidiye. That gun was fixed, so the unit gets the mobile Krupp 15 cm howitzer of the heavy field batteries near Erenköy. The model of 1905 was made for the Ottomans: 18 at Essen, of which Bulgaria took 14 at Edirne in 1913, and 20 more at Tophane, Istanbul, so this one is marked as Tophane work; one stands in Goulburn, Australia. That this model, and not an older one, stood near Erenköy is an assumption. Barrel, weight, recoil, elevation and shield are recorded; overall size is estimated. Shirt-sleeves, breeches, puttees and the shell on the back are taken from the photograph, but give the man another face.",
+   "sources": [
+    "Photograph of Corporal Seyit, 1915 (our picture)",
+    "Wikipedia, 15cm Krupp schwere Positionhaubitze Model 1905",
+    "navyingallipoli.com, Ottoman artillery",
+    "Edward J. Erickson, Gallipoli: The Ottoman Campaign",
+    "bulgarianartillery.it, Krupp 150 mm howitzer M. 1905 (measures, weight, shield)"
+   ],
+   "machine": {
+    "type": "Krupp 15 cm heavy howitzer Model 1905, L/14, with barrel recoil and shield",
+    "size_m": [
+     5.3,
+     2.0,
+     2.2
+    ],
+    "shape": [
+     "Short thick barrel 2.10 m long, calibre 149.1 mm, flat muzzle ring, raised to 40 degrees (43 at most)",
+     "Box-shaped cradle under the barrel; the barrel slides back 1.2 m on it",
+     "Krupp horizontal sliding-wedge breech with crank lever on the right",
+     "Flat steel shield 1.5 m wide and only 4 mm thick with folded top flap, square gap for the barrel, rivets along the edges",
+     "Two wooden wheels of 1.30 m, 12 thick spokes, iron tyres 10 cm wide",
+     "Heavy riveted box trail, broad spade dug into the ground, handspike and lifting handles",
+     "Left side: two handwheels, sight arc with panoramic telescope",
+     "Position: waist-high ring of sandbags and brushwood, eight shells standing in wicker baskets, brass cartridge cases, field telephone"
+    ],
+    "colours": [
+     "greenish khaki #77724f, chipped down to older blue-grey #5f6b6e",
+     "barrel dull black steel #38393a",
+     "shells yellow-grey #7d7a62 with copper bands #98603d and brass fuzes",
+     "cartridge brass #b48f47",
+     "sandbags #a39270"
+    ],
+    "marks": [
+     "On the barrel an engraved tughra in a wreath, on the breech the maker's line and gun number of the Tophane arsenal in Ottoman script: all as fine, unreadable relief, no Latin letters",
+     "Cut branches of holm oak #5d6640 on shield and wheels"
+    ],
+    "weapons": [
+     "15 cm howitzer, 41 kg shell, 7.1 km, about two rounds a minute"
+    ],
+    "condition": "Hours of firing: paint blistered at the breech, white dust on everything",
+    "crew": "shell carrier and layer, see figures",
+    "base": "15 cm sFH 02 with longer barrel and shield (Krupp Model 1905)"
+   },
+   "figures": [
+    {
+     "role": "loader carrying a shell",
+     "people": "Turk from the mountains near Balıkesir, woodcutter",
+     "sex": "m",
+     "age": 27,
+     "build": "strong",
+     "skin": "#b47c55",
+     "face": "hollow cheeks, swollen veins at the temples, eyes on the ground",
+     "hair": "shaven, sweat beads",
+     "beard": "clipped black moustache and stubble",
+     "head": "White cotton skull cap #e5dfd0 pushed back on the shaved head",
+     "upper": [
+      "White cotton shirt #e3dccb with narrow grey stripes, open to the navel, sleeves rolled to the shoulder, wet and clinging",
+      "Porter's leather back pad #6d4a2f on two shoulder straps"
+     ],
+     "lower": [
+      "Dark khaki breeches #5e5540, very full, narrow leather belt",
+      "Khaki puttees #6f6750, the left one slipping"
+     ],
+     "feet": "Hobnailed shoes #3d2e22 white with dust",
+     "gear": [
+      "Rag tied round the right wrist"
+     ],
+     "weapon": "15 cm shell, 41 kg, 55 cm long, carried across the back and gripped with both arms",
+     "other": [],
+     "fights": "Heaves the shell to the breech, steps back and covers his ears",
+     "moves": "gun_crew",
+     "condition": "Drenched in sweat, black hands, dust stuck to the arms"
+    },
+    {
+     "role": "layer, sergeant",
+     "people": "Turk from Izmir",
+     "sex": "m",
+     "age": 31,
+     "build": "average",
+     "skin": "#a9744c",
+     "face": "one eye closed to the telescope",
+     "hair": "black, cropped",
+     "beard": "neat black moustache",
+     "head": "Kabalak #8d8260, wound khaki cloth over a wicker frame",
+     "upper": [
+      "Khaki tunic of 1909 #857b58 with dark blue artillery collar #2b3550, six dull brass buttons, red sergeant's chevrons #9a2b2a on the sleeve"
+     ],
+     "lower": [
+      "Khaki breeches #80764f and puttees #7a735c"
+     ],
+     "feet": "Black laced boots #2a2521",
+     "gear": [
+      "Brown belt with pistol holster #6a4a2e, field glass on the breast"
+     ],
+     "weapon": "Hands on the elevating wheel and the firing lanyard",
+     "other": [],
+     "fights": "Lays, shouts, pulls the lanyard",
+     "moves": "gun_crew",
+     "condition": "Powder grime round the eyes"
+    }
+   ]
+  },
+  "BB": {
+   "name": "Yavuz",
+   "year": 1915,
+   "line": "The German battlecruiser Goeben slipped past the Royal Navy in August 1914 and changed flags; her German crew put on fezzes. As Yavuz she served Turkey until 1950.",
+   "basis": "documented",
+   "known": "Ship, guns and measures are fully documented; our picture is SMS Goeben at speed in 1912, still German. Moment: 10 May 1915, fight with the Russian battleships off the Bosphorus. She had struck two mines on 26 December 1914 and was repaired with coffer dams, because no dock could take her; both holes lay under the armour belt, so nothing of the repair shows above the water. For this class the torpedo nets are said to have come off in 1916; that Yavuz still carried them in May 1915 is an assumption. Pale grey is the paint of the German Mediterranean Division.",
+   "sources": [
+    "Bundesarchiv, SMS Goeben 1912 (our picture)",
+    "Wikipedia, SMS Goeben",
+    "Langensiepen and Güleryüz, The Ottoman Steam Navy 1828-1923",
+    "Gary Staff, German Battlecruisers of World War One"
+   ],
+   "machine": {
+    "type": "Battlecruiser of the Moltke class, Yavuz Sultan Selim (ex SMS Goeben)",
+    "size_m": [
+     186.6,
+     29.4,
+     9.2
+    ],
+    "shape": [
+     "Straight stem, raised forecastle deck over two thirds of the length, two anchors to starboard, one to port",
+     "Turret A: twin 28 cm guns, broad low house with sloping front, on the forecastle",
+     "Round armoured conning tower, small open bridge, tall pole foremast with two searchlight platforms and a spotting top",
+     "Fore funnel: thick, round, 14 m above its deckhouse, thin steam pipes in front and behind",
+     "Two wing turrets in echelon: starboard one level with the fore funnel, port one further aft, each able to fire across the deck",
+     "Steam boats and pinnaces between the funnels, two goose-neck cranes",
+     "Second funnel far behind the first, equal height",
+     "Pole mainmast with searchlights and aft conning tower",
+     "Two aft turrets one above the other: the upper on the forecastle deck, the lower on the quarterdeck",
+     "Twelve 15 cm guns in casemates, six a side, just below the forecastle deck; net booms folded along the side, the grey steel nets rolled up on a narrow shelf under the casemates",
+     "Low quarterdeck, rounded stern, ensign staff, two rudders one behind the other, four propellers"
+    ],
+    "colours": [
+     "hull and upperworks pale grey #9ea39f",
+     "only if the bottom is seen: new plates in red lead #8a4032, starboard below the conning tower and port just before the wing turret",
+     "funnel tops black #262829",
+     "teak decks #a88f68",
+     "boot topping #3a3d3e",
+     "below water red-brown #70352a",
+     "turret guns grey with brass tampions out"
+    ],
+    "marks": [
+     "Ottoman ensign at the stern: red #b3242a, white crescent and five-pointed star, 7 x 4.5 m, a second one at the main in action",
+     "No name on the sides"
+    ],
+    "weapons": [
+     "Ten 28 cm SK L/50 in five twin turrets",
+     "Twelve 15 cm SK L/45 in casemates",
+     "8.8 cm guns in the superstructure",
+     "Four 50 cm torpedo tubes under water"
+    ],
+    "condition": "Nine months at war without a dry dock: rust below anchors and scuppers, soot on the mainmast, weed at the waterline",
+    "crew": "German and Turkish sailors in white working dress or dark blue, all with red fezzes, on bridge and quarterdeck",
+    "base": "Moltke-class battlecruiser (SMS Goeben)"
+   }
+  },
+  "SU": {
+   "name": "Abdül Hamid",
+   "year": 1888,
+   "line": "Steam-driven, almost blind and hard to keep level, one of the Sultan's two Nordenfelt boats became in 1888 the first submarine to sink a ship with a torpedo fired under water.",
+   "basis": "documented",
+   "known": "Two or three photographs in the Golden Horn show her awash; our picture gives hump, funnel, dome, machine gun, deck screws, bow casing and flag. Length 30.5 m is certain; width is given as 3.7 m (12 feet) for the hull and as 6 m in other lists. Guns are quoted as 25 or 35 mm. Whether she or her sister Abdül Mecid fired the famous torpedo is disputed. Paint under water and the dark grey tone are guesses.",
+   "sources": [
+    "Photograph in the Golden Horn, 1886-88 (our picture)",
+    "Wikipedia, Ottoman submarine Abdül Hamid",
+    "William Scanlan Murphy, Father of the Submarine (life of George Garrett)"
+   ],
+   "machine": {
+    "type": "Nordenfelt steam submarine (No. II), built by parts in England, assembled at Taşkızak",
+    "size_m": [
+     30.5,
+     3.7,
+     3.7
+    ],
+    "shape": [
+     "Spindle-shaped iron hull, round in the middle, drawn out to long thin ends; afloat only a low whale back shows, about 1 m above the water amidships, both ends awash",
+     "At the bow a rounded casing about 4 m long rising like a second back: the two outside torpedo tubes, one above the other",
+     "On deck near each end a small horizontal two-bladed screw in a bracket: these pulled the boat down",
+     "Raised middle part of riveted plates with visible seams and a low step",
+     "Commander's glass dome, 45 cm, in a brass frame on a short collar just ahead of the funnel",
+     "Black funnel 2.6 m high and 55 cm thick, leaning slightly aft, taken down before diving",
+     "Nordenfelt gun on a pivot behind the funnel, pointing forward over the deck, a second one ahead of the dome",
+     "Thin flagstaff ahead of the dome",
+     "Under water: one large four-bladed propeller, rudder and stern planes"
+    ],
+    "colours": [
+     "hull dull black-grey #34383a, wet and shining at the waterline",
+     "red lead below water #7a3a2c",
+     "funnel #1d1e1f",
+     "dome frame and gun fittings brass #b08a45, greenish glass #9fb5a8"
+    ],
+    "marks": [
+     "Red flag #b3242a with white crescent and star, 1.2 x 0.8 m, on the staff"
+    ],
+    "weapons": [
+     "Two 356 mm torpedo tubes outside the bow",
+     "Two Nordenfelt guns on deck"
+    ],
+    "condition": "Trial boat: coal smoke, rust weeping from the rivets, foot marks on the wet plates",
+    "crew": "Four sailors in dark blue with red fezzes on the narrow deck, one aims the gun, an officer in a black frock coat holds the flagstaff",
+    "base": ""
+   }
+  },
+  "BI": {
+   "name": "Albatros of the Ottoman Air Corps",
+   "year": 1918,
+   "line": "Instead of crescents Ottoman aircraft wore black squares edged in white. From San Stefano the Albatros fighters of the 9th Company guarded the sky over Istanbul in 1918.",
+   "basis": "documented",
+   "known": "Deliveries of the Albatros D.III began in March 1918; 29 had arrived by October, ten of them without engines. The numbers 5303 and 5336 are reported with the 9th fighter company at Yeşilköy (San Stefano). Black square with white edge is certain, colours of these machines are not: the usual finish of the OAW factory is used. Our picture is a German D.III: right shape, change the crosses into squares.",
+   "sources": [
+    "Albatros D.III, c. 1916 (our picture)",
+    "warmachinesdrawn.blogspot.com, Ottoman Albatros D.III",
+    "Aeroscale forum, Ottoman serials of October 1918",
+    "Ole Nikolajsen, Ottoman Aviation 1911-1919"
+   ],
+   "machine": {
+    "type": "Albatros D.III (built by OAW), single-seat fighter",
+    "size_m": [
+     7.33,
+     9.05,
+     2.98
+    ],
+    "shape": [
+     "Large round spinner flush with the nose, two-bladed propeller of laminated walnut and ash, 2.8 m",
+     "Smooth rounded plywood nose with cooling louvres; the six cylinders of the Mercedes engine stand free on top, exhaust pipe on the right side",
+     "Two machine guns on top in front of the cockpit, jackets half sunk",
+     "Fuselage of varnished plywood sheets, oval, ending in a vertical knife edge, visible seams and pins",
+     "Upper wing broad with slanting tips, close above the fuselage on splayed struts, radiator in its middle to the right",
+     "Lower wing much narrower, joined to the upper by one V-shaped strut on each side; thin bracing wires",
+     "Undercarriage of two steel V-struts, two wheels with grey tyres and fabric discs",
+     "Open cockpit with padded rim and small windscreen",
+     "Curved fin above and below, rounded rudder of the OAW type, one-piece heart-shaped tailplane, wooden tail skid"
+    ],
+    "colours": [
+     "fuselage and fin varnished birch #b98a4d",
+     "wing tops in broad bands of dark green #4b5a3c and lilac #6f5d78",
+     "undersides pale blue #a9c0c4",
+     "spinner, metal panels, struts grey-green #8a9583",
+     "propeller walnut #6a4327"
+    ],
+    "marks": [
+     "Black squares #1b1b1b, 90 cm, with 5 cm white edge: above the upper wing, below the lower wing, both fuselage sides",
+     "Rudder white with a black square",
+     "D.5336/17 in small black letters on the fin"
+    ],
+    "weapons": [
+     "Two fixed 7.92 mm LMG 08/15 machine guns"
+    ],
+    "condition": "Hard-used: oil film behind the engine, fabric patches, varnish darkened by the sun",
+    "crew": "Pilot (captain) in brown leather helmet and goggles, black leather coat, white silk scarf",
+    "base": "Albatros D.III"
+   }
+  },
+  "M3": {
+   "name": "Kuva-yi Milliye",
+   "year": 1919,
+   "line": "Bare knees, flowered scarves and crossed cartridge belts: zeybeks, once outlaws of the Aydın mountains, stormed the Greek post at the Malgaç bridge in June 1919.",
+   "basis": "documented",
+   "known": "Our picture (June 1920) shows the Circassian fighters of Çerkez Ethem in fur caps. The other famous image of the same movement is the zeybek of Aydın, chosen here for his unmistakable outline. Raid on the railway bridge of Malgaç near Sultanhisar by Yörük Ali Efe's band, night of 15 to 16 June 1919. Dress follows the zeybek plate of 1873, photographs of the efes from 1919-20 and garments in the Yörük Ali Efe museum at Yenipazar. This man is no portrait of a leader but one of the band.",
+   "sources": [
+    "Osman Hamdi and Victor de Launay, Les costumes populaires de la Turquie en 1873, plate of Aydın",
+    "Yörük Ali Efe Museum, Yenipazar (Aydın)",
+    "Wikipedia, Zeybeks and Yörük Ali Efe",
+    "Photograph of June 1920 (our picture)"
+   ],
+   "figures": [
+    {
+     "role": "zeybek fighter",
+     "people": "Yörük Turk from the Aydın mountains",
+     "sex": "m",
+     "age": 28,
+     "build": "wiry",
+     "skin": "#b78057",
+     "face": "high cheekbones, amber eyes, thin scar on the chin",
+     "hair": "black, short, a curl at the temple",
+     "beard": "black moustache twisted to points",
+     "head": "Tall red felt fez #8e2a25, 18 cm, pushed back; round it four printed scarves in plum #6b2f45, white, mustard #c79a3a and green, twisted into a thick ring, edges with tiny needle-lace flowers; fringe over the forehead, long ends on the left shoulder",
+     "upper": [
+      "Shirt of cream striped cotton #e2d8c0, wide sleeves to the wrist",
+      "Waistcoat (camadan) of dark red wool #7e2830 crossed on the breast, black braid",
+      "Short jacket (cepken) of navy broadcloth #232c4a covered with black and dull gold braid scrolls #a88a48, sleeves slit from shoulder to wrist and hanging behind like small wings"
+     ],
+     "lower": [
+      "Very short full breeches (dizlik) of navy broadcloth #232c4a, black braid on the thighs, ending a hand's breadth above the knee; knees bare and brown",
+      "Sash of Tripoli silk, wine red with yellow stripes #8b2b3a, wound 25 cm high"
+     ],
+     "feet": "White knitted stockings and navy cloth gaiters with black braid to below the knee, black leather ankle boots #241f1c with nailed soles",
+     "gear": [
+      "Two cartridge belts of brown leather #6b4527 crossed on the breast, a third round the waist, brass clips showing #b48f47",
+      "Red leather weapon belt with a yatagan in the front, eared white bone hilt #e0d6c0, silver scabbard",
+      "Silver watch chain across the breast, tobacco tin in the sash"
+     ],
+     "weapon": "Turkish Mauser Model 1903, 124 cm, no bayonet, sling cut from a red woven band",
+     "other": [
+      "Revolver on a cord in the sash"
+     ],
+     "fights": "Springs from rock to rock, kneels, fires fast",
+     "moves": "rifle",
+     "condition": "Dew and thorn scratches on the knees, braid worn at the elbows, weapon spotless"
+    }
+   ]
+  },
+  "MG": {
+   "name": "Maxim of the Desert",
+   "year": 1917,
+   "line": "From Gaza to Beersheba the Ottoman machine-gun companies held the desert line through most of 1917, though water was short for men, camels and guns alike.",
+   "basis": "documented",
+   "known": "The best picture is the American Colony photograph of the Ottoman machine-gun corps at Tel esh-Sheria, 1917: a long line of crews lying behind Maxims on low steel tripods (not on the German sledge of our stand-in), tall wound cloth helmets without neck cloths, khaki tunics, paler breeches, puttees, a rubber hose to a square water chest, observers with field glasses. Here the tripod is set higher and the men kneel. Most Ottoman Maxims were the export model MG 09 in 7.65 mm. The helper with Arab headcloth stands for the many Syrian and Palestinian conscripts; headcloth instead of helmet was usual among desert troops, in this company it is a guess.",
+   "sources": [
+    "Library of Congress, LC-DIG-ppmsca-13709-00127, Machine gun corps, Tell el-Sheria, Gaza line, 1917",
+    "German MG 08 with sledge and optical sight (our picture: right gun, wrong mount)",
+    "David Nicolle, The Ottoman Army 1914-18 (Osprey)"
+   ],
+   "picture": {
+    "file": "File:Machine gun corps Gaza line WWIb edit2.jpg",
+    "licence": "Public domain (Library of Congress)",
+    "author": "American Colony, Jerusalem",
+    "why": "Shows the real Ottoman crews behind their tripod Maxims at Tel esh-Sheria in 1917 instead of an empty German gun on a sledge"
+   },
+   "figures": [
+    {
+     "role": "gunner",
+     "people": "Turk from Adana",
+     "sex": "m",
+     "age": 25,
+     "build": "average",
+     "skin": "#a06a44",
+     "face": "burnt dark, white squint lines round the eyes",
+     "hair": "black, cropped",
+     "beard": "black moustache, dusty stubble",
+     "head": "Tall kabalak of sand-coloured cloth #b09c72, wound in five close bands over a wicker frame to a rounded point, 20 cm high, no peak, no neck cloth; dust goggles with leather rims and a pale strap pushed up on it",
+     "upper": [
+      "Khaki wool tunic #8f8159 bleached on the shoulders, stand-and-fall collar with green machine-gun patches #4f6a45, five brass buttons, two breast pockets, dark sweat stain down the back"
+     ],
+     "lower": [
+      "Pale cotton drill breeches #b3a27a, lighter than the tunic",
+      "Sand-grey puttees #9c8f74 to below the knee, tied off with pale tape"
+     ],
+     "feet": "Brown ankle boots #5e4229 bleached by sand",
+     "gear": [
+      "Brown leather waist belt #6a4a2e with pistol holster at the right and tool pouch at the left",
+      "Leather carrying strap with two iron hooks over the left shoulder, for the folded tripod"
+     ],
+     "weapon": "Maxim MG 09 (the export MG 08 in 7.65 mm, DWM Berlin) on a steel tripod with two short splayed front legs and one long tubular rear leg, gun axis 65 cm above the ground: smooth water jacket 11 cm thick with a flat ring at the front, short muzzle, double spade grips, optical sight on the left; grey-green steel #5a5f50, brass feed block #b08a45, pale canvas belt of 250 rounds in from the right, empty belt out on the left, black rubber hose from the front of the jacket to a square iron water chest 35 cm high beside the gun",
+     "other": [],
+     "fights": "Kneels behind the grips with one eye at the sight, fires long sweeping bursts",
+     "moves": "mgun",
+     "condition": "Sand in every fold, cracked lips, oily hands"
+    },
+    {
+     "role": "helper, feeds the belt and carries water",
+     "people": "Arab from Nablus",
+     "sex": "m",
+     "age": 20,
+     "build": "lean",
+     "skin": "#99643f",
+     "face": "narrow, large dark eyes, headcloth drawn over the chin",
+     "hair": "black, cropped, hidden",
+     "beard": "thin young beard along the jaw",
+     "head": "Ivory cotton headcloth (kefiye) #ddd2b6 with small tassels at the corners, held by a double black wool cord (agal) #1f1c1a, one end thrown over the shoulder",
+     "upper": [
+      "Cotton drill tunic #b3a27a, paler than the gunner's, open at the neck, sleeves rolled",
+      "Brown striped wool cloak (abaya) #6d5238 rolled and tied across the back"
+     ],
+     "lower": [
+      "Cotton breeches #a8976e, bare shins"
+     ],
+     "feet": "Leather sandals #6f4c30 with crossed straps, dusty feet",
+     "gear": [
+      "Brown leather belt with two cartridge pouches",
+      "Goatskin water bag #4d3a2a on a strap"
+     ],
+     "weapon": "Wooden ammunition box with open lid in front of the knees, cartridge belt held up on both palms",
+     "other": [
+      "Spare barrel in a canvas sleeve on the back"
+     ],
+     "fights": "Kneels on the right of the gun, guides the belt, tops up the water jacket, carries the tripod",
+     "moves": "mgun",
+     "condition": "Salt-white sweat rings on the tunic"
+    }
+   ]
+  },
+  "SO": {
+   "name": "Bordo Bereliler",
+   "year": 1993,
+   "line": "Bordo Bereliler, the Maroon Berets: Turkey's special forces, volunteers trained for years on mountains, under water and by parachute. Very few who apply get the beret.",
+   "basis": "documented",
+   "known": "The stand-in picture shows the Turkish Brigade in Korea, 1950: nothing of it is used. The force goes back to 1952 and the Special Warfare Department; as Special Forces Command with the official name Maroon Berets it exists since 1992. Arms of the 1990s: Turkish-built G3 and HK33 rifles, MP5, MG3. Beret badge simplified; pouches, rope and face paint are chosen. Moment: winter mountain exercise, 1993, no operation and no real person.",
+   "sources": [
+    "Wikipedia, Special Forces Command (Turkey)",
+    "blog.roninsgrips.com, small arms of the Turkish Special Forces Command",
+    "MKE product lists: G3A7, HK33E"
+   ],
+   "figures": [
+    {
+     "role": "special forces sergeant",
+     "people": "Turk",
+     "sex": "m",
+     "age": 30,
+     "build": "strong",
+     "skin": "#bd8a65",
+     "face": "slanting stripes of green #56633f and brown-black camouflage paint, only the pale eyes stand out",
+     "hair": "dark brown, short",
+     "beard": "clean-shaven, blue shadow",
+     "head": "Maroon wool beret #5b1a27 with black leather rim, pulled down over the right ear, small gilt badge with crescent and star above the left eye",
+     "upper": [
+      "Camouflage smock with large pockets: leaf green #55633f, red-brown #6b4a33, black #23241f and sand #a2946c in big ragged patches, collar up",
+      "Red Turkish flag patch 6 x 4 cm on the left upper arm",
+      "Black knitted neck tube"
+     ],
+     "lower": [
+      "Camouflage trousers of the same cloth with thigh pockets, bloused over the boots"
+     ],
+     "feet": "High black leather combat boots #1f1d1c, wet",
+     "gear": [
+      "Olive canvas chest rig #4b4a2f with four magazine pouches and two smoke grenades",
+      "Small olive rucksack with a radio, short whip aerial above the right shoulder",
+      "Coil of dark green climbing rope over the left shoulder with two steel karabiners",
+      "Fighting knife handle down on the left strap, pistol holster on the right thigh"
+     ],
+     "weapon": "Turkish-built HK G3 with sliding stock (G3A7A1), 7.62 mm, 84 cm with stock in: black receiver #2a2c2a, green handguard #4a5038, straight 20-round magazine",
+     "other": [
+      "Green fingerless gloves"
+     ],
+     "fights": "Moves crouched from cover to cover, short aimed bursts",
+     "moves": "sniper",
+     "condition": "Wet snow melting on the shoulders, mud on knees and elbows"
+    }
+   ]
+  },
+  "HE": {
+   "name": "UH-1 of Turkey",
+   "year": 1974,
+   "line": "On 20 July 1974 a fleet of 72 Hueys crossed the sea to Cyprus in a great V, carrying Turkish infantry. Ten of them were hit by ground fire on the first approach.",
+   "basis": "documented",
+   "known": "72 UH-1s of several types from all Turkish forces, ten of them damaged in the first approach (ACIG), flew under the helicopter regiment of the 2nd Army; 42 UH-1H had been delivered to the Army from 1970 to 1974, armed AB 204B served as gunships. Our picture is an American UH-1H with rescue triangle and striped tail: right type, wrong marks. No clear colour photograph of 1974 was found: the olive drab of the American delivery is assumed, and the place of flag, lettering and number follows later Turkish Army practice.",
+   "sources": [
+    "ACIG Journal, article on Cyprus 1974",
+    "airhistory.net, Turkish Army UH-1H 11023",
+    "UH-1H in US colours (our picture)"
+   ],
+   "machine": {
+    "type": "Bell UH-1H Iroquois transport helicopter",
+    "size_m": [
+     12.8,
+     2.9,
+     4.4
+    ],
+    "shape": [
+     "Rounded glazed nose with two chin windows, wipers, black anti-glare panel in front of the windscreen",
+     "Two small hinged crew doors, behind them wide sliding cabin doors with two square windows each, pushed fully back",
+     "Open cabin with canvas bench seats, a machine gun on a post in each doorway",
+     "Box-like housing on the roof with rotor mast, two-bladed main rotor of 14.63 m, stabiliser bar with weights at right angles to it",
+     "Engine cowling behind the mast with mesh intakes and one large exhaust pipe pointing aft",
+     "Slim tail boom with a small horizontal stabiliser a little beyond half-way, shaft cover on top",
+     "Swept-up fin with a two-bladed tail rotor on its left side, tail bumper",
+     "Tubular landing skids on two bowed cross tubes, whip aerials on roof and tail"
+    ],
+    "colours": [
+     "olive drab #4b4a2f, sun-faded to #5e5b3d on top",
+     "anti-glare panel and exhaust soot #20211e",
+     "cabin inside grey-green #7b8470",
+     "rotor blades black, yellow tips #c9a437"
+    ],
+    "marks": [
+     "Turkish flag 60 x 40 cm (red #b3242a, white crescent and star) on both sides of the fin",
+     "KARA KUVVETLERİ in white capitals 25 cm high along the tail boom",
+     "White number 11023 below the flag",
+     "Red warning bar at the tail rotor"
+    ],
+    "weapons": [
+     "Two 7.62 mm M60 machine guns in the doors"
+    ],
+    "condition": "Dust from the beach airstrip near Taşucu, oil streaks behind the exhaust, two bullet holes in the tail boom",
+    "crew": "Two pilots in olive flight helmets, door gunner on the left, soldiers in steel helmets with rifles between their knees",
+    "base": "Bell UH-1H"
+   }
+  },
+  "DD": {
+   "name": "Muavenet-i Milliye",
+   "year": 1915,
+   "line": "At one o'clock on 13 May 1915 she crept down the Dardanelles through the haze, answered a sentry's signal and put three torpedoes into the battleship Goliath.",
+   "basis": "documented",
+   "known": "Harbour photograph (our picture): high forecastle, gap before the bridge, two funnels 14 m apart, three masts, low hull; distances are measured from it. Built by Schichau, Elbing, 1909-10; measures and armament are recorded. Captain Ahmet Saffet, German adviser Rudolph Firle, torpedo officer Ali Haydar. Night of 12 to 13 May 1915, Morto Bay. The photograph shows her peacetime grey; black-grey for the night attack is a guess from German torpedo-boat custom.",
+   "sources": [
+    "Photograph (our picture)",
+    "Wikipedia, Ottoman destroyer Muavenet-i Milliye",
+    "Langensiepen and Güleryüz, The Ottoman Steam Navy 1828-1923"
+   ],
+   "machine": {
+    "type": "Schichau large torpedo boat / destroyer (German S 165 design), 765 t",
+    "size_m": [
+     74.0,
+     7.9,
+     3.0
+    ],
+    "shape": [
+     "Sharp vertical stem; forecastle 16 m long, one deck higher than the rest, edges rounded like a turtle back, breaking off abruptly",
+     "75 mm gun on the forecastle; thin raked pole mast 6 m behind the stem",
+     "Deep well behind the forecastle with a single torpedo tube that can swing to either side; next to it a tall, slightly raked ventilator pipe",
+     "Small bridge 19 m from the bow: pale chart house, open platform with canvas screens, searchlight on a pedestal, short signal staff",
+     "First round funnel with a raised rim directly behind the bridge, an equal second one 14 m further aft, both upright and 4.5 m high",
+     "Second thin raked mast with a short gaff between the funnels; taller upright mainmast with crosstrees and boat boom 9 m behind the second funnel; wireless wires between the masts",
+     "Between and behind the funnels cowl ventilators, two boats on davits, one 57 mm gun a side",
+     "Long low main deck, only 1.8 m above the water, wire railings",
+     "Two more single torpedo tubes on the centre line aft, one behind the other; 75 mm gun on a low deckhouse; small rounded stern"
+    ],
+    "colours": [
+     "black-grey #2c3033, thinly painted, older light grey #9a9f9c showing at scraped edges",
+     "deck linoleum brown #6b4a38 with steel mats",
+     "torpedo tubes dull brass and grey",
+     "below water red-brown #70352a"
+    ],
+    "marks": [
+     "Small red ensign #b3242a with white crescent and star at the stern",
+     "No number, no name"
+    ],
+    "weapons": [
+     "Three single 45 cm torpedo tubes",
+     "Two 75 mm guns",
+     "Two 57 mm guns"
+    ],
+    "condition": "Salt crust, soot, blistered paint on the funnels; all lights out, funnel tops glowing faintly",
+    "crew": "Tube crews in dark blue with red fezzes crouching at the tubes, three officers in black coats on the bridge",
+    "base": "German S 138 / S 165 type torpedo boat"
+   }
+  },
+  "CR": {
+   "name": "Barbaros Carrier",
+   "year": 1972,
+   "line": "What if Turkey had bought the unfinished HMS Leviathan? A carrier named after Barbarossa, number R 27 for 27 September, when the navy celebrates his victory at Preveza.",
+   "basis": "what-if",
+   "known": "Turkey never had a carrier. HMS Leviathan, a Majestic-class ship launched in 1945, lay unfinished until she was scrapped in 1968; sisters went to Canada, Australia and India. Here she is completed for the Turkish Navy with angled deck, as HMAS Melbourne was. Her aircraft are real: the Turkish Navy flew S-2 Trackers from 1971 and AB 204B helicopters from 1972, and Trackers did fly from sister ships. Motto, navy day and naming customs are genuine; crest and number are invented. Our picture is the slightly larger HMS Centaur.",
+   "sources": [
+    "HMS Centaur 1965 (our picture)",
+    "Majestic-class carriers: HMAS Melbourne, HMCS Bonaventure, HMS Leviathan (plans and photographs)",
+    "Turkish Navy, S-2E Tracker and AB 204B",
+    "Istanbul Naval Museum, Barbaros Hayrettin Pasha"
+   ],
+   "machine": {
+    "type": "Light fleet carrier of the Majestic class with angled deck, TCG Barbaros",
+    "size_m": [
+     211.8,
+     24.4,
+     7.5
+    ],
+    "shape": [
+     "Flared bow below a rounded flight-deck edge, one steam catapult track on the port side of the bow with a bridle arm",
+     "Flight deck of steel, up to 32 m wide, bulging to port for the angled landing strip (5.5 degrees), six arrester wires",
+     "Two square lifts on the centre line, before and behind the island",
+     "Island on the starboard side: four levels, glazed bridge, one broad funnel slightly raked, lattice mast 38 m above the water with a large bedstead radar and a round dish",
+     "Mirror landing aid on a small platform to port",
+     "Twin 40 mm guns on sponsons along both deck edges",
+     "Grey hull side with one long row of openings, boats under the deck edge, boat crane behind the island",
+     "Open quarterdeck under the square after end of the flight deck, ensign staff",
+     "On deck: four S-2E Trackers, two with folded wings, two AB 204B helicopters, a yellow tractor, a small mobile crane"
+    ],
+    "colours": [
+     "hull and island sea grey #7c868b",
+     "flight deck #3c4144 with white lines",
+     "boot topping #232526, below water #6b2f27",
+     "Trackers light gull grey #a9adab over white #e6e6e1",
+     "helicopters dark grey-blue #4a565e"
+    ],
+    "marks": [
+     "R 27 in white with black shadow on both sides of the island and on the bow",
+     "BARBAROS in red capitals #b3242a with white edge on the stern",
+     "Deck letters BR, 8 m high, white, at the after end",
+     "Crest 1.5 m wide on the island: turquoise shield #2f7f82, gold anchor, red pennant with three white crescents, gilt rope frame",
+     "Polished brass plate under the bridge windows with his motto in Latin capitals: DENİZLERE HÂKİM OLAN CİHANA HÂKİM OLUR",
+     "Red flag with white crescent and star, 6 x 4 m, at the stern; aircraft with red squares edged white"
+    ],
+    "weapons": [
+     "Twelve 40 mm Bofors in twin mountings",
+     "Air group: eight S-2E Tracker, six AB 204B anti-submarine helicopters"
+    ],
+    "condition": "Flagship on Navy Day: fresh grey, whitewashed anchor chains, thin rust below the hawse pipes, tyre marks on the deck",
+    "crew": "Deck crew in yellow, green and red jerseys, a line of sailors in white with dark blue collars along the bow",
+    "base": "Majestic-class light fleet carrier"
+   }
+  },
+  "FI": {
+   "name": "P-47 of Turkey",
+   "year": 1949,
+   "line": "From 1948 to 1954 Turkey flew 180 Thunderbolts from American war stocks. This one still wears the name its wartime American squadron painted on the nose: Sierra Sue.",
+   "basis": "documented",
+   "known": "Turkish P-47D-30: bare metal, red squares in six places, crescent and star on the fin, yellow ring round the cowling, black number are taken from a decal set based on photographs. Number 63 was very probably 44-33173 'Sierra Sue', painted while she flew with the 511th Squadron of the US 405th Fighter Group. First users were the 5th, 8th and 9th Air Regiments. Exact size of the red squares is estimated. Our picture is an American machine in olive and checks: right shape, wrong paint.",
+   "sources": [
+    "Hyperscale review of TigerHead Decals 48-005, Turkish P-47D",
+    "airhistory.net, Turkish P-47D 7021",
+    "P-47 at Chino 2014 (our picture)"
+   ],
+   "machine": {
+    "type": "Republic P-47D-30-RA Thunderbolt, single-seat fighter-bomber",
+    "size_m": [
+     11.0,
+     12.4,
+     4.5
+    ],
+    "shape": [
+     "Four broad paddle blades, 3.96 m across, small domed hub, no spinner",
+     "Huge oval cowling round an 18-cylinder radial engine, deep lower lip with coolers, open cooling flaps",
+     "Deep barrel-like fuselage, flat sloping windscreen, clear bubble canopy, low straight spine behind it",
+     "Broad elliptical wings, four gun barrels in steps from the leading edge of each",
+     "Pylons under wings and belly, drop tank under the belly",
+     "Exhaust hood of the turbocharger below the rear fuselage, square cooler doors on both sides behind the wing",
+     "Tall rounded fin without the later dorsal strip, rounded tailplanes",
+     "Wide-set undercarriage folding inwards, small retractable tail wheel"
+    ],
+    "colours": [
+     "bare aluminium #b4b7b6, panels of different tone, dull on the control surfaces",
+     "anti-glare panel olive #4b4a2f from cowling to windscreen",
+     "yellow ring #d3a62c, 25 cm, round the front of the cowling",
+     "propeller black with yellow tips"
+    ],
+    "marks": [
+     "Red squares #b3242a with white edge, 90 cm, on both sides of both wings and on the rear fuselage",
+     "Fin and rudder: red panel with white crescent and star, below it old number 433173 in black",
+     "Black 63, 60 cm high, on the fuselage behind the cockpit",
+     "Left cowling: Sierra Sue in worn red script"
+    ],
+    "weapons": [
+     "Eight 12.7 mm Browning machine guns",
+     "Bombs or rockets under the wings, not carried here"
+    ],
+    "condition": "Anatolian dust, oil and exhaust stains along the belly, polished walkways on the wing roots",
+    "crew": "Pilot in brown leather helmet, goggles and yellow life vest",
+    "base": "P-47D-30 Thunderbolt (bubble canopy)"
+   }
+  },
+  "BM": {
+   "name": "Heinkel He 111 of Turkey",
+   "year": 1938,
+   "line": "Bought in 1937 after a show flight in Ankara, Turkey's Heinkels never dropped a bomb in anger and ended beside American Liberators interned on their way from Ploesti.",
+   "basis": "documented",
+   "known": "Typical error: the smooth glass egg nose of our picture belongs to the later P and H. Turkey's 24 machines (ordered in March 1937, 18 delivered in October 1937, six early in 1938) had the stepped cockpit and small glazed nose tip; recent research calls them J-1 with Daimler-Benz DB 600 engines, older books F-1 with Jumo 211. They served with the 1st Air Regiment at Eskişehir until late 1945. Photographs show the Turkish flag painted over the tail. Splinter camouflage is the German factory finish of 1937, assumed; number is chosen in the known 22xx block.",
+   "sources": [
+    "Oryx, Bye Bye Berlin: Türkiye's He 111 Bombers (2023)",
+    "Wikimedia Commons, Heinkel He-111 in Turkish service, c. 1937",
+    "historyofwar.org, He 111F of the Turkish Air Force",
+    "aviation-safety.net, He 111F-1 22.., 18 July 1940"
+   ],
+   "picture": {
+    "file": "File:Heinkel He-111 in Turkish service.jpg",
+    "licence": "Public domain in Turkey (PD-Turkey)",
+    "author": "Turkish Air Force",
+    "why": "Shows the real Turkish machine with stepped nose; our present picture is a later Luftwaffe version with a swastika on the tail"
+   },
+   "machine": {
+    "type": "Heinkel He 111 J-1 medium bomber (F-1 in older books), early stepped-nose version",
+    "size_m": [
+     17.5,
+     22.6,
+     4.4
+    ],
+    "shape": [
+     "Long rounded nose with a small framed glass tip and a machine gun in a ball mount; the separate, clearly stepped cockpit windscreen sits above and behind it",
+     "Two long slim engine nacelles with three-bladed propellers, fixed radiator bath under the front of each, six exhaust stubs low on each side",
+     "Broad low wing with straight tapering edges and rounded tips, large fillets at the fuselage",
+     "Slim oval fuselage with three small rectangular windows on each side",
+     "Open gun position on the back behind a small curved windshield",
+     "Retractable dustbin-shaped gun turret under the belly behind the wing, drawn half in",
+     "Big elliptical tailplane, tall single fin with rounded top",
+     "Undercarriage folded into the nacelles, small tail wheel"
+    ],
+    "colours": [
+     "upper side in sharp-edged splinters of dark brown #5b4a3a, green #56684a and light grey #a2a99d",
+     "underside pale blue #8fb0b8",
+     "propellers grey-green #6f7a6c",
+     "exhaust stains #2b2826"
+    ],
+    "marks": [
+     "Fin and rudder completely red #b3242a with white crescent and star",
+     "Red squares with white edge above and below both wing tips and on the rear fuselage",
+     "White number 2209 on the fuselage"
+    ],
+    "weapons": [
+     "Three 7.92 mm MG 15: nose, back, belly turret",
+     "Up to 2,000 kg of bombs standing upright in eight cells"
+    ],
+    "condition": "New aircraft, chalky dust from the grass field of Eskişehir, light oil streaks behind the engines",
+    "crew": "Pilot, observer in the nose, two gunners in leather helmets",
+    "base": "Heinkel He 111 F-1 / J-1 (stepped nose)"
+   }
+  }
+ }
+}

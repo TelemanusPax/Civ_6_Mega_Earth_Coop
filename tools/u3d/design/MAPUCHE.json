@@ -1,0 +1,1779 @@
+{
+ "civ": "MAPUCHE",
+ "style": {
+  "colours": [
+   "indigo blue, traded añil on heavy wool #27335c",
+   "black wool, dyed with iron mud and maqui #1e1b1a",
+   "relbun-root red #9a3427; from about 1860 also aniline crimson #a8262f",
+   "undyed sheep: white #e4dcc8, grey #8c867b, brown #5d4331",
+   "michay yellow #c79a3a, moss green #5c6b3c",
+   "coligüe cane, straightened over fire and greased #b58d52",
+   "raw hide #cbb083, smoked hide #8f6540, sea-lion hide #3b2d24, colt skin #cdb894",
+   "coin silver, dark in the grooves #c2c1ba",
+   "larch (alerce) planks #8b5339, pellín oak #6a4631, luma wood #7b4a30",
+   "Chilean Army grey-green #6e7462, Chilean Navy light grey #98a2a6",
+   "Chilean national blue #1f3d7a, white #eceae2, red #b02a2c"
+  ],
+  "emblems": [
+   "Wünelfe (guñelve), the morning star, traditional sign on Arauco's war flags: a white eight-pointed star, that is an upright cross with arrow-shaped ends and four narrow diagonal rays between them, on blue. On the what-if machines FR, PR, FC, IR, BB, CR and FI it is the national mark",
+   "Stepped cross and stepped diamond of the tie-dyed chief's poncho (trarikan makuñ): white with slightly blurred edges on black or indigo; sign of a longko, only on M2 and the poncho of LI",
+   "Woven bands (ñimin): hooks, zigzags, staircases and small stars between plain stripes; on machines only as one narrow border, never as camouflage",
+   "Chile, real marks: white five-pointed star on a blue rudder from 1918; round mark blue with white star and red ring 1918-30; from 1930 a shield, blue above, red below, white star, thin yellow edge",
+   "Argentina (TK only): light blue and white cockade"
+  ],
+  "faces": "Mapuche men about 1.62 m, deep chest, short strong legs, broad face, high cheekbones, narrow dark brown eyes, skin #8a5b3f to #b98763, straight thick black hair #17130f, beard plucked. 1550-1650: hair cut off at the ears for war so that nobody can seize it, forehead plucked high, face paint in red and black. 1800-1885: hair to the shoulders under a woven band (trarilonko), sometimes a knot on the crown. People of Boroa: often lighter skin, freckles, grey-green or hazel eyes, brown hair. Ranquel and Pehuenche: taller, leaner, long face. Women: two plaits, red dot on each cheek. 20th-century soldiers: cropped, clean-shaven or a moustache, also mixed Chileans #b98763 to #d0a07c. Vary age from 19 to 61, noses and mouths; proud, not scowling.",
+  "ground": {
+   "default": "grass",
+   "MM": "mud",
+   "PS": "dry",
+   "BO": "dry",
+   "CA": "river",
+   "FR": "river",
+   "PR": "sea",
+   "LI": "dry",
+   "FC": "sand",
+   "RA": "dry",
+   "IR": "sea",
+   "AT": "snow",
+   "TK": "stone",
+   "BB": "sea",
+   "SU": "sea",
+   "BI": "air",
+   "M3": "snow",
+   "MG": "mud",
+   "SO": "jungle",
+   "HE": "air",
+   "DD": "sea",
+   "CR": "sea",
+   "FI": "air",
+   "BM": "air"
+  },
+  "patterns": "Everything is warp-faced sheep's wool from an upright loom: thick, a little stiff, falling in few big folds. A garment is one rectangle, never cut to shape. Broad plain stripes run along the length, between them narrow patterned bands or tie-dyed stepped crosses; twisted fringe at the two short ends, neck slit bound with braid. Silver only from about 1750: flat hammered plates, domes, tubes and rings, engraved with dots and triangles, hung on short chains. Lances are cane with dark rings at the joints. Lettering on machines: plain painted capitals of their time.",
+  "avoid": "Sacred, never as decoration: the kultrun drum and its four-part design, the rewe (step-cut post), chemamull grave figures, everything of the machi (healer), the kneeling praying figure (lukutuwe) of women's belts. The Wenufoye flag is of 1992, too late for every unit. No Plains war bonnets, tipis or fringed buckskin, no Inca or Aztec ornament, no knitted chullo caps. No poncho with neck slit before about 1600, hardly a horse in Mapuche hands before 1565, no silver before 1750. Subercaseaux's half-naked Lautaro (1946) and the Galvarino engraving (1884) are romantic inventions. Do not copy the Finnish mark on the Gamecock picture (BI). Nothing from 1973."
+ },
+ "units": {
+  "SC": {
+   "name": "Werkén",
+   "year": 1838,
+   "line": "The werkén carried his longko's words by heart and a knotted cord at his belt. Each morning the chiefs untied one knot; on the last, the whole country rose.",
+   "basis": "documented",
+   "known": "Poncho, wrap, hair knot, lance and dog follow the man in Claude Gay's plate 'Araucanos' (reference picture, seen in the 1830s). The knotted cord (pron) and the war arrow sent round with it are described from the 17th century to the rising of 1881. Guessed: all of it on one man, and his travelling bag, after objects in the museums of Temuco and Cañete.",
+   "sources": [
+    "C. Gay, Atlas de la historia física y política de Chile, 1854, plate Araucanos",
+    "D. de Rosales, Historia general del Reino de Chile, about 1670 (the arrow and the knotted cord)",
+    "E. W. de Moesbach (Pascual Coña), Vida y costumbres de los indígenas araucanos, 1930"
+   ],
+   "with": "The dog of Gay's plate at his heel: shoulder height 50 cm, rough coat, white #ded6c6 with chestnut patches #7a4a2c, hanging brown ears, nose to the ground.",
+   "figures": [
+    {
+     "role": "messenger of a longko on the upper Cautín, autumn 1838",
+     "people": "Mapuche (Wenteche)",
+     "sex": "m",
+     "age": 24,
+     "build": "lean",
+     "skin": "#9b6a49",
+     "face": "broad cheekbones, straight narrow eyes, wind-chapped lips, calm and alert",
+     "hair": "black #17130f, in long rope-like strands over the shoulders, the front hair gathered in a round knot 7 cm across on the crown, as in Gay's plate",
+     "beard": "none, plucked",
+     "head": "Woven headband 3 cm wide, red #9a3427 with white steps, below the hair knot, tied behind, ends 12 cm long",
+     "upper": [
+      "Poncho of heavy wool, 1.45 m long, 1.35 m wide, to mid-thigh, striped along its length: in the middle a cream band 14 cm #d9cba6 with brown-black hooks and zigzags, on both sides of it dark slate blue #39425a, red #a03a2a and black #1e1b1a with narrow white lines, repeated to the edges; neck slit 32 cm bound with red braid, twisted fringe 6 cm at both hems",
+      "Right side of the poncho thrown back over the shoulder, so that the lance arm and half of the bare chest are free"
+     ],
+     "lower": [
+      "Wrap (chamall) of thick beige wool #b9a27c with a double red line above the red hem; for running pulled up between the legs and tucked into the belt, so that it ends at the knee like wide breeches",
+      "Woven belt 5 cm, red and black"
+     ],
+     "feet": "Barefoot, hard soles, ankles scratched by brambles",
+     "gear": [
+      "At the right hip the pron: a finger-thick red wool cord, doubled, 45 cm long, with nine big knots and a tassel",
+      "Behind the belt a war arrow 75 cm long: thin cane, bone head, wound with red thread",
+      "Small double bag (kutama) over the left shoulder, brown and white stripes, each half 25 x 30 cm: toasted flour for the road; from it a drinking cup of cow horn hangs on a thong"
+     ],
+     "weapon": "Cane lance 3.4 m, golden brown #b58d52 with dark joint rings, iron blade 22 cm like a narrow leaf, bound on with rawhide; two bunches of hawk feathers, cream and brown, 25 and 55 cm below the blade",
+     "other": [
+      "Short iron knife in a rawhide sheath at the back of the belt"
+     ],
+     "fights": "Holds a rider off with the long point, then runs; speed is his real weapon",
+     "moves": "spear",
+     "condition": "Second day on the road: shins splashed with dark volcanic mud, burrs and dust in the fringe"
+    }
+   ]
+  },
+  "MM": {
+   "name": "Boroano Gunner",
+   "year": 1607,
+   "line": "In 1606 the people of Boroa wiped out the garrison of the new Spanish fort and took its guns. Spain's nightmare: men of the forest who can load and fire.",
+   "basis": "what-if",
+   "known": "Fact: the garrison of San Ignacio de la Redención in Boroa was ambushed and destroyed in 1606; Mapuche with captured arquebuses had been met since Quiapo in 1558. What-if: a trained body of musketeers. Dress after Diego de Ocaña's drawing of the war leader Anganamón, about 1605 (reference picture): plumed hide helmet, blue hood, ochre hide coat, checked breeches, blue sandal ties. Light eyes in Boroa are reported by many travellers; the explanations are legend. Guessed: cane bottles, notches and the natural cane fork.",
+   "sources": [
+    "Diego de Ocaña, travel manuscript with drawings, about 1600-1608, University Library of Oviedo",
+    "D. de Rosales, Historia general del Reino de Chile, about 1670 (Boroa; how the Indians learned to fire arquebuses)",
+    "Wikipedia: San Ignacio de la Redención; Battle of Quiapo"
+   ],
+   "figures": [
+    {
+     "role": "musketeer of Boroa with a gun from the lost fort, rainy spring of 1607",
+     "people": "Mapuche (Boroano)",
+     "sex": "m",
+     "age": 27,
+     "build": "average",
+     "skin": "#bd8c6a",
+     "face": "freckled, grey-green eyes #7d8566, high cheekbones, powder soot on the right cheek",
+     "hair": "dark brown #3a2a1f, cut off at the ears, hidden by the hood",
+     "beard": "none, plucked",
+     "head": "Helmet of hardened ox hide like a low morion: round crown, narrow turned-down brim, ochre #c08a3c, a blue band 4 cm #2f4a7c, one coarse rawhide seam from front to back; on top a tuft of five upright feathers 20 cm long, white #ece4d6 and flamingo pink #d99a98; under it a close hood of blue wool down to the shoulders, face open",
+     "upper": [
+      "Coat of two layers of ox hide, stiff as a board, to the hip, ochre yellow #c0893b with darker smoke patches; collar, sleeve ends and hem edged in blue #2f4a7c; wide sleeves to the elbow; laced at the left side with five thongs; a sword cut on the left breast sewn up with rawhide",
+      "Brown wool shirt #5d4331 below it, showing at the elbows"
+     ],
+     "lower": [
+      "Full breeches of checked wool to the knee, red-brown #8a4a34 with darker lines, no stockings"
+     ],
+     "feet": "Rawhide sandals, crossed ties of blue wool up to mid-calf",
+     "gear": [
+      "Spanish bandolier of brown leather #6b4a30 from the left shoulder: seven black wooden charge bottles left on their strings, five lost ones replaced by yellow cane tubes with wooden plugs",
+      "Round bullet pouch and a small horn flask of priming powder at its lower end",
+      "Spare match cord #b7a98a looped at the belt; the glowing end between the fingers of the left hand"
+     ],
+     "weapon": "Spanish heavy matchlock musket, 155 cm, barrel 115 cm, eight-sided at the breech, walnut stock #5a3c28 with fishtail butt, long trigger lever; neck of the stock wound with red wool, eleven notches in the butt. Rest: a stout cane 1.3 m with a natural fork, a Spanish nail as its spike, held in the left hand",
+     "other": [
+      "Spanish rapier broken off and ground down to 50 cm, dented shell guard, stuck through the belt without a sheath"
+     ],
+     "fights": "Lays the gun on the fork, blows on the match, fires; then drops the rest and clubs with the butt or draws the half sword",
+     "moves": "musket",
+     "condition": "Hide soaked by rain and dried stiff, soot on hands and cheek, mud to the ankles"
+    }
+   ]
+  },
+  "PS": {
+   "name": "Lautaro's Pikeman",
+   "year": 1554,
+   "line": "Lautaro had been Pedro de Valdivia's groom and knew how soon a horse tires. He sent in fresh pikes, squad after squad, until the governor himself was taken.",
+   "basis": "texts",
+   "known": "Hide cuirasses and helmets, long pikes, clubs and the nooses of liana on poles that pulled riders from the saddle are described by people who were there or knew them: Vivar, Góngora Marmolejo, Ercilla (La Araucana, canto I). Animal heads worn over helmets and hides painted in colours are mentioned too. No piece of the 16th century survives; cut after Ocaña's drawings and later hide coats of the Pampas. Subercaseaux's picture (1946) with bare chest, orange cloak and big horse is romance. Guessed: the painted patterns.",
+   "sources": [
+    "J. de Vivar, Crónica de los reinos de Chile, 1558",
+    "A. de Ercilla, La Araucana, canto I, 1569",
+    "A. de Góngora Marmolejo, Historia de Chile, 1575 (Tucapel and Marihueñu)"
+   ],
+   "figures": [
+    {
+     "role": "pikeman of the first rank on the hill of Marihueñu, February 1554",
+     "people": "Mapuche (Lafkenche of Arauco)",
+     "sex": "m",
+     "age": 28,
+     "build": "strong",
+     "skin": "#8f5f42",
+     "face": "broad flat nose, jaw set; a red bar #9a3427 across nose and cheeks, black under the eyes",
+     "hair": "black, cut straight at the ear lobes, forehead plucked high",
+     "beard": "none, plucked",
+     "head": "Helmet of two layers of raw hide hardened over the fire: deep skull cap down to the ears with a 10 cm neck flap, black-brown #3b2d24, round it a white clay zigzag 4 cm high; a fan of six caracara feathers, cream with brown bars, 22 cm, upright at the back",
+     "upper": [
+      "Cuirass of sea-lion hide, hard as wood: front and back in one piece over the shoulders, down to mid-thigh, open at the sides and laced with thongs from armpit to hip; black-brown #3b2d24 with a greasy shine; on the front a large stepped diamond in white clay #ddd3bd with a red centre #9a3427",
+      "Standing collar of the same hide up to the chin",
+      "Sleeveless shirt of brown wool #5d4331 below it"
+     ],
+     "lower": [
+      "Red wool cloth #9a3427 with a white border, wound round the hips and drawn between the legs, ending above the knee"
+     ],
+     "feet": "Barefoot, legs rubbed with grease and red earth to the knee",
+     "gear": [
+      "Belt of plaited rawhide",
+      "Short club of luma wood #7b4a30, 60 cm, on a thong at the belt"
+     ],
+     "weapon": "Pike 5 m long, cane 4 cm thick at the foot, smoked brown #a97f48, foot wrapped in hide; point: 30 cm of a Spanish sword blade taken at Tucapel, let into the split cane and bound with rawhide that shrank as it dried, a red wool tuft below it",
+     "other": [],
+     "fights": "Kneels, foot of the pike against his heel, point at the horse's chest; at a shout the whole squad steps back and the next one comes on",
+     "moves": "pike",
+     "condition": "Midsummer dust, sweat streaks in the paint, two fresh sword cuts in the hide"
+    },
+    {
+     "role": "noose man behind the pikes",
+     "people": "Mapuche (Lafkenche of Arauco)",
+     "sex": "m",
+     "age": 41,
+     "build": "heavy",
+     "skin": "#9a6a4a",
+     "face": "old scar through the left eyebrow, one front tooth missing, amused; lower half of the face painted black",
+     "hair": "black with first grey, cut at the ears",
+     "beard": "none, plucked",
+     "head": "Skin of a puma's head over a hide cap: tawny #b78a56, ears upright, upper teeth over his forehead, the skin falling like a hood to the shoulder blades, forepaws knotted on the chest",
+     "upper": [
+      "Short corselet from the thick neck hide of the chilihueque (the Mapuche llama), natural tan #a67c4e, to the waist, with two shoulder flaps, painted with five black vertical bars",
+      "Bare upper arms with narrow bands of red wool #9a3427"
+     ],
+     "lower": [
+      "Loin wrap of undyed white wool #dcd3bf, to the knee, black border #1e1b1a"
+     ],
+     "feet": "Barefoot",
+     "gear": [
+      "Coil of spare liana rope #7a5a38 across the chest",
+      "Woven wool sling and four round stones in a net at the belt"
+     ],
+     "weapon": "Catching pole of 3.6 m cane; at its end a stiff running noose 55 cm wide, twisted from voqui liana #7a5a38 and held open by a split twig; the rope runs along the pole through two rings of hide into his left hand",
+     "other": [
+      "Curved club of luma wood, 1 m, stuck through the belt at the back"
+     ],
+     "fights": "Reaches over the pikes, drops the noose round a rider's neck and throws himself backwards",
+     "moves": "pike",
+     "condition": "Dust and grass seeds on the puma skin, one paw torn off"
+    }
+   ]
+  },
+  "M1": {
+   "name": "Lof Levy",
+   "year": 1599,
+   "line": "The lof was clan, farm and regiment in one. After Curalaba everybody came, and within six years all seven Spanish cities south of the Biobío were gone.",
+   "basis": "texts",
+   "known": "Chroniclers name women in the war lines: in the 1560s they swelled the squadrons with pikes and clubs, and Janequeo led warriors herself in 1587. Dress, copper pin and green stone beads after Ocaña's drawings and texts of about 1600; the long club with bent end after the soldier González de Nájera and museum pieces. Guessed: the sheepskin as padding and the face. The engraving of Galvarino (1884, reference picture) is a fantasy of its time and was not followed.",
+   "sources": [
+    "Diego de Ocaña, travel manuscript with drawings, about 1600-1608",
+    "A. González de Nájera, Desengaño y reparo de la guerra del Reino de Chile, 1614 (weapons)",
+    "D. de Rosales, Historia general del Reino de Chile, about 1670 (Janequeo; the fall of the cities)"
+   ],
+   "figures": [
+    {
+     "role": "farmer and mother of four in the levy of her lof, Purén, late summer 1599",
+     "people": "Mapuche (Nagche)",
+     "sex": "f",
+     "age": 44,
+     "build": "woman",
+     "skin": "#8d5e41",
+     "face": "round, strong jaw, laughter lines, level gaze; one red dot #a03a2a on each cheek, the paint of every day",
+     "hair": "black with grey threads, parted in the middle, two thick plaits wound round the head",
+     "beard": "none",
+     "head": "Band 3 cm wide of brown wool, sewn with green copper-stone beads (llanka) #4f8a76",
+     "upper": [
+      "Dress of one large square of blue-black wool #232a3f, wound round the body under the left arm, its two upper corners pinned on the right shoulder; for fighting pulled up over the belt so that it ends at the knee; hem with one red and one white line",
+      "Belt 10 cm wide wound three times, red #9a3427 with white hooks",
+      "Whole sheepskin, wool outside #cfc3a8, tied over the left shoulder and breast against blows"
+     ],
+     "lower": [
+      "Skirt is part of the dress; bare calves"
+     ],
+     "feet": "Barefoot, dusty to the knee",
+     "gear": [
+      "Copper pin (tupu) 18 cm long with a flat round head 6 cm wide #a5653a on the right shoulder",
+      "Woven sling hanging from the belt, beside it a net bag with six river stones"
+     ],
+     "weapon": "Long club (macana) of dark luma wood #7b4a30: 2 m, thick as a wrist, the last 40 cm bent sideways and widened like a hockey stick, rubbed with fat, grip worn bright; held in both hands",
+     "other": [],
+     "fights": "Swings low at the horse's legs, then down on the fallen rider; hooks shields away with the bend",
+     "moves": "two_hand",
+     "condition": "Straight from the threshing floor: chaff in the sheepskin, ash and flour on the hands"
+    }
+   ]
+  },
+  "BO": {
+   "name": "Captured Spanish Gun",
+   "year": 1558,
+   "line": "Lautaro's men took Villagra's cannon on the hill of Marihueñu in 1554. Four years later the fort of Quiapo had guns in its palisade, pointing the other way.",
+   "basis": "texts",
+   "known": "Fact: Francisco de Villagra lost his guns at Marihueñu, and at Quiapo (December 1558) the toki Lemucaguin is called the first to bring firearms and artillery into a Mapuche line; whether the guns hit anything is another question. Barrel after small bronze guns of Charles V's time in Spanish museums. Guessed: the home-made bed with log wheels (the Spanish carriage taken as burnt), the hide screen and the dress of the crew. The reference picture shows the later fort of Niebla.",
+   "sources": [
+    "D. de Rosales, Historia general del Reino de Chile, about 1670 (chapter on arquebuses and the fort of Quiapo)",
+    "J. de Vivar, Crónica de los reinos de Chile, 1558 (Marihueñu)",
+    "Wikipedia: Battle of Marihueñu; Lemucaguin; Battle of Quiapo"
+   ],
+   "machine": {
+    "type": "Bronze falcon (3-pounder) of about 1545 on a Mapuche timber bed",
+    "size_m": [
+     3.4,
+     1.7,
+     1.5
+    ],
+    "shape": [
+     "Bronze barrel 1.9 m long, 28 cm thick at the breech, 17 cm at the slightly flared muzzle, bore 7.5 cm; rear third eight-sided, the rest round, two raised rings, breech knob like an acorn",
+     "Cast in relief on the breech: crowned double-headed eagle between the two pillars; two lifting loops shaped like dolphins above the trunnions",
+     "Bed of one pellín-oak trunk, 3.2 m long and 45 cm thick, bark left on below, adzed flat above and hollowed for the barrel; the tail cut to a wedge that drags on the ground",
+     "Barrel lashed down with four broad bands of raw hide, six turns each, shrunk hard and pale",
+     "Two solid wheels cut from a trunk, 85 cm high, 14 cm thick, cracked from the middle, wooden linch pins, axle of luma wood",
+     "Two wooden wedges under the breech, a forked pole leaning there for levering",
+     "In front two sharpened posts of the palisade 2.2 m high, tied with liana, between them the opening; at the left a screen of woven canes hung with two raw cattle hides",
+     "Beside it a heap of round river stones, eleven iron balls, a leather powder bag hung on a forked stick to keep it dry"
+    ],
+    "colours": [
+     "bronze green-brown #6f6a45, edges worn golden #a98a4a",
+     "oak bed #6a4631, cut faces #9a7350",
+     "raw hide bands #cbb083",
+     "posts with grey bark #6d655a",
+     "hides brown #6b442c and white #dcd3c0"
+    ],
+    "marks": [
+     "Imperial eagle scored across with a stone",
+     "On both wheel faces a white eight-pointed star in clay, 40 cm, painted by the crew (guess)"
+    ],
+    "weapons": [
+     "One muzzle-loading 3-pounder, stone or iron shot, useful to about 300 m"
+    ],
+    "condition": "Four years in the rain: verdigris in the reliefs, two hide bands cracked and renewed, soot round the touch-hole",
+    "crew": "gunner and loader",
+    "base": ""
+   },
+   "figures": [
+    {
+     "role": "gunner, once a servant in a Spanish camp who watched the guns being loaded",
+     "people": "Mapuche (Lafkenche)",
+     "sex": "m",
+     "age": 33,
+     "build": "lean",
+     "skin": "#946446",
+     "face": "powder burn on the right cheek, narrow watchful eyes",
+     "hair": "black, cut at the ears",
+     "beard": "a few chin hairs",
+     "head": "Captured Spanish morion of iron #5b5c5a, low comb, brim rising to points in front and behind, rust in the rim, two brown hawk feathers in the plume holder",
+     "upper": [
+      "Spanish doublet of faded crimson wool #8a3a34, sleeves cut off at the elbow, short skirts, seven of twelve cloth buttons left, worn open on the bare chest",
+      "Over it a sleeveless hide jerkin to the hip #8f6540, scorched black in front"
+     ],
+     "lower": [
+      "Brown wool cloth #5d4331 between the legs, to the knee, belt of plaited rawhide"
+     ],
+     "feet": "Barefoot",
+     "gear": [
+      "Ox-horn powder flask on a thong round the neck",
+      "Ramrod: 2.2 m cane with a wad of sheepskin, leaning against the wheel"
+     ],
+     "weapon": "Linstock: 1.5 m of cane #b58d52, its split end holding a smouldering cord #b7a98a",
+     "other": [],
+     "fights": "Turns his face away, touches the match to the vent and jumps aside as the bed slides back",
+     "moves": "gun_crew",
+     "condition": "Sooty hands, eyebrows singed"
+    },
+    {
+     "role": "loader",
+     "people": "Mapuche (Lafkenche)",
+     "sex": "m",
+     "age": 20,
+     "build": "average",
+     "skin": "#8f5f42",
+     "face": "lower half painted red #9a3427, wide awake",
+     "hair": "black, cut at the ears",
+     "beard": "none",
+     "head": "Cap of fox skin, grey-red #9a7350, the tail hanging down his neck",
+     "upper": [
+      "Bare chest with four slanting stripes of red clay",
+      "Brown mantle of llama wool #6a4c38, knotted on the left shoulder and thrown back"
+     ],
+     "lower": [
+      "Loin wrap of grey-white wool #cfc6b2 to the knee"
+     ],
+     "feet": "Barefoot",
+     "gear": [
+      "Short club of luma wood at the belt"
+     ],
+     "weapon": "Carries a net bag of liana with six river stones, each as big as two fists, the next one ready in his right hand",
+     "other": [],
+     "fights": "Rolls in the stone, rams the wad, then lifts the tail of the bed with the forked pole",
+     "moves": "gun_crew",
+     "condition": "Clay dust to the elbows"
+    }
+   ]
+  },
+  "CA": {
+   "name": "Wampo",
+   "year": 1601,
+   "line": "One tree, fire and an adze: ferry, fishing boat and warship of the southern lakes. Two of them still lie on the bed of Lake Calafquén.",
+   "basis": "documented",
+   "known": "Real wampos survive: one of 4.85 x 0.77 m from Lake Lanalhue, others from the outflow of Lake Calafquén and the long one of Maullín (reference picture). Blunt solid ends, adze marks, burnt inside and low ribs left in the bottom follow them. Fact: Villarrica on its lake was besieged from 1599 to 1602. Guessed: that the besiegers held the water with wampos, the great length for eight men, the blanket sail (known from the sewn boats of Chiloé) and the carved bow.",
+   "sources": [
+    "N. Lira, articles on dugout canoes of the Mapuche country (Lake Calafquén, river Hueninca)",
+    "SURDOC, Museo Mapuche de Cañete: dugout from Lake Lanalhue, 485 x 77 cm",
+    "D. de Rosales, Historia general del Reino de Chile, about 1670 (boats; siege of Villarrica)"
+   ],
+   "machine": {
+    "type": "Dugout canoe cut from one coihue trunk, war load",
+    "size_m": [
+     9.6,
+     1.1,
+     0.7
+    ],
+    "shape": [
+     "Bow: a solid block of wood 60 cm long, spoon-shaped below, flat on top like a step, with a burnt hole for the mooring rope; its rim carved in small stairs",
+     "Long, slightly wavy sides that follow the grain of the tree, 5 cm thick at the rim, leaning inwards a little; outside covered with adze marks like fish scales, bottom flat",
+     "Inside black from burning, four low ridges left standing across the bottom as ribs",
+     "On the left side a drying crack 1.4 m long, stuffed with moss and closed with eight rawhide stitches",
+     "Five round cross sticks tied to the rims with liana",
+     "Short forked cane mast, 2.4 m, tied to the second stick, with a square sail 1.6 x 1.5 m: one striped blanket hanging from a cane yard",
+     "Stern: a second, broader solid block on which the steersman stands",
+     "Load: bracken on the floor, coil of liana rope, cone-shaped fish trap of split cane, black clay jug, bundle of lances pointing forward over the bow"
+    ],
+    "colours": [
+     "old coihue wood grey-brown #6f5a45, wet parts #45352a",
+     "charred inside #241f1c",
+     "fresh adze cuts #a77d52",
+     "sail in stripes of brown #5d4331, white #e4dcc8 and red #9a3427",
+     "cane and liana #a98a55"
+    ],
+    "marks": [
+     "No paint; the carved stairs at the bow are the owner's mark (guess)"
+    ],
+    "weapons": [
+     "The crew's three cane lances, two short bows and slings"
+    ],
+    "condition": "Dark and slippery to the rim, moss in the cracks, bow chewed by stones",
+    "crew": "Eight Mapuche: six kneel and paddle with leaf-shaped blades 1.5 m long, bare-shouldered, in brown, white and red mantles; a bowman in black-brown hide cuirass and helmet crouches in the bow; the steersman stands aft with a 3.8 m pole",
+    "base": ""
+   }
+  },
+  "FR": {
+   "name": "Valdivia Prize",
+   "year": 1644,
+   "line": "1643: the Dutch came to Valdivia for gold and for friends against Spain, found friends but no gold, and sailed. Suppose one of their ships had stayed behind.",
+   "basis": "what-if",
+   "known": "Fact: the expedition of Brouwer and Herckmans lay in the river of Valdivia from August to October 1643, dealt with the chiefs Manquipillan and Manqueante and paid for food with old helmets, mail shirts and weapons. Its supply ship Orange Tree lost company off Cape Horn (in truth she limped back to Recife). What-if: she drifts into Corral Bay and stays. Hull and rig after Hollar's print of a Dutch fluyt (reference picture). Ours: star sail, woven band, and the carved orange tree turned into an apple tree, because wild apples soon filled the woods of Valdivia.",
+   "sources": [
+    "Wikipedia: Dutch expedition to Valdivia",
+    "W. Hollar, Navis Mercatoria Hollandica vulgo Vliet, etching (reference picture)",
+    "D. de Rosales, Historia general del Reino de Chile, about 1670 (the Dutch in Valdivia)"
+   ],
+   "machine": {
+    "type": "Dutch fluyt of about 200 tons, three masts",
+    "size_m": [
+     30.0,
+     6.8,
+     3.2
+    ],
+    "shape": [
+     "Bluff round bow, short plain beak, steep bowsprit with a small square spritsail below it",
+     "Hull pear-shaped in section: very full at the waterline, sides falling inwards to a narrow deck; three dark wales run from bow to stern in a strong upward curve",
+     "Round planked stern, closing above in a small narrow painted board (taffrail); long tiller through an opening over the rudder",
+     "Fore and main mast each with two square sails, tops like shallow baskets; small mizzen with a three-cornered lateen sail",
+     "Low waist with four square gunports a side, grating hatch, windlass before the mast; small cabin aft with two windows",
+     "Main course carrying one great blue star cloth, the other sails patched with striped blankets",
+     "On deck a pen of canes with six sheep, sacks of wool, a clay hearth on a bed of sand, a rack of cane lances round the main mast",
+     "Towed astern on a liana rope a sewn plank boat (dalca) of 7 m instead of a ship's boat"
+    ],
+    "colours": [
+     "hull above water oiled oak #7a5433, wales tar black #26211e",
+     "below water dirty white tallow coat #c9c0a4 with green weed at the edge #5f6b46",
+     "sails weathered linen #cdbf9c",
+     "star cloth and flag indigo #27335c and white #e4dcc8",
+     "stern board red #9a3427, leaves green #5c6b3c, gilding #c79a3a"
+    ],
+    "marks": [
+     "Main course: white eight-pointed star 3 m wide on an indigo cloth of four blankets sewn together",
+     "Stern board: the carved orange tree of her Dutch name, its fruit repainted as red apples, a small white star above it",
+     "Main top: blue flag with the white star; fore top: a long red and white striped wool pennant; no Dutch flag",
+     "Along the rail of the quarterdeck a nailed-on woven band 40 cm wide, black and white zigzag on red"
+    ],
+    "weapons": [
+     "Eight iron 4-pounders on the main deck, four a side",
+     "Two small bronze swivel guns on the after rail"
+    ],
+    "condition": "One winter in the river: weed on the waterline, grey deck, half the ropes replaced by twisted hide and liana",
+    "crew": "A dozen Huilliche in ponchos of brown, white and red; three wear Dutch morions, one a rusty mail shirt to the knee; a man with a cow horn at the bow",
+    "base": "Dutch fluyt"
+   }
+  },
+  "PR": {
+   "name": "Dalca Raider",
+   "year": 1655,
+   "line": "Three planks of larch, bent over fire and sewn with bamboo fibre, not one nail. A crew could unpick it, carry it over an isthmus and sew it together again.",
+   "basis": "what-if",
+   "known": "The boat is real: the dalca of the Chono, Cunco and Huilliche of Chiloé, sewn through burnt holes and made tight with pounded bark, described from the 1550s on (reference picture: a museum reconstruction). Taking dalcas apart at the isthmus of Ofqui is reported by the missionaries. The stone anchor in a wooden cage (sacho) is still known in Chiloé. What-if: a raiding fleet in the great rising of February 1655. Black sail with star is ours; sails of blankets or hides are mentioned by travellers.",
+   "sources": [
+    "D. de Rosales, Historia general del Reino de Chile, about 1670 (dalcas)",
+    "J. Byron, The Narrative of the Honourable John Byron, 1768 (boats of Chiloé, 1741-42)",
+    "Wikipedia: Dalca; Mapuche uprising of 1655"
+   ],
+   "machine": {
+    "type": "Sewn three-plank boat (dalca), raiding crew",
+    "size_m": [
+     10.2,
+     1.9,
+     0.9
+    ],
+    "shape": [
+     "Narrow bottom plank 4 cm thick, bent up at both ends over fire and running out at bow and stern into a flat, square-cut tongue 50 cm long, like a duck's bill",
+     "One broad plank on each side, 70 cm high amidships, twisted in so that the ends meet the tongue",
+     "Seams: burnt holes a hand's breadth apart, a split cane thick as a thumb laid over the joint, all bound with fibre cord; dark bark caulking bulges out",
+     "Seven round poles across the rims, lashed at both ends and sticking out 10 cm",
+     "Short larch mast 3 m at the second pole, square sail 2.2 x 2.0 m made of two black ponchos sewn together, drawing in the wind",
+     "On the bow tongue a sacho: long stone in a cage of four sticks standing on two pointed wooden arms",
+     "Two round shields of raw hide 70 cm hung over the forward rim against arrows",
+     "Floor of twigs, hide bucket for bailing, embers on a clay bed amidships, coil of rope"
+    ],
+    "colours": [
+     "old larch red-brown #8b5339, bleached silver-grey on the rims #a39a8c",
+     "seam cords and canes #b58d52, bark caulking #3a2a1f",
+     "sail black wool #1e1b1a, star white #e4dcc8",
+     "shields raw hide with brown and white hair #7a4f34",
+     "paddles of pale cypress #c7ab7c"
+    ],
+    "marks": [
+     "On the sail a white eight-pointed star 1 m wide, below it a white zigzag for the sea"
+    ],
+    "weapons": [
+     "The crew's lances of luma wood 2.5 m, slings, one captured Spanish matchlock, a bundle of cane torches"
+    ],
+    "condition": "Salt crust on the planks, one seam newly sewn with yellow cord, bilge water on the twigs",
+    "crew": "Eight Cunco and Huilliche: six with long narrow paddle blades, one at a 4 m steering oar, the leader upright at the mast in a dark hide cuirass; brown and grey ponchos, hair held by wool bands",
+    "base": ""
+   }
+  },
+  "LI": {
+   "name": "Ranquel Foot",
+   "year": 1872,
+   "line": "At San Carlos in 1872 the riders of the pampas jumped down and fought on foot: poncho round the left arm for a shield, long knife in the right.",
+   "basis": "texts",
+   "known": "Dress after Lucio V. Mansilla, who visited the Ranquel in 1870 (trade shirts, chiripá, colt-skin boots, red headband, silver, long knife across the back), and photographs of 1879. Argentine accounts say that part of Calfucurá's army, with Ranquel allies, dismounted at San Carlos on 8 March 1872. Fighting with the poncho as a shield is the knife-man's school of the whole pampa. Headband, dark poncho and white cloth as in Boneo's portrait (reference picture, said to be Külapang). Guessed: the exact stripes.",
+   "sources": [
+    "L. V. Mansilla, Una excursión a los indios ranqueles, 1870",
+    "A. Pozzo, Expedición al Río Negro, photographs, 1879",
+    "Accounts of the battle of San Carlos de Bolívar, 8 March 1872"
+   ],
+   "with": "His lance stands upright in the ground behind him: 3.5 m of cane #b58d52, iron blade 28 cm, a tuft of grey rhea feathers below it.",
+   "figures": [
+    {
+     "role": "warrior in the dismounted line at San Carlos, 8 March 1872",
+     "people": "Ranquel (Rankülche)",
+     "sex": "m",
+     "age": 31,
+     "build": "strong",
+     "skin": "#8a5b3f",
+     "face": "long, hooked nose, deep lines beside the mouth, eyes narrowed against the sun",
+     "hair": "black, thick, blown back, to the shoulders",
+     "beard": "thin moustache",
+     "head": "Red headband (vincha) of folded wool cloth #a8262f, 6 cm wide, knotted behind, the two ends flying 25 cm",
+     "upper": [
+      "Trade shirt of cream flannel #d8ccb0 with thin blue stripes, no collar, three bone buttons open, right sleeve rolled above the elbow, sweat-stained",
+      "Pampas poncho, indigo #27335c with a broad white border of stepped crosses and white fringe, wound three times round the left forearm and fist, one end hanging down 60 cm"
+     ],
+     "lower": [
+      "Chiripá: ochre-brown blanket #8a5f38 with narrow black stripes, drawn between the legs, ending below the knee",
+      "Wide leather belt (tirador) #5a3a26 with three rows of silver coins #c2c1ba"
+     ],
+     "feet": "Colt-skin boots #cdb894, pulled off a horse's hock in one piece, toes bare, tied below the knee with red woven garters",
+     "gear": [
+      "Three-ball bolas wound round the waist under the belt",
+      "Tobacco pouch of rhea neck skin at the belt"
+     ],
+     "weapon": "Facón: long knife, blade 52 cm made from a broken sabre, S-shaped iron guard, dark horn grip with silver rings; held low, point forward",
+     "other": [
+      "Empty rawhide sheath with silver tip stuck crosswise through the belt at the back"
+     ],
+     "fights": "Catches bayonet or sabre in the folds of the poncho and steps in under it with the knife",
+     "moves": "sword_shield",
+     "condition": "Three days in the saddle: pale dust in every fold, horse sweat on the boots, a fresh cut through the poncho on his arm"
+    }
+   ]
+  },
+  "CU": {
+   "name": "Cona Lancer",
+   "year": 1835,
+   "line": "A kona's whole wealth rode with him: silver at his heels, silver on the bridle, nothing on his chest but grease and paint, and five metres of cane in his hand.",
+   "basis": "documented",
+   "known": "J. M. Rugendas painted such riders from sketches of 1834-45 (reference picture): bare backs, red cloth round the hips, loose hair, lances with feather bunches, a white horse in front. Mapuche silver spurs, stirrups, bits and headstalls of the 19th century and the long-tufted saddle rugs (chañuntuku) are in the museums of Temuco, Cañete and Santiago. Guessed: so many rich pieces on one young man, and the pattern of the paint.",
+   "sources": [
+    "J. M. Rugendas, El rapto, oil, about 1834-45",
+    "Museo Regional de La Araucanía, Temuco: silver horse gear and saddle rugs",
+    "E. R. Smith, The Araucanians, 1855 (lances and riding)"
+   ],
+   "figures": [
+    {
+     "role": "kona (warrior) in the first line of a raid, summer 1835",
+     "people": "Mapuche (Wenteche)",
+     "sex": "m",
+     "age": 23,
+     "build": "strong",
+     "skin": "#92603f",
+     "face": "red #9a3427 from the eyes to the chin, one thin black line across the nose, eyes wide with the gallop",
+     "hair": "black, loose to the shoulder blades, shining with grease, flying",
+     "beard": "none, plucked",
+     "head": "Headband of red wool #9a3427, 4 cm; at the left temple three upright rhea plumes, white and grey, 30 cm",
+     "upper": [
+      "Bare chest and back, greased and shining, two slanting white clay stripes #ddd3bd on each upper arm",
+      "Poncho, black #1e1b1a with two cream patterned bands, rolled and tied round the waist"
+     ],
+     "lower": [
+      "Chiripá of one bright red blanket #a03126 with black border and fringe, drawn between the legs, to the knee, blowing back over the horse's flank"
+     ],
+     "feet": "Bare feet with silver spurs #c2c1ba tied on with plaited leather: broad U-shaped band engraved with triangles, rowel 9 cm across with twelve blunt points",
+     "gear": [
+      "Three-ball bolas round the waist",
+      "Long knife in a rawhide sheath at the back"
+     ],
+     "weapon": "Lance 5 m, greased coligüe cane #b58d52, 3.5 cm thick; blade 35 cm ground from a cavalry sabre, bound with rawhide and copper wire; below it two bunches of white and grey rhea feathers, 40 cm apart; wrist loop at the middle",
+     "other": [],
+     "fights": "Comes on flat along the horse's neck, lance under the arm, sits up at the last moment and swings away to the side",
+     "moves": "rider",
+     "condition": "Dust stuck to the grease, foam from the horse on his legs",
+     "mount": {
+      "animal": "horse",
+      "colour": "Milk-white stallion #dfd8ca with grey muzzle #8b857d and dark eyes, as in Rugendas's picture: small, 1.42 m, deep chest, hard unshod hooves",
+      "tack": [
+       "Black leather headstall set with silver tubes and small domes, silver disc 6 cm on the forehead, round silver cups 7 cm at both ends of the iron curb bit",
+       "Reins of plaited rawhide with a silver ring every 15 cm",
+       "Light wooden saddle tree with three sheepskins #d9cfb8 and on top a chañuntuku: small rug of long wool tufts in stripes of dark blue #27335c, red #9a3427, moss green #5c6b3c and white, moving like grass",
+       "Breast strap of black leather with hanging silver half-moons, woven wool girth",
+       "Silver stirrups like a small arch on a broad pierced foot-plate"
+      ],
+      "armour": "",
+      "tail": "long and loose to the hocks, mane full and flying, a red wool tassel in the forelock"
+     }
+    }
+   ]
+  },
+  "FC": {
+   "name": "Fort Gun of Carhué",
+   "year": 1876,
+   "line": "'Do not give up Carhué to the huinca,' said old Calfucurá on his deathbed in 1873. With guns like this at the salt lagoon his sons might have kept it.",
+   "basis": "what-if",
+   "known": "Fact: Calfucurá's last wish is often quoted by Argentine historians; the army took Carhué in April 1876 and built a fort there. Frontier forts kept old smooth-bore guns to give the alarm. What-if: Namuncurá's Salineros have carried one off and hold the lagoon with it. Gun: plain bronze 6-pounder of the independence wars on a mended carriage. Pulling heavy things with lassos tied to the saddle girth was everyday work on the pampas. Blue paint ('blue stone' is the meaning of Calfucurá's name), stars and crew are ours. The large iron guns in the reference picture are only a stand-in.",
+   "sources": [
+    "J. C. Walther, La conquista del desierto (Carhué, 1876)",
+    "A. Ebelot, La guerra en la pampa, 1876-79 (life in the frontier forts)",
+    "Museo Histórico Nacional, Buenos Aires: bronze guns of the independence wars"
+   ],
+   "machine": {
+    "type": "Smooth-bore bronze 6-pounder field gun of about 1815, mended carriage",
+    "size_m": [
+     3.3,
+     1.9,
+     1.5
+    ],
+    "shape": [
+     "Bronze barrel 1.65 m, bore 9.5 cm, three steps with raised rings, two plain lifting loops, round breech knob, swelling muzzle",
+     "Carriage of two heavy side cheeks that run back together to the ground, iron straps; two wooden wedges where the lifting screw is lost",
+     "Left wheel original: 1.40 m, twelve spokes, iron tyre; right wheel from an ox cart: 1.50 m, ten thick spokes, so that the gun stands slightly crooked",
+     "Trail and axle bound with broad bands of white raw hide where the wood has split",
+     "Four coiled rawhide lassos hang from the trail hooks and axle ends, for four riders to pull with",
+     "Two hide boxes with powder bags between the cheeks, saddle bag with iron balls over the axle",
+     "In front a breastwork two sacks high: bulging leather sacks of salt from the great pans, white crystals spilling out",
+     "Lance with a small blue star flag stuck into the sacks"
+    ],
+    "colours": [
+     "bronze #8c7442, green in the grooves #5f6d52",
+     "carriage blue #35587f, worn to grey wood #8d8272 on the edges",
+     "raw hide #d6c7a2",
+     "iron rust #6d4a36",
+     "salt #e6e2d8, sacks #a88f6b"
+    ],
+    "marks": [
+     "On each cheek a white eight-pointed star 25 cm wide",
+     "Cast Argentine sun on the barrel, left as it was",
+     "A red and white woven band wound round the end of the trail"
+    ],
+    "weapons": [
+     "One 6-pounder: round shot to 800 m, canister to 300 m"
+    ],
+    "condition": "Sun-dried, cracked and salt-crusted, bronze bright only where hands touch it",
+    "crew": "gunner and loader",
+    "base": "Smooth-bore 6-pounder field gun, about 1815"
+   },
+   "figures": [
+    {
+     "role": "gunner who learned the trade as a hostage in a frontier fort",
+     "people": "Mapuche (Salinero of Namuncurá)",
+     "sex": "m",
+     "age": 36,
+     "build": "average",
+     "skin": "#8e5e41",
+     "face": "pockmarked, calm, one eye half closed as if always aiming",
+     "hair": "black, to the collar",
+     "beard": "thin moustache",
+     "head": "Argentine infantry képi, dark blue #232c48 with red band #a8262f and black peak, worn over a red wool headband",
+     "upper": [
+      "Argentine soldier's short jacket, dark blue #232c48, red collar and piping, four of nine brass buttons left, open on the bare chest"
+     ],
+     "lower": [
+      "Chiripá of grey-blue wool #4a5a72 with a white and red striped edge, to mid-calf",
+      "Plaited rawhide belt"
+     ],
+     "feet": "Colt-skin boots #cdb894, toes bare",
+     "gear": [
+      "Powder horn on a strap",
+      "Priming wire on a thong round the neck"
+     ],
+     "weapon": "Linstock: 1.2 m of cane with a smouldering cord",
+     "other": [
+      "Long knife across the back of the belt"
+     ],
+     "fights": "Waits until the riders are at two hundred paces, then touches off the canister",
+     "moves": "gun_crew",
+     "condition": "White salt dust on boots and jacket"
+    },
+    {
+     "role": "loader",
+     "people": "Mapuche (Salinero)",
+     "sex": "m",
+     "age": 19,
+     "build": "lean",
+     "skin": "#96664a",
+     "face": "soft features, squinting against the white ground",
+     "hair": "black, to the ears",
+     "beard": "none",
+     "head": "Red wool headband #a8262f, 5 cm",
+     "upper": [
+      "Poncho dyed with michay, yellow #c79a3a with two black stripes #1e1b1a and a dark fringe, front corners tucked into the belt so that the arms are free"
+     ],
+     "lower": [
+      "Wide white cotton drawers #dcd4c0 with fringe at the ankle, over them a short red chiripá #9a3427"
+     ],
+     "feet": "Barefoot, soles white with salt",
+     "gear": [
+      "Leather bucket at the wheel for the wet sponge"
+     ],
+     "weapon": "Sponge and rammer 2.1 m: one end a wooden head, the other wrapped in sheepskin",
+     "other": [],
+     "fights": "Sponges, rams, then throws a lasso loop over the axle end and signals to the riders",
+     "moves": "gun_crew",
+     "condition": "Soot to the elbows"
+    }
+   ]
+  },
+  "RA": {
+   "name": "Boleadora Hunter",
+   "year": 1870,
+   "line": "Three stones on three thongs, whirled overhead and let go: at fifty metres a running guanaco goes down as if tied by an invisible hand. So did cavalry horses.",
+   "basis": "documented",
+   "known": "G. C. Musters travelled with such hunters in 1869-70, reached Sayhueque's people at Las Manzanas, and describes cloaks, boots, bolas and dogs exactly. Bolas, painted guanaco cloaks (quillango) and colt-skin boots are in many museums. Painting the smooth side is Tehuelche art, worn by their Pehuenche and Manzanero neighbours too. Guessed: this man's pattern. The reference picture is only a dictionary drawing of a rider.",
+   "sources": [
+    "G. C. Musters, At Home with the Patagonians, 1871",
+    "Museo de La Plata and Museo Etnográfico, Buenos Aires: bolas, quillangos, colt-skin boots",
+    "T. Falkner, A Description of Patagonia, 1774 (bolas)"
+   ],
+   "with": "Lean hunting dog like a rough-haired greyhound, 65 cm at the shoulder, brindle grey #6d675e, leaning forward on a slack thong.",
+   "figures": [
+    {
+     "role": "hunter from Las Manzanas on the upper Limay, dismounted for the throw, autumn 1870",
+     "people": "Pehuenche-Mapuche (Manzanero)",
+     "sex": "m",
+     "age": 29,
+     "build": "wiry",
+     "skin": "#8c5c3e",
+     "face": "cracked lips, black grease under the eyes against wind and glare, head turned along the throw",
+     "hair": "black, to the shoulders",
+     "beard": "none, plucked",
+     "head": "Headband of blue and white woven wool #3f5f85, 4 cm",
+     "upper": [
+      "Cloak (quillango) sewn from young guanaco skins, to the calf, fur inside: woolly fawn #b98a58 and white #e8dfca at the turned-back edges; smooth outside painted brick red #a6513a with rows of small black crosses and white zigzags, border of blue #3f5f85 and yellow #c79a3a; slipped off the right shoulder and held by the belt, so that throwing arm and half the chest are bare"
+     ],
+     "lower": [
+      "Chiripá of mouse-grey wool #7b756b to the knee, plaited belt"
+     ],
+     "feet": "Colt-skin boots with the bay hair left on #7a4a2c, sewn at the toes, tied below the knee",
+     "gear": [
+      "Light two-ball bolas for rhea, white pebbles in hide, wound round the waist",
+      "Bunch of grey and white rhea plumes tied to the belt",
+      "Plaited rawhide bridle over the left shoulder: his horse grazes behind the hill"
+     ],
+     "weapon": "Three-ball bolas: two round stones 6 cm across and a smaller egg-shaped one for the fist, each sewn into hide #6b4a30, on plaited thongs of 1.2 m that meet in one knot; the two big balls circle over his head, the small one is in the right hand",
+     "other": [
+      "Knife with silver-ringed handle at the back"
+     ],
+     "fights": "Whirls three times, steps forward, lets go; close up the ball on its thong is a mace",
+     "moves": "throw",
+     "condition": "Weeks on the steppe: grease and blood on the cloak edge, dust, thorn scratches"
+    }
+   ]
+  },
+  "IR": {
+   "name": "Salinas Grandes",
+   "year": 1875,
+   "line": "Calfucurá, 'Blue Stone', ruled the great salt pans and wrote to presidents as an equal. Had his house ever bought a warship, her turret would have been blue.",
+   "basis": "what-if",
+   "known": "Ship: the real coast-defence monitor El Plata, built by Laird in Birkenhead for Argentina, launched in August 1874 (reference picture); size, armour and two 9-inch muzzle-loaders are hers. What-if: Namuncurá's confederation, rich from salt and cattle, gets her in 1875 and anchors her in Bahía Blanca. Colours, star, bow ornament, horse stall and name are ours: a warship as a nation of riders would run it. The pole masts and the raised deck follow the painting and sister-ship photographs only roughly.",
+   "sources": [
+    "Wikipedia: ARA El Plata; El Plata-class monitor",
+    "Navypedia: El Plata coast defence ships",
+    "J. C. Walther, La conquista del desierto (Namuncurá's confederation)"
+   ],
+   "machine": {
+    "type": "Twin-screw turret monitor for coast and rivers (El Plata class)",
+    "size_m": [
+     56.7,
+     13.4,
+     3.1
+    ],
+    "shape": [
+     "Long flat iron hull, deck only 90 cm above the water, blunt straight bow with a ram foot below water, rounded stern",
+     "Hinged bulwark plates round the foredeck, folded down outwards for action",
+     "One round revolving turret in the front third, 7 m across, 2.7 m high, flat roof with two hatches and a sighting hood; two gun ports side by side with short thick muzzles",
+     "Behind it a long narrow deckhouse with a railed upper deck on thin pillars; on this a round armoured pilot tower and a big open steering wheel",
+     "One tall round funnel behind the pilot tower, thin steam pipe before it, four cowl ventilators",
+     "Two thin pole masts with gaffs, a basket look-out on the front one; canvas awning over the after deck",
+     "Two whaleboats on davits, a flat horse barge lashed on deck",
+     "After deck: rail with a stall of canes and canvas for four saddled horses, bundles of cane lances upright at the rail"
+    ],
+    "colours": [
+     "hull black #23262a, white line at deck level, below water red-brown #6f3128",
+     "turret deep blue #2c4c7c",
+     "deckhouse, pillars and masts cream #ddd3b8",
+     "funnel ochre #c29a55 with blue ring #2c4c7c and black top",
+     "scrubbed deck #cbbd9c",
+     "brass fittings #b08d47"
+    ],
+    "marks": [
+     "On both sides of the turret a white eight-pointed star 1.8 m wide",
+     "Round the turret roof a painted woven band 35 cm high: white stairs and hooks on red #9a3427 and black",
+     "Blue flag with the white star at the stern, long red pennant at the main mast",
+     "On the bow two crossed gilded lances with three-ball bolas between them, cut from wood",
+     "SALINAS GRANDES in brass letters across the stern"
+    ],
+    "weapons": [
+     "Two 9-inch (229 mm) Armstrong muzzle-loading rifled guns in the turret",
+     "Two light guns on the upper deck"
+    ],
+    "condition": "Proudly kept: brass shining, salt crust along the waterline, hoof marks on the after deck",
+    "crew": "Sailors in blue wool shirts and red headbands, two lancers in brown ponchos with the horses aft, an old chief in a dark poncho seated under the awning",
+    "base": "El Plata-class monitor (Laird, 1874)"
+   }
+  },
+  "M2": {
+   "name": "Rising of 1881",
+   "year": 1881,
+   "line": "November 1881: from the coast to the Andes the last free Mapuche rose against every new fort at once. Old longkos led them, in silver and their best ponchos.",
+   "basis": "documented",
+   "known": "Dress after photographs of longkos in Araucanía from the 1880s and 1890s (G. Milet Ramírez in Traiguén, O. Heffer): stepped-cross poncho, wide woven headband, hair to the shoulders, silver spurs and whip. The general rising of November 1881 with attacks on Lumaco, Temuco and other posts is well known, and so are a few rifles among many lances. The Comblain was the Chilean army rifle of the 1870s. Guessed: the coins on the stock. The reference picture shows riders near Traiguén in 1868.",
+   "sources": [
+    "J. Bengoa, Historia del pueblo mapuche, 1985 (the rising of 1881)",
+    "Photographs of G. Milet Ramírez, Traiguén, about 1890",
+    "Museo Regional de La Araucanía, Temuco: chief's ponchos, silver spurs"
+   ],
+   "figures": [
+    {
+     "role": "longko leading his kin against the new fort of Temuco, November 1881",
+     "people": "Mapuche (Wenteche)",
+     "sex": "m",
+     "age": 61,
+     "build": "heavy",
+     "skin": "#8b5b3e",
+     "face": "broad, deep furrows, one drooping eyelid, mouth firm; dignity and tiredness",
+     "hair": "iron grey #6a6460 with black strands, thick, cut at the shoulders",
+     "beard": "a few white hairs on the chin",
+     "head": "Woven headband (trarilonko) 5 cm, white #e4dcc8 with black steps, low on the forehead, knotted behind",
+     "upper": [
+      "Chief's poncho (trarikan makuñ) 1.55 x 1.45 m, to the knee: blue-black #20222e, on it upright rows of white stepped crosses and diamonds 18 cm high with edges slightly blurred by the tie-dye; between the rows narrow stripes in red #a8262f and white; white fringe 5 cm; left side folded up on the shoulder over the rifle arm",
+      "White cotton shirt with turned-down collar #d8d0bc below it"
+     ],
+     "lower": [
+      "Chiripá of indigo wool #27335c with red border, to below the knee",
+      "Leather belt with seven round silver plates 5 cm wide #c2c1ba"
+     ],
+     "feet": "Colt-skin boots #cdb894 with silver spurs, star-shaped rowels 8 cm across",
+     "gear": [
+      "Black leather cartridge box of the Chilean army on the belt, brass star on the flap",
+      "Riding whip hanging from the left wrist: silver-covered handle 30 cm, broad flat leather lash"
+     ],
+     "weapon": "Belgian Comblain rifle of the Chilean army, 11 mm, about 1.2 m, falling-block action with the trigger guard as lever, two barrel bands, walnut stock #5a3c28 with three silver coins nailed on the butt; plaited red wool cord as sling",
+     "other": [
+      "Long knife in a silver-tipped sheath across the back"
+     ],
+     "fights": "Loads slowly, fires over a tree trunk and does not miss; then points with the whip, and the lancers go",
+     "moves": "hunter",
+     "condition": "Best clothes, carefully kept; mud and wet grass only at the boots"
+    }
+   ]
+  },
+  "IN": {
+   "name": "Regimiento Tucapel",
+   "year": 1923,
+   "line": "The regiment bears the name of the fort where Pedro de Valdivia met his end. By 1923 descendants of the victors marched in it, in Prussian spiked helmets.",
+   "basis": "documented",
+   "known": "The army's history journal prints a photograph of Infantry Regiment No. 11 'Tucapel' marching to Temuco station for the manoeuvres of 1923 (today the unit in Temuco is No. 8). Drill, cut and leather gear followed the Prussian model since Emil Körner; Chilean spiked helmets are in museums, the rifle is the 7 mm Mauser 1895. Guessed: the cloth cover with red number and the exact grey-green. The reference picture shows cadets of the military school in parade dress in 2014, not this regiment.",
+   "sources": [
+    "Historia Militar, journal of the Chilean Army (photograph of the manoeuvres of 1923)",
+    "Museo Histórico Nacional, Santiago: Prussian-type helmet of black leather with gilt spike (SURDOC)",
+    "The Rifles of Chile from 1890 to 1990, carbinesforcollectors.com"
+   ],
+   "figures": [
+    {
+     "role": "conscript of Infantry Regiment No. 11 Tucapel on the road to Temuco station, autumn 1923",
+     "people": "Mapuche conscript from Cautín",
+     "sex": "m",
+     "age": 20,
+     "build": "average",
+     "skin": "#a87450",
+     "face": "round, smooth, eyes straight ahead, a trace of a smile",
+     "hair": "black, cropped to a finger's breadth",
+     "beard": "none",
+     "head": "Spiked leather helmet, black #1d1c1b, under a grey-green cloth cover #6e7462 that also covers the spike (9 cm); red cloth number 11 on the front, black front and neck peak showing below the cover, brown leather chin strap with brass buckle",
+     "upper": [
+      "Tunic of grey-green wool #6e7462, hip length: turned-down collar with red piping, one row of eight dull nickel buttons, red piping down the front edge and round the plain turned-back cuffs, two slanting hip pockets with flaps, shoulder straps with a red 11"
+     ],
+     "lower": [
+      "Straight trousers of the same cloth, creased at the knee, tucked into the boots"
+     ],
+     "feet": "Black marching boots to mid-calf #201e1c, hobnailed, white with road dust",
+     "gear": [
+      "Black leather belt, brass buckle plate with a five-pointed star, two blocks of three cartridge pouches in front",
+      "Square pack of cowhide with the hair outside, red-brown and white #8a5a3c, grey greatcoat rolled round three sides, aluminium mess tin strapped on the back",
+      "Grey canvas bread bag and felt-covered canteen on the right hip",
+      "Short spade in a leather holder with the bayonet M1895 beside it at the left hip"
+     ],
+     "weapon": "Mauser Modelo 1895, 7 mm, 1.23 m, reddish walnut stock #6e3f2a, straight bolt handle, Chilean arms on the receiver ring, brown leather sling",
+     "other": [],
+     "fights": "Fires lying or kneeling at the word of command, attacks in short rushes with fixed bayonet",
+     "moves": "rifle",
+     "condition": "Half a day's march: dust to the knee, dark sweat under the pack straps"
+    }
+   ]
+  },
+  "AT": {
+   "name": "Araucanía AT Team",
+   "year": 1952,
+   "line": "Raised, in our story, among the Pehuenche of Lonquimay: an American rocket tube, Andean boots, and ponchos their mothers wove in the colours of the rocks.",
+   "basis": "what-if",
+   "known": "Fact: in 1952 Chile signed a military assistance pact with the United States and received American equipment; in the southern cordillera ponchos and capes are everybody's winter dress. What-if: a tank-hunting section recruited in the araucaria forests, with the 3.5-inch launcher, wearing home-woven ponchos of undyed wool. The painted zigzag on the tube is ours. The Polish 37 mm Bofors gun in the reference picture is only a stand-in.",
+   "sources": [
+    "US-Chilean Military Assistance Agreement, 9 April 1952",
+    "TM 9-297, 3.5-inch Rocket Launchers M20 and M20B1, US Army",
+    "Museo Regional de La Araucanía, Temuco: ponchos of undyed wool"
+   ],
+   "figures": [
+    {
+     "role": "gunner, corporal, first snow on the pass of Lonquimay",
+     "people": "Pehuenche",
+     "sex": "m",
+     "age": 26,
+     "build": "strong",
+     "skin": "#9a6a4a",
+     "face": "wind-burnt cheeks, wrinkles from snow glare, right eye at the sight",
+     "hair": "black, cropped",
+     "beard": "three days' stubble",
+     "head": "American M1 steel helmet, olive #4b4f3a, over a grey wool cap pulled over the ears; two short scaly araucaria twigs, dark green #3f4f35, held by a band of inner tube",
+     "upper": [
+      "Home-woven poncho of undyed grey wool #8c867b, to mid-thigh, on each side one stepped stripe 8 cm wide in black and white, short fringe; right side thrown back over the shoulder under the launcher",
+      "Olive wool battle jacket #5a5a40, five buttons, below it a white wool pullover at the neck"
+     ],
+     "lower": [
+      "Olive wool trousers #5a5a40, grey wool wrappings from ankle to knee"
+     ],
+     "feet": "Brown nailed mountain boots #4f3724, thick white wool socks turned down over the edge",
+     "gear": [
+      "Web belt with pistol in a brown leather holster",
+      "Snow goggles with dark glass pushed up on the helmet"
+     ],
+     "weapon": "3.5-inch rocket launcher M20 ('super bazooka'): smooth aluminium tube 1.52 m long, 9 cm bore, olive #4b4f3a, flared ring at the muzzle, optical sight folded out on the left, shoulder rest and grip below; behind the muzzle a white stepped zigzag painted round the tube",
+     "other": [],
+     "fights": "Lets the tank come to a hundred paces, fires from the knee, changes place at once",
+     "moves": "rocket",
+     "condition": "Snow on helmet and shoulders, wet boots, tube scratched to bare metal at the rest"
+    },
+    {
+     "role": "loader, private",
+     "people": "Mapuche",
+     "sex": "m",
+     "age": 19,
+     "build": "lean",
+     "skin": "#a87450",
+     "face": "narrow, chapped lips pressed together, attentive",
+     "hair": "black, cropped",
+     "beard": "none",
+     "head": "Olive field cap with a short peak and the ear flaps tied down #54573f, frost on the peak",
+     "upper": [
+      "Home-woven poncho of undyed brown wool #5d4331 with two cream stripes #d9cba6, belted at the waist to keep it away from the back-blast",
+      "Collar of the olive wool jacket above it"
+     ],
+     "lower": [
+      "Olive wool trousers, brown wool wrappings to the knee"
+     ],
+     "feet": "Brown nailed mountain boots, one laced with a rawhide thong",
+     "gear": [
+      "Wooden pack frame with three rockets in black fibre tubes #26251f",
+      "Striped double bag (kutama), brown and white, over the shoulder: a rocket nose looks out on each side"
+     ],
+     "weapon": "Rocket M28 held in both hands, about 60 cm, smooth pointed nose, ring-shaped tail fin, olive with a yellow band #c9a227, ready to be pushed into the rear of the tube",
+     "other": [
+      "Mauser carbine slung across the back"
+     ],
+     "fights": "Loads, connects the wire, taps the gunner's helmet and ducks to the side of the back-blast",
+     "moves": "rocket",
+     "condition": "Snow to the knee, breath frozen on the collar"
+    }
+   ]
+  },
+  "TK": {
+   "name": "Nahuel",
+   "year": 1944,
+   "line": "Nobody would sell Argentina tanks in 1943, so the arsenal in Buenos Aires built its own and painted a running jaguar on it: nahuel, in Mapudungun.",
+   "basis": "documented",
+   "known": "Everything visible follows the photograph of 1944 (reference picture): running jaguar, small 'D.L. 43', the number 73, the large pale disc on the turret, three slanting tools on the hull side, commander in peaked cap in the open hatch. Twelve or a few more were built, designed by Lieutenant Colonel Alfredo Baisi; the first drove through Buenos Aires in the parades of June and July 1944. Published widths are 2.33 and 2.63 m; the photograph fits the larger. The front machine guns are named in the literature but hardly to be seen in the photograph. Guessed: their exact places, the olive tone and the light blue rim of the disc.",
+   "sources": [
+    "Photograph of the Nahuel DL 43, Wikimedia Commons (reference picture)",
+    "Wikipedia: Nahuel DL 43",
+    "R. Sigal Fogliani, Blindados argentinos, de Uruguay y Paraguay, 1997"
+   ],
+   "machine": {
+    "type": "Medium tank Nahuel DL 43, prototype series, 35 t",
+    "size_m": [
+     6.22,
+     2.63,
+     2.95
+    ],
+    "shape": [
+     "Front: long smooth sloping plate down to a rounded nose, two big headlights in wire cages on the shoulders, two tow hooks low down",
+     "Three short machine-gun barrels side by side in the sloping plate",
+     "Hull sides upright below, above the tracks slightly leaning inwards, smooth with rows of flat bolt heads; on each side three long tools strapped on at a slant (two crowbars and an axe)",
+     "Running gear like the early Sherman or Lee: three bogies a side, each with two rubber-tyred wheels under a block of volute springs; toothed drive wheel in front, spoked idler behind, small return rollers",
+     "Turret: one big smooth casting, round like a loaf, sides sloping inwards, set just before the middle",
+     "Short thick 75 mm gun with the recoil cylinder in its own sleeve directly below the barrel: two tubes, one above the other",
+     "Commander's round hatch in a low ring, its heavy lid tilted up behind him, a periscope box in front of it, small spotlight beside it, thin whip aerial 3 m",
+     "Flat engine deck with grilles, exhausts at the rear"
+    ],
+    "colours": [
+     "olive green #5a5f42, slightly shiny from parade polish",
+     "tracks and wheel rims steel #5c5a56",
+     "rubber tyres #2b2a28",
+     "jaguar and lettering white #e6e4da",
+     "cockade light blue #7fb0d8 and white"
+    ],
+    "marks": [
+     "On both hull sides near the front a leaping jaguar in white outline and spots, 70 cm long, mouth open",
+     "Below it D.L. 43 in small white letters",
+     "73 in white at the rear end of the hull side",
+     "On each turret side a disc 55 cm across, white with a light blue rim"
+    ],
+    "weapons": [
+     "75 mm Krupp field gun M1909 in the turret",
+     "Three 7.65 mm Madsen machine guns in the front plate, one more machine gun beside the gun"
+    ],
+    "condition": "Parade clean, a little dust on the tracks",
+    "crew": "five; only the commander is seen",
+    "base": ""
+   },
+   "figures": [
+    {
+     "role": "tank commander, first lieutenant, seen to the waist in the open hatch",
+     "people": "Argentine",
+     "sex": "m",
+     "age": 32,
+     "build": "lean",
+     "skin": "#d0a07c",
+     "face": "narrow, dark eyebrows, looks straight ahead",
+     "hair": "black, short, oiled",
+     "beard": "thin moustache",
+     "head": "Stiff peaked cap of grey-green cloth #596050, black peak and chin strap, round light blue and white cockade #7fb0d8 in front",
+     "upper": [
+      "Tunic of grey-green cloth #596050, turned-down collar, gilt buttons #b08d47, two breast pockets with flaps",
+      "Black leather belt with shoulder strap"
+     ],
+     "lower": [
+      "Grey-green riding breeches (hidden in the turret)"
+     ],
+     "feet": "Black riding boots (hidden)",
+     "gear": [
+      "Field glasses #26251f on the chest"
+     ],
+     "weapon": "Ballester-Molina pistol 11.25 mm in a brown leather holster #6b4527",
+     "other": [],
+     "fights": "Directs driver and gunner by voice, left hand on the hatch rim, right arm pointing",
+     "moves": "pistol",
+     "condition": "Parade dress, white gloves tucked under the belt"
+    }
+   ]
+  },
+  "AR": {
+   "name": "Krupp of Temuco",
+   "year": 1923,
+   "line": "Taken to pieces it rode on mules up paths no wagon could climb. The drivers knew those paths well: they had been roads of war for three hundred years.",
+   "basis": "documented",
+   "known": "Fact: Chile bought its artillery from Krupp and had it drilled by Germans; a 75 mm Krupp mountain gun is shown firing at the manoeuvres of Calana in 1920, and the 5th Combined Brigade held manoeuvres near Temuco in 1923. Gun after Krupp's export mountain gun with barrel recoil and short L/14 barrel. Guessed: exact model and grey, the ball-topped helmet in the field, the home-woven mule blanket and the driver's poncho. The gun in the reference picture (Belgrade) is a field gun with a much longer barrel: do not copy its length.",
+   "sources": [
+    "Historia Militar, journal of the Chilean Army (Grupo Borgoño at Calana, 1920; manoeuvres of 1923)",
+    "Wikipedia: 7.5 cm Gebirgskanone 13 (Krupp's export mountain gun)"
+   ],
+   "with": "Dark brown pack mule #4a372a with pale muzzle, 1.45 m, standing quietly behind the gun: wooden Krupp pack saddle with an iron cradle for the barrel, under it a home-woven blanket striped red #9a3427, black and white.",
+   "machine": {
+    "type": "Krupp 7.5 cm mountain gun L/14 with barrel recoil and shield",
+    "size_m": [
+     2.6,
+     1.0,
+     1.15
+    ],
+    "shape": [
+     "Short, slightly conical barrel 1.05 m, square breech block with a crank on the right",
+     "Box-shaped cradle below it, as long as the barrel, with the recoil brake inside",
+     "Small steel shield 1.0 m wide and 80 cm high in two hinged halves, cut out for barrel and sight, folded top edge",
+     "Two light wooden wheels 85 cm high, twelve spokes, narrow iron tyres, standing only 80 cm apart",
+     "Trail of two box sections joined by a large bolt, ending in a spade with a handle bar",
+     "Panoramic sight on a post at the left, small brass hand wheel for elevation, leather muzzle cap hanging on its strap",
+     "At the left two leather-covered ammunition chests, one open with six brass cases in their holes"
+    ],
+    "colours": [
+     "Krupp blue-grey #5f6b6e, worn to steel on the edges",
+     "breech and barrel band bare steel #8c8f90",
+     "brass sight, maker's plate and shell cases #b08d47",
+     "wheel spokes chipped to ash wood #a58a5f",
+     "leather #6b4527"
+    ],
+    "marks": [
+     "Chilean arms and maker's inscription engraved on the breech",
+     "White 2 of the battery on the shield"
+    ],
+    "weapons": [
+     "One 75 mm gun, 5.3 kg shell, about 5 km"
+    ],
+    "condition": "Well greased, wheels and spade full of red-brown field earth",
+    "crew": "gun layer and mule driver",
+    "base": "Krupp 7.5 cm mountain gun L/14 (GebK 13 type)"
+   },
+   "figures": [
+    {
+     "role": "gun layer, corporal of the mountain battery",
+     "people": "Chilean from Temuco",
+     "sex": "m",
+     "age": 25,
+     "build": "average",
+     "skin": "#c4956f",
+     "face": "square, sunburnt nose, one eye at the sight",
+     "hair": "dark brown, cropped",
+     "beard": "short dark moustache",
+     "head": "Artillery helmet of black leather under a grey-green cloth cover #6e7462, on top a bare brass ball #b08d47 instead of the spike, red 2 on the front",
+     "upper": [
+      "Tunic of grey-green wool #6e7462 like the infantry's, but black collar and cuffs with red piping, eight brass buttons, corporal's stripe on the sleeve"
+     ],
+     "lower": [
+      "Grey-green riding breeches"
+     ],
+     "feet": "Black riding boots #201e1c, muddy",
+     "gear": [
+      "Brown leather belt #6b4527 with short sword-bayonet",
+      "Tool pouch with the spare firing pin"
+     ],
+     "weapon": "Left hand on the brass elevating wheel, right hand on the firing lever; no small arm",
+     "other": [],
+     "fights": "Kneels at the left of the breech, lays, raises his arm, fires",
+     "moves": "gun_crew",
+     "condition": "Grass stains on the knees"
+    },
+    {
+     "role": "mule driver bringing a shell",
+     "people": "Mapuche",
+     "sex": "m",
+     "age": 21,
+     "build": "wiry",
+     "skin": "#9a6a4a",
+     "face": "high cheekbones, calm, a straw in the corner of the mouth",
+     "hair": "black, cropped",
+     "beard": "none",
+     "head": "Soft field cap with peak, grey-green #6e7462, red band #b02a2c, small blue, white and red cockade",
+     "upper": [
+      "Home-woven poncho, moss green #5c6b3c with two narrow red stripes #9a3427, both front corners tied behind the back to free the arms",
+      "Grey-green tunic below it"
+     ],
+     "lower": [
+      "Grey-green breeches, leather apron on the right thigh against the pack loads #6b4527"
+     ],
+     "feet": "Black boots, grey wool wrappings",
+     "gear": [
+      "Plaited rawhide whip round the neck",
+      "Leather blindfold for the mule (tapaojos) hanging at the belt"
+     ],
+     "weapon": "7.5 cm shell in both arms: 45 cm long, brass case, grey pointed shell with red ring",
+     "other": [],
+     "fights": "Runs bent low from the chest to the breech; talks to his mule when the gun fires",
+     "moves": "gun_crew",
+     "condition": "Mule hair and dust on the poncho"
+    }
+   ]
+  },
+  "BB": {
+   "name": "Lautaro",
+   "year": 1921,
+   "line": "Chile ordered two dreadnoughts; Britain kept the second and made her a carrier. Here she comes home at last, named after the groom who beat the conquerors.",
+   "basis": "what-if",
+   "known": "Real: the battleship Almirante Latorre (in the war HMS Canada) served Chile from 1920-21 (reference picture). Her sister Almirante Cochrane was bought unfinished by Britain in 1918 and became the aircraft carrier Eagle. What-if: she is finished as planned and christened Lautaro, a name Chilean warships did carry, first the frigate of 1818. Hull, guns and light grey are Latorre's; crest, bow star and turret names, taken from Ercilla's captains, are ours.",
+   "sources": [
+    "Wikipedia: Almirante Latorre-class battleship; HMS Eagle (1918)",
+    "Conway's All the World's Fighting Ships 1906-1921",
+    "Armada de Chile: history of the ships named Lautaro"
+   ],
+   "machine": {
+    "type": "Super-dreadnought of the Almirante Latorre class",
+    "size_m": [
+     201.5,
+     28.0,
+     8.8
+    ],
+    "shape": [
+     "Straight stem with ram foot, long raised forecastle deck that runs far aft of the middle",
+     "Turrets A and B, B firing over A, each with two very long 14-inch guns",
+     "Round conning tower, narrow open bridge, tall tripod mast with the large round spotting top and searchlight platforms",
+     "Two big round funnels standing well apart, the rear one thicker",
+     "Row of 6-inch guns in recesses along the side under the forecastle deck, seven to a side",
+     "Turret Q alone amidships behind the second funnel, firing to both sides",
+     "Boats and a tall derrick between the funnels",
+     "Low after superstructure with pole mainmast and aft director",
+     "Turrets X and Y aft, X firing over Y, then a clean quarterdeck",
+     "Rounded stern, rudder and propellers hidden"
+    ],
+    "colours": [
+     "hull, turrets and superstructure Chilean light grey #98a2a6",
+     "funnel tops black #232629",
+     "teak deck #b59a6e",
+     "boot topping black #232629, below water dull red #6f2f28",
+     "brass and gilding #b08d47"
+    ],
+    "marks": [
+     "On the stem a gilded eight-pointed star 1.6 m wide on a blue disc",
+     "Crest on the bridge front: white eight-pointed star over two crossed pikes",
+     "Brass name plates on the turrets: CAUPOLICAN, COLOCOLO, GALVARINO, RENGO, TUCAPEL",
+     "LAUTARO in brass letters at the stern",
+     "Chilean flag at the stern, blue jack with white star at the bow"
+    ],
+    "weapons": [
+     "Ten 14-inch (356 mm) guns in five twin turrets",
+     "Fourteen 6-inch guns in the sides",
+     "Two 3-inch anti-aircraft guns",
+     "Four 21-inch torpedo tubes below water"
+    ],
+    "condition": "Fresh from the yard, light rust below the hawse pipes, soot on the after funnel",
+    "crew": "Sailors in white working dress scrubbing the forecastle, officers in dark blue on the bridge",
+    "base": "Almirante Latorre class (HMS Canada, kin to the Iron Duke class)"
+   }
+  },
+  "SU": {
+   "name": "Quidora",
+   "year": 1921,
+   "line": "Chile's first six submarines bore the names of Mapuche heroines from the old epics. Quidora, in Pedro de Oña's poem of 1596, is the one who dreams the future.",
+   "basis": "documented",
+   "known": "Six H-class boats, built in the United States for Britain, were handed to Chile in 1917 and later named Guacolda, Tegualda, Rucumilla, Guale, Quidora and Fresia. H-5 joined the fleet's exercises for the first time in 1921 (Revista de Marina). Length 45.8 m, four bow tubes, no deck gun. Shape after the British sister H4 (reference picture). Guessed: exact grey, size of the number, small brass name plate.",
+   "sources": [
+    "Revista de Marina, Valparaíso, 1995 and 2017 (the H-class boats)",
+    "Wikipedia: British H-class submarine",
+    "Pedro de Oña, Arauco domado, 1596 (Quidora's dream)"
+   ],
+   "machine": {
+    "type": "Holland-type coastal submarine, H class, boat H-5",
+    "size_m": [
+     45.8,
+     4.8,
+     3.8
+    ],
+    "shape": [
+     "Slim cigar-shaped hull with a narrow flat walking deck on top, awash at both ends",
+     "Blunt round bow, its turning cap hiding four torpedo tubes, bow diving planes folded up against the sides just behind it",
+     "Deck 1.5 m wide, pierced with rows of drain holes, thin folding rail posts with wire",
+     "Small upright oval tower just before the middle, 2 m high, with an open bridge behind a canvas screen",
+     "Two periscope tubes of unequal height and a thin wireless mast",
+     "Heavy jumping wire from the bow over the tower to the stern",
+     "No gun: the deck is bare except for a hatch, a folding anchor crane and cleats",
+     "Long tapering stern, rudder standing upright above water, planes and two small propellers below"
+    ],
+    "colours": [
+     "sides and tower dark grey #474d50",
+     "deck wet black #25282a",
+     "band of oil and weed at the waterline #3a3f36",
+     "below water dull red #6b2f28",
+     "numbers white #e6e4da"
+    ],
+    "marks": [
+     "H-5 in white figures 70 cm high on both sides of the tower",
+     "QUIDORA in small brass letters below the bridge",
+     "Chilean flag on a staff behind the tower, blue jack with white star at the bow"
+    ],
+    "weapons": [
+     "Four 18-inch (457 mm) torpedo tubes in the bow"
+    ],
+    "condition": "Working boat: rust at the drain holes, salt on the tower, patched canvas",
+    "crew": "Six sailors in dark blue with round caps along the deck with mooring ropes, an officer in a white-topped cap on the bridge",
+    "base": "H-class submarine (Holland 602 type)"
+   }
+  },
+  "BI": {
+   "name": "Vickers of El Bosque",
+   "year": 1928,
+   "line": "Vickers built eighteen of these for Chile. In the desert heat their wooden wings warped, but over the lakes and volcanoes of the south the big Lion engine sang.",
+   "basis": "what-if",
+   "known": "Aircraft: the real Vickers Vixen Mk V, ordered by Chile in 1925 (12, then 18); engine trouble and wing troubles in the heat are recorded, and one more was put together at the El Bosque workshops in 1932. A Vixen unit started at Maquehue, the airfield of Temuco, in 1928. Real marks of 1918-30: star disc with red ring, blue rudder with star, numbers with V from 1927. What-if: a Mapuche crew at Maquehue with its own badge, a woven band and the observer's poncho. The reference picture is a Finnish Gloster Gamecock: wrong type, and its mark must not be copied.",
+   "sources": [
+    "Wikipedia: Vickers Vixen (after Andrews and Morgan, Vickers Aircraft since 1908)",
+    "Flags of the World: Chilean Air Force, aircraft marks 1913-1930",
+    "Aviation Safety Network: Vickers 116 Vixen V8, 19 May 1928 (V numbers)",
+    "f-16.net: history of Grupo de Aviación No. 3 (Vixen Mk V at Maquehue, 1928)"
+   ],
+   "machine": {
+    "type": "Two-seat general-purpose biplane Vickers Vixen Mk V (Type 116)",
+    "size_m": [
+     8.84,
+     13.41,
+     3.66
+    ],
+    "shape": [
+     "Long blunt nose with the twelve-cylinder Napier Lion: three banks of four cylinders like a W, the middle one a hump in the pilot's view, two rows of short exhaust stubs",
+     "Two-bladed wooden propeller of 3.2 m without spinner, square radiator box under the nose",
+     "One pair of struts on each side (single bay): upper wing 13.41 m, lower wing 11.73 m, slight stagger, crossed bracing wires, thick rounded wing tips",
+     "Deep box-shaped fuselage of steel tube under fabric, flat sides, rounded back",
+     "Two open cockpits close together behind the upper wing, a notch in its rear edge above the pilot; round gun ring on the rear one",
+     "Fixed undercarriage: two big wire wheels on V struts with a through axle, tail skid",
+     "Broad rounded fin and tall rudder with a balance horn, tailplane braced with struts"
+    ],
+    "colours": [
+     "fabric silver dope #b9bcb8",
+     "engine cowling polished aluminium #c6c8c6 with brown oil streaks",
+     "propeller varnished walnut #6a4327 with brass edges",
+     "marks blue #1f3d7a, white #eceae2, red #b02a2c",
+     "tyres #2b2a28, leather rims of the cockpits #6b4527"
+    ],
+    "marks": [
+     "Above and below the wing tips a blue disc 1.1 m with a white five-pointed star and a red ring",
+     "Rudder blue with a white five-pointed star",
+     "V7 in black, 60 cm high, on the fuselage side",
+     "What-if: round the rear fuselage one band 35 cm wide like the edge of a poncho: white and black stairs between two red stripes",
+     "What-if: under the front cockpit a gliding condor, black with white collar, and the name MAÑKE (condor) in small black capitals"
+    ],
+    "weapons": [
+     "One fixed 7.7 mm Vickers gun in the nose",
+     "One 7.7 mm Lewis gun on the ring of the rear cockpit",
+     "Racks for light bombs under the lower wing"
+    ],
+    "condition": "Clean but oily, wing fabric patched twice, grass and mud on the wheels",
+    "crew": "Pilot in brown leather coat, helmet and goggles; behind him the observer at the ring, over his flying suit a home-woven poncho striped red #9a3427 and black, its fringe flying",
+    "base": "Vickers Vixen Mk V"
+   }
+  },
+  "M3": {
+   "name": "Ranquil Rebel",
+   "year": 1934,
+   "line": "Winter 1934 on the upper Biobío: settlers, gold washers and Pehuenche, driven off their land in the snow, took up the few guns they had. Many never came home.",
+   "basis": "texts",
+   "known": "The rising of Ránquil and Lonquimay in June and July 1934 and its bloody end are well documented in texts; pictures of the rebels hardly exist. Dress after photographs of Andean cattle herders and settlers of the time: chaps of long goat hair, striped wool poncho, felt hat, hide or tyre-rubber sandals over wool socks. Old shotguns, a few Winchesters and knives are what the reports name. The reference picture shows a South American rider in a wheat field, only a stand-in.",
+   "sources": [
+    "E. Téllez and others, El levantamiento del Alto Biobío, 1934, Anales de la Universidad de Chile, 2001",
+    "Memoria Chilena: Ránquil, 1934",
+    "Photographs of herders in Lonquimay, 1930s"
+   ],
+   "figures": [
+    {
+     "role": "cattle herder and evicted settler, July 1934",
+     "people": "Chilean settler of the cordillera, Pehuenche mother",
+     "sex": "m",
+     "age": 37,
+     "build": "wiry",
+     "skin": "#a06e4d",
+     "face": "hollow cheeks, chapped skin, ice in the moustache, tired and stubborn",
+     "hair": "black, uncut, over the ears",
+     "beard": "full black moustache, a week of stubble",
+     "head": "Black felt hat #211f1e, low flat crown, stiff brim 9 cm with snow on it, held down by a grey wool scarf tied over hat and ears",
+     "upper": [
+      "Poncho to the hip, heavy grey wool #8c867b with broad white and thin black stripes, hem ragged, right side thrown over the shoulder",
+      "Brown homespun waistcoat #5d4331 and a collarless striped shirt, a half-empty cartridge belt slung across"
+     ],
+     "lower": [
+      "Chaps of goatskin, hair 12 cm long, white #dcd5c6 with black patches, from the belt to the ankle, clotted with snow",
+      "Red wool sash #a8262f wound three times round the waist"
+     ],
+     "feet": "Sandals (ojotas) cut from a car tyre #2b2a28, tied with rawhide over two pairs of grey wool socks",
+     "gear": [
+      "Flour sack with a rope as a rucksack: toasted flour and araucaria nuts",
+      "Wood-handled knife in the sash at the back"
+     ],
+     "weapon": "Winchester 1892 carbine, .44 calibre, 95 cm, bluing worn grey #6f7172, saddle ring on the left, cracked stock bound with fencing wire",
+     "other": [
+      "Small axe hanging from the sack"
+     ],
+     "fights": "Fires from behind an araucaria trunk, counts his cartridges, falls back up the snow slope",
+     "moves": "hunter",
+     "condition": "Third week outdoors: soaked, frozen, unshaven"
+    }
+   ]
+  },
+  "MG": {
+   "name": "Maxim of Cautín",
+   "year": 1930,
+   "line": "Rain, mud and a water-cooled gun: in Cautín the soldiers pulled the farmers' black Castilla cape over the German tunic, and the Maxim never ran dry.",
+   "basis": "extrapolated",
+   "known": "Fact: under General Emil Körner Chile adopted the Maxim as Modelo 1902, the export form of the German MG 01, in 7 mm Mauser calibre, on a sledge mount; uniforms and drill were Prussian. The Castilla cape of shaggy fulled wool is the rain coat of southern Chile and was also worn in service by the mounted police. Guessed: machine gunners in capes on a winter exercise, the helper's poncho. The reference picture shows a Russian Maxim on wheels in Tbilisi, a different mount.",
+   "sources": [
+    "Wikipedia: MG 01 (export to Chile, Modelo 1902)",
+    "Historia Militar, journal of the Chilean Army (the Prussian model)",
+    "Museo Histórico de Carabineros, Santiago: Castilla capes"
+   ],
+   "machine": {
+    "type": "Maxim Modelo 1902 (export MG 01), 7 mm, on sledge mount",
+    "size_m": [
+     1.6,
+     0.65,
+     0.95
+    ],
+    "shape": [
+     "Smooth round water jacket 11 cm thick with filler plug on top and a small muzzle cone",
+     "Square steel receiver, brass feed block on top at the right",
+     "Two upright wooden spade grips at the rear, thumb trigger between them",
+     "Mount: low sledge of two steel runners with two folding front legs, padded elbow rests at the rear, gun on a pivot frame between them",
+     "Folded flap sight, steam hose of black rubber running to a square water can",
+     "Cloth belt hanging from the right into a wooden ammunition box with rope handle"
+    ],
+    "colours": [
+     "jacket and mount grey-green #6e7462, worn to steel",
+     "receiver blued #33373a",
+     "brass feed block and fittings #b08d47",
+     "cloth belt cream #cfc3a0",
+     "ammunition box brown #6b4a30"
+    ],
+    "marks": [
+     "Chilean arms engraved on the receiver",
+     "White 3 of the gun on the jacket"
+    ],
+    "weapons": [
+     "7 mm machine gun, about 500 shots a minute, belts of 250"
+    ],
+    "condition": "Oiled, wet, mud on the runners, steam from the hose",
+    "crew": "gunner and belt feeder",
+    "base": "Maxim MG 08 on sledge mount (here the older MG 01, smooth jacket)"
+   },
+   "figures": [
+    {
+     "role": "gunner, corporal, winter exercise on the Cautín river, July 1930",
+     "people": "Mapuche",
+     "sex": "m",
+     "age": 27,
+     "build": "strong",
+     "skin": "#a06e4d",
+     "face": "broad, wet, water dripping from the cap peak, eyes over the sight",
+     "hair": "black, cropped",
+     "beard": "short black moustache",
+     "head": "Stiff peaked cap of grey-green cloth #6e7462, red band #b02a2c, black peak, small blue, white and red cockade, chin strap down",
+     "upper": [
+      "Castilla cape: wide, heavy, shaggy black wool #1f1e1f, to the knee, turned-down cloth collar, three metal clasps in front, thrown back from both arms and spread behind him like a tent",
+      "Grey-green wool tunic #6e7462, eight dull buttons, red piping, corporal's stripe"
+     ],
+     "lower": [
+      "Grey-green trousers, wet to the thigh"
+     ],
+     "feet": "Black marching boots #201e1c, muddy",
+     "gear": [
+      "Black leather belt with pistol holster"
+     ],
+     "weapon": "Sits behind the Maxim, legs along the sledge, both hands on the spade grips, thumbs on the trigger",
+     "other": [],
+     "fights": "Short bursts, swinging the gun with small taps of the palm",
+     "moves": "mgun",
+     "condition": "Rain beads on the shaggy cape, mud on the elbows"
+    },
+    {
+     "role": "belt feeder, private",
+     "people": "Chilean from the Cautín valley",
+     "sex": "m",
+     "age": 21,
+     "build": "lean",
+     "skin": "#c4956f",
+     "face": "freckled, water on the nose, concentrated",
+     "hair": "brown, cropped",
+     "beard": "none",
+     "head": "Soft field cap without peak, grey-green #6e7462 with red piping, pulled down over the ears",
+     "upper": [
+      "Homespun poncho of undyed grey-brown wool #7c7264 with one white stripe #e4dcc8, soaked dark at the shoulders",
+      "Grey-green tunic below it"
+     ],
+     "lower": [
+      "Grey-green trousers"
+     ],
+     "feet": "Black marching boots, one heel sunk in the mud",
+     "gear": [
+      "Canvas spare-parts bag #8a7f5f on the hip",
+      "Mauser carbine M1895, 95 cm, slung across the back"
+     ],
+     "weapon": "Guides the cloth cartridge belt flat with both hands into the feed block; second box ready at his knee",
+     "other": [],
+     "fights": "Kneels at the right of the gun, feeds, points out the target, tops up the water from the river",
+     "moves": "gun_crew",
+     "condition": "Knees black with mud"
+    }
+   ]
+  },
+  "SO": {
+   "name": "Caupolicán Commando",
+   "year": 1966,
+   "line": "The Mapuche chose Caupolicán as war leader because he carried a tree trunk for days and nights. Chile's commandos know that test: the log on the shoulder.",
+   "basis": "documented",
+   "known": "Fact: the first Chilean commando course was held in 1962 after training in Panama; the parachute battalion followed in April 1965 at Peldehue. Black beret and the corvo, the hooked knife of Chilean soldiers since the 19th century, are the commandos' marks; the Swiss SIG 510-4 was a Chilean service rifle from the 1960s. Caupolicán's trial with the trunk is told by Ercilla. Guessed: this mixture of olive American-pattern field dress, the home-woven sling, the patch. No reference to 1973 is meant. The reference picture is a romantic print of the leader himself.",
+   "sources": [
+    "The Clinic, 8 May 2020, history of the special operations brigade (first course 1962)",
+    "A. de Ercilla, La Araucana, canto II, 1569 (the trial of the trunk)",
+    "The Rifles of Chile from 1890 to 1990, carbinesforcollectors.com"
+   ],
+   "with": "On the ground beside him the training log: raulí trunk 2 m long, 25 cm thick, red-brown bark #6e4632, two rope loops as handles.",
+   "figures": [
+    {
+     "role": "commando sergeant on a march through the Valdivian rain forest, winter 1966",
+     "people": "Chilean with a Mapuche mother",
+     "sex": "m",
+     "age": 27,
+     "build": "strong",
+     "skin": "#b07d5a",
+     "face": "lean, slanting stripes of black and dark green grease #3c4a34, white of the eyes standing out",
+     "hair": "black, shaved at the sides",
+     "beard": "none",
+     "head": "Black wool beret #1b1b1d pulled down to the right ear, small silver-coloured metal badge above the left eye",
+     "upper": [
+      "Olive green cotton jacket #555a3e, loose, four large pockets, sleeves rolled above the elbow, soaked nearly black on shoulders and back",
+      "On the left shoulder a curved black patch with COMANDO in yellow #d2a63a"
+     ],
+     "lower": [
+      "Olive green trousers with side pockets #555a3e, bloused over the boots, mud to the thigh"
+     ],
+     "feet": "Black laced parachute boots #1c1b1a to mid-calf",
+     "gear": [
+      "American-pattern web belt and braces #4a4d39, four magazine pouches, two canteens",
+      "Coil of hemp rope #b7a27a across the chest from the right shoulder, two steel snap links",
+      "Corvo: hooked knife 30 cm, blade bent like a hawk's beak, black grip, handle down in a brown leather sheath on the left shoulder strap"
+     ],
+     "weapon": "SIG 510-4 rifle, 7.62 mm, 1.02 m: straight slim outline, ribbed wooden hand guard and butt #7a5132, curved 20-round magazine, bipod folded up over the barrel; the sling is a home-woven band, black with red and white stairs",
+     "other": [
+      "Machete in a canvas sheath on the small pack"
+     ],
+     "fights": "Moves crouched from trunk to trunk, fires single shots; the corvo is for the last metre",
+     "moves": "rifle",
+     "condition": "Four days without sleep: wet through, moss and bark on the shoulders, scratched forearms"
+    }
+   ]
+  },
+  "HE": {
+   "name": "Bell 47 of Araucanía",
+   "year": 1960,
+   "line": "May 1960: the strongest earthquake ever measured strikes the heart of Mapuche country. Where roads and bridges are gone, little Bell 47s carry out the injured.",
+   "basis": "documented",
+   "known": "Fact: after 22 May 1960 Bell 47 and Sikorsky S-55 helicopters of the Chilean Air Force joined the airlift to Valdivia and the south; two Bell 47D-1, H-03 and H-05, were lost there in June and July 1960, H-05 near Máfil. Shown is H-05 a few weeks earlier. Shape and size are those of the D-1 with skids. Guessed: plain aluminium finish with orange rescue paint, and the load. The reference picture is a later 47G-5 in Denmark with two tanks: the D-1 carries its fuel in one drum behind the mast.",
+   "sources": [
+    "Aviation Safety Network: Bell 47D-1 H-05, 10 July 1960, and H-03, 13 June 1960",
+    "UNOFAR: 65 years of the airlift for the Valdivia earthquake",
+    "Flags of the World: Chilean Air Force marks"
+   ],
+   "machine": {
+    "type": "Light helicopter Bell 47D-1 on skids, with two litters",
+    "size_m": [
+     9.3,
+     10.7,
+     2.83
+    ],
+    "shape": [
+     "Round clear bubble like a goldfish bowl over two seats, thin instrument post in the middle, doors taken off",
+     "Behind it an open frame of thin welded steel tubes, nothing covered: upright six-cylinder engine with fan, battery box, control rods",
+     "One drum-shaped fuel tank lying crosswise behind the rotor mast",
+     "Two-bladed main rotor 10.7 m, below it at right angles the stabiliser bar with a weight at each end",
+     "Long lattice tail boom, three-sided, tapering, with a small tailplane, two-bladed tail rotor and a curved tube guard below it",
+     "Two tube skids on two bent cross tubes",
+     "On each skid a litter basket 2 m long: left with canvas hood and a grey blanket, right loaded with two flour sacks and a white box with red cross"
+    ],
+    "colours": [
+     "bare aluminium and silver-grey tubes #b4b8b9",
+     "orange-red rescue paint on tank, tail guard and litter ends #d2552b",
+     "engine black #2b2b2b with oil film",
+     "rotor blades grey #7d8284 with yellow tips #d8b23a",
+     "blankets grey #8c867b, sacks #cdbf9c"
+    ],
+    "marks": [
+     "H-05 in black on both sides of the tank",
+     "Small blue fin plate with a white five-pointed star at the tail",
+     "Shield, blue above, red below, white star, yellow edge, on the battery box",
+     "FACH in black on the litter panels"
+    ],
+    "weapons": [
+     "none; first aid box and a rope"
+    ],
+    "condition": "Mud on the skids, bubble scratched, dried rain streaks",
+    "crew": "Pilot in brown leather jacket with headphones; beside him an old Mapuche woman in black shawl with a silver breast pin, holding a child",
+    "base": "Bell 47G / D-1 (H-13 Sioux)"
+   }
+  },
+  "DD": {
+   "name": "Destructor Orella",
+   "year": 1935,
+   "line": "Slim, quick, thirty-five knots. Named for a hero of 1879, at home in Talcahuano, a port whose Mapuche name, Tralkawenu, means thundering sky.",
+   "basis": "documented",
+   "known": "One of six Serrano-class destroyers built by Thornycroft in Southampton, 1928-29; the photograph of her sister Hyatt with the big H on the bow (reference picture) gives the shape, so Orella carries an O. Manuel Orella was second in command of the little Covadonga at Punta Gruesa on 21 May 1879. Guessed: the state of the paint and the small brass details.",
+   "sources": [
+    "Photograph of the destroyer Hyatt (reference picture)",
+    "Conway's All the World's Fighting Ships 1922-1946: Serrano class",
+    "Wikipedia: Serrano-class destroyer"
+   ],
+   "machine": {
+    "type": "Destroyer of the Serrano class (Thornycroft, 1929)",
+    "size_m": [
+     91.4,
+     8.8,
+     3.9
+    ],
+    "shape": [
+     "Long narrow hull: straight, slightly raked stem, flared bow, raised forecastle over the first third, then a step down to a very low main deck",
+     "Gun A on the forecastle, gun B on a platform above and behind it, both with open-backed shields",
+     "Tall narrow bridge in three steps with open top and range-finder",
+     "Thin pole foremast with crow's nest and many wires behind the bridge",
+     "Two round funnels, slightly raked, the first close behind the bridge, the second well apart",
+     "On platforms behind the funnels a 76 mm anti-aircraft gun and a searchlight, on the centre line two triple torpedo mounts",
+     "Small after deckhouse with the thinner mainmast",
+     "Gun Y on the low quarterdeck, depth charges and mine rails at the flat rounded stern",
+     "Two whaleboats and a motor boat on davits"
+    ],
+    "colours": [
+     "hull and upperworks light grey #98a2a6",
+     "steel decks dark grey #565f62",
+     "funnel tops and boot topping black #232629",
+     "below water dull red #6f2f28",
+     "canvas screens and boat covers off-white #d8d2c2"
+    ],
+    "marks": [
+     "Large black O on both bows",
+     "ORELLA in brass letters at the stern",
+     "Chilean flag at the stern, blue jack with white star at the bow"
+    ],
+    "weapons": [
+     "Three 4.7-inch (120 mm) guns",
+     "One 76 mm anti-aircraft gun, three machine guns",
+     "Six 21-inch torpedo tubes in two triple mounts",
+     "Depth charges"
+    ],
+    "condition": "Smart, with salt streaks at the bow and rust under the anchor",
+    "crew": "Sailors in white working dress with round caps along the rail, signalman on the bridge",
+    "base": "Serrano class (kin to the British A class)"
+   }
+  },
+  "CR": {
+   "name": "Ngenlafken",
+   "year": 1960,
+   "line": "In Mapuche belief every water has its ngen, its owner, and nobody takes a fish without asking. A carrier that bears the name had better sail politely.",
+   "basis": "what-if",
+   "known": "Ship: the real light carrier HMS Warrior, Colossus class (reference picture), sold in 1958 and Argentine as Independencia from 1959; F4U-5 Corsairs flew from her. What-if: a southern navy buys such a ship and gives her a Mapuche name, 'owner of the sea'. Only the name is taken from belief: no spirit is pictured. The deck star, wave rows, poncho border and Corsair bands are ours, made to be read from above.",
+   "sources": [
+    "Wikipedia: HMS Warrior (R31); ARA Independencia (V-1)",
+    "D. Hobbs, British Aircraft Carriers, 2013",
+    "M. E. Grebe, papers on the ngen of nature in Mapuche thought, 1993"
+   ],
+   "machine": {
+    "type": "Light aircraft carrier of the Colossus class",
+    "size_m": [
+     211.8,
+     24.4,
+     7.1
+    ],
+    "shape": [
+     "High-sided hull like a merchant ship with flared bow; open mooring deck under the front of the flight deck",
+     "Straight flight deck 210 m long and up to 34 m wide, rounded down at bow and stern, two square lifts on the centre line, one catapult track",
+     "Island on the starboard edge just before the middle: stepped bridge, heavy lattice mast with radar frames, one short oval funnel rising out of it",
+     "Galleries just below the deck edge with small guns, rafts and hanging nets",
+     "Four lattice radio masts along the edge, folded outwards",
+     "Mobile crane behind the island",
+     "Parked on the after deck eight gull-winged F4U-5 Corsairs with wings folded up, before the island one yellow Sikorsky S-55 with folded blades",
+     "Two white-topped motor boats on davits under the after end"
+    ],
+    "colours": [
+     "hull and island light grey #98a2a6",
+     "flight deck dark slate #474d51 with rubber streaks",
+     "deck star disc deep blue #27477a and white #e6e4da",
+     "deck border black, white and red #9a3427",
+     "Corsairs dark sea blue #22304a, helicopter yellow #d8a92c",
+     "below water red-brown #6f2f28"
+    ],
+    "marks": [
+     "On the forward deck a deep blue disc 24 m across with the white eight-pointed star",
+     "On the after round-down three rows of white zigzag waves on blue, seen by landing pilots",
+     "Along both deck edges a painted woven border 80 cm wide: black and white stairs between red lines",
+     "White centre line; white 1 on the island and at the front of the deck",
+     "Corsairs: white eight-pointed star on the fuselage, a red and white band round the tail",
+     "NGENLAFKEN in white letters at the stern"
+    ],
+    "weapons": [
+     "About twenty aircraft: eight F4U-5 Corsairs and one S-55 shown",
+     "Twelve single 40 mm Bofors guns"
+    ],
+    "condition": "In service: rust below the hawse pipes, oil and tyre marks on the after deck",
+    "crew": "Deck crew in yellow, blue and red jerseys, two mechanics on a Corsair's wing",
+    "base": "Colossus-class carrier (HMS Warrior, ARA Independencia)"
+   }
+  },
+  "FI": {
+   "name": "Pillán",
+   "year": 1968,
+   "line": "A pillán is a mighty ancestor who lives in the volcano and speaks in smoke and thunder. Chile named a small trainer after him; this Hunter suits him better.",
+   "basis": "what-if",
+   "known": "Aircraft: the real Hawker Hunter FGA.71, export form of the FGA.9, flown by the Chilean Air Force from 1967-68; national marks, J number and guns are real. What-if: a squadron at Maquehue, the airfield of Temuco, that paints its aircraft in the colours of its volcano, Llaima. The nose picture is a mountain, not a spirit. The trainer called Pillán came in the 1980s. The reference picture shows a British Hunter: leave out its round marks.",
+   "sources": [
+    "Wikipedia: Hawker Hunter; List of Hawker Hunter operators (Chile)",
+    "Flags of the World: Chilean Air Force marks since 1930",
+    "F. K. Mason, Hawker Hunter: Biography of a Thoroughbred, 1981"
+   ],
+   "machine": {
+    "type": "Single-seat jet fighter-bomber Hawker Hunter FGA.71",
+    "size_m": [
+     13.98,
+     10.26,
+     4.01
+    ],
+    "shape": [
+     "Long smooth round fuselage with a pointed nose, small bubble canopy set far forward",
+     "Three-cornered air intakes in the roots of the wings",
+     "Mid-set wings swept back 40 degrees, a saw-tooth step in the front edge, rounded square tips",
+     "Four gun mouths low under the cockpit and behind them two smooth bulges for the empty belt links",
+     "Tall swept fin with a small fairing at its foot, swept tailplane set on the lower part of the fin",
+     "One round jet pipe at the very end with the brake parachute box above it",
+     "Four pylons: two big drop tanks inside, two racks with rockets outside"
+    ],
+    "colours": [
+     "upper side araucaria green #3e4a36 and basalt grey #5a5f61 in broad soft waves",
+     "underside pale grey #aeb6b8",
+     "volcano black #1e1e20, snow #eceae2, lava red #b5391f and yellow #d9a033",
+     "nose tip and tank tips lava red #b5391f",
+     "jet pipe burnt steel #6a5a4c"
+    ],
+    "marks": [
+     "Shield, blue above, red below, white star, thin yellow edge, on both wings and behind the cockpit",
+     "Rudder panel blue #1f3d7a with a white five-pointed star",
+     "On both sides of the nose a snow-capped volcano 1 m high, its black, red and yellow smoke streaming back along the intake on to the wing root",
+     "On the fin a white eight-pointed star 50 cm wide",
+     "J-712 in black on the rear fuselage, PILLÁN in small white capitals under the canopy"
+    ],
+    "weapons": [
+     "Four 30 mm Aden guns in a pack under the cockpit",
+     "Rockets of 3 inches on the outer racks or two 1000-pound bombs"
+    ],
+    "condition": "Well kept; soot behind the gun mouths, worn paint at the ladder",
+    "crew": "Pilot with white helmet and dark visor",
+    "base": "Hawker Hunter FGA.9"
+   }
+  },
+  "BM": {
+   "name": "B-26 of Chile",
+   "year": 1955,
+   "line": "The first ten Invaders came in November 1954. From Antofagasta they flew over the rainless Atacama; one that vanished in 1962 was found only in 2025.",
+   "basis": "documented",
+   "known": "Facts: about forty B-26 Invaders served from 1954 to 1979, first with Grupo 8 at Cerro Moreno near Antofagasta; the first ten were glass-nosed B-26C with the numbers 812 to 821. National marks as used since 1930. Guessed: natural metal finish (usual for American deliveries of that time; camouflage came later) and the red engine rings. The reference picture shows an American show aircraft with a solid gun nose, stripes and nose art: wrong nose for this one.",
+   "sources": [
+    "aircraftinformation.info: Invaders for Chile (numbers, deliveries, bases)",
+    "Aviation Safety Network: B-26C 813, 22 May 1956",
+    "Meganoticias, 6 August 2025 (find of the B-26 lost in 1962)"
+   ],
+   "machine": {
+    "type": "Twin-engined light bomber Douglas B-26C Invader",
+    "size_m": [
+     15.6,
+     21.3,
+     5.6
+    ],
+    "shape": [
+     "Rounded glass nose with thin metal frames and a flat aiming window below",
+     "Slim, deep, flat-sided fuselage; pilot under a clear hood in two hinged halves, close before the wing",
+     "Straight wing set high on the fuselage, square-cut tips, 21.3 m",
+     "Two long round engine pods with 18-cylinder radial engines, three-bladed propellers, pods running out behind the wing to a point",
+     "Low flat gun turret with two barrels on the back behind the wing, the same under the belly",
+     "Tall single fin with squarish top, tailplane tilted upwards",
+     "Long bomb doors under the middle, rocket stubs under the outer wing",
+     "High nose-wheel undercarriage, folded away in flight"
+    ],
+    "colours": [
+     "natural aluminium #b7babb, single panels a little darker",
+     "anti-glare panel before the hood dull black-green #33352e",
+     "rudder blue #1f3d7a with white star #eceae2",
+     "front rings of the engine cowlings red #a8322c",
+     "exhaust soot #5b5350 along the pods, propellers black #232326 with yellow tips"
+    ],
+    "marks": [
+     "Shield, blue above, red below, white star, thin yellow edge, on wings and rear fuselage",
+     "817 in black on the fin and small on the nose",
+     "FUERZA AEREA DE CHILE in small black capitals on the fuselage"
+    ],
+    "weapons": [
+     "Two remote turrets with two 12.7 mm machine guns each",
+     "Two 12.7 mm guns in the nose, 1.8 t of bombs inside, rockets or bombs under the wings"
+    ],
+    "condition": "New in service: bright metal, desert dust in the panel joints, oil streaks behind the engines",
+    "crew": "Pilot and bombardier seen, the bombardier behind the nose glass in a light brown flying suit",
+    "base": "Douglas B-26C Invader"
+   }
+  }
+ }
+}

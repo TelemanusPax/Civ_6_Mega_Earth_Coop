@@ -1,0 +1,1834 @@
+{
+ "civ": "BRITAIN",
+ "style": {
+  "colours": [
+   "madder red of the soldier's coat #8e3128",
+   "royal blue cloth #242c47",
+   "pipe-clayed white leather #dcd5c3",
+   "rifle green #2c3528",
+   "Ordnance lead grey for gun carriages #7d8487",
+   "ship's ochre #c9a878 and black #23211f",
+   "khaki serge #6b5f43",
+   "khaki drill #c4aa7d",
+   "web equipment khaki #8c7f5a, blancoed green #75754f",
+   "RAF Dark Earth #6b5339 and Dark Green #3e4634",
+   "olive drab #4b4a35",
+   "Home Fleet dark grey #5e6467, Mediterranean light grey #a9afb0",
+   "Lovat tweed #69735f",
+   "metals and leather everywhere: steel #8d9092, brass #b08d4c, pewter #9a9b98, black leather #242120, brown leather #6b4428, web and buff leather as given in each unit"
+  ],
+  "emblems": [
+   "St George's cross, red on white: flag of Tudor ships, later the flag of an admiral",
+   "Union flag: without the red diagonal cross of St Patrick before 1801, with it from 1801",
+   "Ensigns: red, white or blue by squadron until 1864, afterwards white for all warships",
+   "Broad arrow of the Board of Ordnance and crowned royal cypher on guns and stores",
+   "Aircraft roundels: 1918 blue-white-red with thin white outline; 1940 with yellow ring (type A1); 1944 with thin white and yellow rings (type C1)",
+   "Regimental signs: St George and the dragon (Northumberland Fusiliers), crowned harp (North Irish Horse), winged dagger and parachute wings (SAS)"
+  ],
+  "faces": "English, Scots, Welsh and Irish; fair to ruddy skin #dcae90 to #c08a68, burnt red-brown in the desert #b5714f; hair flaxen, red or brown. 1640s: hair to the collar, moustache or small chin beard. 1790s: long queue, powdered on parade. 1808-1815: cropped hair and side-whiskers, no moustache except in the Scots Greys. 1900-1916: short hair, moustache common. 1940-1966: short back and sides, clean-shaven; full beards only in the Navy and on desert patrols. Soldiers 19 to 28 years old, clearly older men only in M1, M3 and SC.",
+  "ground": {
+   "default": "grass",
+   "SC": "grass",
+   "BO": "mud",
+   "CU": "mud",
+   "FC": "mud",
+   "RA": "snow",
+   "IN": "dry",
+   "TK": "dry",
+   "AR": "sand",
+   "SO": "sand",
+   "MG": "stone",
+   "M3": "stone",
+   "CA": "sea",
+   "FR": "sea",
+   "IR": "sea",
+   "BB": "sea",
+   "SU": "sea",
+   "DD": "sea",
+   "CR": "sea",
+   "BI": "air",
+   "FI": "air",
+   "BM": "air",
+   "HE": "air"
+  },
+  "patterns": "Plain wool cloth with contrasting facings (collar, cuffs, lapels, turnbacks); white or yellow worsted lace with a thin coloured stripe; Mackay tartan in green, blue and black; red-and-white diced hose; heather-mixture tweed. Lettering: Roman capitals on ship sterns, plain block capitals and numerals in white or grey on vehicles, aircraft and hulls.",
+  "avoid": "One red or khaki uniform for all centuries. St Patrick's red saltire in flags before 1801. Buttons on the New Model coat (it had tape strings). The orange-yellow HMS Victory of the 20th century. The 1780 red coat for the Light Dragoon. Kilts anywhere but M2. Long flowing tails on the cavalry horses of 1814-1815 (British troop horses were nag-tailed). A steel helmet with separate rim in July 1916. Invasion stripes on Spitfire or Lancaster of these dates. Swastikas as victory marks: use plain bomb symbols or nothing. The modern lettered lid of Roaring Meg. Medal rows, plumes and bearskins of today's parades."
+ },
+ "units": {
+  "SC": {
+   "name": "Lovat Scout",
+   "year": 1900,
+   "line": "Lord Lovat's deer stalkers took their own telescopes to the Boer War in 1900. The American scout Burnham called them half wolf and half jackrabbit.",
+   "basis": "texts",
+   "known": "Raised in January 1900 at Beaufort Castle near Beauly from stalkers, ghillies and shepherds of the Highland estates. He is shown in the week he joined: his own keeper's suit in the Lovat mixture (the camouflage tweed of this very estate) with the rifle and bandolier just issued. Known from texts: the trades, the tweed, the stalking telescopes, the nickname. Extrapolated from keepers' dress and a hand-knitted Lovat Scouts bonnet of about 1900 with diced band: cut of the suit, colour of the dicing, sprig of yew (plant badge of the Frasers). In South Africa he wore khaki, a helmet with a red Fraser tartan patch and the telescope case slung on the back, as on the Player's card. The deerhound is the stalker's companion at home and did not sail.",
+   "sources": [
+    "Player's cigarette card 'The Lovat Scouts, 1900' (helmet, telescope case, equipment)",
+    "M. L. Melville, The Story of the Lovat Scouts 1900-1980",
+    "H. Hesketh-Prichard, Sniping in France (1920), on the Lovat Scouts as glassmen",
+    "Wikipedia: Lovat Scouts"
+   ],
+   "figures": [
+    {
+     "role": "stalker and scout",
+     "people": "Scottish Highlander",
+     "sex": "m",
+     "age": 36,
+     "build": "wiry",
+     "skin": "#c08a68",
+     "face": "long and weather-beaten, red cheekbones, grey eyes, deep crow's feet from years behind the glass",
+     "hair": "reddish brown #6e4428, cropped, grey at the temples",
+     "beard": "full reddish moustache, two days of stubble",
+     "head": "Flat Highland bonnet, hand-knitted and felted, dark blue #27324a, 28 cm across, pulled down to the right; red woollen tuft #9c2b2b in the centre; headband diced in two rows of dark blue and white #d8d4c6; two short black ribbons at the nape; over the left temple a black silk cockade with a sprig of yew #3e4a2a",
+     "upper": [
+      "Collarless flannel shirt, cream with thin blue stripes #cfc6ae, and a grey knitted muffler #6b6a66 crossed under the jacket",
+      "Norfolk jacket of thick Lovat tweed #69735f, flecked with blue, moss green and heather brown, to mid-thigh; single-breasted, four dark horn buttons #3d2f24, small notched lapels, one flat box pleat down each front and two down the back, sewn-on cloth belt with two buttons, a flapped bellows pocket on each hip, brown leather patch on the right shoulder #6b4428, plain cuffs",
+      "Shepherd's plaid of undyed grey-white wool #a7a294 with a narrow black-and-white checked border, folded lengthwise to 25 cm, laid over the left shoulder, ends hanging to the hip in front and behind"
+     ],
+     "lower": [
+      "Knickerbockers of the same tweed #69735f, full, closed with a buckled cloth strap just below the knee, seat and knees dark from wet heather"
+     ],
+     "feet": "Hand-knitted grey-green hose #6f7358 with turned-over tops diced in blue and cream; tackety boots: ankle-high, greased brown-black leather #3a2b20, soles full of hobnails, iron toe plates",
+     "gear": [
+      "Brown leather Mounted Infantry bandolier #7a4b2a over the left shoulder to the right hip, 50 loops filled with brass .303 cartridges #b08d4c",
+      "Telescope case, a tube of brown bridle leather #7a4b2a, 28 x 7 cm, with hanging lid, on its own strap behind the right hip",
+      "Gralloch knife, 11 cm blade, stag-horn handle #b7a27a, in a brown leather sheath #5f3f28 at the right side of the belt",
+      "Fawn canvas haversack #a8976f at the left hip"
+     ],
+     "weapon": "Magazine Lee-Enfield rifle Mk I, .303 inch, 126 cm long, walnut stock almost to the muzzle #5a3a22, blued steel, ten-round magazine, brown leather sling; no bayonet",
+     "other": [
+      "Three-draw stalking telescope by Ross of London, 26 cm closed, 78 cm drawn, brass draws #b08d4c, tube covered with brown leather: half drawn in the left hand when he stands still, otherwise in its case",
+      "Short briar pipe in the breast pocket"
+     ],
+     "fights": "Kneels behind a rock and fires single aimed shots",
+     "moves": "hunter",
+     "condition": "Boots and hose wet and peaty to the knee, tweed faded on the shoulders, everything old but carefully mended"
+    }
+   ],
+   "with": "Scottish deerhound, 78 cm at the shoulder, lean, rough wiry coat dark blue-grey #5b5f63, long narrow head with small folded ears, beard and eyebrows, long low-carried tail; brown leather collar with brass plate; stands or trots at his left"
+  },
+  "MM": {
+   "name": "New Model Army Musketeer",
+   "year": 1645,
+   "line": "'The men are Redcoats all', a newsletter wrote of Parliament's new army in May 1645. In June they broke the King at Naseby, and red stayed the British soldier's colour for over two hundred years.",
+   "basis": "documented",
+   "known": "Sir Thomas Fairfax's own regiment of foot at Naseby, 14 June 1645. The army's contracts of 1645 give: red coats of Suffolk, Coventry or Gloucestershire cloth, shrunk in cold water, three quarters of a yard and a nail long (74 cm), faced with baize, with tape strings; breeches of grey Reading cloth, seven eighths of a yard long; stockings of Welsh cotton; wooden bandolier boxes painted blue on blue-and-white strings; leather snapsacks; matchlocks with a four-foot barrel. Blue facings were the General's. The often quoted 'Venice red' is the wording of a later order under the Commonwealth, the contracts of 1645 say only red. White paper or linen in the hat was Parliament's sign that day. Guessed: the hat (no contract for hats is known), the number of ties, the exact shades.",
+   "sources": [
+    "Contract books of the New Model Army 1645 (G. I. Mungeam, Journal of the Arms and Armour Society VI)",
+    "C. H. Firth, Cromwell's Army, chapter on clothing and equipment",
+    "Joshua Sprigge, Anglia Rediviva (1647)",
+    "Matchlock muskets of the Royal Armouries, Leeds"
+   ],
+   "figures": [
+    {
+     "role": "musketeer",
+     "people": "English",
+     "sex": "m",
+     "age": 22,
+     "build": "lean",
+     "skin": "#cf9c7a",
+     "face": "sunburnt, freckled, powder smudge beside the right eye",
+     "hair": "light brown #7b5a38, to the collar",
+     "beard": "thin first moustache",
+     "head": "Hat of dark brown felt #3a2e25, low round crown 12 cm, limp brim 10 cm turned up at the left, hemp cord as a band; a folded scrap of white paper #ddd8c8 stuck under the cord as field sign",
+     "upper": [
+      "Shirt of coarse linen #cfc4a8, collar turned down 5 cm over the coat and tied with a linen string",
+      "Coat of thick shrunk broadcloth, madder red #8e3128, 74 cm long, loose, to the upper thigh, narrow standing collar, side vents; no buttons: closed down the front with eight pairs of white linen tape strings tied in small bows, the lowest three left open; lining of blue baize #3c4c6b shows at the open skirts and in the cuffs, which are turned back 8 cm"
+     ],
+     "lower": [
+      "Breeches of grey Reading cloth #77726a, baggy, gathered below the knee into a band with grey tape ties, a pocket slit at each side"
+     ],
+     "feet": "Stockings of thick napped Welsh cotton (a woollen cloth) #b3a688, cut and sewn with a seam behind, wrinkled, held by tape garters; blackened leather shoes #2e2722 without left or right, square toes, open sides, leather latchets tied over the tongue",
+     "gear": [
+      "Bandolier of buff leather #b08a55, 6 cm wide, from the left shoulder to the right hip: twelve turned wooden boxes 10 cm high painted blue #3f5877, each hanging on two blue-and-white twisted strings, six in front and six behind; at the lowest point a leather bullet bag, a small priming flask and an oil bottle",
+      "Snapsack: a brown leather tube #6b4a2f, 60 cm long, closed by a drawstring, worn slantwise across the back on a strap over the right shoulder",
+      "Cheap sword with straight 80 cm Dutch blade, iron knuckle-bow hilt and black leather scabbard #26221f in a buff frog #b08a55 at the left hip",
+      "Spare match, two loops of pale cord #c8b48a, hung on the belt"
+     ],
+     "weapon": "English matchlock musket, 157 cm long, 122 cm barrel of about 19 mm bore, plain beech stock with fishtail butt #6f4f30, simple S-shaped serpentine and iron trigger guard, wooden scouring stick under the barrel, no sling and no rest; slow match #c8b48a glowing at both ends, one end in the lock, the loop round the left hand",
+     "other": [],
+     "fights": "Fires by ranks, reloads with the scouring stick, then falls on with the butt of the musket",
+     "moves": "musket",
+     "condition": "Six weeks on the march: white dust to the knee, coat faded on the shoulders, cuffs greasy, one string torn off"
+    }
+   ]
+  },
+  "PS": {
+   "name": "Ironside Pikeman",
+   "year": 1644,
+   "line": "After Marston Moor in 1644 Prince Rupert called Cromwell 'Ironside'. Beside his horsemen that day stood the Earl of Manchester's greencoats behind a hedge of sixteen-foot pikes.",
+   "basis": "documented",
+   "known": "Strictly 'Ironside' was Cromwell's own nickname, given by Rupert after his defeat at Marston Moor (2 July 1644), and only later the name of Cromwell's horse; there never was an 'Ironside' pikeman. The two men are foot of the same Eastern Association army, from the Earl of Manchester's own regiment, known as the greencoats; green also sets them apart from the red New Model musketeer. Armour after the pikeman's suit in the V&A reference picture and London-made sets of 1625-1645. The red lining is given in modern lists of coat colours. How many pikemen still wore tassets in 1644 is disputed; Monmouth cap and breeches are ordinary soldiers' dress of the time.",
+   "sources": [
+    "Pikeman's armour, Victoria and Albert Museum (reference picture)",
+    "Pikeman's armours of the Royal Armouries, Leeds, and the Honourable Artillery Company",
+    "C. Holmes, The Eastern Association in the English Civil War",
+    "Wikipedia: Earl of Manchester's Regiment"
+   ],
+   "figures": [
+    {
+     "role": "pikeman",
+     "people": "English",
+     "sex": "m",
+     "age": 28,
+     "build": "strong",
+     "skin": "#cb9673",
+     "face": "square jaw, broken nose, steady look",
+     "hair": "brown #5c4128, to the collar",
+     "beard": "moustache and small chin tuft",
+     "head": "Pikeman's pot of polished steel #8d9092: two halves joined along a low comb, broad flat brim drooping to a point in front and behind, a ring of iron rivets with rosette washers round the skull, leather cheek straps tied under the chin, edge of the quilted linen lining just visible",
+     "upper": [
+      "Plain linen falling collar #d8cfb8, 10 cm deep, laid over the neck of the breastplate",
+      "Coat of dark green broadcloth #3f4f33, visible at arms and hips, cuffs turned back 7 cm to show the red baize lining #8a2f28",
+      "Breastplate and backplate of polished munition steel #8d9092, short waist, blunt ridge down the middle, turned edges; joined by two brown leather shoulder straps #6b4a2f ending in pierced iron plates on studs, and by a leather waist strap with iron buckle",
+      "Two broad tassets of the same steel #8d9092 hinged to the flange of the breastplate, each one plate 35 cm long embossed like six overlapping lames, with rows of round rivets, flaring over the thighs"
+     ],
+     "lower": [
+      "Full breeches of tawny wool #7d5a38 to below the knee, tied with green tape"
+     ],
+     "feet": "Grey knitted stockings #8a867c, blackened leather latchet shoes #2e2722 with square toes",
+     "gear": [
+      "Buff leather shoulder belt #b08a55 over the armour from the right shoulder, straight sword with iron basket guard in a black scabbard at the left hip",
+      "Buff leather glove #b08a55 on the left hand"
+     ],
+     "weapon": "Pike of ash #9a7a4f, 4.9 m long (never under 4 m), 3.5 cm thick, tapering to the ends, leaf-shaped steel head 20 cm long, two iron cheeks 60 cm long nailed down the shaft",
+     "other": [],
+     "fights": "Charges the pike at shoulder height with the right hand at the butt; against horse the butt is set against the right foot",
+     "moves": "pike",
+     "condition": "Armour scoured with sand, brown rust in the rivet rows and under the brim, moorland mud on the shoes"
+    },
+    {
+     "role": "shot",
+     "people": "English",
+     "sex": "m",
+     "age": 20,
+     "build": "lean",
+     "skin": "#d3a483",
+     "face": "round, snub nose, chin and fingers black with powder",
+     "hair": "flaxen #a98a56, ragged, to the ears",
+     "beard": "none",
+     "head": "Monmouth cap: knitted and felted brown wool #5b4630, close round crown with a small button on top, edge folded up 5 cm; a scrap of white paper #ddd8c8 pinned to it, the allied field sign at Marston Moor",
+     "upper": [
+      "Coarse linen shirt #cfc4a8, open at the neck",
+      "Coat of dark green broadcloth #3f4f33, to the hip, twelve small pewter buttons #8f908c, narrow standing collar, cuffs turned back 7 cm showing the red baize lining #8a2f28"
+     ],
+     "lower": [
+      "Grey-brown wool breeches #6a6053, baggy, tied below the knee"
+     ],
+     "feet": "Off-white woollen stockings #b9ad93, muddy latchet shoes #3a2d24",
+     "gear": [
+      "Bandolier of blackened leather #2c2723 over the left shoulder with twelve boxes of plain oiled wood #8a6a42 on brown strings, bullet bag and priming flask",
+      "Snapsack of grey canvas #9a9079 across the back",
+      "Hanger with a 60 cm curved blade, brass guard #a98a4c and black scabbard at the left hip"
+     ],
+     "weapon": "Matchlock musket, 157 cm long, 122 cm barrel, ash stock with fishtail butt #77573a, burning match in the lock and round the left hand",
+     "other": [],
+     "fights": "Steps out between the pikes, fires, steps back under their cover to reload",
+     "moves": "musket",
+     "condition": "Hands and face grey with powder, coat patched at the elbow with brown cloth"
+    }
+   ]
+  },
+  "BO": {
+   "name": "Roaring Meg",
+   "year": 1646,
+   "line": "The biggest mortar of the Civil War battered Goodrich Castle in 1646. Colonel Birch was so pleased with her that he fired the last nineteen shells himself.",
+   "basis": "documented",
+   "known": "The mortar survives at Goodrich Castle, Herefordshire, and is shown in the reference picture. She was cast in 1646 in the Forest of Dean for Colonel John Birch: 15.5-inch bore, hollow shell of about two hundredweight. The present bed is a modern oak reconstruction of the usual form and is followed here; its lettered lid is modern. Length and height are measured from the photograph. Birch's face, coat and scarf are free after portraits of Parliament's officers; the matross is an ordinary man of his foot.",
+   "sources": [
+    "Mortar at Goodrich Castle (reference picture)",
+    "Wikipedia: Roaring Meg (cannon)",
+    "Military Memoir of Colonel John Birch, written by his secretary Roe (Camden Society 1873)"
+   ],
+   "machine": {
+    "type": "15.5-inch siege mortar of cast iron on a stepped oak bed",
+    "size_m": [
+     2.1,
+     1.0,
+     1.4
+    ],
+    "shape": [
+     "Barrel: thick cast-iron cylinder about 1.15 m long and 0.55 m across, pointing up at 45 degrees, bore 39 cm, wall 8 cm",
+     "Raised muzzle ring with a rough, chipped edge and about eight low rings along the barrel, the metal between them rippled",
+     "Closed lower end with a narrower powder chamber, touch-hole with a small raised pan on the upper side near the bottom",
+     "Two short trunnions at the lower end of the barrel, lying in half-round notches on top of the bed under riveted iron caps",
+     "Bed: two parallel oak cheeks, each 2.1 m long, 11 cm thick, 0.65 m high at the trunnions, stepping down in two curved steps to the front and two to the back",
+     "Iron strap 10 cm wide over the whole stepped edge of each cheek, with a double row of round nail heads",
+     "On the outside of each cheek one upright and two slanting iron straps fanning down from the trunnion, bolted through",
+     "Heavy oak cross timbers between the cheeks and a sloping timber block under the front of the barrel",
+     "Lying beside her: three hollow iron shells 37 cm across with two small lifting ears and a tapered wooden fuze plug, one in a rope sling with a carrying pole; a small powder barrel with leather drawstring top; a wicker gabion filled with earth, 1 m high"
+    ],
+    "colours": [
+     "cast iron almost black #2f2d2b, rust brown #6a4630 in the grooves",
+     "oak, weathered #7c5f3f, fresh cuts #a37f50",
+     "wrought-iron straps #2b2a29",
+     "shells #3a3836 with beech fuze plugs #b8965f",
+     "wicker #8c7146"
+    ],
+    "marks": [
+     "none; no lid, no lettering"
+    ],
+    "weapons": [
+     "one 15.5-inch (39 cm) mortar, hollow shell of about 2 hundredweight (100 kg) filled with gunpowder, lit fuze, range a few hundred metres"
+    ],
+    "condition": "New iron only weeks old, burnt grey and sooty at muzzle and touch-hole, bed splashed with the red mud of the Wye valley #8a5238",
+    "crew": "Colonel Birch with the linstock, one matross",
+    "base": ""
+   },
+   "figures": [
+    {
+     "role": "Colonel John Birch, firing",
+     "people": "English",
+     "sex": "m",
+     "age": 30,
+     "build": "strong",
+     "skin": "#cf9b79",
+     "face": "broad, high colour, strong jaw, grinning",
+     "hair": "dark brown #46301f, to the shoulders",
+     "beard": "narrow moustache",
+     "head": "Black felt hat #22201f, crown 14 cm, brim 12 cm, silver-grey cord, one short tawny ostrich feather #a8662f lying along the brim",
+     "upper": [
+      "Plain linen falling collar #e0d9c6 with two tasselled strings",
+      "Buff coat of oiled ox-hide #c49a5a, to just above the knee, skirts in four overlapping panels, closed with hooks and eyes; sleeves of the same hide with six narrow bands of silver lace #a9a69a",
+      "Officer's scarf of tawny-orange silk #b5652b, 20 cm wide, round the waist, knotted behind the left hip, ends hanging to the knee"
+     ],
+     "lower": [
+      "Dark grey cloth breeches #4c4a48, tucked into the boots"
+     ],
+     "feet": "Riding boots of brown waxed leather #5a3d27, wide tops folded down below the knee, linen boot hose showing, iron spurs",
+     "gear": [
+      "Buff baldric #b08a55 with steel buckle, broadsword with pierced iron basket hilt #4a4947 at the left hip"
+     ],
+     "weapon": "Linstock: ash staff 1.2 m long #8f6f45, iron head with two curled jaws holding smoking slow match #c8b48a",
+     "other": [],
+     "fights": "Reaches out at full arm's length to touch the vent, then turns away with a hand over the ear",
+     "moves": "gun_crew",
+     "condition": "Right sleeve and cheek sooty, boots red with mud"
+    },
+    {
+     "role": "matross",
+     "people": "English, Forest of Dean",
+     "sex": "m",
+     "age": 40,
+     "build": "heavy",
+     "skin": "#c28c69",
+     "face": "ironworker's burn scars, thick eyebrows",
+     "hair": "grey-brown #6b5c4b, short",
+     "beard": "full short beard, grey-brown",
+     "head": "Montero cap of grey cloth #6a665f, round crown, wide flap all round turned up and buttoned over the forehead, red lining #8a2f28",
+     "upper": [
+      "Linen shirt #c9bfa5 with sleeves rolled to the elbow",
+      "Sleeveless jerkin of brown frieze #6f5a41 with ten horn buttons, open",
+      "Blacksmith's apron of brown leather #5d4430 from chest to knee"
+     ],
+     "lower": [
+      "Grey canvas breeches #8c8472, patched"
+     ],
+     "feet": "Thick grey stockings #7c776c, heavy nailed shoes #33291f",
+     "gear": [
+      "Scorched leather gloves #7a5a38",
+      "Copper powder ladle #9a5f3c and beech fuze mallet #b8965f in the belt"
+     ],
+     "weapon": "Handspike: ash lever 1.7 m long #8f6f45 with iron-shod tip",
+     "other": [],
+     "fights": "Heaves the bed round with the handspike, helps to lift the shell into the bore, jumps clear",
+     "moves": "gun_crew",
+     "condition": "Soot, sweat and red mud"
+    }
+   ]
+  },
+  "CA": {
+   "name": "Tudor Pinnace",
+   "year": 1588,
+   "line": "The Queen's pinnace Sun of 1586 was the first warship built at Chatham. Two years later small ships like her were the eyes and messengers of the fleet against the Armada.",
+   "basis": "extrapolated",
+   "known": "Recorded: the name (Sunne), built 1586 as the first ship from Chatham dockyard, one of the Queen's pinnaces in 1588, about 40 tons and 30 men. No picture of her exists. Size from the shipwrights' rule of the time (keel 45 ft x beam 15 ft x depth 6 ft, divided by 100, gives 40 tons). Shape and rig after the small ships in Matthew Baker's drawings (about 1586) and the Armada charts engraved in 1590; green and white painted topsides are recorded for ships of the Queen and drawn by Baker. Guessed: guns, the gilded sun at beakhead and stern. The replica of the Golden Hinde in the picture is a much bigger ship, useful for beakhead, tops and rigging.",
+   "sources": [
+    "Matthew Baker, Fragments of Ancient English Shipwrightry (Pepys Library, Cambridge)",
+    "Robert Adams and Augustine Ryther, charts of the Armada campaign (1590)",
+    "M. Oppenheim, A History of the Administration of the Royal Navy (1896)",
+    "Wikipedia: Full-rigged pinnace (Sunne, Chatham 1586)"
+   ],
+   "machine": {
+    "type": "Queen's pinnace of about 40 tons, small galleon-built three-master",
+    "size_m": [
+     22.5,
+     4.6,
+     2.1
+    ],
+    "shape": [
+     "Low open beakhead 3 m long with curved rails, at its tip a gilded sun with a face and wavy rays, 50 cm across",
+     "Bowsprit rising at 35 degrees, no jib-boom, small square spritsail hanging below it",
+     "Low forecastle, only 1 m above the waist, flat front wall with a door and painted triangles",
+     "Foremast stepped in the forecastle, square course and small topsail, round fighting top like a shallow tub",
+     "Long open waist with a light rail; painted canvas waistcloth along it; four small ports for sweeps each side, long oars and one skiff lying on deck",
+     "Mainmast amidships, 20 m from the water to the truck, square course and topsail, round top 1.2 m wide",
+     "Quarterdeck and short poop rising in two steps aft, sides leaning inwards, the stern narrow and 5 m above the water",
+     "Small mizzen mast with one triangular lateen sail sheeted to a short outrigger spar",
+     "Flat stern: tapering upper part with two small lattice windows, above them the Queen's arms, below them a gilded sun; square rudder post, tiller entering under the stern",
+     "Hull smooth-planked, two thick black wales sweeping up at both ends, chains and deadeyes for the shrouds outside the hull, wooden-stocked anchor on each bow"
+    ],
+    "colours": [
+     "topsides white lead #d8d2bd with a band of green chevrons and small green triangles #4c6b45",
+     "oiled oak planking between the wales #8a6236",
+     "wales, rails and stem head pitch black #2a2623",
+     "waistcloth red #8e2f27 with a white edge",
+     "below the waterline whitish tallow and resin #b9b194",
+     "sails of plain flax #c9bc9c, patched",
+     "standing rigging tarred #2f2a25, running rigging hemp #a08a60",
+     "gilding #b98f3a"
+    ],
+    "marks": [
+     "St George's flag, red cross on white, 1.5 m, on the main topmast",
+     "Streamer 9 m long at the foremast: white with red cross next to the mast, then a green and a white tail",
+     "Ensign on a slanting staff at the stern: green and white horizontal stripes, St George's cross in the corner",
+     "Stern: arms of Elizabeth, quartered gold lilies on blue and gold lions on red, supported by a gold lion and a red dragon"
+    ],
+    "weapons": [
+     "four bronze falcons (about 7 cm bore, 2 m long) on small wooden truck carriages, two on each side of the waist",
+     "two iron swivel guns with breech mugs on the quarterdeck rail"
+    ],
+    "condition": "Trim and freshly painted, salt-white streaks on the wales, sails with a few new darker cloths",
+    "crew": "six to ten sailors: knitted brown and red caps, canvas jackets #b7a888, wide knee-length slops, barefoot; a master in a russet gown and black flat cap at the stern",
+    "base": ""
+   }
+  },
+  "FR": {
+   "name": "Ship of the Line",
+   "year": 1805,
+   "line": "HMS Victory cut through the enemy line at Trafalgar on 21 October 1805: 104 guns, 820 men, 26 miles of rope, and Nelson dying below as the battle was won.",
+   "basis": "documented",
+   "known": "HMS Victory as she fought on 21 October 1805, after the great repair of 1800-1803. The ship is preserved at Portsmouth. Hull colours follow the paint research published in 2015: lamp black and a pale, slightly pinkish ochre; the strong orange-yellow of the reference picture is the old museum paint. Guns by the list of 1805. Mast hoops were painted yellow like the masts on Nelson's order, to tell his ships from the enemy's black hoops. Figurehead and plain closed stern are those of 1803.",
+   "sources": [
+    "HMS Victory, National Museum of the Royal Navy, Portsmouth (paint research of 2015)",
+    "J. McKay, The 100-Gun Ship Victory (Anatomy of the Ship)",
+    "A. Bugler, HMS Victory: Building, Restoration and Repair",
+    "J. M. W. Turner's sketches made on board in December 1805"
+   ],
+   "machine": {
+    "type": "First-rate three-decker of 104 guns, HMS Victory (launched 1765)",
+    "size_m": [
+     69.3,
+     15.8,
+     8.8
+    ],
+    "shape": [
+     "Figurehead of 1803: crowned oval shield with the royal arms held by two winged cupids, gold, white, red and blue",
+     "Beakhead with three curved open rails each side, gratings and netting; behind it the bluff round bow, closed at the level of the upper gun deck by a flat upright bulkhead (the built-up round bow came only after Trafalgar)",
+     "Bowsprit steeply raised, with jib-boom and flying jib-boom reaching 33 m ahead, rope netting below",
+     "Four big anchors with black wooden stocks lashed at the bows, catheads with a carved cat's face",
+     "Three full rows of gun ports, 15, 14 and 15 each side, square, lids hinged at the top and triced up; above them 6 ports on the quarterdeck and 2 on the forecastle",
+     "Sides bulging at the waterline and leaning inwards above; three thick wales; ladder steps and wooden fenders amidships",
+     "Channels: three narrow shelves each side level with the upper gun deck, with deadeyes and the fans of tarred shrouds and ratlines",
+     "Rolled hammocks in netting along the whole rail from forecastle to poop",
+     "Spare spars and four boats on the beams over the open waist",
+     "Foremast 55 m, mainmast 62.5 m, mizzen 46 m above the water, each in three parts with broad flat tops; main yard 31 m long; courses, topsails and topgallants set, triangular jibs forward, gaff spanker aft; leave out the studding sails she carried in the light wind before the battle",
+     "Quarterdeck with double steering wheel under the poop edge, poop deck with flag lockers",
+     "Flat upright stern without open galleries: three rows of small-paned windows with pale frames, quarter galleries with windows at the corners, VICTORY in Roman capitals below the lowest row, painted trophies on top, three large octagonal lanterns on the rail"
+    ],
+    "colours": [
+     "black strakes and port lids #23211f",
+     "three broad bands of pale pinkish ochre along the gun decks #c9a878",
+     "inside of port lids and gun ports dull red #8c2f25",
+     "lower masts, mast hoops and bowsprit the same ochre, topmasts varnished pine #a87f4a, yards and tops black",
+     "copper below the waterline, brown with green bloom #6f5b45 and #6c7f6c",
+     "sails weathered flax #cdc1a2",
+     "hammocks #c9c2ae",
+     "deck scrubbed pine #b9a27c",
+     "gilding only on the figurehead #b98f3a"
+    ],
+    "marks": [
+     "White ensign of 1801 on the gaff: white, red St George's cross, Union flag in the corner",
+     "At the foremast head Nelson's flag as Vice-Admiral of the White: white with red St George's cross",
+     "Union flag hanging from the fore topgallant stay, the recognition sign Nelson ordered on 10 October 1805, and a second one from the main topmast stay; optional: coloured flags of the signal 'England expects' on the mizzen"
+    ],
+    "weapons": [
+     "lower deck 30 long 32-pounders",
+     "middle deck 28 long 24-pounders",
+     "upper deck 30 long 12-pounders",
+     "quarterdeck 12 short 12-pounders",
+     "forecastle 2 medium 12-pounders and 2 huge stubby 68-pounder carronades",
+     "all barrels black on red-ochre truck carriages #8a4433"
+    ],
+    "condition": "Two years at sea without a refit: ochre rubbed and salty, copper stained, sails with darker patches; no battle damage",
+    "crew": "sailors in blue jackets and checked shirts on yards and deck, red-coated marines with white crossbelts on the poop, officers in blue with white breeches",
+    "base": ""
+   }
+  },
+  "M1": {
+   "name": "Trained Band",
+   "year": 1643,
+   "line": "London shopkeepers who drilled on holidays and were laughed at by soldiers. At Newbury in 1643 they stood against Prince Rupert's horse like a rampart.",
+   "basis": "documented",
+   "known": "Musketeer of the Red Regiment of the London Trained Bands at the first battle of Newbury, 20 September 1643. The regiments were named after their flags, not their coats: the men wore good clothes of their own. Dress and older, heavier musket with rest after the carved soldiers on the staircase of Cromwell House, Highgate (about 1638, made for a captain of the trained bands), drill books of the 1630s and buff coats in museums. The praise comes from the royalist historian Clarendon. The red hatband as sign of the Red Regiment is a guess. The card in the reference picture shows the pikeman of the same bands; here the musketeer, so that he differs from PS.",
+   "sources": [
+    "Carved figures of the Cromwell House staircase, Highgate, about 1638",
+    "William Barriffe, Military Discipline: or the Young Artillery Man (1635 and later)",
+    "Sergeant Henry Foster's relation of the march of the Red and Blue Trained Bands (1643)",
+    "Clarendon, History of the Rebellion, on Newbury"
+   ],
+   "figures": [
+    {
+     "role": "citizen musketeer",
+     "people": "English, Londoner",
+     "sex": "m",
+     "age": 42,
+     "build": "heavy",
+     "skin": "#dba988",
+     "face": "round, pink indoor cheeks, double chin, anxious but stubborn",
+     "hair": "brown going grey #6a5240, neatly combed to the collar",
+     "beard": "trimmed moustache and pointed chin beard",
+     "head": "Tall hat of black beaver felt #22201f, slightly tapering crown 18 cm high, stiff flat brim 9 cm, band of red silk ribbon #8f2a2a tied in a small rosette",
+     "upper": [
+      "Broad plain falling collar of fine white linen #e2dccb, 14 cm wide over the shoulders, tied with two tasselled strings; white linen cuffs turned back 8 cm",
+      "Doublet of dark brown wool #4a3a2f, of which only the close sleeves show, ten small silk-covered buttons at each wrist",
+      "Sleeveless buff coat of oiled ox-hide #c79c5c, 4 mm thick with pale raw edges, to mid-thigh, tight over the belly, closed edge to edge with a flat black silk lace through sixteen pairs of holes, skirts in four overlapping panels"
+     ],
+     "lower": [
+      "Breeches of good tawny broadcloth #6e4a2c, straight cut to the knee, twelve brown silk-covered buttons down each outer seam, black ribbon bows at the knee"
+     ],
+     "feet": "Knitted worsted stockings, steel grey #75767a, smooth and gartered; well-blacked latchet shoes #262220 with square toes, 2 cm heels and small black bows",
+     "gear": [
+      "Bandolier of black leather #2a2624 over the left shoulder with twelve leather-covered boxes on red cords #8f2a2a, bullet bag, priming flask",
+      "Sword with swept iron hilt on a buff leather shoulder belt #b08a55 with brass buckle, black scabbard, left hip",
+      "White linen food bag #d6cfbd with bread and cheese knotted to the sword belt behind"
+     ],
+     "weapon": "Old heavy matchlock musket of the 1620s, 160 cm long, about 6.5 kg, thick 120 cm barrel, dark walnut stock with big fishtail butt #4f3723; slow match #c8b48a lit at both ends",
+     "other": [
+      "Musket rest in the left hand or trailing from the wrist by a loop: ash staff 130 cm #94754c with iron U-fork on top and iron spike below"
+     ],
+     "fights": "Plants the rest, lays the musket in the fork, blows on the match, fires, reloads by the book",
+     "moves": "musket",
+     "condition": "Good clothes ruined by a week in the rain: hat brim warped, white collar grey, mud splashes to the thigh"
+    }
+   ]
+  },
+  "CV": {
+   "name": "Light Dragoon",
+   "year": 1814,
+   "line": "After Vitoria the 14th Light Dragoons found King Joseph's silver chamber pot in his carriage. As 'the Emperor's Chambermaids' they drank champagne from it.",
+   "basis": "documented",
+   "known": "Trooper of the 14th (Duchess of York's Own) Light Dragoons at Orthez, 27 February 1814, in the clothing ordered in 1812, which reached the regiments in Spain during 1813. Recorded for the regiment: orange facings, white-metal buttons, girdle in blue and orange. Cut after C. Hamilton Smith's plates of 1812 (officer of the 14th, private of the 13th). The short nag tail was the British fashion and one of the signs by which British cavalry was told from French at a distance. Guessed: edging of the sheepskin, lettering on the valise. The reference picture shows a red coat of about 1780 and must not be followed.",
+   "sources": [
+    "C. Hamilton Smith, Costume of the Army of the British Empire (1812), plate of an officer of the 14th Light Dragoons and of a private of the 13th",
+    "Historical Record of the Fourteenth Light Dragoons (1847, Project Gutenberg)",
+    "National Army Museum: 14th King's Hussars"
+   ],
+   "picture": {
+    "file": "File:An Officer of the 14th Light Dragoons in Parade Dress.jpg on Wikimedia Commons",
+    "licence": "Public domain",
+    "author": "J. C. Stadler after C. Hamilton Smith, 1812",
+    "why": "the right regiment in the right uniform with orange facings; the present picture shows a red coat of about 1780"
+   },
+   "figures": [
+    {
+     "role": "trooper",
+     "people": "English",
+     "sex": "m",
+     "age": 25,
+     "build": "wiry",
+     "skin": "#c68e6a",
+     "face": "narrow, tanned by two Spanish summers, scar through the left eyebrow",
+     "hair": "dark brown #3f2c1f, cropped",
+     "beard": "side-whiskers to the ear lobe, no moustache",
+     "head": "Bell-topped shako of black felt #232120, 19 cm high, widening from the head to 27 cm at the flat top; 4 cm band of white worsted lace #d8d3c4 round the top edge, black leather peak, white lace rosette with a pewter button in front, upright plume 20 cm high, white with red base #8f2f28, white plaited cords across the front ending in two tassels on the right, brass-scaled chin strap worn down",
+     "upper": [
+      "Black leather stock #242120",
+      "Jacket of dark blue cloth #232b45, tight, waist length with 10 cm tails, double-breasted, two rows of ten white-metal buttons #b9bbb8; lapels buttoned back as a full plastron of orange cloth #c8692b, upright collar, pointed cuffs and turnbacks also orange, orange piping down the back and sleeve seams, a fringe of white worsted at the back of the waist",
+      "White worsted epaulettes #d8d3c4 with short fringe",
+      "Girdle 6 cm wide in horizontal stripes of blue #232b45 and orange #c8692b"
+     ],
+     "lower": [
+      "Overalls of blue-grey cloth #6c737c worn over the boots, two orange stripes #c8692b down each outer seam, inside of the legs and a cuff 15 cm high at the ankle strapped with black leather, strap under the foot"
+     ],
+     "feet": "Black half-boots #242120 under the overalls, straight steel spurs screwed to the heels",
+     "gear": [
+      "White buff pouch belt #dcd5c3, 7 cm wide, over the left shoulder: black leather pouch behind the right hip, steel swivel for the carbine",
+      "White waist belt #dcd5c3 under the girdle, two slings for the sabre and three for a plain black leather sabretache at the left knee",
+      "Linen haversack #c2b79c and round wooden canteen painted blue #46597a on the left hip"
+     ],
+     "weapon": "Light cavalry sabre of 1796: strongly curved blade 83 cm long, 4 cm wide and widening towards the point, steel stirrup guard, black ribbed leather grip, white leather sword knot, bright steel scabbard #9a9d9e",
+     "other": [
+      "Paget carbine, 40 cm barrel, walnut stock, hooked to the swivel and hanging muzzle down at the right thigh"
+     ],
+     "fights": "Gallops in with the sabre high and cuts at head and shoulder; the carbine stays on its swivel",
+     "moves": "rider",
+     "condition": "Winter campaign in the Pyrenees: jacket faded to slate on the shoulders, one lapel corner unbuttoned, horse and overalls splashed with yellow mud",
+     "mount": {
+      "animal": "horse",
+      "colour": "bright bay #7a4526, black mane, tail and lower legs, white star, one white hind sock; light hunter type, 154 cm at the withers",
+      "tack": [
+       "Bridle of black leather #242120 with steel curb bit and snaffle, brass bosses, brown head collar with rope looped at the neck",
+       "Black sheepskin over the whole saddle #2a2725, edged with a wolf-tooth border of orange cloth #c8692b, held by a black surcingle",
+       "Dark blue cloak #232b45 rolled in front over the pistol holsters",
+       "Round dark blue valise behind the saddle #232b45, orange ring and white letters XIV LD on the ends",
+       "Hay net, canvas corn bag #b7a888 and tin camp kettle #8f918f tied on behind",
+       "Steel stirrups #9a9d9e, black breastplate strap and crupper"
+      ],
+      "armour": "",
+      "tail": "black nag tail, cut square at about half its length, clearly above the hocks"
+     }
+    }
+   ]
+  },
+  "CU": {
+   "name": "Scots Greys",
+   "year": 1815,
+   "line": "At Waterloo the Scots Greys rode down a French column and Sergeant Ewart brought back its eagle. Of their 416 grey horses 228 did not return.",
+   "basis": "documented",
+   "known": "Private of the 2nd or Royal North British Dragoons, Waterloo, 18 June 1815. Recorded for that year: bearskin with plaited yellow cord and white feather plume, red patch with the white horse of Hanover behind, yellow lace, girdle in yellow and blue, grey overalls with a double blue stripe, haversack and water bottle slung from the right shoulder, moustache as a privilege of the Greys. Many wore a black oilskin cover on the cap in the rain; it is left off for the silhouette. The blade points were ground sharp before the battle. The Horse Guards order of 10 August 1799 put the heavy cavalry, except the Household regiments, on nag-tailed horses. The famous painting 'Scotland Forever!' (1881) is later and shows no girdle or mud and gives the horses long tails; colours of the valise and holster cover are the usual ones for heavy cavalry.",
+   "sources": [
+    "britishempire.co.uk: Scots Greys, Private 1815, Privates 1813, Various caps 1815",
+    "Denis Dighton, Sergeant Ewart capturing the Eagle (about 1815-1817)",
+    "Royal Scots Dragoon Guards Museum, Edinburgh Castle",
+    "Wikipedia: Royal Scots Greys (losses at Waterloo)"
+   ],
+   "figures": [
+    {
+     "role": "private",
+     "people": "Lowland Scot",
+     "sex": "m",
+     "age": 29,
+     "build": "strong",
+     "skin": "#d49b79",
+     "face": "big-boned, shouting, rain-wet",
+     "hair": "sandy red #8f5a33, short",
+     "beard": "thick sandy moustache and side-whiskers",
+     "head": "Tall bearskin cap of black fur #1f1c1a, 30 cm high in front, leaning slightly back; small black leather peak, brass plate with the royal arms almost hidden in the fur, plaited yellow worsted cord #c59a35 looped across the front with tassels at the right, white feather plume 28 cm #e3ddcf rising on the left side, at the back a round red cloth patch #9e3029 with a white galloping horse, brass-scaled chin strap",
+     "upper": [
+      "Black leather stock #242120",
+      "Scarlet-red jacket #a3312b, waist length with short tails, single-breasted, closed with hooks and eyes; down the front edges two side-by-side strips of yellow worsted lace #c59a35 with a thin blue line in the middle; upright blue collar #242c47 and pointed blue cuffs edged with the same lace, blue turnbacks, blue shoulder straps covered with lace",
+      "Girdle 6 cm wide, horizontal stripes of yellow #c59a35 and blue #242c47, round the waist"
+     ],
+     "lower": [
+      "Grey cloth overalls #6e6f6e over the boots, on the outer seam two blue stripes #2f3f63 with a row of small buttons between them, dark leather on the inside of the legs"
+     ],
+     "feet": "Black boots #242120 with straight steel spurs",
+     "gear": [
+      "White buff pouch belt #dcd5c3, 9 cm wide, over the left shoulder with brass buckle, black leather pouch behind",
+      "White waist belt #dcd5c3 with two slings for the sword and a plain black sabretache",
+      "Off-white linen haversack #c2b79c and blue wooden water canteen #46597a slung from the right shoulder to the left hip"
+     ],
+     "weapon": "Heavy cavalry sword of 1796: straight broad single-edged blade 89 cm long, tip ground to a spear point, pierced steel disc guard with knuckle bow, black leather grip, white leather knot, steel scabbard #8f9293",
+     "other": [
+      "Short heavy dragoon carbine, 66 cm barrel, butt in a leather bucket at the right side of the saddle"
+     ],
+     "fights": "Rides knee to knee at a heavy canter, thrusts and hacks downwards with the straight sword; no firing from the saddle",
+     "moves": "rider",
+     "condition": "Soaked by a night of rain: fur in wet strands, red coat dark at the shoulders, white belts stained pink by the coat, clay up to the horse's belly",
+     "mount": {
+      "animal": "horse",
+      "colour": "grey: near-white body #cfccc4 with dappled quarters #9a9a98, dark grey knees, muzzle and mane; heavy, 160 cm at the withers",
+      "tack": [
+       "Black leather bridle #242120 with steel curb bit, brass bosses and curb chain, brown head collar, white rope at the neck",
+       "Saddle with black sheepskin cover over the pistol holsters #26231f, edged with red cloth points #9e3029",
+       "Grey cloak #77777a rolled and strapped in front",
+       "Round red valise behind #9e3029, yellow-laced ends with II D",
+       "Folded grey blanket #8b8b88 with blue edge under the saddle",
+       "Steel stirrups #9a9d9e, black breast strap and crupper"
+      ],
+      "armour": "",
+      "tail": "thick, whitish nag tail, cut square at about half its length, clearly above the hocks, muddy at the end"
+     }
+    }
+   ]
+  },
+  "FC": {
+   "name": "Royal Horse Artillery",
+   "year": 1815,
+   "line": "Ordered to leave their guns whenever the cavalry came, Captain Mercer's G Troop stayed and broke every charge at Waterloo with case shot from its 9-pounders.",
+   "basis": "documented",
+   "known": "G Troop, Royal Horse Artillery, Waterloo, 18 June 1815. The troop had just changed its light 6-pounders for five 9-pounders and a howitzer. Gun and block-trail carriage are the British pattern designed under William Congreve, seen in museums; the Ordnance painted the wood lead grey and the iron black. Uniform: light dragoon helmet and braided blue jacket of the horse artillery. Guessed: painted gun number, dark shade of the helmet turban. The reference picture shows today's King's Troop in busbies and is of no use for 1815.",
+   "sources": [
+    "Cavalie Mercer, Journal of the Waterloo Campaign",
+    "Royal Artillery Museum collection: British brass 9-pounder on block-trail carriage",
+    "R. W. Adye, The Bombardier and Pocket Gunner",
+    "C. Hamilton Smith, plate of the Royal Artillery (1815)"
+   ],
+   "machine": {
+    "type": "British brass 9-pounder field gun on block-trail carriage",
+    "size_m": [
+     3.4,
+     1.95,
+     1.52
+    ],
+    "shape": [
+     "Barrel of gunmetal, 1.81 m long without the button, bore 10.7 cm, gently swelling muzzle, two raised rings, no lifting handles, plain round button behind",
+     "Carriage with the British single trail: one squared oak beam 2.6 m long instead of two side pieces, thickened in front by two short cheeks that hold the trunnions under iron caps",
+     "Elevating screw with four-armed handle under the breech",
+     "Two wheels 1.52 m across, slightly dished, 14 oak spokes, seven rim pieces, iron tyre in nailed sections, big hub with iron bands and linchpin",
+     "Two small ammunition boxes with sloping lids on the axle, one between each wheel and the barrel",
+     "Iron plate and towing eye at the end of the trail, two side handles, one straight handspike standing up from the trail for traversing",
+     "Rammer with sheepskin sponge, 2.3 m long, on hooks along the right side; wad hook on the left; leather-and-iron water bucket hanging under the axle",
+     "Coil of drag rope with hook on the trail; leather portfire case and slow match in a tin on the left side"
+    ],
+    "colours": [
+     "barrel dull brown-gold bronze #8c6a35, sooty at muzzle and vent",
+     "all wood lead grey #7d8487, rubbed to bare oak on trail and rims #8a6f4a",
+     "ironwork black #262626",
+     "sponge head dirty sheepskin #b7ab92",
+     "ropes #a08a60"
+    ],
+    "marks": [
+     "crowned royal cypher GR 3 engraved on the barrel in front of the vent",
+     "broad arrow",
+     "small white painted number 3 on the trail"
+    ],
+    "weapons": [
+     "one 9-pounder smooth-bore: round shot to about 1,300 m, spherical case, tin case shot at close range"
+    ],
+    "condition": "In action since noon: clay in the spokes up to the hub, soot, paint chipped, empty tin cases and wads on the ground",
+    "crew": "spongeman and the man who fires",
+    "base": "British 9-pounder on block-trail carriage"
+   },
+   "figures": [
+    {
+     "role": "gunner No. 7, spongeman",
+     "people": "English",
+     "sex": "m",
+     "age": 27,
+     "build": "strong",
+     "skin": "#c99473",
+     "face": "broad, black with powder, white round the eyes",
+     "hair": "dark brown #3f2c1f, short",
+     "beard": "side-whiskers, no moustache",
+     "head": "Light dragoon ('Tarleton') helmet: black japanned leather skull #1f1e1e with a thick black bearskin crest running from front to back, brass-edged peak, brass band above it with the words ROYAL HORSE ARTILLERY, very dark blue pleated turban #1b2133 round the skull held by thin brass chains #b8924a, white feather plume 25 cm #e0dacb on the left side, black leather chin strap",
+     "upper": [
+      "Black leather stock #242120",
+      "Short jacket of dark blue cloth #222a42 to the waist, upright collar and pointed cuffs red #9e2f28 edged with yellow cord; front closed by sixteen rows of yellow worsted cord #c79a3a between three rows of small brass ball buttons; yellow cord along the back seams"
+     ],
+     "lower": [
+      "Blue-grey cloth overalls #6d7178, broad red stripe #9e2f28 with brass buttons on the outer seam, brown leather on the inside of the legs and round the ankles #5a3d27"
+     ],
+     "feet": "Black boots #242120, spurs, clay #7d6a4c to the ankle",
+     "gear": [
+      "White buff crossbelt #dcd5c3 over the left shoulder with a small black pouch",
+      "White waist belt #dcd5c3, curved light cavalry sabre of 1796 in a steel scabbard hooked up at the left hip"
+     ],
+     "weapon": "Rammer and sponge staff, 2.3 m, ash #9a7a4f, sheepskin head at one end, wooden rammer at the other",
+     "other": [
+      "Brass priming tubes in a small black tube pocket on the crossbelt"
+     ],
+     "fights": "Swabs the barrel, turns the staff, rams the charge home, jumps clear of the wheel",
+     "moves": "gun_crew",
+     "condition": "Hands and face black, jacket open at the neck, braid scorched"
+    },
+    {
+     "role": "gunner No. 10, firing",
+     "people": "Irish",
+     "sex": "m",
+     "age": 23,
+     "build": "average",
+     "skin": "#d8a482",
+     "face": "thin, freckled, mouth open against the bang",
+     "hair": "red-brown #7a4a2c, short",
+     "beard": "none",
+     "head": "Same helmet, crest singed, plume lost, turban #1b2133 partly unwound at the back",
+     "upper": [
+      "Same braided dark blue jacket #222a42 with red collar and cuffs #9e2f28 and yellow cords #c79a3a, left sleeve torn at the elbow showing white shirt"
+     ],
+     "lower": [
+      "Same blue-grey overalls #6d7178 with red stripe"
+     ],
+     "feet": "Black boots #242120, spurs, thick with clay #7d6a4c",
+     "gear": [
+      "White waist belt #dcd5c3 with sabre",
+      "Brown leather portfire case #5f4128 on a strap"
+     ],
+     "weapon": "Portfire: buff paper tube #b9a67c of slow powder, 40 cm, sputtering white at the tip, held in a split ash stick 70 cm long",
+     "other": [],
+     "fights": "Stands outside the left wheel, stretches out his arm and touches the vent on the word Fire",
+     "moves": "gun_crew",
+     "condition": "Soot, sweat, one bandaged hand"
+    }
+   ]
+  },
+  "RA": {
+   "name": "95th Rifles",
+   "year": 1809,
+   "line": "Rifleman Tom Plunket lay down in the snow, put his foot through the sling and shot a French general off his horse at Cacabelos in 1809. The 95th hunted in pairs.",
+   "basis": "documented",
+   "known": "Rifleman of the 1st Battalion, 95th (Rifle) Regiment, on the winter retreat to Corunna; Cacabelos, 3 January 1809. Uniform and Baker rifle are well known from regulations, pictures and museum pieces. The story of Plunket and General Colbert is told by several men of the regiment. The reference plate is a German print of 1890: right in colour, too neat, and it also shows a hussar-like officer and a man of the 60th.",
+   "sources": [
+    "Baker rifle and rifleman's kit, Royal Green Jackets (Rifles) Museum, Winchester",
+    "Edward Costello, Adventures of a Soldier (on Plunket)",
+    "Benjamin Harris, Recollections of Rifleman Harris (on the retreat)",
+    "Atkinson and C. Hamilton Smith, plates of the 95th"
+   ],
+   "figures": [
+    {
+     "role": "rifleman",
+     "people": "Irish",
+     "sex": "m",
+     "age": 24,
+     "build": "lean",
+     "skin": "#cb9170",
+     "face": "hollow cheeks, chapped lips, mocking eyes",
+     "hair": "black-brown #2f241c, cropped",
+     "beard": "side-whiskers and a week's stubble",
+     "head": "Stovepipe shako of black felt #242322, straight-sided, 18 cm high, flat black leather peak; in front a white-metal bugle horn with strings #b9bbb8 under a black cockade, short green woollen tuft #3d5235, dark green plaited cord looped across the front with two tassels on the right",
+     "upper": [
+      "Black leather stock #22201f, a dirty white shirt edge #c9c2ae above it",
+      "Short jacket of very dark green cloth #2c3528, waist length with short tails; upright collar, pointed cuffs and shoulder straps black #1f1f1f, all edged with thin white cord #cfcabb; three rows of twelve half-ball pewter buttons #9a9b98 down the front, white cord along the edge; dark green woollen tufts at the ends of the shoulder straps",
+      "Grey wool greatcoat #7c7b75 rolled tight and strapped on top of the pack"
+     ],
+     "lower": [
+      "Tight dark green pantaloons faded to brown-green #45492f, knees patched with brown blanket cloth"
+     ],
+     "feet": "Black cloth half-gaiters with small black buttons, broken black shoes #29241f, the left one tied up with cord",
+     "gear": [
+      "All leather black #22201f: shoulder belt to the right hip with a pouch for fifty rounds; above it on a green cord a powder horn of clear cow horn with brass tips #b7a27a",
+      "Waist belt closed by a snake-shaped brass clasp #b08d4c; at the left hip the sword-bayonet in a black scabbard; at the front right a small leather ball bag with wooden plug",
+      "Black painted canvas knapsack #26272a with a white 95 in a green circle #3d5235, tin mess kettle in a black cover on top",
+      "Linen haversack #c2b79c and round wooden canteen painted blue #46597a, left hip"
+     ],
+     "weapon": "Baker rifle, 116 cm long, browned 76 cm barrel, walnut stock to the muzzle with cheek piece #5e3d24, brass patch box, side plate and scrolled trigger guard #b08d4c, flintlock, black leather sling",
+     "other": [
+      "Sword-bayonet: straight blade 60 cm, brass hilt with D-shaped guard",
+      "Brass wire and brush for the pan on a small chain at the pouch belt"
+     ],
+     "fights": "Kneels or lies, takes careful aim, loads with a greased patch, moves on while his partner covers him",
+     "moves": "hunter",
+     "condition": "The most ragged of all the units after ten days of mountain road, snow on shoulders and pack, green faded in blotches, buttons missing"
+    }
+   ]
+  },
+  "IR": {
+   "name": "HMS Warrior",
+   "year": 1862,
+   "line": "When HMS Warrior steamed out in 1861 every other warship afloat was out of date: iron hull, 11 cm of armour, 40 guns. She never had to fire a shot in anger.",
+   "basis": "documented",
+   "known": "HMS Warrior in her first commission with the Channel Squadron, 1861-1864. The ship is preserved at Portsmouth, restored to this state, and the reference picture shows her exactly so: black hull, white rail, ochre masts and funnels, red bottom, red ensign. Ships of the red squadron flew the red ensign until 1864. The figurehead is a modern copy of the lost original. She was designed for 19 guns a side on the gun deck and completed with 17, so two ports a side are taken as empty; take the exact place of bridge and rifle tower from the deck plans in the National Maritime Museum.",
+   "sources": [
+    "HMS Warrior 1860, Portsmouth Historic Dockyard (reference picture)",
+    "A. Lambert, HMS Warrior 1860: Victoria's Ironclad Deterrent",
+    "Wikipedia: HMS Warrior (1860)"
+   ],
+   "machine": {
+    "type": "Iron-hulled armoured frigate with sails and one screw",
+    "size_m": [
+     128.0,
+     17.8,
+     8.2
+    ],
+    "shape": [
+     "Graceful concave clipper bow without a ram; under the bowsprit a white painted figurehead 3 m high: a bearded ancient warrior with plumed helmet, short sword and round shield, gilded trim",
+     "Bowsprit and jib-boom reaching 24 m ahead, nets below",
+     "Very long, straight, narrow hull, almost flat line, sides slightly bulging; smooth iron plates with fine rivet lines, small round scuttles only near bow and stern, a little gilded scrollwork at both ends",
+     "One row of narrow, nearly square gun ports along each side, 2.6 m above the water, black lids triced up: 19 ports, 17 of them with a gun; the thirteen in the armoured middle part show 68-pounder muzzles, those towards bow and stern the slimmer 110-pounders, the last two are shut",
+     "White bulwark rail with rolled hammocks along the whole deck",
+     "Three full-rigged masts, lower masts thick, tops with railings, main truck about 53 m above the water; she is under steam: all sails neatly furled on the yards",
+     "Two tall round funnels between fore and main mast, close together, plain, with a thin steam pipe in front of each; they could be lowered like a telescope",
+     "Light open bridge, a railed gangway from bulwark to bulwark, and close to it a small oval armoured tower with loopholes for riflemen, both between the funnels and the mizzen mast",
+     "Boats: two launches amidships, cutters and gigs, white inside, on iron davits along both sides",
+     "Capstan, brass-bound compass stands and a huge double steering wheel aft",
+     "Rounded counter stern with false quarter galleries, small windows and gilded scrollwork, name WARRIOR; rudder and a well into which the two-bladed screw could be hoisted"
+    ],
+    "colours": [
+     "hull glossy black #1f1f20",
+     "rail and bulwark top white #dcd9cf",
+     "waterline and bottom brick red #8a3c30",
+     "lower masts, yards and both funnels ochre #c08a4a, no black funnel tops",
+     "deck scrubbed pine #b89d73",
+     "figurehead white #dedacd with gilding #b98f3a",
+     "sails off-white #d3cab2",
+     "rigging black #2a2725"
+    ],
+    "marks": [
+     "red ensign at the stern: red, Union flag in the corner",
+     "long thin commissioning pennant at the mainmast: St George's cross next to the mast, red tail",
+     "Union flag at the bow only in harbour"
+    ],
+    "weapons": [
+     "gun deck: 26 smooth-bore muzzle-loading 68-pounders, 13 each side inside the armour, and 8 rifled 110-pounder Armstrong breech-loaders, 4 each side before and behind it",
+     "two 110-pounders on the open deck as bow and stern chasers",
+     "four light 40-pounder Armstrongs for salutes"
+    ],
+    "condition": "Showpiece of the fleet: gleaming black, brass polished, white salt line at the bow, light coal smoke from the funnels",
+    "crew": "sailors in blue frocks with wide collars, white trousers and round straw hats #cdb67f; officers in long blue coats and peaked caps",
+    "base": ""
+   }
+  },
+  "M2": {
+   "name": "Fencibles",
+   "year": 1798,
+   "line": "Fencibles swore to defend the home country only. The Reay regiment was raised in 1794 in Mackay country: 700 of its 800 men had names that began with Mac.",
+   "basis": "documented",
+   "known": "Private of a battalion company of the Reay Fencible Highlanders (Mackay's Highlanders), raised 1794, disbanded 1802. Every garment comes from Scobie's history of the regiment, which gives colours, buttons, purse, hose and hackle: red jacket, light blue facings, white lace with a coloured line (its colour is lost), Mackay tartan, red-and-white hose. The kilted man is chosen because no other unit of this civilization wears one. The reference picture shows town volunteers of Westminster in 1799, a different kind of corps.",
+   "sources": [
+    "I. H. Mackay Scobie, An Old Highland Fencible Corps (1914), pages 43-50 and colour plates",
+    "David Stewart of Garth, Sketches of the Highlanders (1822)",
+    "Society of Antiquaries of Scotland, Proceedings: note on two pipe banners of the Reay Fencibles"
+   ],
+   "figures": [
+    {
+     "role": "private, battalion company",
+     "people": "Scottish Highlander, Gaelic speaker from Sutherland",
+     "sex": "m",
+     "age": 21,
+     "build": "strong",
+     "skin": "#d9a686",
+     "face": "young, high cheekbones, clean-shaven, serious",
+     "hair": "dark red-brown #5e3a26, combed back into a long queue tied with black ribbon, a trace of white powder",
+     "beard": "none",
+     "head": "Round blue Highland bonnet #26304c worn upright, 22 cm high; headband diced in red, white and green, 5 cm; covered with a roll of black bearskin #1f1c1a running over the top from side to side; at the left a black cockade with a pewter button and an upright hackle 20 cm high, white with the lowest third red #a33a30",
+     "upper": [
+      "White shirt with a small frill #e0dacb, black leather stock #232120",
+      "Plain white cloth waistcoat #ddd6c6 with a single row of small pewter buttons, visible because the jacket is worn open",
+      "Short jacket of brick-red cloth #9a3a2c, short slashed skirts, white lining shown at the sewn-back corners; lapels, turned-down collar and cuffs light blue #7e97ad; flat round pewter buttons #9a9b98 with a thistle and star, set in pairs, each with a loop of white worsted lace that has a thin coloured line; four buttons on each cuff and four laced loops on each skirt flap; blue shoulder straps edged white"
+     ],
+     "lower": [
+      "Little kilt of Mackay tartan: large checks of green #3f5a45 and dark blue #34435f crossed by black #23262a, no light line; pleated behind, flat in front, hem at the middle of the kneecap; bare knees",
+      "Purse in front: white goatskin #d8d2c0, plain white-metal top, six short black horsehair tassels in metal bells"
+     ],
+     "feet": "Hose cut from red-and-white diced cloth #a33a30 and #dcd5c4, seam behind, turned over below the knee, scarlet garters 2.5 cm wide with a knot outside; low black leather shoes #26221f with plain square brass buckles",
+     "gear": [
+      "Two white buff crossbelts #dcd5c3 crossing on the chest under an oval brass plate #b08d4c",
+      "Black leather cartridge pouch #232120 at the right hip; bayonet in a black scabbard with brass tip at the left hip",
+      "Goatskin knapsack, brown and white hair outwards #8f7c62, on white buff straps"
+     ],
+     "weapon": "Brown Bess flintlock musket, 139 cm long, polished steel barrel 99 cm, walnut stock #5e3d24, brass fittings, triangular bayonet 43 cm fixed",
+     "other": [],
+     "fights": "Volley at close range, then a rush with the bayonet",
+     "moves": "line",
+     "condition": "Proud and clean: belts freshly whitened, knees red from wind, some road dust on shoes and hose"
+    }
+   ]
+  },
+  "IN": {
+   "name": "Tommy",
+   "year": 1916,
+   "line": "The Lancashire Fusiliers fix bayonets at Beaumont-Hamel, 1 July 1916. With spade, bombs and 220 rounds each man carried some thirty kilos over the top.",
+   "basis": "documented",
+   "known": "Private of the 1st Battalion, Lancashire Fusiliers, 29th Division, before Beaumont-Hamel on the first day of the Somme; this battalion was photographed and filmed that morning. Load of the day: haversack on the back instead of the big pack, 220 rounds, two bombs, sandbags, gas helmets, a shovel or pick for many men, and a bright tin triangle on the back so that airmen could follow the advance. Uncertain: size and place of the division's red cloth triangle; the rimmed Mark I helmet only came in later that year; the hessian helmet cover is common in photographs of that summer. The reference picture shows the Royal Irish Rifles on the same day.",
+   "sources": [
+    "Photograph by Ernest Brooks, 1st Lancashire Fusiliers fixing bayonets, 1 July 1916 (Imperial War Museum)",
+    "G. Malins, film The Battle of the Somme (1916), sunken lane",
+    "Service dress 1902 and web equipment 1908, Imperial War Museum"
+   ],
+   "picture": {
+    "file": "File:Lancashire Fusiliers trench Beaumont Hamel 1916.jpg on Wikimedia Commons",
+    "licence": "Public domain",
+    "author": "Ernest Brooks",
+    "why": "shows exactly this battalion, place and morning, large and sharp"
+   },
+   "figures": [
+    {
+     "role": "private",
+     "people": "English, Lancashire",
+     "sex": "m",
+     "age": 21,
+     "build": "average",
+     "skin": "#d3a082",
+     "face": "pale from the trenches, chalk dust in the eyebrows, tight mouth",
+     "hair": "mouse brown #6a5138, clipped short",
+     "beard": "small moustache",
+     "head": "Brodie's steel helmet, first War Office pattern of 1915-16: shallow bowl with wide brim, 30 cm across, raw edge without rim, covered with brown sacking #8a734e stitched round the brim; brown leather chin strap",
+     "upper": [
+      "Collarless grey-blue flannel shirt #8a8f93 just visible at the neck",
+      "Service dress jacket of rough khaki serge #6b5f43: turn-down collar closed to the throat, five large brass buttons down the front, reinforcing patches on both shoulders, two pleated patch pockets with buttoned flaps on the breast, two inside pockets in the skirt of which only the plain buttoned flaps show, brass shoulder title with a small grenade and LF",
+      "Red cloth triangle #9c2f2a, 8 cm, point up, on the upper sleeves (sign of the 29th Division)"
+     ],
+     "lower": [
+      "Khaki serge trousers #6b5f43, bloused slightly over the puttees"
+     ],
+     "feet": "Khaki wool puttees #7b6c4c wound from ankle to knee, tied with tape at the top; ankle boots of greased brown leather #5a4632, hobnailed soles, iron heel plates",
+     "gear": [
+      "Web equipment of 1908 #8c7f5a: wide belt with brass buckle, five small ammunition pouches on each side of the chest in two rows, shoulder braces, water bottle in a web cradle at the right hip, entrenching tool in its web bag behind",
+      "Two pale cotton bandoliers #b7a67c crossed over the chest, five pockets each",
+      "Haversack high on the back with a rolled ground sheet under the flap #6a5b42; hanging on it a shining triangle of biscuit tin, sides 18 cm #b9bab6",
+      "Army shovel pushed down behind the haversack, steel blade #55524c standing up behind the left shoulder",
+      "Two khaki drill satchels with gas helmets #a5976f, one on the chest and one at the right side; three folded sandbags #9a8a62 tucked under the belt"
+     ],
+     "weapon": "Short Magazine Lee-Enfield Mk III, .303 inch, 113 cm, wood to the muzzle #5f4027, snub nose cap, bolt covered with a strip of canvas, web sling; long knife bayonet 43 cm fixed, bright blade",
+     "other": [
+      "Two Mills bombs No. 5, cast iron, grooved like a pineapple #3b3a36, in the skirt pockets"
+     ],
+     "fights": "Climbs out, walks and then runs with lowered bayonet, kneels to fire",
+     "moves": "rifle",
+     "condition": "White chalk dust #c9c2ae rubbed into knees, elbows and boots; otherwise new and stiff equipment"
+    }
+   ]
+  },
+  "AT": {
+   "name": "PIAT Team",
+   "year": 1944,
+   "line": "Major Robert Cain hunted tanks with a PIAT at Arnhem for a week, blinded for a time by a bomb that burst too soon. Of five men who won the Victoria Cross there, he alone lived.",
+   "basis": "documented",
+   "known": "Two men of the 2nd Battalion, South Staffordshire Regiment, 1st Airlanding Brigade: infantry landed by glider, fighting at Oosterbeek near Arnhem in September 1944, Cain's own battalion. Denison smock, rimless airborne helmet, maroon beret with the regiment's buff patch behind the badge and web equipment are known from photographs and museum pieces. The PIAT follows the weapon in the reference picture. The colour bands on the bombs changed with filling and maker. The men are not portraits.",
+   "sources": [
+    "PIAT in the reference picture",
+    "Airborne Assault Museum, Duxford",
+    "Airborne Museum Hartenstein, Oosterbeek",
+    "Small Arms Training pamphlet: Projector, Infantry, Anti-Tank (1943)"
+   ],
+   "figures": [
+    {
+     "role": "gunner",
+     "people": "English, Staffordshire",
+     "sex": "m",
+     "age": 26,
+     "build": "strong",
+     "skin": "#d09c7a",
+     "face": "smeared with brown and green camouflage cream, red-rimmed eyes, four days without sleep",
+     "hair": "dark brown #3f2d20, short",
+     "beard": "dark stubble",
+     "head": "Airborne troops' steel helmet Mk II: smooth round bowl without brim, dark green-brown #4a4b38, covered with a net with strips of brown and green sacking #6a5a3e knotted in; web chin strap with two side pieces",
+     "upper": [
+      "Khaki shirt and camouflage net scarf #5b5a3c at the neck",
+      "Denison smock of windproof cotton to mid-thigh: sand-olive ground #a39468 with broad brush strokes of pea green #5f6b42 and red-brown #6a4632; brass half-zip to the chest, four large flapped pockets with brass snap fasteners, knitted wool cuffs, tail flap buttoned up behind"
+     ],
+     "lower": [
+      "Battledress trousers of khaki serge #6b5f43, large pocket on the left thigh, dressing pocket at the right hip"
+     ],
+     "feet": "Web anklets #75754f with two buckles, black hobnailed boots #26231f grey with brick dust",
+     "gear": [
+      "Web equipment of 1937, blancoed green #75754f: belt with brass buckle, two big square pouches on the chest, crossed braces, water bottle, entrenching tool hanging behind",
+      "Toggle rope of pale manila #b39b6b, 1.8 m, wound round the waist, wooden toggle showing",
+      "Small square web pack #75754f high on the back with a rolled gas cape #5c5a45 on top"
+     ],
+     "weapon": "PIAT Mk I: steel tube 99 cm long, 14.5 kg, dark green #3f4a33; open half-round trough in front with the bomb lying in it, single leg with a flat foot under the front, T-shaped shoulder rest with canvas cushion #8a7f5c, large trigger guard for two fingers, simple flip-up sights on the left side, canvas wrapped round the tube",
+     "other": [
+      "White shell dressing in brown wrapping tucked under the helmet net",
+      "Two spare bombs standing ready against the rubble beside him"
+     ],
+     "fights": "Lies or kneels behind a broken wall, lets the tank come to fifty metres, fires with a heavy recoil",
+     "moves": "rocket",
+     "condition": "Smock torn at the elbow, brick dust and leaf mould all over, hands bandaged"
+    },
+    {
+     "role": "helper with the bombs",
+     "people": "English, Staffordshire",
+     "sex": "m",
+     "age": 21,
+     "build": "lean",
+     "skin": "#dbab8c",
+     "face": "narrow, big ears, dirt streaks, a cigarette stub behind the ear",
+     "hair": "fair #a3834f, short",
+     "beard": "light stubble",
+     "head": "Maroon beret #5c2430 pulled down to the right, over the left eye the regiment's badge, a white-metal Stafford knot #b9bbb8 under a crown with a brass scroll SOUTH STAFFORDSHIRE below, on a patch of buff brown holland cloth #a58f66",
+     "upper": [
+      "Battledress blouse collar of khaki serge #6b5f43 and a knitted khaki scarf",
+      "Denison smock, same cut and brushed pattern #a39468, #5f6b42, #6a4632, zip open to the chest, corporal's two white tape chevrons on the right sleeve"
+     ],
+     "lower": [
+      "Battledress trousers of khaki serge #6b5f43"
+     ],
+     "feet": "Web anklets #75754f, black hobnailed boots #26231f",
+     "gear": [
+      "Bomb carrier at the left side: three brown cardboard tubes #7b6646 side by side, 45 cm long, joined by web straps, with tin lids; a second full carrier standing on the ground beside him",
+      "Web belt and braces #75754f, two pouches, water bottle",
+      "Sten Mk V submachine gun slung across the back, wooden butt and pistol grip #6d4a2d"
+     ],
+     "weapon": "PIAT bomb ready in both hands: about 40 cm long, 1.1 kg, blunt pear-shaped head 8.3 cm across with thin nose fuze, tube and ring-shaped tail fin; khaki-brown #5c5237 with a narrow red ring and a green band",
+     "other": [],
+     "fights": "Kneels at the gunner's left, lays the next bomb into the trough, slaps his shoulder, covers him with the Sten",
+     "moves": "rocket",
+     "condition": "Knees soaked and muddy, one pouch flap open, smock dark with rain"
+    }
+   ]
+  },
+  "TK": {
+   "name": "Churchill Tank",
+   "year": 1943,
+   "line": "In April 1943 Churchills of the North Irish Horse crawled up Longstop Hill in Tunisia, a slope on which the defenders had expected no tank at all.",
+   "basis": "documented",
+   "known": "Tank of the North Irish Horse, 25th Tank Brigade, at Longstop Hill (Jebel el Ahmera), 23 to 26 April 1943. Mark IV with cast turret and 6-pounder as in the reference picture (T31464, a test vehicle in England). Tanks of the regiment carried names of Irish towns; Ballymoney is a recorded name. Assumed: that this name belonged to a Mark IV of B Squadron, the size of the lettering and the exact course of the dark patches; paint after the home regulations of 1942. No colour photograph is known.",
+   "sources": [
+    "IWM KID 1265 (reference picture)",
+    "National Army Museum: North Irish Horse, Longstop Hill",
+    "D. Fletcher, Churchill Tank: Vehicle History and Specification",
+    "Churchill tank, Tank Museum, Bovington"
+   ],
+   "machine": {
+    "type": "Infantry Tank Mk IV, Churchill IV with 6-pounder",
+    "size_m": [
+     7.44,
+     3.25,
+     2.49
+    ],
+    "shape": [
+     "Two high track units longer than the hull; in front their rounded ends stick out like horns more than a metre ahead of the driver's plate, covered by curved sheet-steel mudguards",
+     "Between the horns a short sloping deck and an upright front plate: on the tank's right the driver's square visor flap with round port, on its left a machine gun in a ball mount",
+     "Tracks running all the way round over the top of the hull under flat guards; heavy cast plates 56 cm wide, each with one raised bar",
+     "On each side eleven small steel wheels 25 cm across on coil springs, half hidden, the first and last ones off the ground",
+     "Upright riveted side plates with a rectangular escape door with rounded corners (about 60 x 75 cm) and a small round pistol port in it, behind it a big box-shaped air intake with louvres; steel towing cable looped along the side",
+     "Cast turret, small, set forward of the middle: rounded corners, steep walls, flat front with a square opening from which the gun and a machine gun beside it stick out",
+     "Turret roof: round commander's cupola with two flaps and periscope hoods, double flap for the loader, short smoke mortar tube, two rod aerials 2.5 m long at the rear",
+     "Gun barrel slim, about 2.9 m long, with a thick counterweight ring at the muzzle",
+     "Long flat engine deck with grilles, two exhaust pipes lying on it; a drum-shaped extra fuel tank across the stern",
+     "Stowage: rolled camouflage net and tarpaulin behind the turret, shovel and pickaxe, spare track plates on the front, square petrol tins as water cans, a tea bucket hanging at the back"
+    ],
+    "colours": [
+     "service brown #5f4f3a, sun-faded",
+     "broad very dark brown patches with rounded edges over upper surfaces and turret top #352c25",
+     "pale clay dust and dried mud up to the track guards #a68c62",
+     "tracks brown steel #6a5c50 with bright worn bars #9a958c",
+     "net and tarpaulin #7d7350"
+    ],
+    "marks": [
+     "name BALLYMONEY in white capitals 8 cm high on both sides near the front",
+     "open red square 35 cm with thin white edge on each turret side (B Squadron)",
+     "red-white-red upright stripes, 45 x 25 cm, on front and sides: recognition flash of British armour",
+     "white WD number on the sides, half hidden by mud: leave it unreadable",
+     "no star, no cross"
+    ],
+    "weapons": [
+     "6-pounder (57 mm) Mk V gun",
+     "7.92 mm Besa machine gun beside the gun",
+     "7.92 mm Besa in the hull front",
+     "2-inch smoke bomb thrower in the turret roof"
+    ],
+    "condition": "After a month of hill fighting: front mudguards bent, wheat stalks in the tracks, bright scars of small-arms fire on the turret",
+    "crew": "commander standing in the cupola",
+    "base": "Churchill Mk IV"
+   },
+   "figures": [
+    {
+     "role": "commander in the turret hatch",
+     "people": "Irish, Ulster",
+     "sex": "m",
+     "age": 30,
+     "build": "average",
+     "skin": "#c98c69",
+     "face": "sunburnt nose, dust mask with clean rings round the eyes",
+     "hair": "dark red-brown #5e3a26, short",
+     "beard": "clipped moustache",
+     "head": "Black beret #1f1f20 of the armoured corps, brass badge with crowned harp #b08d4c, headphones with black pads worn over it, dust goggles pushed up",
+     "upper": [
+      "Battledress blouse of khaki serge #6b5f43, collar open, sleeves pushed up, grey-blue scarf #6c7686, two white stars on the shoulder straps"
+     ],
+     "lower": [
+      "Battledress trousers #6b5f43 (hidden in the hatch)"
+     ],
+     "feet": "Black ankle boots #26231f (hidden)",
+     "gear": [
+      "Web belt #8c7f5a with revolver in a long open-topped holster",
+      "Prismatic binoculars #2a2a2a on the chest, canvas map case #7a6b4a on a strap"
+     ],
+     "weapon": "None in the hands: one hand on the cupola rim, the other holds the microphone or binoculars",
+     "other": [],
+     "fights": "Points out the target, ducks when the gun fires",
+     "moves": "gun_crew",
+     "condition": "Everything powdered with pale Tunisian dust #b9a27a"
+    }
+   ]
+  },
+  "AR": {
+   "name": "25-pounder",
+   "year": 1942,
+   "line": "At 21.40 on 23 October 1942 nearly 900 guns opened fire together at El Alamein. Most of them were 25-pounders, gun and howitzer in one.",
+   "basis": "documented",
+   "known": "Gun of the 127th Field Regiment, Royal Artillery, 51st (Highland) Division, El Alamein, 23 October 1942. Type exactly known from many preserved guns. In 1942 the barrel had no muzzle brake; the gun in the reference picture is a later one with brake and modern green paint. Sand paint, division sign and artillery sign after the regulations and photographs of the Eighth Army; the crew's undress is normal for the hot weeks before the battle, the night itself was cool.",
+   "sources": [
+    "25-pounder in the reference picture and at the Imperial War Museum and Firepower collection",
+    "War Office handbook for the Q.F. 25-pr. gun Mark II on carriage 25-pr. Mark I",
+    "IWM photographs of the Alamein barrage, October 1942"
+   ],
+   "machine": {
+    "type": "Ordnance QF 25-pounder Mk II on carriage Mk I, without muzzle brake",
+    "size_m": [
+     4.6,
+     2.13,
+     1.65
+    ],
+    "shape": [
+     "Slim smooth barrel, 2.47 m long, calibre 87.6 mm, only a slight collar at the muzzle",
+     "Long flat-sided box under the barrel (cradle with recoil gear) reaching over half of its length",
+     "Square breech with block sliding downwards and a lever on the right",
+     "Wide flat shield of two leaning plates cut out round the barrel, corners cut off, upper flap, small window for the sight on the left",
+     "Two steel disc wheels with fat rubber tyres, 94 cm high, sand tread",
+     "Box trail: two humped side plates joined at front and rear, open in the middle for the breech, small spade, towing eye and a hand bar at the end",
+     "Round firing platform: spoked steel ring about 2.3 m across lying on the sand, the wheels stand on its rim so that one man can swing the gun all round",
+     "On the left the dial sight, range cone with engraved scale, hand wheel and small seat of the layer",
+     "Beside it: open steel boxes with shells, a heap of empty brass cases, rammer, and a camouflage net on poles pulled back"
+    ],
+    "colours": [
+     "light stone paint #c5a877, sand-blasted to bare steel on edges",
+     "old brown factory paint showing in the chips #5f4f3a",
+     "tyres dusty black #3a3733",
+     "brass cartridge cases #b08d4c",
+     "shells yellow-buff #b9954d with a red ring near the nose",
+     "net #9c8a5f"
+    ],
+    "marks": [
+     "left half of the shield: joined red letters HD inside a red ring on a blue square #2c4a78, sign of the Highland Division",
+     "right half: square, red above blue, white number 43",
+     "small black gun number A3 on the trail"
+    ],
+    "weapons": [
+     "one 87.6 mm gun-howitzer: 11.3 kg shell, range 12,250 m, five rounds a minute, solid shot against tanks"
+    ],
+    "condition": "Hot, dusty, paint blistered on the barrel, sand drifted against the platform",
+    "crew": "layer on his seat, loader with a shell",
+    "base": "25-pounder Mk II on carriage Mk I"
+   },
+   "figures": [
+    {
+     "role": "layer",
+     "people": "Scottish",
+     "sex": "m",
+     "age": 24,
+     "build": "lean",
+     "skin": "#b5714f",
+     "face": "sunburnt, peeling nose, squinting into the sight",
+     "hair": "sandy #9a7444, short",
+     "beard": "none",
+     "head": "Steel helmet Mk II, shallow bowl with steel rim, painted sand #c1a474, covered with a sand-coloured net, elastic web chin strap",
+     "upper": [
+      "Bare chest and back, deeply tanned; two fibre identity discs, one red #8f3a30 and one green #4f6347, on a cotton cord"
+     ],
+     "lower": [
+      "Khaki drill shorts #c4aa7d, very wide, to 5 cm above the knee, held by a web belt #b7a87f"
+     ],
+     "feet": "Fawn wool hose tops and rolled socks #a8976f, short puttee bands round the ankles, black hobnailed boots #37322d grey with dust",
+     "gear": [
+      "Folded grey-white handkerchief #b9ad93 tucked into the belt, field dressing in the hip pocket"
+     ],
+     "weapon": "None: left hand on the elevating wheel, right hand at the firing lever",
+     "other": [
+      "Cotton wool in the ears"
+     ],
+     "fights": "Lays the gun and fires it on the shouted order",
+     "moves": "gun_crew",
+     "condition": "Skin streaked with sweat, oil and sand"
+    },
+    {
+     "role": "loader",
+     "people": "Scottish",
+     "sex": "m",
+     "age": 20,
+     "build": "strong",
+     "skin": "#bd7a56",
+     "face": "square, grinning, white teeth in a dusty face",
+     "hair": "black-brown #2f241c, short",
+     "beard": "none",
+     "head": "Tam o'Shanter bonnet of khaki wool #7c6c4b with small tuft, pulled over the right ear, no badge",
+     "upper": [
+      "Khaki drill shirt #c9b083, sleeves rolled above the elbow, open to the waist, dark sweat patches"
+     ],
+     "lower": [
+      "Khaki drill shorts #c4aa7d"
+     ],
+     "feet": "Rolled fawn socks #a8976f, black hobnailed boots #37322d",
+     "gear": [
+      "Web belt #b7a87f with clasp knife on a lanyard",
+      "Leather gloves for the hot cases #7a5a38"
+     ],
+     "weapon": "25-pounder shell carried on the forearms: 45 cm long, yellow-buff #b9954d, red ring near the nose, copper band, brass-coloured fuze",
+     "other": [],
+     "fights": "Swings the shell into the breech, steps back for the next one",
+     "moves": "gun_crew",
+     "condition": "Shirt stiff with salt, knees grey with dust"
+    }
+   ]
+  },
+  "BB": {
+   "name": "HMS Dreadnought",
+   "year": 1907,
+   "line": "HMS Dreadnought of 1906, ten 12-inch guns and turbines for 21 knots, made every older battleship obsolete. In 1915 she rammed and sank a submarine.",
+   "basis": "documented",
+   "known": "HMS Dreadnought in 1907 as flagship of the Home Fleet under Vice-Admiral Bridgeman. Everything visible is known from plans and many photographs; the reference picture shows her on trials in 1906, still with few boats. Overall dark grey was the colour of the home fleets. Net booms along the side were carried in these years and removed in the war.",
+   "sources": [
+    "Photograph H61017 of 1906 (reference picture)",
+    "J. Roberts, The Battleship Dreadnought (Anatomy of the Ship)",
+    "Wikipedia: HMS Dreadnought (1906)"
+   ],
+   "machine": {
+    "type": "Turbine battleship with ten 12-inch guns",
+    "size_m": [
+     160.6,
+     25.0,
+     9.0
+    ],
+    "shape": [
+     "Upright bow, about 8.5 m above the water, curving forward under water into a blunt ram, two anchors to starboard and one to port in hawse pipes",
+     "High forecastle with turret A: twin 12-inch, low and flat-roofed, two light guns on the roof",
+     "Armoured conning tower and blocky bridge with chart house, open wings on struts, searchlights",
+     "Narrow upright fore funnel; close behind it the tall tripod foremast, upright leg aft and two struts straddling forward, round spotting top, topmast with yards and wireless gaff: smoke blows straight into the top",
+     "Turrets P to port and Q to starboard side by side amidships, the deck edge cut away one level lower beside them",
+     "Second funnel, thicker, upright",
+     "Boats stowed between and around the funnels: two steam picket boats with brass funnels, launches, cutters; long derrick boom hinged on the foremast",
+     "Short tripod mainmast with after control platform and searchlights on a small after superstructure",
+     "Turrets X and Y one behind the other on the lower after deck (about 5.5 m above the water), on the same level, no gun firing over another",
+     "Along each side a shelf with the rolled steel torpedo net and a row of about a dozen slanting booms folded against the hull",
+     "Narrow rounded stern with ensign staff; two rows of round scuttles; four propellers, two rudders"
+    ],
+    "colours": [
+     "hull, superstructure, funnels and turrets dark grey #5e6467",
+     "funnel caps black #232323",
+     "teak decks scrubbed pale #b59a6e",
+     "boot topping black #232323",
+     "below water dull red #7a2f28",
+     "boats: varnished wood #8a5a30 and white, picket boats dark blue with brass",
+     "nets rusty dark grey #3f3f3d"
+    ],
+    "marks": [
+     "White ensign at the stern",
+     "Vice-admiral's flag at the masthead: St George's cross with one red ball in the upper corner next to the mast",
+     "name DREADNOUGHT in small brass letters on the stern"
+    ],
+    "weapons": [
+     "ten 12-inch Mk X guns in five twin turrets",
+     "27 quick-firing 12-pounders on turret roofs and superstructure",
+     "five 18-inch torpedo tubes under water"
+    ],
+    "condition": "Flagship order: clean paint, scrubbed decks, polished brass, some rust below the hawse pipes and coal smoke stains behind the funnels",
+    "crew": "a few sailors in dark blue with white caps, officers on the bridge",
+    "base": "HMS Dreadnought (1906)"
+   }
+  },
+  "SU": {
+   "name": "T-class Submarine",
+   "year": 1942,
+   "line": "Off Crete in February 1942 two unexploded bombs lay in the casing of HMS Thrasher. Lieutenant Roberts and Petty Officer Gould dragged them out by hand: two Victoria Crosses.",
+   "basis": "documented",
+   "known": "HMS Thrasher (N37), second group of the T class, built by Cammell Laird like her sister Thorn in the reference picture, on patrol from Alexandria in February 1942. The bombs were removed on the night of 16 February. Boats in the Mediterranean were painted dark blue against aircraft; the exact shade was mixed on the spot. The picture shows Thorn new and grey. The 20 mm gun came later and is left out.",
+   "sources": [
+    "HMS Thorn, Stewart Bale, 1941 (reference picture)",
+    "P. Kemp, The T-Class Submarine",
+    "London Gazette, 9 June 1942 (Victoria Crosses of Roberts and Gould)",
+    "Wikipedia: British T-class submarine"
+   ],
+   "machine": {
+    "type": "British T-class patrol submarine, second group, eleven torpedo tubes",
+    "size_m": [
+     84.3,
+     7.8,
+     4.4
+    ],
+    "shape": [
+     "Blunt, very high swollen bow like a whale's head, 4 m above the water, with two external torpedo tubes as big round dark openings, rows of drain slots, six more tubes hidden below",
+     "Behind the raised bow the casing drops in a steep step to a long low deck only 1.5 m above the water",
+     "Fore planes folded upright against the bow casing, one each side",
+     "Low saddle tanks bulging along both sides like a long rounded shelf, washed by the sea",
+     "4-inch gun on a raised round platform built into the front of the conning tower, with a low breastwork",
+     "Slim streamlined conning tower with open bridge, wind deflector, rails, two periscope standards and a thin wireless mast behind",
+     "Two external tubes in the casing just behind the tower, one each side, pointing aft and seen as long humps; one more in the casing at the stern",
+     "Jumping wires with insulators from the bow over the periscope standards to the stern",
+     "Long flat after casing with wooden grating pattern and slots, narrowing to a pointed stern with rudder top and planes",
+     "Deck details: mooring bollards, folded hand rail, hatch, collapsible boat stowage"
+    ],
+    "colours": [
+     "deep blue on hull and tower #2f4763, faded and streaked",
+     "deck casing blue-black #232c37",
+     "black below the waterline #25272a",
+     "rust brown #7a4a33 round the slots",
+     "gun steel grey #4d5257",
+     "white scum of salt #b8bcba"
+    ],
+    "marks": [
+     "small White ensign on the bridge; no number and no name in wartime",
+     "optional on return to harbour: small black Jolly Roger with white bars for ships sunk"
+    ],
+    "weapons": [
+     "eleven 21-inch torpedo tubes: eight firing forward, three aft",
+     "one 4-inch gun",
+     "three .303-inch machine guns carried up when needed"
+    ],
+    "condition": "Two weeks on patrol: paint scraped off the bow casing, rust runs, green weed at the waterline",
+    "crew": "two lookouts and an officer on the bridge in white roll-neck sweaters #ddd6c6 and duffel coats #a08a63",
+    "base": "British T class submarine"
+   }
+  },
+  "BI": {
+   "name": "Sopwith Camel",
+   "year": 1918,
+   "line": "The Camel spun careless pupils to their death and shot down 1,294 enemies, more than any other Allied fighter. This one is signed IKANOPIT: I can hop it.",
+   "basis": "documented",
+   "known": "Sopwith F.1 Camel D1851, built by Ruston, Proctor and Co. in Lincoln, No. 70 Squadron, Royal Air Force, France, spring 1918. The markings are those of the aircraft in the reference picture, a full-size reproduction in the Shuttleworth Collection that flies with an original Clerget engine. No. 70 was the first squadron to receive the Camel in 1917.",
+   "sources": [
+    "Shuttleworth Collection, Old Warden: Camel D1851 (reference picture)",
+    "J. M. Bruce, Sopwith Camel (Windsock Datafile)",
+    "Wikipedia: Sopwith Camel"
+   ],
+   "machine": {
+    "type": "Single-seat rotary-engined biplane fighter, Sopwith F.1 Camel",
+    "size_m": [
+     5.72,
+     8.53,
+     2.59
+    ],
+    "shape": [
+     "Two-bladed laminated wooden propeller, 2.6 m, varnished #6e3f22, small round metal boss",
+     "Short round engine cowling of sheet metal, open in front, showing the nine-cylinder Clerget rotary engine inside",
+     "Hump of sheet metal over the breeches of two Vickers machine guns directly in front of the pilot: the camel's hump",
+     "Very short body; engine, guns, pilot and tank within two metres; metal panels behind the cowling, varnished plywood panels beside the cockpit, fabric behind",
+     "Open cockpit with padded rim, small windscreen, ring-and-bead sight, wicker seat",
+     "Two pairs of straight wings of equal span with rounded tips; upper wing flat with a cut-out in the centre, lower wing clearly raised to the tips; one pair of varnished spruce struts each side, four short struts to the body, crossed streamlined wires",
+     "Ailerons on all four wings joined by a wire",
+     "Undercarriage of two V-shaped struts with one axle, two wheels 70 cm with fabric covers, black tyres",
+     "Small rounded fin and rudder, flat half-oval tailplane with bracing wires, ash tail skid"
+    ],
+    "colours": [
+     "upper wings, upper tail and rear body khaki-brown dope PC10 #5a5138",
+     "undersides plain varnished linen #d6c9a2",
+     "cowling and front metal panels black #232323",
+     "plywood panels orange-brown varnish #9a5a2c",
+     "struts honey-coloured spruce #b98647",
+     "wheel covers dark grey #3d3d3b"
+    ],
+    "marks": [
+     "Roundels blue #27365f, white, red #a3302a with thin white outline on the body and on the upper side of the top wing, without outline below the lower wing",
+     "White letter X in front of the body roundel, three slanting white bars behind it",
+     "Rudder stripes from front to back blue, white, red",
+     "Serial D1851 in white on the rear body beside the fin",
+     "IKANOPIT in small white capitals below the cockpit"
+    ],
+    "weapons": [
+     "two synchronized .303-inch Vickers machine guns side by side on the nose, air-cooled: the round barrel jackets keep their full width of 10 cm, hold no water and are cut through with rows of louvred slots",
+     "optional: four 20-pound Cooper bombs in a rack under the body"
+    ],
+    "condition": "In the field for two months: castor oil streaks under the belly, mud on wheel covers, dope faded on the upper wing",
+    "crew": "pilot: brown leather flying helmet and fur-edged goggles, long dark leather coat with fur collar, silk scarf #d8d0ba",
+    "base": "Sopwith F.1 Camel"
+   }
+  },
+  "M3": {
+   "name": "Home Guard",
+   "year": 1940,
+   "line": "In the summer of 1940 a million and a half men too old or too young for the army stood guard with shotguns and American rifles, many with medals of the last war.",
+   "basis": "documented",
+   "known": "Volunteer on the coast of East Kent, September 1940; twelve Kent battalions of the Home Guard belonged to The Buffs and wore their dragon badge, allowed from August 1940. Until late July the force was called Local Defence Volunteers, with LDV on the armband as in the reference picture of June 1940; then the armband said HOME GUARD. First issue: denim overalls cut like battledress and famous for not fitting, field service cap, armband. American M1917 rifles arrived from July 1940 and carried a painted red band, because they did not take British cartridges. Ribbons, bicycle clips and pipe are our choice of ordinary things.",
+   "sources": [
+    "IWM H 1896, June 1940 (reference picture)",
+    "S. P. MacKenzie, The Home Guard",
+    "M1917 rifle with red band, denim overalls and armbands, Imperial War Museum"
+   ],
+   "figures": [
+    {
+     "role": "volunteer and veteran",
+     "people": "English, East Kent",
+     "sex": "m",
+     "age": 54,
+     "build": "old",
+     "skin": "#d29b7c",
+     "face": "ruddy gardener's face, bags under the eyes, steel-rimmed glasses, chin up",
+     "hair": "grey #8f8b84, short, thin on top",
+     "beard": "thick grey walrus moustache trimmed for the occasion",
+     "head": "Field service cap (side cap) of khaki serge #6b5f43 tilted over the right ear, two small brass buttons in front, on the left the brass badge of the county regiment, The Buffs (Royal East Kent): a heraldic dragon standing on a strip of ground, facing left, above a scroll THE BUFFS",
+     "upper": [
+      "His own striped shirt #c9cccb and dark green knitted tie #34432f",
+      "Denim overall blouse, greenish khaki cotton drill #8a8259, copied from battledress but two sizes too big: covered button front, two pleated breast pockets, waistband hanging loose, sleeves reaching the knuckles, creases from the packing case",
+      "Khaki cloth armband #6f6542 on the left upper arm with HOME GUARD in black capitals",
+      "Three medal ribbons of the First World War over the left pocket, each 3.2 cm wide: 1914-15 Star red-white-blue shading into one another; British War Medal orange centre edged white, black and blue; Victory Medal double rainbow, red in the middle"
+     ],
+     "lower": [
+      "Denim overall trousers #8a8259, baggy, map pocket on the left thigh, gathered at the ankles with steel bicycle clips"
+     ],
+     "feet": "His own old black boots #26231f, polished like a mirror",
+     "gear": [
+      "Pale cotton bandolier #a79a70 with six pockets of American .300 cartridges over the right shoulder",
+      "Gas mask in a square canvas satchel #a99c74 at the left hip",
+      "Steel helmet Mk II #4f5038 slung on the back by its strap",
+      "Old brown leather belt #5f4128 with bayonet, haversack with vacuum flask and sandwiches"
+     ],
+     "weapon": "American M1917 Enfield rifle, .300 inch, 117.5 cm long, walnut stock #6a4327, high steel ears protecting the rear sight, magazine flush with the stock and loaded from five-round clips, brown leather sling; red band #a3302a 5 cm wide painted round the wood in front of the rear sight",
+     "other": [
+      "Briar pipe between the teeth or in the breast pocket"
+     ],
+     "fights": "Kneels stiffly behind the sandbags and fires slowly and well, as he learned in 1916",
+     "moves": "rifle",
+     "condition": "Uniform brand new and shapeless, boots and brass shining, garden soil under the nails"
+    }
+   ]
+  },
+  "MG": {
+   "name": "Vickers Gun Crew",
+   "year": 1951,
+   "line": "On St George's Day 1951 the Northumberland Fusiliers wore red and white roses in their caps while they held the hills above the Imjin River against huge odds.",
+   "basis": "documented",
+   "known": "Machine-gun platoon of the 1st Battalion, Royal Northumberland Fusiliers, 29th Brigade, Imjin River, Korea, 23 April 1951. That the men wore the roses in their headdress through the battle is recorded by the regiment. Red-over-white hackle and badge are the regiment's; that the hackle was worn in the trench beside the roses is assumed. Mixed battledress, pullovers, wartime windproof smocks and knitted caps are typical of British photographs from Korea in that spring. The gun in the reference picture is of the First World War with a ribbed jacket; by 1951 most jackets were smooth.",
+   "sources": [
+    "Fusiliers' Association, Korean War anniversary newsletter 2021 (roses)",
+    "National Army Museum: Battle of the Imjin; Royal Northumberland Fusiliers",
+    "Vickers machine gun in the reference picture; Vickers MG Collection and Research Association",
+    "A. Farrar-Hockley, The British Part in the Korean War"
+   ],
+   "picture": {
+    "file": "File:3RAR Vickers gunners provide fire support to C Company attack on PVA positions.jpg on Wikimedia Commons",
+    "licence": "Public domain",
+    "author": "Phillip Oliver Hobson, October 1951",
+    "why": "a Commonwealth Vickers crew really firing in Korea in the same year (Australians); the present picture shows only a museum gun"
+   },
+   "figures": [
+    {
+     "role": "No. 1, gunner",
+     "people": "English, Northumbrian",
+     "sex": "m",
+     "age": 24,
+     "build": "strong",
+     "skin": "#d2a081",
+     "face": "coal miner's blue scar on the forehead, tired eyes, jaw clenched",
+     "hair": "light brown #7a5f42, short",
+     "beard": "two days of stubble",
+     "head": "Dark blue beret #232b3d pulled down to the right; over the left eye the regiment's badge, a flaming brass grenade #b08d4c with St George and the dragon in white metal on the ball, behind it a 6 cm hackle, red #a8302c above white #e2ddd0; beside it one small red and one small white cloth rose",
+     "upper": [
+      "Khaki flannel shirt #87795a, collar open, sleeves pushed up",
+      "Thick khaki pullover #75674a with ribbed neck, darned at the elbow",
+      "Sleeveless brown leather jerkin #5f4029, four large buttons, open, blanket lining"
+     ],
+     "lower": [
+      "Battledress trousers of khaki serge #6b5f43, large pocket on the left thigh"
+     ],
+     "feet": "Web anklets #75754f, black boots #26231f with yellow Korean clay",
+     "gear": [
+      "Web belt #75754f with revolver in a web holster and one ammunition pouch",
+      "Field dressing in khaki cloth #8a7f5c tied to the belt"
+     ],
+     "weapon": "Vickers .303-inch machine gun Mk I, 110 cm long, on tripod Mk IV: smooth round water jacket 10 cm thick, olive green #4b4e38, muzzle cone, square steel receiver with brass feed block #b08d4c, two upright wooden grips with the thumb trigger between them, tall folding rear sight; tripod of three tubular legs, two short in front, one long behind, brass elevating wheel; rubber hose #2f2b27 from the jacket to a square water can #5b5a3e; pale cloth belt #b9ab82 with brass cartridges entering from the right",
+     "other": [],
+     "fights": "Sits behind the gun, legs along the tripod, both thumbs on the trigger, fires long bursts and taps the gun sideways",
+     "moves": "mgun",
+     "condition": "Clay on knees and elbows, face shiny with oil, steam from the hose"
+    },
+    {
+     "role": "No. 2, feeding the belt",
+     "people": "English, Northumbrian",
+     "sex": "m",
+     "age": 19,
+     "build": "lean",
+     "skin": "#dcae90",
+     "face": "young National Serviceman, freckles, eyes wide",
+     "hair": "red #96542f, short",
+     "beard": "none",
+     "head": "Cap comforter: tube of knitted khaki wool #6d5f42 folded into a close cap, one red cloth rose #a8302c and one white rose pinned to the turned-up edge",
+     "upper": [
+      "Khaki flannel shirt and knitted scarf #6d5f42",
+      "Windproof camouflage smock of 1942, thin cotton with hood hanging behind, four flapped pockets: sand ground #a8966b with brush patches of green #5d6a44, brown #6b4a35 and dark brown #3a2d24"
+     ],
+     "lower": [
+      "Battledress trousers of khaki serge #6b5f43"
+     ],
+     "feet": "Web anklets #75754f, black boots #26231f",
+     "gear": [
+      "Web belt and braces #75754f, two pouches, water bottle",
+      "Lee-Enfield No. 4 rifle, pale beech wood #8a5f38, lying within reach",
+      "Beside him: three steel belt boxes #4b4e38, a heap of empty brass cases, water can, spare barrel in a canvas case"
+     ],
+     "weapon": "Ammunition belt of pale woven cotton #b9ab82, 250 brass cartridges #b08d4c, held up flat with both hands on the right side of the gun",
+     "other": [],
+     "fights": "Kneels at the right of the gun, guides the belt, taps the gunner to shift target",
+     "moves": "mgun",
+     "condition": "Smock torn on thorn scrub, fingers black"
+    }
+   ]
+  },
+  "SO": {
+   "name": "Special Air Service",
+   "year": 1942,
+   "line": "Raised in the desert by David Stirling in 1941. Coming out of the empty sand at night, his men destroyed more than 250 aircraft on the ground in fifteen months.",
+   "basis": "documented",
+   "known": "Trooper of L Detachment, Special Air Service Brigade, on the jeep raids of July 1942 (airfield of Sidi Haneish, night of 26 July). Headcloth, beard, bleached drill and the private mixture of gear follow the official photographs of a jeep patrol back from months in the desert, taken in January 1943. Parachute wings on the breast were the reward for raids. The reference picture shows 22 SAS in Malaya in 1957, in jungle green: a different age and climate. The founders of 1942 are chosen because the idea of the unit is desert, beards and jeep.",
+   "sources": [
+    "Imperial War Museum photographs E 21337 to E 21340, SAS jeep patrol, 18 January 1943",
+    "G. Mortimer, Stirling's Men",
+    "Thompson gun and Lewes bomb, Imperial War Museum"
+   ],
+   "figures": [
+    {
+     "role": "raider",
+     "people": "Scottish",
+     "sex": "m",
+     "age": 25,
+     "build": "wiry",
+     "skin": "#b5714f",
+     "face": "burnt dark, cracked lips, pale rings round the eyes from the goggles",
+     "hair": "dusty brown #7a603f, long over the ears",
+     "beard": "full untrimmed beard, reddish brown #7d5533, grey with dust",
+     "head": "Arab headcloth of white cotton gone sand-grey #d6ccb4, folded to a triangle, hanging to the shoulders, one end thrown round the neck, held by a doubled black cord #262322; dust goggles with brown leather frame pushed up on it",
+     "upper": [
+      "Khaki drill shirt bleached almost white #d0ba8d, two flapped breast pockets, sleeves rolled above the elbow, open to the third button",
+      "Cloth parachute badge over the left breast pocket: small white parachute between straight-edged wings in dark blue #27325a and light blue #8fb0c9, 9 cm wide",
+      "Sleeveless leather jerkin #6f4a2d with four large buttons, worn open against the night cold, blanket lining"
+     ],
+     "lower": [
+      "Khaki drill shorts #c4aa7d, wide, to 5 cm above the knee, one pocket torn"
+     ],
+     "feet": "Khaki socks rolled down to the ankle, ankle-high suede desert boots with crepe soles #a88a60",
+     "gear": [
+      "Web belt of 1937 bleached to cream #b9a980: revolver in an open holster at the right hip, pouch with five straight Thompson magazines at the left, fighting knife with ribbed grip in a leather sheath behind",
+      "Small haversack #a9976c on a strap across the chest with two Lewes bombs: fist-sized cotton bags of explosive with a pencil-thin brass time fuze",
+      "Prismatic compass in a web pouch, water bottle in a felt cover #6d6148"
+     ],
+     "weapon": "Thompson submachine gun M1928A1, .45 inch, 85 cm long, ribbed barrel with slotted muzzle brake, walnut stock and grips #6a4327, straight 20-round magazine, web sling, metal worn bright",
+     "other": [
+      "Silk escape map folded in the shirt pocket"
+     ],
+     "fights": "Runs bent low between parked aircraft, places the charge on the wing root, covers the retreat with short bursts",
+     "moves": "rifle",
+     "condition": "Weeks without washing: sand in every fold, salt rings on the shirt, knees scratched"
+    }
+   ],
+   "with": "Optional, one for the whole unit if there is room: Willys MB jeep, 3.33 x 1.58 x 1.3 m, no windscreen, radiator bars cut away but two, water condenser can in front, paint pale sand-pink #c9a98a; twin Vickers K guns with flat round drums on a post before the passenger seat and one pair behind; jerrycans, steel sand channels, camouflage net and bedding tied all over. The man must also work without it"
+  },
+  "HE": {
+   "name": "Westland Wessex",
+   "year": 1966,
+   "line": "From jungle clearings hardly wider than their rotors the 'Junglies' of 848 Naval Air Squadron carried marines, rice and wounded men over Borneo in 1965 and 1966.",
+   "basis": "documented",
+   "known": "Wessex HU.5 XS483, letter E, 848 Naval Air Squadron, detached from the commando carrier HMS Albion; photographed in 1966 on an improvised landing pad in the Borneo jungle with Royal Marines (National Maritime Museum). Shape and size are those of the aircraft in the reference picture, the same mark in later rescue colours of blue and red. Colour photographs are rare: overall olive drab follows a witness who speaks of jungle green; code E with ship letter A for Albion is recorded for this aircraft; place and size of the letters and the window gun are assumed.",
+   "sources": [
+    "National Maritime Museum, rmgc-object-1067065: Royal Marine Commandos in Borneo, 1966 (XS483)",
+    "helis.com: 848 Squadron",
+    "Wessex HU.5 at the Fleet Air Arm Museum, Yeovilton",
+    "Wikipedia: Westland Wessex"
+   ],
+   "machine": {
+    "type": "Twin-turbine commando transport helicopter, Westland Wessex HU.5",
+    "size_m": [
+     20.07,
+     17.07,
+     4.83
+    ],
+    "shape": [
+     "High, deep, bulbous nose holding two coupled Gnome turbines; wide air intake with wire mesh in its front",
+     "One big round exhaust pipe on each side of the nose, just below the cockpit, bent outwards and burnt brown",
+     "Cockpit set high above and behind the nose like a rider on a horse: two large front panes, bulged sliding side windows, steps and handles up the side",
+     "Box-shaped cabin under the rotor: large sliding door on the right side, open; two rectangular windows on the left",
+     "Four-bladed main rotor, 17.07 m across, on a thick open hub with rods and dampers; blades droop at rest",
+     "Smooth back sloping down from the rotor head to a narrow tail; whole body 14.7 m long",
+     "Tail pylon swept upwards and back, hinged to fold; four-bladed tail rotor on its left side, small tailplane",
+     "Fixed undercarriage: two main wheels on V-shaped struts far forward beside the cabin, small tail wheel on a long leg far aft",
+     "Electric hoist above the right door; cargo hook with a rope net of rice sacks below, optional"
+    ],
+    "colours": [
+     "olive drab all over #4a4c36, faded to grey-green on top",
+     "rotor blades dark grey #3a3c3d with yellow tips #c9a23a",
+     "exhaust pipes heat-brown #7a6552, black soot fans behind them",
+     "cabin inside grey-green #7d8a78",
+     "red-brown mud #8c5a3c on wheels and belly"
+    ],
+    "marks": [
+     "ROYAL NAVY in white capitals 30 cm high on both sides of the tail, small white XS483 below",
+     "white letter E, 60 cm, on the nose and behind the cabin",
+     "white letter A on the fin",
+     "roundel blue-white-red, 45 cm, on the body behind the door",
+     "yellow DANGER with arrow at the tail rotor"
+    ],
+    "weapons": [
+     "one 7.62 mm general purpose machine gun with belt box on a swinging arm in the right door",
+     "one more in the left rear window"
+    ],
+    "condition": "Hard worked: oil film on the nose, paint worn to metal at door sill and steps, leaves on the wheels",
+    "crew": "two pilots in light grey helmets with dark visors, aircrewman in jungle green at the door gun, two marines with green berets sitting in the door",
+    "base": "Westland Wessex HU.5 (Sikorsky S-58 family)"
+   }
+  },
+  "DD": {
+   "name": "Tribal-class Destroyer",
+   "year": 1938,
+   "line": "'The Navy's here!' With that shout sailors of HMS Cossack freed 299 prisoners from the Altmark in 1940. The Tribals were the proudest destroyers of their day.",
+   "basis": "documented",
+   "known": "HMS Cossack as new in 1938, leaving for the Mediterranean, exactly as in the reference picture: Mediterranean light grey, pennant number L03 in black, full first armament of eight 4.7-inch guns. For the Altmark affair in Norway in February 1940 she was dark grey. Funnel bands are copied from the black-and-white photograph (a broad dark top and a narrow dark band below); their colour is taken as black.",
+   "sources": [
+    "Official photograph of HMS Cossack, 1938 (reference picture)",
+    "M. Brice, The Tribals",
+    "P. Hodges, Tribal Class Destroyers (1971)",
+    "Wikipedia: HMS Cossack (F03)"
+   ],
+   "machine": {
+    "type": "Tribal-class fleet destroyer",
+    "size_m": [
+     114.9,
+     11.1,
+     3.4
+    ],
+    "shape": [
+     "Elegant raked and flared bow, one anchor each side, long high forecastle reaching back behind the bridge, two rows of round scuttles",
+     "Guns A and B: twin 4.7-inch in open-backed shields, B one deck higher on a round-fronted platform",
+     "Tall narrow bridge block with wheelhouse windows and open top, above it a small gun director and behind it a separate rangefinder tower",
+     "Tripod foremast with crow's nest, yards, long thin topmast and wireless aerials to the mainmast",
+     "Two raked funnels well apart: the front one thick and oval with a sloping cap, the rear one thinner",
+     "Two whalers and two motor boats in davits beside the front funnel",
+     "Two quadruple half-inch machine guns on platforms between the funnels",
+     "One quadruple 21-inch torpedo tube mount on the centreline behind the rear funnel",
+     "After deckhouse with searchlight, one four-barrelled pom-pom gun and a short light tripod mainmast with one yard",
+     "Guns X and Y: two more twin mounts aft, X one deck higher than Y",
+     "Low quarterdeck with rounded stern, one depth-charge rail and two throwers, ensign staff"
+    ],
+    "colours": [
+     "hull, superstructure and guns light grey #a9afb0",
+     "caps of both funnels black #232323; on the front funnel, below a light gap, one more black band about 1 m deep",
+     "boot topping black #232323, below water dull red #6e2f2a",
+     "steel decks dark grey #55585a",
+     "forecastle and gun decks brown linoleum #6b4a36 with thin brass strips",
+     "canvas dodgers and gun-barrel covers off-white #cfcabb",
+     "motor boats with varnished cabins #8a5a30"
+    ],
+    "marks": [
+     "pennant number L03 in black figures 1.8 m high on each side below the bridge, smaller on the stern",
+     "White ensign at the stern",
+     "name COSSACK in raised brass letters on both quarters"
+    ],
+    "weapons": [
+     "eight 4.7-inch (120 mm) quick-firing guns in four twin mounts",
+     "one quadruple 2-pounder pom-pom",
+     "two quadruple half-inch machine guns",
+     "four 21-inch torpedo tubes",
+     "depth charges"
+    ],
+    "condition": "Brand new peacetime paint, decks scrubbed, faint brown stains below the hawse pipes",
+    "crew": "sailors in white tropical uniforms #d9d5c8 lined up on the forecastle, officers on the bridge",
+    "base": "British Tribal class destroyer"
+   }
+  },
+  "CR": {
+   "name": "HMS Ark Royal",
+   "year": 1941,
+   "line": "In a gale in May 1941 fifteen fabric-covered Swordfish from Ark Royal crippled the rudder of the Bismarck. Enemy radio had already claimed the carrier sunk many times.",
+   "basis": "documented",
+   "known": "HMS Ark Royal (91) with Force H on 26 May 1941. Form from the reference picture of about 1939 and from plans. Paint in 1941 is disputed between dark Home Fleet grey and light grey, no colour photograph is known; a weathered middle grey is used. Flight deck shade and lines are reconstructed from black-and-white photographs. The aircraft are reduced to one common Swordfish scheme of 1941.",
+   "sources": [
+    "US Navy photograph h79167, about 1939 (reference picture)",
+    "M. Rossiter, Ark Royal",
+    "Wikipedia: HMS Ark Royal (91)",
+    "Fairey Swordfish, Fleet Air Arm Museum"
+   ],
+   "machine": {
+    "type": "Fleet aircraft carrier with armoured hull and two hangars one above the other",
+    "size_m": [
+     243.8,
+     28.9,
+     8.5
+    ],
+    "shape": [
+     "High closed bow plated right up to the flight deck, sharp raked stem, anchors halfway up",
+     "Flight deck 244 m long and 29 m wide, about 20 m above the water, its front edge rounded down, two parallel catapult tracks at the bow",
+     "Very tall slab sides: long rows of round scuttles, oblong openings of boat bays with motor boats inside, narrow galleries and nets along the deck edge",
+     "Eight twin 4.5-inch guns with rounded shields on half-round platforms just below the deck edge, two pairs forward and two pairs aft",
+     "Small narrow island on the right side a little ahead of the middle: bridge decks with glass, gun directors, one stout upright funnel with a slanting cap, pole mast with a lantern-shaped radio beacon on top",
+     "Eight-barrelled pom-poms on the starboard side of the flight deck, two before and two behind the island",
+     "Three narrow lifts; aft eight arrester wires across the deck, a hinged crash barrier in the middle, folding wind screens",
+     "Thin lattice wireless masts along both edges, swung down flat outwards while aircraft fly",
+     "Long flight-deck overhang at the stern, rounded down, carried on struts above an open quarterdeck; three propellers below",
+     "On deck aft: nine Swordfish torpedo planes ranged in threes, biplanes of 13.9 m span and 10.9 m length, fixed wheels, round nine-cylinder engine, three open seats, one 18-inch (45 cm) torpedo, 4.95 m long, under the body; one or two with wings folded back"
+    ],
+    "colours": [
+     "hull and island weathered middle grey #757c7e",
+     "flight deck dark grey #4a4d4e with paler tyre tracks",
+     "boot topping black #232323, below water dull red #6e2f2a",
+     "Swordfish above dark sea grey #4a5257 and slate green #5a604f, sides and below pale grey-green #a9b3a5",
+     "torpedoes bare steel #8d9092 with dark heads"
+    ],
+    "marks": [
+     "white broken centre line and white edge lines on the flight deck",
+     "White ensign on the island mast",
+     "no deck letters in 1941 (AR before the war)",
+     "Swordfish: roundels with yellow ring on the body, blue-red on the upper wings, red-white-blue on the fin"
+    ],
+    "weapons": [
+     "sixteen 4.5-inch guns in eight twin mounts",
+     "four eight-barrelled 2-pounder pom-poms as completed (some lists give six in 1941)",
+     "eight quadruple half-inch machine guns",
+     "about fifty aircraft: Swordfish and Fulmars"
+    ],
+    "condition": "Eighteen months of war without rest: rust runs below scuttles and hawse pipes, salt, worn deck",
+    "crew": "deck parties in blue overalls and coloured caps, a batsman with two paddles aft",
+    "base": "HMS Ark Royal (1937)"
+   }
+  },
+  "FI": {
+   "name": "Spitfire",
+   "year": 1940,
+   "line": "Spitfire X4590 of 609 Squadron helped to shoot down the squadron's hundredth enemy in October 1940, a first for any Spitfire squadron. She still exists.",
+   "basis": "documented",
+   "known": "Supermarine Spitfire Mk IA X4590, letters PR-F, No. 609 (West Riding) Squadron, Middle Wallop, 21 October 1940; the aircraft is preserved in the Royal Air Force Museum. Paint and markings by the orders in force that autumn: black spinner, no light band at the tail (that came in November). The reference picture shows MH434, a Mk IX of 1943 with four-bladed propeller, two square radiators and grey-green paint: only the wing outline may be taken from it.",
+   "sources": [
+    "Spitfire X4590, Royal Air Force Museum",
+    "F. H. Ziegler, The Story of 609 Squadron: Under the White Rose",
+    "E. B. Morgan and E. Shacklady, Spitfire: The History"
+   ],
+   "machine": {
+    "type": "Single-seat fighter, Supermarine Spitfire Mk IA",
+    "size_m": [
+     9.12,
+     11.23,
+     3.48
+    ],
+    "shape": [
+     "Pointed smooth spinner with three-bladed metal propeller, 3.28 m across",
+     "Long slim nose over the Merlin III engine, three short twin exhaust stubs on each side, small air scoop below",
+     "Elliptical wings, very thin, rounded tips, slightly raised, smooth curved fillet to the body; four gun openings in the front edge of each wing covered with red patches",
+     "Under the wings: one flat oblong radiator box right of the body and one small half-round oil cooler left of it, not alike",
+     "Small cockpit in the middle with a blown sliding hood, thick flat armoured glass in front, round mirror on top, little entry door on the left",
+     "Aerial mast on the back behind the cockpit; two hair-thin wires from the body to the tips of the tailplane",
+     "Body tapering evenly to the tail; small rounded fin and rudder, elliptical tailplane",
+     "Narrow undercarriage folding outwards into the wings, small fixed tail wheel"
+    ],
+    "colours": [
+     "upper sides Dark Earth #6b5339 and Dark Green #3e4634 in large curved bands with firm edges",
+     "undersides duck-egg green (Sky) #b9c3a3",
+     "spinner and propeller blades black #1f1f20, blade tips yellow #c9a23a",
+     "red doped patches over the gun openings #9c2f2a",
+     "code letters medium sea grey #8f969a"
+    ],
+    "marks": [
+     "Letters PR and F, 60 cm high, on both sides of the body roundel",
+     "Body roundel 89 cm: yellow, blue, white, red from outside in; upper wings large roundels blue and red only; below the wings blue-white-red",
+     "Fin: three equal upright stripes red, white, blue, red in front, 61 cm wide and 69 cm high",
+     "Serial X4590 in small black figures in front of the tail",
+     "blue #27365f, red #8c2f28"
+    ],
+    "weapons": [
+     "eight .303-inch Browning machine guns in the wings, 300 rounds each"
+    ],
+    "condition": "Two weeks of daily flying: black smoke stains behind the guns under the wings, exhaust streaks, paint worn at the left wing root where the pilot climbs in",
+    "crew": "pilot in brown leather helmet, oxygen mask, yellow life jacket #c4982f over a blue uniform",
+    "base": "Supermarine Spitfire Mk I"
+   }
+  },
+  "BM": {
+   "name": "Avro Lancaster",
+   "year": 1944,
+   "line": "Lancaster ED888 flew 140 raids, more than any other. Of the 125,000 men who flew with Bomber Command 55,573 did not come home.",
+   "basis": "documented",
+   "known": "Avro Lancaster III ED888, letters PM-M with a small raised 2 ('Mike Squared'), No. 103 Squadron, Elsham Wolds in Lincolnshire, November 1944. Recorded: 140 operations between May 1943 and December 1944 with Nos. 103 and 576 Squadrons, the squadron's joke of 'awarding' the aircraft the Distinguished Flying Cross after her fiftieth raid, and photographs of Group Captain Sheen, the station commander, painting the Distinguished Service Order on the nose after 125 raids (a bar to the DFC followed on 1 January 1945, too late for this model). The arrangement of the bomb symbols, ten to a row, and the place of the ribbons are reconstructed from other long-lived Lancasters. The reference picture shows the preserved PA474 in the markings of another squadron.",
+   "sources": [
+    "N. Franks, Ton-Up Lancs",
+    "Wikipedia: RAF Elsham Wolds (record of ED888)",
+    "Lancaster R5868, Royal Air Force Museum; PA474, Battle of Britain Memorial Flight (reference picture)"
+   ],
+   "machine": {
+    "type": "Four-engined night bomber, Avro Lancaster B.III",
+    "size_m": [
+     21.1,
+     31.1,
+     6.25
+    ],
+    "shape": [
+     "Clear round blister of the bomb aimer under the nose, above it the front turret: framed clear dome with two machine guns",
+     "High cockpit with a long framed glass roof, pilot on the left, behind it a small clear dome for star sights",
+     "Long, deep, straight-sided body; flat belly with bomb doors 10 m long",
+     "Wings across the middle of the body: level centre part, outer parts tapered and raised, rounded tips",
+     "Four Merlin engines in slim cowlings on the front edge, each with a square radiator mouth below the propeller, exhausts under long flame-hiding covers; three-bladed propellers with broad blades; the inner cowlings are longer and hold the main wheels",
+     "Upper turret behind the wings: low clear dome with two guns in a smooth collar",
+     "Drop-shaped radar blister 2.4 m long under the rear body",
+     "Straight tailplane with two large oval fins at its ends",
+     "Tail turret with four machine guns, its middle pane removed for a clear view",
+     "Two big single main wheels on stout forked legs, small fixed tail wheel"
+    ],
+    "colours": [
+     "upper sides Dark Earth #6b5339 and Dark Green #3e4634 in large curved bands",
+     "belly, sides and fins dull black #1e1f20, chalky and patched",
+     "letters and serial dull red #8a2f2a",
+     "grey-brown exhaust streaks over the wings #7c756a",
+     "propeller tips yellow #c9a23a"
+    ],
+    "marks": [
+     "Letters PM and M with raised 2, 120 cm high, on either side of the body roundel",
+     "Body roundel 137 cm with narrow white and thin yellow ring (type C1); upper wings large blue and red roundels; none below",
+     "Fins: red, narrow white, blue",
+     "Serial ED888 in small dull red figures in front of the tail",
+     "Left side of the nose below the cockpit: neat rows of ten small yellow bombs #c9a23a, thirteen rows full, the next begun; in front of them two painted medal ribbons, each about 30 x 12 cm: Distinguished Flying Cross, white with slanting violet stripes #5c4a73, and Distinguished Service Order, crimson #8a2436 with narrow dark blue edges"
+    ],
+    "weapons": [
+     "eight .303-inch Browning machine guns in nose, upper and tail turrets",
+     "usual load one 4,000-pound thin-cased bomb, a dark green drum, with a dozen containers of fire bombs"
+    ],
+    "condition": "A veteran: black paint worn to metal along the leading edges, patches of newer paint, soot, oil on the wheels",
+    "crew": "seven men: heads of pilot and engineer in the cockpit, gunners in the turrets, brown leather helmets, yellow life jackets",
+    "base": "Avro Lancaster B.III"
+   }
+  }
+ }
+}

@@ -1,0 +1,1941 @@
+{
+ "civ": "QING",
+ "style": {
+  "colours": [
+   "indigo cotton #34496a, washed out #5f7690",
+   "stone blue of the court (shiqing) #262f42",
+   "bright yellow #dba520",
+   "red cotton #a3362b and red horsehair #a62c22",
+   "vermilion lacquer #b5382a",
+   "unbleached cotton #d8ccb0",
+   "tung-oiled timber #7a4f2e, lime-white ship's bottom #d6d0bf, mat sails #7c5634",
+   "brass #b18f45, white copper #b9bab2",
+   "blue-grey of the Republic's winter uniforms #5f6b78, yellow khaki of its summer uniforms #958a5c",
+   "aircraft green #4a5138 over light grey #b3b8b3"
+  ],
+  "emblems": [
+   "Dragon flag: yellow, blue five-clawed dragon facing a red pearl; triangular 1862-88, rectangular 1889-1912",
+   "Eight Banners: plain yellow, white, red, blue; bordered yellow, white and blue with red edge, bordered red with white edge",
+   "Cloth discs on soldiers' jackets with one black sign: 塘 (relay post), 勇 (brave)",
+   "Tiger face with fangs on rattan shields",
+   "State badge of the Republic 1928-49: white sun with twelve rays on blue, a blue ring left free round the rays; on caps, helmets, wings",
+   "Forces of the People's Republic: red star with yellow edge and yellow 八一"
+  ],
+  "faces": "Before 1912 the front and sides of every man's head are shaved (stubble in the field) and the black hair #1c1917 is plaited to a queue whose size dates him: about 1685 a palm-sized patch at the back of the crown and a cord-thin queue, in the 18th century the back of the crown and a slim queue to the waist, from about 1840 the whole back half of the head and a thick queue, wound round head or neck for work. Beards rare under forty, moustaches thin. After 1912 cropped hair, clean-shaven. Northern Han taller, skin #c39066 to #b5815a; Hunan, Guangdong and boat people wiry and browner #a9744c; Manchu, Mongol and Evenki riders weather-tanned #b98259, many with broad cheekbones. Eyes dark brown #3a2a1e, every face an individual of natural proportions.",
+  "ground": {
+   "default": "dry",
+   "MM": "grass",
+   "PS": "grass",
+   "BO": "grass",
+   "CA": "sea",
+   "FR": "sea",
+   "PR": "sea",
+   "M1": "mud",
+   "LI": "stone",
+   "CV": "grass",
+   "CU": "grass",
+   "FC": "sand",
+   "IR": "sea",
+   "IN": "snow",
+   "AT": "stone",
+   "TK": "stone",
+   "AR": "red",
+   "BB": "sea",
+   "SU": "river",
+   "BI": "air",
+   "MG": "stone",
+   "SO": "jungle",
+   "HE": "air",
+   "DD": "sea",
+   "CR": "sea",
+   "FI": "air",
+   "BM": "air",
+   "RA": "grass"
+  },
+  "patterns": "Plain cotton with sewn-on borders 3 to 5 cm wide; cloth-knot buttons, five down the front or along the right side; padded silk with rows of round studs 5 cm apart; cloud-scroll appliques at shoulders and slits; court borders of clouds, waves and coiled pythons. Qing sabres hang by two cords at the left hip, hilt to the rear, edge down, tip forward and a little raised. Lettering in brush-written regular characters, columns from right to left, single lines on ships and sign boards before 1949 also from right to left.",
+  "avoid": "No Ming or Japanese armour shapes, no film-style kung-fu costume, no pointed straw hat on every head, no caricatured faces, no queue after 1912, no unshaved hairline before it, no thick 19th-century queue before 1800. No Qing sabre worn edge up like a Japanese katana. Ship's shrines, paper charms, trigrams, Buddhist and Daoist images stay out of sight. The white sun only as state badge with its free blue ring, never the party form whose rays touch the rim. No dragons on the cannon of 1676. No shark mouths before late 1941. No naval ensign of 1992 on ships of 1964 and 1975."
+ },
+ "units": {
+  "SC": {
+   "name": "Tang Bing Courier",
+   "year": 1793,
+   "line": "A locked bamboo box on his back, bells along its edge: the jingling tells the next relay post that the mail is coming before he is in sight.",
+   "basis": "texts",
+   "known": "Soldiers of the tang (relay posts) carried the state's letters in stages. Aeneas Anderson, 1793, describes the box exactly: square bamboo basket with cane hoops, locked, strapped to the courier's shoulders, small bells along the bottom that announce the post. The man he saw rode with five horsemen; ours carries it on foot over the short stretch between two posts, which is our choice. Jacket with roundel, back flag, leggings and the way the sabre hangs follow Alexander's soldier of the same year and the regulation drawing. Guessed: the sign on the roundel, yellow lid cloth, sandals, lantern.",
+   "sources": [
+    "William Alexander, The Costume of China (London 1805), drawn from life in 1793, plate 'A soldier in his common dress'",
+    "Aeneas Anderson, A Narrative of the British Embassy to China (1795), passage on the post",
+    "Huangchao liqi tushi (palace regulations with drawings, 1759), vol. 15: soldier's sabre",
+    "Philip M. W. Tom, Some Notable Sabers of the Qing Dynasty at The Metropolitan Museum of Art (Met Museum Journal 36, 2001): how the sabre hangs and is drawn"
+   ],
+   "figures": [
+    {
+     "role": "foot courier of a relay post",
+     "people": "Han Chinese of Zhili, Green Standard Army",
+     "sex": "m",
+     "age": 24,
+     "build": "wiry",
+     "skin": "#b07d55",
+     "face": "lean, sharp cheekbones, lips parted from running",
+     "hair": "front and sides of the head shaved, slim black queue #1c1917 from the back of the crown to the waist, its end tucked into the belt",
+     "beard": "none",
+     "head": "Soldier's summer hat: low cone of split bamboo #cdb37a, 32 cm wide, 13 cm high, rim bound in black cotton, red cord knot on top and a thick fall of red-dyed horsehair #a62c22 from the top to the rim, dark blue chin tape",
+     "upper": [
+      "White cotton shirt #d8ccb0, narrow sleeves rolled above the elbow, closed at the right side with cloth knots",
+      "Short over-jacket of black-blue cotton #262b38, hip long, wide sleeves to the elbow, opening down the middle with five cloth-knot buttons; neck band, front edges, sleeve ends and hem bordered 4 cm wide in rose-red cotton #b4564f",
+      "On chest and back a yellow cotton disc #d3a63a, 20 cm wide, with the brushed black sign 塘 (tang, relay post)"
+     ],
+     "lower": [
+      "Loose white cotton trousers #d9cfb8 to the calf",
+      "Sky-blue cotton leggings #7f9fb8 from below the knee to the ankle, red garter tape #a3362b below the knee, white tape at the ankle"
+     ],
+     "feet": "Bare feet in straw sandals #b79a5c with four cord loops, soles worn thin",
+     "gear": [
+      "Despatch box high on the back: square basket of split bamboo 32 x 24 x 38 cm, brown with tung oil #7a4a2a, three cane hoops, hinged lid with a finger-long iron padlock, two padded blue straps; yellow cotton cloth #dba520 over the lid tied crosswise; ten brass bells #b18f45, 3 cm, along the lower edge",
+      "Triangular flag of green silk #4f7a4a, 45 cm at the staff and 65 cm long, gold-painted cloud scrolls; 1 m bamboo staff stuck behind the left shoulder strap, gilt leaf point, red horsehair tuft, rose silk ribbon",
+      "Red-lacquered wooden order tablet #a3362b, 12 x 8 cm, with black writing, on a cord at the right hip: his pass for food at every post",
+      "Cylinder lantern of oiled paper #d9c48f, 25 cm, black sign 塘, hooked unlit to the box",
+      "Belt of black cotton #26231f wound twice over the jacket; on it a drinking gourd #b9955a on a blue cord"
+     ],
+     "weapon": "Soldier's sabre (yaodao): slightly curved single-edged blade 70 cm, 85 cm over all, brass disc guard and fittings, grip bound with blue cord, black lacquered scabbard #1f1c1a hung by two cords on the left hip, hilt to the rear, edge down, tip forward",
+     "other": [],
+     "fights": "Turns the box out of reach; the left hand pushes the scabbard tip back so that the hilt swings forward, the blade comes out edge upwards and cuts down in the same move; then he runs on",
+     "moves": "sword",
+     "condition": "Yellow road dust #b59a6b to the knees, sweat-dark collar, shoulders sun-faded, box polished by many backs"
+    }
+   ]
+  },
+  "MM": {
+   "name": "Green Standard Musketeer",
+   "year": 1793,
+   "line": "Drawn from life on the island of Zhoushan in 1793: a garrison soldier in a wide studded coat, his matchlock propped for the shot by its own long iron fork.",
+   "basis": "documented",
+   "known": "Every garment follows Alexander's plate 'A soldier of Chu-san, armed with a matchlock gun', read from an enlargement. The gun is the soldiers' matchlock of 1759: iron barrel, two iron bands, red-lacquered stock for the provincial troops. The regulations give 195 cm and a fork of 32 cm; in the print the gun measures about 160 cm and the prongs about 55 cm, and we follow the print. Guessed: whether the beast on the badge is a dragon or a bird, what the studs are made of, the powder horn.",
+   "sources": [
+    "William Alexander, The Costume of China (London 1805), drawn from life in 1793, plate 'A soldier of Chu-san'",
+    "Huangchao liqi tushi (palace regulations with drawings, 1759), vol. 16: soldiers' matchlock (bingding niaoqiang)"
+   ],
+   "figures": [
+    {
+     "role": "matchlock man of the Dinghai garrison",
+     "people": "Han Chinese of Zhejiang",
+     "sex": "m",
+     "age": 38,
+     "build": "heavy",
+     "skin": "#c39066",
+     "face": "broad, calm, weathered",
+     "hair": "head shaved but for the back of the crown, slim black queue #1c1917 down the back",
+     "beard": "thin moustache turned down at the corners",
+     "head": "Round summer hat 32 cm wide, shaped like an upturned bowl: pale yellow straw #dcc072 almost hidden under brown-red horsehair #7a4f2c, which falls from a small dark top knot over the crown and 2 cm beyond the rim; in front the hair is parted and shows a wedge of the straw",
+     "upper": [
+      "Pale blue shirt collar #b9cbd8 standing 3 cm out of the neck opening",
+      "Rose-pink cotton gown #cf8b96 as under-layer, to mid-calf, side slits, narrow yellow-brown hem tape #b98a45, its sleeves showing 10 cm at the wrists",
+      "Very wide slate-blue cotton coat #42566d to just above the knee, bell-shaped sleeves to the forearm, closed down the middle with yellow cord loops; neck, front, hem and sleeve ends bordered 6 cm in brown #6b452b, the border edged with thin yellow cord #d8b24a and a close row of round dark studs #2b2624, 1.5 cm",
+      "The same brown band with cord and studs loops like a cloud over each shoulder and down the upper arm, grey-green #a8b89a inside the loop",
+      "Round chest badge 26 cm, framed by the dark studs: pale yellow ring #e4dcae, light grey-blue ground #a9bccb, golden-yellow beast #cfa23e; two narrow buff straps #c99f6b cross over its upper half"
+     ],
+     "lower": [
+      "Dark blue trousers and leggings #232c3f, a lighter blue quilted patch #4c79a8 on each shin",
+      "Grey-white quilted cuffs #cfcac0 over the ankles, stitched in upright ribs"
+     ],
+     "feet": "Dark blue cloth shoes #33475f with white, slightly raised toe caps #ddd8ca and white felt soles #e6dfce, 3 cm thick",
+     "gear": [
+      "Embroidered pouch of yellow-green cloth #a9a04e with flap at the right hip for balls and priming",
+      "Curved black ox-horn powder flask with wooden stopper on a cord",
+      "Spare coil of hemp slow match #b8a67c at the belt",
+      "At the left side a small round dark blue purse #2f4a68 and a long yellow tassel cord #d8b24a"
+     ],
+     "weapon": "Soldiers' matchlock 160 cm long: plain round iron barrel held by two iron bands, slender red-lacquered stock #7d3329 with a thin, down-curved butt in a black cap, long thin curved trigger, black iron serpentine with glowing match; below the muzzle a hinged iron fork of two slender 55 cm prongs, folded up it stands 40 cm beyond the muzzle like two horns",
+     "other": [
+      "Sabre 85 cm in a flat purple-brown scabbard #5a3a44 with a pale band and black chape at the left hip; as in the print the tip points back and down, because his left hand rests on it (the usual way is hilt to the rear)"
+     ],
+     "fights": "Goes down on one knee, sets the fork on the ground, fires with the butt at the cheek, not the shoulder; draws the sabre when they come close",
+     "moves": "musket",
+     "condition": "Garrison clean, colours faded at the shoulders, match soot on the right fingers, shoes grey with dust"
+    }
+   ]
+  },
+  "PS": {
+   "name": "Tiger Man",
+   "year": 1793,
+   "line": "Painted stripes, ears and a snarling shield: the rattan-shield men rolled in low under the cavalry to frighten the horses and cut at their legs.",
+   "basis": "documented",
+   "known": "Suit, hood and shield from Alexander's 'Tiger of War' (1793) and the regulations of 1759: leather tiger-head cap with neck and ear flaps, striped yellow jacket, trousers and boots, white 'paws' at the sleeve ends; shield 83 cm, sabre 90 cm, and to every two shields one long glaive (tiaodao, 244 cm). So the second man carries the glaive, not a gun. Guessed: that the glaive men wore the same suit; the exact stripes.",
+   "sources": [
+    "William Alexander, The Costume of China (London 1805), drawn from life in 1793, plate 'A Chinese soldier of infantry, or tiger of war'",
+    "British Museum 1865,0520.1237 (Alexander's watercolour)",
+    "Huangchao liqi tushi (palace regulations with drawings, 1759), vol. 13 (tiger cap, tiger suit) and vol. 15 (rattan shield, shield-corps sabre and glaive)"
+   ],
+   "picture": {
+    "file": "File:A CHINESE SOLDIER OF INFANTRY.jpg",
+    "licence": "public domain",
+    "author": "William Alexander (1767-1816)",
+    "why": "The Tiger Man himself, drawn from life in 1793, 2207 x 3124 px; the present picture is a modern Korean show"
+   },
+   "figures": [
+    {
+     "role": "shield man",
+     "people": "Han Chinese of the Chinese Banners (Hanjun), family from Fujian",
+     "sex": "m",
+     "age": 24,
+     "build": "wiry",
+     "skin": "#b07d55",
+     "face": "fierce, eyes wide, jaw set",
+     "hair": "head shaved but for the back of the crown, slim queue coiled under the hood",
+     "beard": "thin black moustache and chin tuft",
+     "head": "Close hood of soft leather covered with yellow cotton #d6a63c, shaped as a tiger's head: two stuffed upright ears 6 cm high lined in white, red-brown stripes #a04f22, white brows painted above the forehead, flaps over ears and neck tied under the chin; the man's face stays open",
+     "upper": [
+      "Close-fitting yellow cotton jacket #d6a63c to the waist, five cloth-knot buttons down the front, hand-painted with wavy red-brown tiger stripes #a04f22 up to 3 cm wide",
+      "Sleeve ends of white cloth #e4dcc8 reaching over the back of the hand, cut as paws with painted black claws"
+     ],
+     "lower": [
+      "Trousers of the same yellow cotton #d6a63c with red-brown stripes #a04f22, close at the calf"
+     ],
+     "feet": "Light blue cloth shoes #7fa6c0 with white toe caps #e8e2d2 and white felt soles, bare ankles",
+     "gear": [
+      "Blue cotton purse #4f7fa8 and a white sweat cloth at the right of the belt",
+      "Curved red scabbard #a3362b, empty, hung by two cords at the left hip"
+     ],
+     "weapon": "Shield-corps sabre: 90 cm over all, blade 70 x 3.2 cm, slightly curved, thin round guard, 18 cm grip lacquered vermilion #b5382a and bound with wire, blue tassel",
+     "other": [
+      "Round shield of coiled rattan #b98a4a, 83 cm wide, bowl 25 cm deep, rim lacquered red: painted tiger face with round red-rimmed eyes, white fangs, green-blue cloud curls #4f7d6e, black sign 王 (king) on the brow, red tassel at the centre; behind it a cane ring for the forearm and a hand bar"
+     ],
+     "fights": "Crouches wholly behind the shield, rolls forward over the shoulder, springs up with a flat cut at knee height",
+     "moves": "sword_shield",
+     "condition": "Suit washed thin at knees and elbows, paint of the shield scratched, grass stains"
+    },
+    {
+     "role": "glaive man of the same battalion",
+     "people": "Han Chinese of the Chinese Banners (Hanjun)",
+     "sex": "m",
+     "age": 33,
+     "build": "strong",
+     "skin": "#c39066",
+     "face": "square, scarred eyebrow",
+     "hair": "front and sides shaved, slim black queue wound twice round the head",
+     "beard": "short moustache",
+     "head": "Tiger hood of yellow cotton #cf9b33 thrown back on the shoulders like a pelt, ears showing; round the brow a red cotton cloth #a3362b",
+     "upper": [
+      "Yellow cotton jacket #cf9b33 to the waist, sleeves rolled to the elbow, hand-painted with wavy red-brown tiger stripes #a04f22 up to 3 cm wide",
+      "Broad black cotton sash #26231f wound three times"
+     ],
+     "lower": [
+      "Yellow trousers #cf9b33 with red-brown stripes #a04f22, tucked into the boots"
+     ],
+     "feet": "Yellow cloth boots #cf9b33 painted with the same stripes, white felt soles #e6dfce",
+     "gear": [
+      "Red cloth-covered waist tablet with his name",
+      "Short knife in a black sheath at the back"
+     ],
+     "weapon": "Shield-corps glaive (tiaodao): 244 cm; blade 70 x 4.8 cm with the point swept up, vermilion shaft #b5382a 160 cm, iron butt spike 13 cm",
+     "other": [],
+     "fights": "Strikes over the shield man's back: long thrust, then hooks upwards with the turned point",
+     "moves": "pike",
+     "condition": "Sun-bleached suit, one knee patched with unstriped yellow cloth, shaft dark where the hands hold it"
+    }
+   ]
+  },
+  "BO": {
+   "name": "Shenwei Cannon",
+   "year": 1685,
+   "line": "'General of Divine Might, Without Equal', cast in Beijing in 1676. Eight like it shelled the Russian fort Albazin in 1685; one was dug up at Qiqihar in 1975.",
+   "basis": "documented",
+   "known": "One gun survives (Heilongjiang Provincial Museum): bronze, 2.48 m, bore 110 mm, about a ton. The regulations of 1759 add: no ornament, five raised bands, a three-wheeled cart with cross-beam, shafts 3.90 m, wheels of 18 spokes, iron rings for hauling. So there are no dragons on this gun; its beauty is the plain bronze. The men wear the small hair patch and thin queue of the early dynasty. Guessed: colour of the wood, diameter and place of the wheels, tools, clothes of the crew. The present picture shows a Korean gun of another type.",
+   "sources": [
+    "Huangchao liqi tushi (palace regulations with drawings, 1759), vol. 16: Shenwei wudi da jiangjun pao",
+    "Heilongjiang Provincial Museum, gun found at Qiqihar 1975",
+    "Wikipedia: Divine Invincible Great General Cannon"
+   ],
+   "machine": {
+    "type": "Bronze siege gun cast 1676 under Ferdinand Verbiest S.J.",
+    "size_m": [
+     4.2,
+     1.6,
+     1.35
+    ],
+    "shape": [
+     "Muzzle with a thick ring, on top a small bronze bead as foresight (called 'the star')",
+     "Plain barrel 2.48 m, about 27 cm thick in front swelling to 35 cm at the breech, five raised bands at even distances",
+     "Two cylindrical trunnions just behind the middle, lying in iron-lined notches of a heavy cross-beam",
+     "Breech: small rectangular vent pan, notched rear sight ('the dipper'), rounded end like an upturned bowl with a ball knob",
+     "Raised inscription behind the vent: one column of Chinese, one of Manchu",
+     "Cart: two square shafts 3.90 m long on both sides of the barrel, joined by three cross pieces; under the cross-beam the axle with two big wheels 1.05 m, 18 spokes, iron tyres with nail heads",
+     "Third wheel 0.70 m, 18 spokes, turning between the shafts behind the breech",
+     "Iron rings along the shafts with hemp drag ropes, two wooden wedges under the breech",
+     "On the ground: 3 m rammer with sheepskin sponge, copper powder ladle, water tub, eight iron balls 10 cm, powder kegs under an oiled cloth"
+    ],
+    "colours": [
+     "bronze, brown and polished by hands #7a6236, green in the corners #5d7160",
+     "cart of oiled elm #6f4a2c, ends of shafts and hubs vermilion #a83a2a",
+     "ironwork #3a3835",
+     "ropes #b09a6c"
+    ],
+    "marks": [
+     "Cast in the breech: 神威無敵大將軍 (the name) and 大清康熙十五年三月二日造 (made on the 2nd day of the 3rd month, Kangxi 15), the same in Manchu script"
+    ],
+    "weapons": [
+     "Smooth-bore muzzle-loader, 110 mm, iron ball of about 4 kg"
+    ],
+    "condition": "Soot round vent and muzzle, bronze scratched by two years on river boats and carts, clay on the wheels",
+    "crew": "gunner and rammer",
+    "base": ""
+   },
+   "figures": [
+    {
+     "role": "master gunner",
+     "people": "Han Chinese of the Chinese Banners (Hanjun), Bordered White",
+     "sex": "m",
+     "age": 41,
+     "build": "average",
+     "skin": "#c39066",
+     "face": "narrow, squinting along the barrel, burnt eyebrow",
+     "hair": "head shaved but for a palm-sized patch at the back of the crown, cord-thin black queue #1c1917 to the belt",
+     "beard": "grey-black moustache",
+     "head": "Summer hat of woven split bamboo #cdb37a, cone 30 cm wide, knot of red cord on top, red-dyed yak hair #a62c22 falling to the rim",
+     "upper": [
+      "Blue cotton gown #34496a to mid-calf, side fastening, slit in four places, skirts tucked up in the belt, horse-hoof cuffs turned back",
+      "Sleeveless jacket of white cotton #ddd6c4 with a 4 cm red border #a3362b, the colours of his banner"
+     ],
+     "lower": [
+      "White cotton trousers #d9cfb8"
+     ],
+     "feet": "Black cloth boots #2a2624 to mid-calf, white felt soles",
+     "gear": [
+      "Leather priming horn and brass pricker on a cord",
+      "White belt cloth #e0dac9 at each hip"
+     ],
+     "weapon": "Linstock: 120 cm vermilion staff with an iron fork holding a glowing hemp match",
+     "other": [
+      "Sabre 85 cm, brass fittings, black scabbard #1f1c1a hung by two cords at the left hip, hilt to the rear, edge down"
+     ],
+     "fights": "Sights over the 'star', lifts the left hand, touches the vent from the side",
+     "moves": "gun_crew",
+     "condition": "Powder-black right sleeve, sweat marks"
+    },
+    {
+     "role": "rammer",
+     "people": "Han Chinese boatman-soldier from Jilin",
+     "sex": "m",
+     "age": 25,
+     "build": "strong",
+     "skin": "#a9744c",
+     "face": "broad, sunburnt, mouth open from hard breathing",
+     "hair": "head stubbly round a palm-sized patch at the back of the crown, cord-thin queue coiled under the kerchief",
+     "beard": "none",
+     "head": "Dark blue cotton kerchief #2f3f59 knotted over the coiled queue",
+     "upper": [
+      "Bare chest and arms, sunburnt",
+      "Faded blue jacket #5f7690 tied round the waist by its sleeves"
+     ],
+     "lower": [
+      "Wide unbleached trousers #cabd9f rolled to the knee"
+     ],
+     "feet": "Straw sandals #b79a5c",
+     "gear": [
+      "Hemp shoulder pad for the drag rope #b09a6c"
+     ],
+     "weapon": "Rammer 3 m long: ash pole, wooden head and sheepskin sponge #cfc4a8",
+     "other": [],
+     "fights": "Swabs, rams with both hands, jumps clear and pulls on the drag rope",
+     "moves": "gun_crew",
+     "condition": "Muddy shins, powder smears on the ribs"
+    }
+   ]
+  },
+  "CA": {
+   "name": "Red-headed Junk",
+   "year": 1785,
+   "line": "By the order of 1723 every ship of Guangdong had to show a red bow. From Zhanglin near Chaozhou they sailed to Siam and came home deep with rice and tin.",
+   "basis": "texts",
+   "known": "Rule of 1723: bow back to the 'deer-ear beam' and the upper half of the mainmast painted by province: Guangdong red with blue-green lettering, Fujian green, Zhejiang white, Jiangnan blue; the ship's papers carved on both sides. Two such two-masted hulls came out of river beds near Zhanglin in 1971-72: one about 39 m long, the other, lettered as here, still 28 m long (web article of the Guangdong Counsellors' Office; no excavation report seen). The sign after 領 is lost on the find, 字 is our reading. Colours of the other provinces from memory. Rig after pictures of Guangdong junks. Guessed: beam, run of the lettering, stern painting, deck details, tones of wood and sails.",
+   "sources": [
+    "Order on ship colours of 1723, in the Gazetteer of Xiamen (Xiamen zhi), chapter on ships [from memory, not opened for this sheet]",
+    "Guangdong Counsellors' Office, web article on the red-headed ships of Guangdong: finds near Zhanglin 1971-72, inscription, rule of 1723",
+    "J. W. Cushman, Fields from the Sea: Chinese Junk Trade with Siam (1993) [from memory, not opened for this sheet]",
+    "Photograph of Chinese boats at Guangzhou by Lai Afong, about 1880 (reference picture)"
+   ],
+   "machine": {
+    "type": "Two-masted ocean trader of the Guangdong type (hongtouchuan), 'Cai Wanli' of Chaozhou",
+    "size_m": [
+     28.0,
+     7.2,
+     2.6
+    ],
+    "shape": [
+     "28 m long, draught 2.6 m, 25 m from keel to masthead; broad raking bow without bowsprit, flat narrow bow board between two raised horns, heavy windlass beam behind it",
+     "Red bow: everything above the main wale from the stem back to the first great cross-beam, closed below by a black and a white line",
+     "On each cheek a round wooden eye 45 cm, white with black pupil and thin black ring, looking straight ahead (fishermen's eyes look down)",
+     "Two-fluked ironwood anchor on a rattan cable at the bow, a second lashed on deck",
+     "Foremast 14 m close behind the bow, raking forward; mainmast 21 m above deck, no shrouds, its upper half painted red; fish-shaped wind vane with a red streamer",
+     "Two lug sails of plaited matting, fan-shaped with a strongly rounded outer edge, eleven bamboo battens, a web of sheets from every batten: the Guangdong cut",
+     "Low waist with hatch boards, arched mat shelter, wooden water tank, galley box with clay stove, a sampan across the hatch, rice sacks and tin ingots under nets",
+     "High square stern in two steps with lattice windows and curved railings, gallery over the rudder",
+     "Ironwood rudder in an open well, hoisted by a windlass, the blade pierced by rows of diamond-shaped holes",
+     "Stern board painted with a white sea bird with open wings over green waves"
+    ],
+    "colours": [
+     "bow and upper half of the mainmast red #b5382a",
+     "hull tung-oiled #7a4f2e, wale black #2b2622, bottom lime white #d6d0bf",
+     "lettering blue-green #2f6f6a",
+     "deck #a5835a",
+     "mat sails #7c5634 with lighter patches #a3814f"
+    ],
+    "marks": [
+     "Carved in the gunwale plank on both sides, beginning in the red bow, one line from right to left, painted blue-green: 廣東省潮州府領字雙桅一百四十五號蔡萬利商船 (Guangdong, Chaozhou prefecture, two-master no. 145, trading ship of Cai Wanli)",
+     "Red paper strip with 八面威風 (wind and power from eight sides) on the mainmast",
+     "Small red triangular flag at the stern"
+    ],
+    "weapons": [
+     "Limits of 1728 and 1730 for ocean traders: two small iron cannon in the waist, eight matchlocks, ten sabres"
+    ],
+    "condition": "Well-kept trader on the way home: red bow freshly painted, mats sun-bleached, green weed at the waterline",
+    "crew": "Eight barefoot Chaozhou sailors, queues coiled, black trousers rolled up, checked cotton cloth (shuibu) red-white-blue round waist or head; a merchant in a grey gown under the mat roof",
+    "base": ""
+   }
+  },
+  "FR": {
+   "name": "War Junk",
+   "year": 1809,
+   "line": "Built big enough to catch the pirate king Cai Qian. In autumn 1809 the junks of Fujian and Zhejiang cornered him at sea, and he went down with his own ship.",
+   "basis": "documented",
+   "known": "The National Palace Museum in Taipei keeps two coloured drawings with measurements of these ships (Tong'an type, 'Ji' class and 'No. 1'); rebuilt after them the 'Ji' junk is 26.2 m long, 30 m high and carries 50 to 70 men. Red bulwarks, flags and the row of tiger shields follow the drawings' type and British prints of 1841. Our estimate: number and weight of the guns, breadth of the hull, the painted bow board and the green of the bow (the rule of 1723 was made for private ships). The end of Cai Qian is told from memory.",
+   "sources": [
+    "National Palace Museum, Taipei: 'Ji zihao da Tong'an suochuan tu' and 'Yihao Tong'an suochuan tu' and the museum's reconstruction (press reports of 2013 and 2017)",
+    "Edward Duncan, print of the fight in Anson's Bay, 7 January 1841 (1843)",
+    "Huangchao liqi tushi (palace regulations with drawings, 1759), vol. 15: rattan shield with tiger face"
+   ],
+   "picture": {
+    "file": "File:Destroying Chinese war junks, by E. Duncan (1843).jpg",
+    "licence": "public domain",
+    "author": "Edward Duncan (1803-1882)",
+    "why": "Real war junks of 1841 with red bulwarks, high stern, mat sails and flags in colour; the present picture shows trading boats of about 1880"
+   },
+   "machine": {
+    "type": "Three-masted war junk of the Fujian navy, Tong'an type, 'Ji' class",
+    "size_m": [
+     26.2,
+     8.0,
+     2.4
+    ],
+    "shape": [
+     "Hull 26 m long, draught 2.4 m, 30 m from keel to the tip of the pennant staff; much sheer: bow and stern rise like a new moon",
+     "Bluff bow closed by a flat board between two horns, on it a painted tiger face with white fangs; bow planks green (Fujian's colour), long almond-shaped black and white dragon eyes 70 cm",
+     "Two ironwood anchors, windlass and coiled rattan cables on the forecastle",
+     "Foremast 15 m raking forward, mainmast 26 m above the keel line, small mizzen 10 m stepped at the port quarter; single pine trunks with iron hoops, no shrouds",
+     "Tall, narrow, straight-edged lug sails of bamboo matting, fourteen battens on the main; over the main a triangular white cotton topsail (toujin) and beside it a long cotton wing sail (chahua): the Fujian cut",
+     "Waist with six square ports a side, red lids raised, black iron muzzles on low wooden sledges",
+     "Chest-high bulwarks, red with white diamonds, hung outside with nine round rattan shields painted with tiger faces",
+     "High two-deck poop with commander's platform, big drum, brass gong, two paper lanterns on poles, rack of long pikes, flags",
+     "Rudder in an open well with windlass; stern board painted with a phoenix over blue waves"
+    ],
+    "colours": [
+     "hull brown-black #4b3626, bottom lime white #d6d0bf",
+     "bulwarks and port lids red #a3362b",
+     "bow green #3f6b4c",
+     "mat sails #8a6238, cotton sails #d8d0bb",
+     "deck #a5835a"
+    ],
+    "marks": [
+     "集字壹號 (class Ji, no. 1) in red letters on the green bow, both sides, one column from top to bottom",
+     "Triangular green flags of the provincial army with red flame edge and gold dragon at stern and mizzen",
+     "Square red command flag with black 令 (order) on the poop, 5 m red-white swallow-tail pennant on the mainmast"
+    ],
+    "weapons": [
+     "Twelve cast-iron cannon of 600 to 1400 kg in the waist, four swivels on the rail, matchlocks, fire pots, 5 m pikes, grappling hooks"
+    ],
+    "condition": "Hard-worked: powder smoke round the ports, patched mats, two shields missing from the row",
+    "crew": "Ten men: sailors in blue jackets with red border and white chest disc, straw hats with red horsehair; gun crew with match; officer in dark blue silk with a hat button beside the drum",
+    "base": ""
+   }
+  },
+  "PR": {
+   "name": "Red Flag Pirate Junk",
+   "year": 1809,
+   "line": "Zheng Yi Sao ruled hundreds of them. An English captive of 1809 tells of whole families on board, red flags, and garlic water sprinkled against bullets.",
+   "basis": "texts",
+   "known": "Richard Glasspoole, prisoner of the Red Flag Fleet in autumn 1809, and Yuan Yonglun's chronicle of 1830 describe ships, boats, guns, families on board and the chief Zhang Bao in purple silk robe and black turban. No drawing of one of these ships is known. The hull is a Guangdong ocean trader, taken and altered. Guessed: tarred bow, net screens, patched sails, the exact guns.",
+   "sources": [
+    "C. F. Neumann, History of the Pirates Who Infested the China Sea (1831): Yuan Yonglun's chronicle in English, with Glasspoole's narrative [from memory, not opened for this sheet]",
+    "Dian H. Murray, Pirates of the South China Coast 1790-1810 (1987) [from memory, not opened for this sheet]"
+   ],
+   "machine": {
+    "type": "Captured three-masted ocean junk of the Red Flag Fleet, Pearl River mouth (same hull family as QING_CA, with a third mast)",
+    "size_m": [
+     29.0,
+     7.4,
+     2.8
+    ],
+    "shape": [
+     "Long trader's hull, draught 2.8 m, 27 m from keel to masthead, sharper than the navy junk, rail cut down in the waist",
+     "Bow tarred black, the old Guangdong red showing through in scratches, the round white eyes left in place; heavy long gun on a sliding bed firing over the bow",
+     "Three masts: fore 14 m, main 22 m, mizzen 10 m; fan-shaped mat sails with big patches of blue and ochre cotton, one batten broken and splinted",
+     "Fishing nets and rattan mats hung in two layers along both sides from 1.5 m above the rail, against boarders and shot",
+     "Waist crowded with ten mixed guns: Portuguese and English 6- and 9-pounders on truck carriages, Chinese iron guns on wooden sledges, baskets of ballast stones to throw",
+     "Six long sweeps a side for calm water, stowed on the rail",
+     "Two rowing boats at the quarters, 10 m long, fourteen oars, a swivel gun in the bow, for raids into the creeks",
+     "Poop with small family cabins: washing on a line, cooking pots, hen baskets, a child's red jacket",
+     "Big rudder pierced with diamond holes, stern gallery with mended railing"
+    ],
+    "colours": [
+     "hull weathered brown #6b4a30, bow tar black #26221f with red #9c3a2c beneath",
+     "sails #6f4b2e with patches #4b6180 and #b48a45",
+     "bottom dirty lime white #c4bca6",
+     "flags red #b52d25",
+     "nets #a08a62"
+    ],
+    "marks": [
+     "Plain red flags without any figure: 4 x 3 m on the mainmast, one at the stern, a red triangle at the fore, red pennant 8 m (each of the pirate fleets had its own flag colour)"
+    ],
+    "weapons": [
+     "One long 18-pounder in the bow, ten 6- and 9-pounders, four swivels; pikes with 5 m bamboo shafts, short swords, a few muskets"
+    ],
+    "condition": "Never in a dockyard: patched planks, chafed ropes, black smears under the gun ports",
+    "crew": "Fourteen people: sailors from the Pearl River boat people (shuishangren, 'people on the water') with dark turbans, blue jackets, bare feet, short swords; the chief in a purple silk robe #5d3a63 with black turban on the poop; two women at the tiller, a child",
+    "base": ""
+   }
+  },
+  "M1": {
+   "name": "Tuanlian",
+   "year": 1841,
+   "line": "When the gongs sounded at Sanyuanli on 30 May 1841, farmers from about a hundred villages came through the pouring rain with spears against British muskets.",
+   "basis": "texts",
+   "known": "British officers and Chinese placards describe the fight north of Canton in a thunderstorm that wetted the muskets; spears, hoes, shields, gongs and a black flag with three white stars as signal are part of the local tradition and shown in the Sanyuanli museum. Clothing from Canton trade paintings of farmers, 1800-1850. Guessed: how this one man is equipped and the small star pennant on his spear. The present picture shows a hired 'brave' of later years, not a village militiaman.",
+   "sources": [
+    "Frederic Wakeman, Strangers at the Gate (1966) [from memory, not opened for this sheet]",
+    "John Ouchterlony, The Chinese War (1844) [from memory, not opened for this sheet]",
+    "Museum of the Sanyuanli struggle, Guangzhou [from memory, not opened for this sheet]",
+    "Canton export paintings of trades and street life [from memory, not opened for this sheet]"
+   ],
+   "figures": [
+    {
+     "role": "farmer of a village militia (tuanlian)",
+     "people": "Han Chinese, Cantonese of Nanhai county",
+     "sex": "m",
+     "age": 34,
+     "build": "wiry",
+     "skin": "#a9744c",
+     "face": "sunburnt, deep lines beside the mouth, water dripping from the brows",
+     "hair": "forehead with a week's stubble, queue wound round the head over a blue cloth",
+     "beard": "a few days' stubble",
+     "head": "Cantonese rain hat 55 cm wide: two layers of split bamboo with leaves between, shallow cone with a small pointed crown, oiled yellow-brown #a98248, cane rim, black chin ribbon",
+     "upper": [
+      "Rain cape of dark brown palm fibre #5d4028 in two pieces: a thick shaggy shoulder cape to the elbows and an apron-like skirt to the knees, tied at neck and waist, wet and dripping",
+      "Beneath it a short collarless jacket of glossy black-brown gambiered cloth #3a2a22, open at the chest, five cloth knots, sleeves rolled"
+     ],
+     "lower": [
+      "Wide indigo hemp trousers #3b4c63 rolled above the knee",
+      "Blue cotton sash #4a6384"
+     ],
+     "feet": "Barefoot, red-brown mud #7a5b3c to mid-calf",
+     "gear": [
+      "Brass gong 22 cm #b18f45 with a stick on a cord at the left hip",
+      "Sickle with wooden handle stuck in the sash at the back"
+     ],
+     "weapon": "Spear 270 cm: bamboo pole #a08550, leaf-shaped iron head 28 cm, red hemp tassel; under it a small triangular black pennant #1f1d1c with three white discs",
+     "other": [
+      "Round shield of woven split bamboo #b08d52, 70 cm, shallow bowl, rim of double cane, unpainted, rope grip behind"
+     ],
+     "fights": "Shield low on the left arm, short thrusts from the hip, shouting with the whole row",
+     "moves": "spear_shield",
+     "condition": "Soaked through, mud to the thighs, hat rim broken at one place"
+    }
+   ]
+  },
+  "LI": {
+   "name": "Brave of the Xiang Army",
+   "year": 1864,
+   "line": "Hunan peasants led by their own teachers. On 19 July 1864 they stormed Nanjing through a mined gap in its wall, and the Taiping kingdom fell.",
+   "basis": "texts",
+   "known": "Texts on Zeng Guofan's army name the jacket with the sign for 'brave', turban, straw sandals, the wooden waist tablet and battalions divided into companies for sword and spear, small guns, jingals and light cannon. Foreign muskets reached Zeng Guoquan's men before Nanjing in 1862-64, but only part of them. A search for the jacket colours found nothing: brick red with a dark blue border is our choice, and so are the model of the musket and the bayonet.",
+   "sources": [
+    "Regulations of the Xiang Army (yingzhi) of Zeng Guofan [from memory, not opened for this sheet]",
+    "Wang Kaiyun, Xiangjun zhi (1881) [from memory, not opened for this sheet]",
+    "Stephen R. Platt, Autumn in the Heavenly Kingdom (2012) [from memory, not opened for this sheet]",
+    "Photograph of soldiers of the Ever Victorious Army (reference picture: a neighbouring force of the same war)"
+   ],
+   "figures": [
+    {
+     "role": "musket brave, corps of Zeng Guoquan",
+     "people": "Han Chinese of Xiangxiang, Hunan",
+     "sex": "m",
+     "age": 27,
+     "build": "strong",
+     "skin": "#b07d55",
+     "face": "hollow cheeks after two years in the trenches, set jaw",
+     "hair": "forehead unshaved for weeks, queue coiled under the turban",
+     "beard": "none",
+     "head": "Turban of dark indigo cotton #28344d, 3 m long, wound flat in six turns with the end tucked in on the left",
+     "upper": [
+      "Long-sleeved cotton jacket of washed blue #5f7690, sleeves rolled to the elbow",
+      "Brave's vest (haogua) of brick-red cotton #9f3b2d, sleeveless, hip long, wide armholes, five cloth-knot buttons down the front, 5 cm dark blue border #2a3550 round neck, armholes, front and hem",
+      "White cotton disc #e0dac9 of 26 cm on the chest with a black 勇 (brave); on the back the same disc with 勇 and round it small 吉字中營 (centre battalion, Ji corps)"
+     ],
+     "lower": [
+      "Wide dark blue trousers #34405a cut off just below the knee",
+      "Calves wrapped in unbleached cotton strips #cfc5ae crossed with black tape"
+     ],
+     "feet": "Straw sandals #b79a5c, bare heels",
+     "gear": [
+      "Black leather cartridge box of British pattern on a buff strap over the left shoulder, hanging at the right hip; small cap pouch at the front of the belt",
+      "Red cotton sash #a3362b",
+      "Wooden waist tablet 11 x 7 cm with name, village and unit",
+      "Bamboo water tube on a cord"
+     ],
+     "weapon": "British Pattern 1842 smoothbore percussion musket: 140 cm, 99 cm barrel, walnut stock #5a3a22 almost to the muzzle without barrel bands, steel ramrod in brass pipes, brass trigger guard and butt plate, lock on the right; socket bayonet 43 cm fixed",
+     "other": [
+      "Short broad sword, 45 cm blade, in a wooden sheath on the back"
+     ],
+     "fights": "Fires from the edge of the breach, then climbs the rubble with the bayonet",
+     "moves": "line",
+     "condition": "Vest bleached to rose at the shoulders, brick dust everywhere, lips and right hand black with powder"
+    }
+   ]
+  },
+  "CV": {
+   "name": "Eight Banners Cavalry",
+   "year": 1739,
+   "line": "Red silk with a white edge and hundreds of flashing studs: the Bordered Red Banner rides past the young Qianlong emperor at the Grand Review of 1739.",
+   "basis": "documented",
+   "known": "Grand Review armour survives in large numbers and is fixed in the regulations of 1759: troopers of the line in silk of their banner's colour, Bordered Red edged in white, blue lining, white-copper studs, black yak-hair plume, no armour sleeves (so the gown's sleeves show). Painting: 'Qianlong's Grand Review'. By then it was parade dress; in the field they rode in jackets. Guessed: horse colour and saddle cloth.",
+   "sources": [
+    "Huangchao liqi tushi (palace regulations with drawings, 1759), vol. 13: helmet and padded armour of the troopers (xiaoqi), vol. 15: sabre",
+    "Scroll 'Qianlong's Grand Review', workshop of Giuseppe Castiglione",
+    "Review armours of the Eight Banners, Palace Museum, Beijing [from memory, not opened for this sheet]"
+   ],
+   "figures": [
+    {
+     "role": "trooper of the Bordered Red Banner",
+     "people": "Manchu",
+     "sex": "m",
+     "age": 30,
+     "build": "strong",
+     "skin": "#c08d63",
+     "face": "broad cheekbones, wind-red cheeks, proud",
+     "hair": "forehead shaved, queue down the back under the neck flap",
+     "beard": "thin black moustache",
+     "head": "Helmet of black-lacquered ox hide #1f1c1a: bowl with two brass ridge strips, brass brow band and small peak, 22 cm brass plume tube with a tuft of black yak hair #1a1715; ear, throat and neck flaps of padded red silk #b0322a edged in white, studded",
+     "upper": [
+      "Padded sleeveless armour coat of red silk #b0322a to the hip, blue cotton lining, 4 cm white silk edge #e8e0cf, round white-copper studs #b9bab2 in rows 5 cm apart",
+      "Two studded shoulder guards of the same red silk #b0322a hanging to the elbow, small shield-shaped guards in the armpits",
+      "Dark blue cotton riding gown #2c3c58 beneath, its narrow sleeves with horse-hoof cuffs covering the knuckles"
+     ],
+     "lower": [
+      "Armour skirt in two separate halves of red silk #b0322a with white edge #e8e0cf and studs, over the thighs to mid-shin",
+      "Square studded flap in front; a second flap on the left side only, because the quiver covers the right"
+     ],
+     "feet": "Black cloth boots #1e1c1b to mid-calf, white felt soles 2.5 cm thick",
+     "gear": [
+      "Red-brown leather bow case #6e3a28 with brass plates at the left hip",
+      "Flat leather quiver at the right hip, ten arrows of 95 cm with broad brown eagle feathers fanned to the rear",
+      "Black belt with brass ring plates",
+      "Horn thumb ring on the right hand"
+     ],
+     "weapon": "Manchu composite bow of horn, bamboo and sinew under birch bark, 165 cm strung, long stiff ears with string bridges",
+     "other": [
+      "Sabre (yaodao) 85 cm, brass fittings, black scabbard #1f1c1a hung by two cords on the left between body and bow case, hilt to the rear, edge down"
+     ],
+     "fights": "Shoots with the thumb ring at the gallop, forwards and over the crupper; closes with the sabre",
+     "moves": "rider",
+     "condition": "Parade order, silk gleaming, dust only on the horse's legs",
+     "mount": {
+      "animal": "horse",
+      "colour": "Mongolian gelding, 140 cm, bay #6f4328 with black legs, big head, thick neck",
+      "tack": [
+       "Black leather bridle with brass studs",
+       "Heart-shaped tassel of red yak hair #b02a22 hanging at the breast",
+       "Wooden Manchu saddle with high front arch, dark blue pad, saddle cloth of dark blue wool #2c3c58 with a white cloud border",
+       "Broad iron stirrups with oval footplate"
+      ],
+      "armour": "",
+      "tail": "long, black, full; mane natural, falling to the left"
+     }
+    }
+   ]
+  },
+  "CU": {
+   "name": "Imperial Guard Bannerman",
+   "year": 1758,
+   "line": "The emperor's own shadow: the guards of the Leopard-Tail Squad ride right behind him, a leopard's tail on the helmet and another on the spear.",
+   "basis": "documented",
+   "known": "The regulations of 1759 give the imperial bodyguards (shiwei) a helmet with leopard-tail plume and red yak hair, silver-inlaid cloud dragons, stone-blue silk armour with a round python on chest, back and shoulders and four rows of iron plates in the skirt. The Grand Review scroll shows such men behind the emperor; the Leopard-Tail Squad with its spears was his closest escort (this last from memory). Guessed: steel sleeves (from the painting), length of the spear, colour of scabbard and horse.",
+   "sources": [
+    "Huangchao liqi tushi (palace regulations with drawings, 1759), vol. 13: official's helmet no. 5 and armour no. 3 (bodyguards)",
+    "Scroll 'Qianlong's Grand Review'",
+    "Portrait of the officer Ayusi, 1755: scabbard, bow case (reference picture)"
+   ],
+   "figures": [
+    {
+     "role": "bodyguard of the Leopard-Tail Squad",
+     "people": "Manchu of the upper three banners",
+     "sex": "m",
+     "age": 35,
+     "build": "strong",
+     "skin": "#c39066",
+     "face": "long, calm, straight nose, eyes on the crowd",
+     "hair": "forehead shaved, queue under the neck flap",
+     "beard": "trimmed black moustache, short chin beard",
+     "head": "Steel helmet #8d9296 with silver-inlaid cloud dragons on bowl, ridges and peak; tall tube carrying an upright leopard tail #c49a5a with black rosettes, 28 cm, and at its foot a bush of red yak hair #a62c22; ear, throat and neck flaps of stone-blue silk #262f42 with small gold pythons",
+     "upper": [
+      "Armour coat of stone-blue silk #262f42 to the hip, blue lining, iron plates sewn inside, rows of silver studs #c4c6c4",
+      "Round medallion 28 cm with a coiled five-coloured and gold python #c79a3c on chest, back and each shoulder guard; edges of shoulder pieces and armpit guards of silver-inlaid iron",
+      "Polished steel mirror #aeb4b6, 14 cm, lying on the middle of the chest python, held by crossed straps",
+      "Sleeves of narrow steel strips #7d8286, dark blue horse-hoof cuffs"
+     ],
+     "lower": [
+      "Armour skirt in two halves of stone-blue silk with four rows of bare iron scales #7d8286 between gold-embroidered bands",
+      "Front flap of the same stone-blue silk with a gold python #c79a3c"
+     ],
+     "feet": "Black satin boots #1b1a1b, white felt soles",
+     "gear": [
+      "Bow case of black leather with silver plates at the left hip, bow in it",
+      "Quiver of black leather at the right hip, ten arrows with black-tipped white feathers",
+      "Horn thumb ring"
+     ],
+     "weapon": "Leopard-tail spear 3.7 m: gold-inlaid steel blade 32 cm, vermilion shaft #b5382a, a whole leopard tail of 90 cm hanging below the blade, iron butt spike",
+     "other": [
+      "Sabre in green shagreen scabbard #3f7a62 with gilt fittings on the left between body and bow case, hilt to the rear, edge down, the tip showing in front"
+     ],
+     "fights": "Couches the spear and rides at whoever comes near the emperor; then sabre",
+     "moves": "rider",
+     "condition": "Spotless court turnout, only the horse's breath steaming",
+     "mount": {
+      "animal": "horse",
+      "colour": "grey-white stallion #cfcac0 with darker knees and muzzle, 145 cm",
+      "tack": [
+       "Bridle with gilt openwork plates",
+       "Red yak-hair tassel #b02a22 at the breast",
+       "Saddle with silver-inlaid iron arches, saddle cloth of stone-blue silk with gold cloud-and-wave border",
+       "Gilt iron stirrups"
+      ],
+      "armour": "",
+      "tail": "long, white, loose; mane combed, falling to the right"
+     }
+    }
+   ]
+  },
+  "FC": {
+   "name": "Mountain Splitting Gun",
+   "year": 1759,
+   "line": "No good against thick walls, but a camel could carry it: with light guns like this the Qing army crossed the deserts to Yarkand in 1758-59.",
+   "basis": "extrapolated",
+   "known": "Light guns were called pishan pao, 'mountain-splitting guns', by the troops; no drawing with this name is known from the Dzungar and Turkestan wars. We therefore build the light bronze 'Victory Gun' of the regulations of 1759: 2.02 m, 218 kg, black-lacquered, trumpet muzzle, red two-wheeled cart. A Bactrian camel can carry the barrel; the campaign prints of 1766-74 show guns with camels. Guessed: calibre from the ball weight, pack saddle, clothes. The present picture shows fortress guns on stone blocks, not this type.",
+   "sources": [
+    "Huangchao liqi tushi (palace regulations with drawings, 1759), vol. 16: desheng pao",
+    "Copperplate series on the conquest of Turkestan (Paris 1766-74, after Castiglione, Attiret, Sichelbarth) [from memory, not opened for this sheet]"
+   ],
+   "machine": {
+    "type": "Light bronze field gun, class of the 'Victory Gun' (desheng pao)",
+    "size_m": [
+     4.05,
+     1.15,
+     1.05
+    ],
+    "shape": [
+     "Muzzle flaring like a brass horn, 14 cm wide",
+     "Slender tapering barrel 2.02 m with three raised bands, lacquered black all over, bronze shining through on bands and muzzle",
+     "Two trunnions held by iron clasps in a box-shaped cradle",
+     "Cart: two red-lacquered shafts running through to front and rear, 4.03 m, an iron ring at each of the four ends, so that men or animals can pull either way",
+     "Two wheels in the middle, 0.90 m, 18 spokes, rims studded with iron nails",
+     "Wooden wedge under the breech, vent with a small brass cover on a chain",
+     "Beside it: rammer, worm, powder horn, iron-bound shot chest with small balls and bags of grapeshot"
+    ],
+    "colours": [
+     "barrel lacquer black #211e1c, bronze #8a6a3a where worn",
+     "cart red lacquer #a83a2a, dusty",
+     "iron #3a3835",
+     "felt and ropes #a48a63"
+    ],
+    "marks": [
+     "No inscription; a white-painted number 三 (3) on the cradle"
+    ],
+    "weapons": [
+     "Smooth-bore muzzle-loader, about 53 mm, iron ball of 450 g or grapeshot"
+    ],
+    "condition": "Lacquer chipped by ropes and stones, wheels caked with yellow dust",
+    "crew": "gunner and camel driver",
+    "base": ""
+   },
+   "figures": [
+    {
+     "role": "gunner of the Firearms Brigade",
+     "people": "Manchu of the capital",
+     "sex": "m",
+     "age": 28,
+     "build": "average",
+     "skin": "#b98259",
+     "face": "frost-reddened nose, eyes narrowed against the sand",
+     "hair": "forehead shaved, queue inside the collar",
+     "beard": "sparse black moustache",
+     "head": "Winter hat: round crown of dark blue quilted cloth #2c3c58 covered with red floss #a62c22, broad upturned brim of black lambskin #1e1b1a",
+     "upper": [
+      "Sheepskin coat with the wool inside #d6c8a8, face of blue cotton #3c4f6c, to the knee, side fastening with brass ball buttons",
+      "Short riding jacket of plum-brown wool #5c3b3a over it, elbow sleeves"
+     ],
+     "lower": [
+      "Quilted grey-blue trousers #56657a"
+     ],
+     "feet": "Black leather riding boots #24201e with felt lining",
+     "gear": [
+      "Leather belt with brass priming flask, pricker and tinder pouch",
+      "Fur-lined mitten on the left hand, the right bare"
+     ],
+     "weapon": "Linstock 110 cm with iron fork and glowing match",
+     "other": [
+      "Sabre 85 cm, brass fittings, black scabbard #1f1c1a hung by two cords at the left hip, hilt to the rear, edge down"
+     ],
+     "fights": "Kneels behind the wheel, turns the gun by the shaft ring, fires, steps aside",
+     "moves": "gun_crew",
+     "condition": "Yellow desert dust, chapped hands, coat hem greasy"
+    },
+    {
+     "role": "camel driver and loader",
+     "people": "Alashan Mongol",
+     "sex": "m",
+     "age": 46,
+     "build": "lean",
+     "skin": "#a87449",
+     "face": "deep crow's feet, weather-cracked lips",
+     "hair": "thin queue, shaved temples",
+     "beard": "grey wisps on lip and chin",
+     "head": "Pointed cap of red cloth #a3362b with lambskin rim, flaps tied up",
+     "upper": [
+      "Long robe (deel) of brown wool #7a5236 with black edging, closed at the right shoulder",
+      "Orange silk sash #c0702e wound five times"
+     ],
+     "lower": [
+      "Leather trousers #6b4a30"
+     ],
+     "feet": "High felt-lined boots with upturned toes, brown #4e3626",
+     "gear": [
+      "Snuff bottle in a pouch, knife and chopsticks in one sheath"
+     ],
+     "weapon": "Camel halter of red wool rope and a short whip; hands balls and powder bags to the gunner",
+     "other": [],
+     "fights": "Keeps the camel down behind the gun, passes shot",
+     "moves": "gun_crew",
+     "condition": "Robe patched with felt, dust in every fold"
+    }
+   ],
+   "with": "Kneeling Bactrian camel, sandy brown #9a7448 in thick winter wool, 2.1 m to the humps when standing, wooden nose peg, red wool halter #a3362b; padded wooden pack frame over grey felt #8a857a that bridges both humps: on the march the 218 kg barrel lies lengthwise on it, a full load for a strong camel; now only the hemp slings and two small shot chests hang there"
+  },
+  "RA": {
+   "name": "Solon Hunter",
+   "year": 1750,
+   "line": "The best scouts of the empire. When they took to muskets, the Qianlong emperor had the guns bought back in 1750 and told them to keep to the bow.",
+   "basis": "extrapolated",
+   "known": "Solon was the Qing name for Evenki hunters enrolled in banners on the Nonni river; the edict of 1750 on bows and muskets is in the court records. No portrait of a hunter in hide dress is known from that time. Cap, coat, boots and birch-bark gear follow Evenki, Oroqen and Daur pieces of the 19th-20th century in museums. The bow is the service bow of the banners. Guessed: colours of the trimming, the dog.",
+   "sources": [
+    "Veritable Records of the Qianlong reign, 15th year (1750) [from memory, not opened for this sheet]",
+    "S. M. Shirokogoroff, Social Organization of the Northern Tungus (1929) [from memory, not opened for this sheet]",
+    "Evenki, Oroqen and Daur hunting dress in the museums of Harbin and Hulunbuir and the Kunstkamera, St Petersburg [from memory, not opened for this sheet]"
+   ],
+   "figures": [
+    {
+     "role": "hunter-scout of the Butha hunting banners",
+     "people": "Evenki (Solon)",
+     "sex": "m",
+     "age": 32,
+     "build": "lean",
+     "skin": "#b98259",
+     "face": "high cheekbones, wind-burnt, crow's feet, very still eyes",
+     "hair": "forehead shaved with stubble, thin queue under the collar",
+     "beard": "sparse moustache",
+     "head": "Roe-deer head cap: the whole scalp of a roebuck with its red-brown fur #8a5a38, ears upright, two small three-point antlers 18 cm, eye holes closed with black felt ringed in red, lower rim of dark squirrel fur, ear flaps tied up",
+     "upper": [
+      "Hunting coat of smoked roe hide #a9763f with the fur inside, to mid-calf, closed on the right with five brass ball buttons, riding slits in front and back, edges trimmed 3 cm in black-dyed hide #26211d with cloud scrolls above the slits and a thin red piping #a3362b",
+      "Collar of dark fox fur #5b4332",
+      "Wide hide belt #6e4a2c with an iron buckle"
+     ],
+     "lower": [
+      "Hide trousers and separate roe-hide leggings #b08a55 tied to the belt, tight below the knee"
+     ],
+     "feet": "Boots sewn from strips of roe leg skin with the short fur outside #8a6a48, soft thick hide soles stuffed with dry sedge, thong round the ankle",
+     "gear": [
+      "Hunting knife 22 cm with birch handle and a pair of bone chopsticks in one birch-wood sheath at the left hip",
+      "Quiver of dark hide at the right hip: twelve arrows of 95 cm with grey eagle feathers, iron broadheads, one with a bone whistle",
+      "Roe call of folded birch bark, finger-long, on a thong round the neck",
+      "Flint pouch, folded birch-bark cup"
+     ],
+     "weapon": "Manchu composite bow 165 cm strung, horn belly, sinew back under birch bark, long stiff ears with string bridges, antler thumb ring",
+     "other": [
+      "Fringed hide mittens hanging from a cord"
+     ],
+     "fights": "Stands half hidden, draws far behind the ear, sends three aimed arrows in ten seconds, slips away",
+     "moves": "bow",
+     "condition": "Hide darkened by campfire smoke and fat, birch leaves on the shoulder, dry mud on the boots"
+    }
+   ],
+   "with": "Lean black hunting dog, 55 cm at the shoulder, tan eyebrows and legs, pricked ears, curled tail, plaited hide collar"
+  },
+  "IR": {
+   "name": "Dingyuan",
+   "year": 1891,
+   "line": "The strongest ship in the East when she came out from Stettin in 1885. At the Yalu in 1894 she took more than a hundred hits and still held the line.",
+   "basis": "documented",
+   "known": "The photograph NH 1926 fixes the outline: two tops on the foremast, one on the mainmast, two tall funnels, big domed gun hoods, long derricks. The starboard barbette stood ahead of the port one: so on plans, photographs and the replica, while Conway's handbook has it the other way round. From memory: black, white and buff paint in Royal Navy fashion from 1888, light grey from August 1894, when the gun hoods were landed too; rectangular dragon flag from 1888-89. Admiral's flag of 1890 after the plate by Miles Li and Mario Fabretto from Chen Yue's book. Guessed: exact form of the bow and stern dragons, places of the light guns.",
+   "sources": [
+    "Photograph NH 1926, US Naval History and Heritage Command (reference picture)",
+    "Wikipedia: Chinese ironclad Dingyuan and Dingyuan-class ironclad (also on the replica at Weihai)",
+    "R. N. J. Wright, The Chinese Steam Navy 1862-1945 (2000) [from memory, not opened for this sheet]",
+    "Flags of the World, page 'Beiyang Navy, 1890-1910' (after Chen Yue, Zhongguo junjian tuzhi 1855-1911, 2013)"
+   ],
+   "machine": {
+    "type": "Ironclad battleship with armoured citadel, built by AG Vulcan, Stettin, 1881-85; flagship of the Beiyang Fleet",
+    "size_m": [
+     94.5,
+     18.4,
+     6.0
+    ],
+    "shape": [
+     "Ram bow; on both sides of the stem a gilded carved five-clawed dragon chasing a pearl through clouds, 3 m long",
+     "Low forecastle with one 15 cm gun in a small round turret with domed roof, a white rowing boat on davits at each side",
+     "Foremast close behind it: thick pole with two round military tops one above the other, signal yard",
+     "Two big barbettes staggered side by side just behind the foremast, the starboard one clearly ahead of the port one: each with two short thick 30.5 cm guns under a light domed steel hood",
+     "Flying bridge across both barbettes with wooden chart house, armoured conning tower between them",
+     "Two tall round funnels of equal height close one behind the other amidships, each with a thin steam pipe at its after side, ventilators with bell mouths",
+     "Boat deck: two of her 19 m torpedo boats on chocks, steam cutters, rowing boats, white canvas awnings along the sides",
+     "Mainmast with one military top and two very long derricks for lifting the torpedo boats",
+     "Low after deckhouse, second 15 cm turret near the stern",
+     "Stern with windows of the admiral's cabin, gilded dragons round the name 定遠 (定 on the right, 遠 on the left)"
+    ],
+    "colours": [
+     "hull black #1f2022 with a white line #e6e3da at deck height",
+     "barbettes, hoods, upperworks and boats white #e2ded2",
+     "funnels, masts, derricks and ventilators buff yellow #d2a24c",
+     "waterline and below red #8a2f26",
+     "teak deck #b0905e",
+     "guns black #232426"
+    ],
+    "marks": [
+     "Dragon ensign at the stern, 5 m, rectangular: yellow #dfae2f with a blue dragon #2f5a8c and red pearl",
+     "Admiral Ding Ruchang's flag at the main: five level stripes yellow #dfae2f, white, black, green #3f7a4a, red #b0322a; in the upper corner at the mast a white square two stripes high, on it a yellow disc with blue dragon and red pearl",
+     "定遠 in gold on the stern and on the sailors' hat ribbons, read from right to left"
+    ],
+    "weapons": [
+     "2 x 2 Krupp 30.5 cm",
+     "2 x 1 Krupp 15 cm",
+     "two 47 mm Hotchkiss revolving cannon and eight 37 mm quick-firing guns in the tops, on the bridge and in the hull sides",
+     "three 35.6 cm torpedo tubes"
+    ],
+    "condition": "Flagship shine: brass polished, coal dust round the funnels, thin rust below the hawse pipes",
+    "crew": "Twelve sailors in summer white jackets and trousers with dark blue edging and straw hats with a black ribbon lettered 定遠, queues down the back; two officers in dark blue Chinese jackets with gold dragons on the sleeves",
+    "base": ""
+   }
+  },
+  "M2": {
+   "name": "Boxer",
+   "year": 1900,
+   "line": "Seen in Peking in June 1900: hair tied up in red cloth, red ribbons at wrist and ankle, a flaming red girdle, and in his hands a big knife that he was calmly whetting.",
+   "basis": "documented",
+   "known": "Photographs, prints and eyewitnesses agree on red headcloth, girdle, wrist and ankle ribbons over loose white or blue cotton, with sword or spear; the line above follows B. L. Putnam Weale, whose man whetted the knife on his boots; ours wears the cloth shoes of a countryman. Bands under the sign Kan wore red, those under Qian yellow. Guessed: the chest cloth and the worn mixture of his clothes. The trigram signs and paper charms of the bands are left out on purpose.",
+   "sources": [
+    "B. L. Putnam Weale, Indiscreet Letters from Peking (1906-07), entry of June 1900 [from memory, not opened for this sheet]",
+    "Joseph W. Esherick, The Origins of the Boxer Uprising (1987) [from memory, not opened for this sheet]",
+    "Picture 'Boxer Rebellion' (reference picture)"
+   ],
+   "figures": [
+    {
+     "role": "young fighter of a Boxer band",
+     "people": "Han Chinese, canal boatman's son from southern Zhili",
+     "sex": "m",
+     "age": 19,
+     "build": "lean",
+     "skin": "#b98a5f",
+     "face": "smooth, burning eyes, hollow cheeks after the drought",
+     "hair": "forehead shaved, queue coiled on top under the cloth",
+     "beard": "none",
+     "head": "Square of bright red cotton #b52d25 folded to a band and tied over forehead and coiled queue, knot at the back, two ends of 20 cm hanging",
+     "upper": [
+      "Loose white cotton tunic #ddd3bd, side fastening, open at the neck, hip long, sleeves pushed up and tied at the wrists with 4 cm red ribbon",
+      "Plain red chest cloth (dudou) #b52d25 on a neck cord, black edge #26231f, seen in the open tunic"
+     ],
+     "lower": [
+      "Faded blue cotton trousers #6e85a0, wide, tied at the ankles with red ribbon",
+      "Red girdle #b52d25, 2.5 m long, twice round the waist, both ends hanging to the knee"
+     ],
+     "feet": "Black cloth shoes #26241f with a double seam ridge on the toe, white cotton socks, thick stitched soles",
+     "gear": [
+      "Straw-braided water gourd on the girdle",
+      "Small knife with black handle at the back"
+     ],
+     "weapon": "Big sword (dadao) 92 cm: blade 60 cm, widening to 7.5 cm at the clipped point, S-shaped iron guard, 24 cm grip bound in red cloth, iron ring pommel with a 40 cm red streamer",
+     "other": [],
+     "fights": "Drill steps, wide circling cuts over the head, leaps forward with a shout",
+     "moves": "sword",
+     "condition": "Tunic grey with dust, knees patched in darker blue, red cloth brand new"
+    }
+   ]
+  },
+  "IN": {
+   "name": "Big Sword Soldier",
+   "year": 1933,
+   "line": "Through the snow with swords and hand grenades: in the night of 11 March 1933 five hundred men of the 29th Army fell on the Japanese guns at Xifengkou.",
+   "basis": "documented",
+   "known": "The well-known photograph of the 29th Army's sword men (1933) shows soft caps, short padded jackets with two pockets, dark quilted trousers, pale puttees, tied mittens, and long, slender, gently curved swords: measured against the men their blades are 70 to 80 cm, not the short broad blade of many handbooks. Texts on the night of 11-12 March tell of 500 picked men with swords and grenades only (so no rifle and no cartridges here), marching through snow behind local hunters. Swords came from many smithies; weight as given for the 1930s, red cloth on the grip as told. Guessed: shades of grey, breast badge, carrier of the sword. Tales of white arm bands and of sheepskins worn inside out could not be confirmed and are left off.",
+   "sources": [
+    "Photograph 'Chinese soldiers from a Big Sword Unit', 1933 (Wikimedia Commons)",
+    "Chinese Wikipedia: 長城抗戰, section Xifengkou",
+    "Wikipedia: Dadao (sword), specification of the 1930s",
+    "Xinhua, article of 10 July 2025 on the big-sword men of Xifengkou (red cloth on the grips)"
+   ],
+   "picture": {
+    "file": "File:Feng Yuxiang Soldier.png",
+    "licence": "public domain (Commons tags for China and for the United States)",
+    "author": "unknown photographer, 1920s; taken from a page of Ian McCollum, Pistols of the Warlords",
+    "why": "One man, full length, 3024 x 4032 px, face clear in three-quarter view: big sword against the shoulder, Mauser pistol in the outstretched hand, quilted winter uniform, white puttees, fur hat. He is a soldier of Feng Yuxiang, whose Northwest Army became the 29th Army in 1930-31: the direct forerunner, not a man of 1933 (say so in the caption). Cut off the white page edge at the left. No other free picture of a single 29th Army sword man of 1933 was found on Commons; the man of 1937 in 'Army 29 Fighting.jpg' is bare-chested and the scan bears an agency watermark. Second choice: the present photograph of 1933 from its 3659 x 2583 px original, cut to the two men standing in the middle (x 1600-2640, y 520-2583)"
+   },
+   "figures": [
+    {
+     "role": "volunteer of the Big Sword unit, 109th Brigade, 29th Army",
+     "people": "Han Chinese from Hebei",
+     "sex": "m",
+     "age": 23,
+     "build": "strong",
+     "skin": "#b5815a",
+     "face": "square jaw, cheeks and nose red from frost, breath steaming",
+     "hair": "black, cropped to 5 mm",
+     "beard": "none",
+     "head": "Soft field cap of grey-blue cotton #66717b, ski-cap form: ear flaps folded up and closed in front with two dark buttons, short stitched peak, enamel badge 2.5 cm, white sun on blue",
+     "upper": [
+      "Short padded cotton jacket, sun-bleached pale grey #8a9092, quilted in vertical lines 6 cm apart, low standing collar, five dark buttons, two flapped breast pockets, thick sleeves, hem at the hip",
+      "White cloth name badge #dcd8cc, 9 x 6 cm, thin black frame and black writing, on the left breast"
+     ],
+     "lower": [
+      "Padded trousers of dark grey cotton #454c55, baggy at the knee",
+      "Grey-brown puttees #7c7a70 from ankle to knee"
+     ],
+     "feet": "Black cloth shoes #22211f with thick stitched soles over foot rags, snow caked to the ankle",
+     "gear": [
+      "Flat brown leather sword sheath #5e4129 across the back, two crossed straps over the chest, mouth behind the right shoulder",
+      "Grey canvas grenade bag on the chest with four stick grenades, wooden handles #a5834f up",
+      "Narrow brown leather belt #5a3d28 over the jacket, off-white cotton mittens #cdc8b8 with tapes tied at the wrist"
+     ],
+     "weapon": "29th Army big sword: 98 cm, 1.6 kg; blade 72 cm, single edge, gently curved, 4.5 cm wide at the hilt and 6.5 cm near the point, the back clipped to a swept-up tip, two shallow grooves; small S-guard, 23 cm two-hand grip bound crosswise in red cotton #b02c24, ring pommel with a short red cloth end",
+     "other": [],
+     "fights": "Throws a grenade, then goes in with both hands on the grip: rising parry to the left, slanting cut to the lower right",
+     "moves": "two_hand",
+     "condition": "Three days without fire: frost on cap and shoulders, torn elbow showing cotton wadding, blade bright and freshly ground"
+    }
+   ]
+  },
+  "AT": {
+   "name": "Pak 36 Crew of the 88th Division",
+   "year": 1937,
+   "line": "Germany's little 37 mm gun in the streets of Zhabei: the 88th Division held the ruins round Shanghai's North Station from August to the end of October 1937.",
+   "basis": "documented",
+   "known": "The German-trained 88th Division had M1935 helmets with the sun badge and 37 mm Rheinmetall guns; summer dress of yellow khaki cotton with cloth name badge and collar tabs by the regulations of 1936 (all this from memory). A photograph of 1937 shows such a Chinese crew from behind: M1935 helmets, pale washed khaki, layer kneeling at the left, loader at the right, the rounds laid out on a mat. Red, yellow and blue badge frames belonged to officers, so this private has a black one (a search did not confirm the rule). Guessed: German factory camouflage on the gun (usual on deliveries before 1938), the leaves, the exact street, the towel.",
+   "sources": [
+    "Philip Jowett, The Chinese Army 1937-49 (Osprey) [from memory, not opened for this sheet]",
+    "Peter Harmsen, Shanghai 1937 (2013) [from memory, not opened for this sheet]",
+    "Photograph 'NRA 37mm PaK', 1937 (Wikimedia Commons), and 'Shanghai1937KMT street88th' (men of the 88th Division in a street)"
+   ],
+   "machine": {
+    "type": "3.7 cm Pak 35/36 anti-tank gun, Rheinmetall, German delivery of 1936-37",
+    "size_m": [
+     3.4,
+     1.65,
+     1.17
+    ],
+    "shape": [
+     "Thin barrel 1.66 m (L/45) with a plain rolled muzzle ring over a slim cradle",
+     "Sloping shield 5 mm in two parts, the upper edge folding down, sighting window on the left",
+     "Two pressed-steel disc wheels with pneumatic tyres, coil-sprung axle",
+     "Tubular split trail, legs spread, small spades dug in between paving stones",
+     "Left side: telescopic sight and two handwheels; semi-automatic wedge breech, open",
+     "Leaf branches and a strip of torn matting over the shield",
+     "On the ground at the right a strip of canvas with twelve rounds laid out in a row, spent brass cases, bricks"
+    ],
+    "colours": [
+     "ochre #9a7f4a, green #55603f and red-brown #6b4230 in soft-edged patches",
+     "bare steel #6e7072 at breech and trail ends",
+     "tyres #2b2a29"
+    ],
+    "marks": [
+     "None but the maker's plate; chalked tally of two tanks on the inside of the shield"
+    ],
+    "weapons": [
+     "37 mm L/45, armour-piercing shell of 0.68 kg at about 750 m/s, goes through 30 mm of plate at 500 m"
+    ],
+    "condition": "Chipped shield, two bullet scars, brick dust in every corner",
+    "crew": "gunner and loader",
+    "base": "3.7 cm Pak 36"
+   },
+   "figures": [
+    {
+     "role": "gun layer",
+     "people": "Han Chinese from Zhejiang",
+     "sex": "m",
+     "age": 24,
+     "build": "average",
+     "skin": "#c08c62",
+     "face": "narrow, soot in the creases, one eye shut",
+     "hair": "black, cropped",
+     "beard": "none",
+     "head": "German M1935 steel helmet, slate grey #4a4f50 rubbed bare at the rim, on the left side a decal of the white sun on blue, 4 cm, brown leather chin strap",
+     "upper": [
+      "Summer tunic of yellow khaki cotton #958a5c, turned-down collar, five buttons, four patch pockets, sleeves rolled above the elbow",
+      "Red infantry collar tabs #a3362b with three small brass triangles",
+      "White cloth name badge #dcd8cc with a thin black frame on the left breast"
+     ],
+     "lower": [
+      "Khaki breeches #958a5c",
+      "Khaki puttees #857a50 to the knee"
+     ],
+     "feet": "Brown leather ankle boots #4a3626 with hobnails",
+     "gear": [
+      "Brown leather belt with square buckle",
+      "Fluted grey-green gas-mask canister #5b6156 on a strap at the back",
+      "Mauser C96 pistol in its wooden holster at the right hip"
+     ],
+     "weapon": "3.7 cm Pak 35/36 on spread trails (see machine), left hand on the traversing wheel, right hand on the elevating wheel with the firing knob",
+     "other": [],
+     "fights": "Kneels left of the breech, eye at the sight, turns both handwheels, fires with the knob",
+     "moves": "gun_crew",
+     "condition": "Two weeks in the ruins: brick dust, sweat rings, torn knee"
+    },
+    {
+     "role": "loader",
+     "people": "Han Chinese from Hunan",
+     "sex": "m",
+     "age": 19,
+     "build": "wiry",
+     "skin": "#b07d55",
+     "face": "round, lips pressed together, dust-white eyebrows",
+     "hair": "black, cropped",
+     "beard": "none",
+     "head": "German M1935 helmet #4a4f50 with a ring of string holding plane-tree leaves #5d6b3a",
+     "upper": [
+      "Khaki tunic #a0956a open at the neck, sleeves rolled",
+      "White cotton towel #dedace round the neck"
+     ],
+     "lower": [
+      "Khaki breeches with a grey patch #7d7d72",
+      "Khaki puttees #857a50 to the knee"
+     ],
+     "feet": "Black cloth shoes #26241f, laced with string",
+     "gear": [
+      "Two canvas bandoliers crossed on the chest",
+      "Aluminium canteen in brown felt #5f4a34 at the hip"
+     ],
+     "weapon": "Holds a 37 mm round, 34 cm long, brass case #b18f45, black steel shell",
+     "other": [
+      "Chiang Kai-shek rifle (Mauser, 111 cm) slung on the back"
+     ],
+     "fights": "Kneels right of the breech, pushes the round in with the fist, ducks",
+     "moves": "gun_crew",
+     "condition": "Knees grey with mortar, hands black with grease"
+    }
+   ],
+   "picture": {
+    "file": "File:NRA 37mm PaK.jpg",
+    "licence": "public domain",
+    "author": "unknown photographer, 1937",
+    "why": "A Chinese crew at the same gun with M1935 helmets and summer khaki, layer left, loader right, rounds on a mat; small (510 x 390 px) but the real thing, while the present picture shows German soldiers in France in 1944"
+   }
+  },
+  "TK": {
+   "name": "Vickers of Shanghai",
+   "year": 1937,
+   "line": "Bought in Britain, painted in patches, sent down Shanghai's dock streets in August 1937 almost without infantry: brave, loud and quickly lost.",
+   "basis": "documented",
+   "known": "Photographs of a captured tank of the two companies lost in Shanghai show a Type B with radio box behind the turret, open roof flaps, tow rope over the hull and large hard-edged paint patches with thin dark lines between them. The colours can only be guessed from grey tones. On the photographed right side there is no emblem, so the sun discs on the left turret side and on the radio box are our guess, as are the number 7 and the commander's dress.",
+   "sources": [
+    "Photographs 'Vickers Mark E tank in Shanghai, China 1937' and 'Vickers tank captured during the Battle of Shanghai' (Wikimedia Commons)",
+    "Peter Harmsen's web site chinaww2.com, article 'Tank Cemetery'",
+    "Peter Harmsen, Shanghai 1937 (2013) [from memory, not opened for this sheet]"
+   ],
+   "picture": {
+    "file": "File:Vickers Mark E tank in Shanghai, China 1937.jpg",
+    "licence": "public domain (PD-China)",
+    "author": "unknown, 1937",
+    "why": "The real Shanghai tank with its patch camouflage, radio box and open hatches, 1280 x 856 px (Japanese soldiers are towing it away); the present picture is a Finnish museum tank"
+   },
+   "machine": {
+    "type": "Vickers-Armstrongs 6-ton tank, Mark E Type B, with Marconi radio",
+    "size_m": [
+     4.56,
+     2.41,
+     2.16
+    ],
+    "shape": [
+     "Low sloping nose plate with two towing eyes, tow rope in loops over the front deck",
+     "Toothed drive wheel in front, idler behind; on each side two bogies of four small double rubber-tyred wheels on leaf springs, four return rollers, narrow short-link track 23 cm",
+     "Two bulb-shaped headlamps on the front mudguards",
+     "Driver on the right: folding hatch and vision slit",
+     "Riveted hull box with bevelled sides; long flat track guards with tool box, jack, spade, crowbar",
+     "One round riveted turret set to the left, with a flat square radio box behind it and a cylindrical aerial foot on the box",
+     "Front of the turret: short 47 mm gun and machine gun side by side in armoured jackets",
+     "Roof: big round hatch ring with two half-round flaps opened to the sides, small periscope",
+     "Low engine deck with louvres and wire-mesh cover, exhaust silencer at the left rear (side from memory)"
+    ],
+    "colours": [
+     "hard-edged patches of dark green #3f4a32, sand #a58f5e and red-brown #6d4630, parted by thin black lines #1e1d1b",
+     "tracks rusty steel #5d4a3b",
+     "turret inside white #d8d6cc"
+    ],
+    "marks": [
+     "White sun on a blue disc #2f4a86, 35 cm, blue ring left free round the rays: on the left turret side and on the back of the radio box",
+     "Small white number 7 on the nose plate"
+    ],
+    "weapons": [
+     "47 mm Vickers quick-firing gun (short)",
+     "7.7 mm Vickers machine gun beside it"
+    ],
+    "condition": "Sent straight into street fighting: plaster dust, bullet splashes with bare metal, a torn left mudguard",
+    "crew": "commander half out of the hatch",
+    "base": "Vickers 6-ton Mark E Type B"
+   },
+   "figures": [
+    {
+     "role": "tank commander",
+     "people": "Han Chinese from Jiangsu",
+     "sex": "m",
+     "age": 27,
+     "build": "average",
+     "skin": "#c39066",
+     "face": "long, tense, oil on the cheek",
+     "hair": "black, short",
+     "beard": "none",
+     "head": "Close brown leather crash cap #4f3626 with padded rim and ear flaps, round goggles pushed up",
+     "upper": [
+      "One-piece overall of grey-blue cotton #5a6875, five buttons, stand-and-fall collar, sleeves rolled once",
+      "White cloth name badge #dcd8cc with a blue frame #2f4a86 (company officer) on the left breast"
+     ],
+     "lower": [
+      "The same grey-blue overall #5a6875, its legs hidden in the turret"
+     ],
+     "feet": "Black ankle boots #22201f (unseen in the hatch)",
+     "gear": [
+      "Brown leather belt with Mauser C96 in wooden holster",
+      "Throat strap of a headset, cable into the turret"
+     ],
+     "weapon": "Signal flags, one red #b0322a and one white, rolled in the right hand",
+     "other": [],
+     "fights": "Waves the flags to the tank behind, drops into the turret and pulls the flap shut",
+     "moves": "pistol",
+     "condition": "Sweat and engine oil, white dust on the shoulders"
+    }
+   ]
+  },
+  "AR": {
+   "name": "Bofors Mountain Gun",
+   "year": 1938,
+   "line": "A Swedish gun that comes apart into loads for mules: in the roadless hills south of the Yangtze, animals and men carried it piece by piece up to the ridge.",
+   "basis": "documented",
+   "known": "The Nanjing government bought 75 mm Bofors L/20 mountain guns from about 1930; they counted among the best light guns of its army (purchase from memory). Barrel 1.50 m, carriage 0.95 m wide, 790 kg, eight mule loads, elevation and range after the Wikipedia page on the gun. Shield, wheels, trail and patch paint follow a gun M1930 in a museum and a photograph of a Chinese crew of 1937-38. Shorts, straw sandals and bamboo hats are well known from photographs of southern Chinese troops. Guessed: overall length, width and height of the shield, exact tones, the hills of Jiangxi in autumn 1938 as the place, the mule.",
+   "sources": [
+    "Wikipedia: Bofors 75 mm mountain gun",
+    "Photographs on Wikimedia Commons: 'Bofors 75mm Mountain Gun M1930 20181020' (museum gun) and 'Chinese Bofors 75mm' (gun and crew, 1937-38)",
+    "Philip Jowett, The Chinese Army 1937-49 (Osprey) [from memory, not opened for this sheet]"
+   ],
+   "machine": {
+    "type": "Bofors 75 mm mountain gun L/20, model of 1930",
+    "size_m": [
+     3.9,
+     1.2,
+     1.5
+    ],
+    "shape": [
+     "Short plain barrel 1.50 m without muzzle ring, a little thicker over the last 20 cm, lying above a riveted box-shaped cradle almost as long, which ends in front in a round bulging cap",
+     "Big shield 4 mm, about 1.2 m wide, in two halves with a seam above the barrel: it leans back at 45 degrees, then bends down in a smooth curve in front of the wheels; on each half a flap on three hinges hangs to a hand's breadth above the ground; grab handles, lifting eyes and latches on the front, a small square sighting window left of the barrel",
+     "Two wooden spoked wheels 1.0 m, twelve spokes, iron tyres, steel hubs with a ring of bolts, set close together behind the shield: the carriage is only 0.95 m wide",
+     "Left side: panorama sight, two brass-rimmed handwheels; right side: lever of the sideways breech wedge",
+     "Riveted box trail in two sections joined in the middle, lifting handles, handspike at the end, broad scoop-shaped spade dug into red clay",
+     "Barrel raised about 35 degrees over a hill crest",
+     "Two woven shell baskets, one open with four shells; five spent brass cases; cut pine branches"
+    ],
+    "colours": [
+     "shield, cradle, trail and wheels in big wavy patches of green #55603a, ochre #9c7c42 and red-brown #74482c, parted by thin dark lines #26231f; worn to steel #6e7072 at handles and edges",
+     "iron tyres and hubs #4a4642",
+     "brass #b18f45",
+     "red clay splashes #9a5a3a"
+    ],
+    "marks": [
+     "Maker's plate BOFORS with year; white 二 (2) on the shield, second gun of the battery"
+    ],
+    "weapons": [
+     "75 mm, shell 6.5 kg at 470 m/s, range 10.5 km, elevation -10 to +50 degrees"
+    ],
+    "condition": "Carried over mountain paths: dented shield, rope marks, mud up to the hubs",
+    "crew": "layer and shell carrier",
+    "base": ""
+   },
+   "figures": [
+    {
+     "role": "gun layer",
+     "people": "Han Chinese from Hunan",
+     "sex": "m",
+     "age": 23,
+     "build": "lean",
+     "skin": "#a9744c",
+     "face": "thin, sharp-eyed, mosquito bites",
+     "hair": "black, cropped",
+     "beard": "none",
+     "head": "Bare-headed; big round hat of bamboo strips and leaves #b59a5e, 48 cm, hanging on the back by a black cord",
+     "upper": [
+      "Faded grey-green cotton tunic #858a72, sleeves cut off above the elbow, standing collar open, four pockets",
+      "Blue artillery collar tabs #34507c with two brass triangles",
+      "White cloth name badge #dcd8cc with a thin black frame on the left breast"
+     ],
+     "lower": [
+      "Cotton shorts #858a72 to above the knee, brown belt"
+     ],
+     "feet": "Straw sandals #b79a5c on bare feet, blue cloth strips round the ankles",
+     "gear": [
+      "Aluminium canteen",
+      "Binoculars in a brown case"
+     ],
+     "weapon": "Bofors 75 mm mountain gun (see machine), right hand on the elevating wheel",
+     "other": [],
+     "fights": "Kneels at the sight, turns the wheels, lifts the arm for ready",
+     "moves": "gun_crew",
+     "condition": "Red clay on knees and hands, tunic white with dried sweat at the back"
+    },
+    {
+     "role": "shell carrier",
+     "people": "Hakka from Jiangxi",
+     "sex": "m",
+     "age": 20,
+     "build": "strong",
+     "skin": "#a9744c",
+     "face": "broad, flushed, tongue between the teeth",
+     "hair": "black, cropped",
+     "beard": "none",
+     "head": "Same bamboo-leaf hat #a98f55 on the head, unit number painted in black on the crown",
+     "upper": [
+      "White cotton undervest #d9d3c2, wet with sweat",
+      "Folded sack as shoulder pad #a48a63"
+     ],
+     "lower": [
+      "Khaki shorts #8e825a with a dark patch"
+     ],
+     "feet": "Straw sandals #b79a5c",
+     "gear": [
+      "Water tube of bamboo"
+     ],
+     "weapon": "Carrying pole 1.6 m of bamboo with a shell basket at each end, a 75 mm shell with brass case in his arms",
+     "other": [],
+     "fights": "Sets the pole down, runs with the shell to the breech, bends away with hands on the ears",
+     "moves": "gun_crew",
+     "condition": "Red clay to the knees, bruise on the shoulder"
+    }
+   ],
+   "with": "Dark brown mule #3f2c20, 135 cm, white muzzle; wooden pack saddle #7a5a38 over a straw pad with an iron cradle for the barrel, empty now, a woven shell basket #a98f55 hanging on each side; stands with lowered head",
+   "picture": {
+    "file": "File:Bofors 75mm Mountain Gun M1930 20181020.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "Tyg728 (Wikimedia Commons), 2018",
+    "why": "The very model M1930 in colour, 2560 x 1920 px: curved two-part shield with hinged flaps, wooden wheels, old patch camouflage; the present picture is a later Swiss gun with rubber tyres. Second choice, with a Chinese crew under a camouflage net: 'File:Chinese Bofors 75mm.jpg', public domain, 680 x 535 px"
+   }
+  },
+  "BB": {
+   "name": "Zhenyuan's Heir",
+   "year": 1911,
+   "line": "What if the navy plan of 1909 had been paid for? A white dreadnought from the yard in Stettin that built the lost Zhenyuan, with golden dragons on the bow.",
+   "basis": "what-if",
+   "known": "True: from 1909 Prince Zaixun and Admiral Sa Zhenbing visited yards in Europe, America and Japan for a new fleet; AG Vulcan of Stettin, builder of the old Zhenyuan (taken by Japan in 1895), delivered the dreadnought Rheinland of the Nassau class in 1910. Invented: a sister ship for China, her name and her dress. White hull and buff funnels were worn by China's own cruisers and by the German ships at Qingdao; the cloud band and dragons continue the old Beiyang ships.",
+   "sources": [
+    "Erich Groener, German Warships 1815-1945 (Nassau class) [from memory, not opened for this sheet]",
+    "R. N. J. Wright, The Chinese Steam Navy 1862-1945 (2000) [from memory, not opened for this sheet]",
+    "Photograph of SMS Nassau, NH 46827 (reference picture)"
+   ],
+   "machine": {
+    "type": "Dreadnought battleship of the Nassau class, export version, 'Zhenyuan' (second of the name)",
+    "size_m": [
+     146.1,
+     26.9,
+     8.8
+    ],
+    "shape": [
+     "Ram bow with a pair of gilded carved dragons, one each side, 6 m long, reaching for a red-lacquered pearl on the stem",
+     "Forward twin 28 cm turret",
+     "Armoured conning tower, small open bridge with white canvas, straight pole foremast with searchlight platform and spotting top",
+     "Four more twin 28 cm turrets at the sides, two to starboard and two to port, forming a hexagon with the end turrets",
+     "Two round funnels of equal height with black tops; between them two tall goose-neck boat cranes, boats white with yellow gunwale",
+     "Side casemates with six 15 cm guns each side, 8.8 cm guns in small sponsons at bow, stern and superstructure",
+     "Pole mainmast with searchlights and wireless aerials",
+     "After twin turret, long teak quarterdeck with awning stanchions",
+     "Stern walk with red-lacquered railing, above it 鎮遠 in gold between clouds (鎮 on the right, 遠 on the left)"
+    ],
+    "colours": [
+     "hull and turrets white #e4e0d4",
+     "funnels, masts, cranes and ventilators buff #cf9f4a, funnel tops black #232323",
+     "stone-blue cloud-and-wave band #2f4668 with white crests, 60 cm wide, painted round every barbette",
+     "round each funnel a gold-yellow ring #dba520 with two blue dragons",
+     "waterline black, below red #8a2f26, deck teak #b0905e",
+     "gilding #c79a3c"
+    ],
+    "marks": [
+     "Dragon ensign at the stern, 6 m: yellow with blue dragon and red pearl",
+     "Small dragon jack at the bow, signal flags at the foremast",
+     "鎮遠 on the stern and on the life-buoys"
+    ],
+    "weapons": [
+     "6 x 2 28 cm L/45",
+     "12 x 15 cm",
+     "16 x 8.8 cm",
+     "six 45 cm torpedo tubes under water"
+    ],
+    "condition": "Brand new on trials: only a grey veil of coal smoke on the after funnel and mast",
+    "crew": "Twenty sailors in white Western-cut summer uniforms with blue square collars, cap ribbons lettered 鎮遠, no queues (the crew of the cruiser Haiqi cut theirs in 1911); officers in white tunics; a bugler",
+    "base": "Nassau-class battleship (SMS Rheinland)"
+   }
+  },
+  "SU": {
+   "name": "Yangtze Submarine",
+   "year": 1964,
+   "line": "The Soviet advisers went home in 1960; drawings and kits of parts stayed. In August 1963 the Jiangnan yard near the Yangtze mouth launched the first Romeo boat built in China.",
+   "basis": "documented",
+   "known": "First boat of type 6633 (later 033): laid down at Jiangnan, Shanghai, in February 1960, launched on 21 August 1963, in service in September 1965 as 'New China no. 42'; other sources give later years. So in 1964 she was on trials. Outline after the US Navy photograph of a Romeo, details from memory. From memory: the army's red flag was flown until 1992, and white-and-blue sailor dress ended in June 1965. Guessed: that the 42 was painted on the tower, the shade of the hull, white caps on the rescue buoys.",
+   "sources": [
+    "Japanese reference page on types 6633 and 033 (seesaawiki.jp): dates and name of the first boat",
+    "Wikipedia: Romeo-class submarine",
+    "US Navy photograph of a Romeo class submarine under way (reference picture)",
+    "Uniform regulations of the People's Liberation Army, 1955 and 1965 [from memory, not opened for this sheet]"
+   ],
+   "machine": {
+    "type": "Diesel-electric attack submarine type 6633 (Romeo class), Jiangnan shipyard",
+    "size_m": [
+     76.6,
+     6.7,
+     5.2
+    ],
+    "shape": [
+     "Rounded bow with six torpedo tube doors in two columns, two above water when surfaced",
+     "High round sonar dome on the foredeck close to the bow, a smaller one before the tower",
+     "Folding bow planes, two mooring bollards, jumping wire from bow to tower",
+     "Flat free-flooding deck casing with one long row of oval flood holes along each side",
+     "Slim tower with rounded front, a row of small square windows for the enclosed bridge, open bridge on top; two periscopes, radar and snorkel masts behind",
+     "Two round rescue buoys set flush in the deck fore and aft",
+     "Hatches with raised rims, wire railing for harbour",
+     "Low tapering stern, two propellers with guards, stern planes, single rudder"
+    ],
+    "colours": [
+     "above water black-grey #2f3437",
+     "below water red-brown #6f3529",
+     "tower windows brass-rimmed, dark #1d1f20",
+     "rescue buoys white #dcdad2 with a red ring #a8322a",
+     "deck salt-streaked grey #565c5f"
+    ],
+    "marks": [
+     "White number 42 on both sides of the tower, 1.2 m high",
+     "Red flag with yellow star and 八一 on a staff at the tower",
+     "White draught marks at bow and stern"
+    ],
+    "weapons": [
+     "Six bow and two stern tubes 533 mm, 14 torpedoes or 28 mines"
+    ],
+    "condition": "New boat on trials in brown river water: first rust at the flood holes, scuff marks from harbour fenders",
+    "crew": "Officer in dark blue tunic and white-topped peaked cap with binoculars, signaller beside him on the bridge; five sailors on deck in white blouses with blue collars, dark blue trousers and round white caps with black ribbons",
+    "base": "Romeo class submarine (Project 633)"
+   }
+  },
+  "BI": {
+   "name": "Curtiss Hawk III",
+   "year": 1937,
+   "line": "14 August 1937, low storm clouds over Hangzhou: Gao Zhihang in Hawk no. IV-1 brings down a Japanese bomber. The Republic made the day its Air Force Day.",
+   "basis": "documented",
+   "known": "Gao Zhihang, commander of the 4th Pursuit Group, flew Hawk III no. IV-1 on that day over Jianqiao airfield. Chinese Hawks wore dark green above and light grey below, sun discs on the wings and a rudder in blue and white stripes. Guessed: exact shade, size and place of the number. The pilot in the cockpit is no portrait. Dark paint, big white number on the rear fuselage and striped rudder follow the photograph proposed here; its line of small white characters behind the cowl is left off, because we do not know what IV-1 carried there.",
+   "sources": [
+    "Chinese Wikipedia: 高志航",
+    "Lennart Andersson, A History of Chinese Aviation (2008) [from memory, not opened for this sheet]",
+    "Wikipedia: Curtiss BF2C Goshawk (sizes, engine and guns of the Hawk III)",
+    "Photograph of a Chinese Hawk III, San Diego Air and Space Museum"
+   ],
+   "machine": {
+    "type": "Curtiss Hawk III, single-seat fighter and dive bomber biplane, no. IV-1",
+    "size_m": [
+     7.42,
+     9.6,
+     3.04
+    ],
+    "shape": [
+     "Nine-cylinder Cyclone engine under a deep smooth ring cowl, three-blade metal propeller",
+     "Pot-bellied front fuselage: the hand-cranked wheels fold up into its sides and lie half visible behind the cowl (wheels up in flight)",
+     "Two wings of unequal span, the upper with rounded tips just above the cowl; one N-shaped strut pair a side, crossed wires",
+     "Two gun troughs on top of the nose, telescopic sight in front of the windscreen",
+     "Cockpit with small windscreen and sliding half-canopy, high rounded back behind the head",
+     "Slim tail, rounded fin and rudder, tail wheel",
+     "Drop tank of 190 litres under the belly, small bomb racks under the lower wings"
+    ],
+    "colours": [
+     "above and sides dark olive green #4a5138",
+     "below light grey #b3b8b3",
+     "propeller bright metal #a9adad, back of blades black",
+     "sun discs blue #274a8f and white #e8e6de"
+    ],
+    "marks": [
+     "White twelve-rayed sun on blue disc, 1 m, on top of the upper wing and under the lower wing, none on the fuselage",
+     "Rudder with six blue and six white level stripes",
+     "IV-1 in white, 60 cm high, on both sides of the rear fuselage between wing and tail"
+    ],
+    "weapons": [
+     "One 12.7 mm (left) and one 7.62 mm (right) Browning in the nose",
+     "up to 227 kg of bombs"
+    ],
+    "condition": "Straight from the flight from Zhoukou through the storm: rain streaks, oil film under the engine, soot at the exhausts",
+    "crew": "Pilot: brown leather helmet, goggles, white silk scarf, khaki overall, parachute straps",
+    "base": "Curtiss Hawk III (BF2C-1)"
+   },
+   "picture": {
+    "file": "File:Curtiss Model 68 Hawk III.jpg",
+    "licence": "public domain tag, 'no known copyright restrictions' (San Diego Air and Space Museum)",
+    "author": "San Diego Air and Space Museum Archives, photographer unknown",
+    "why": "A real Chinese Hawk III on its airfield: deep belly with open wheel wells, drop tank, big white number, striped rudder; 550 x 395 px. The present picture shows the older F11C-2 with fixed wheels and US markings"
+   }
+  },
+  "M3": {
+   "name": "Eighth Route Militia",
+   "year": 1943,
+   "line": "When iron ran short they drilled mines out of rock: in the villages of Haiyang women and girls laid them under paths, gates and false footprints.",
+   "basis": "texts",
+   "known": "Haiyang county in Shandong became known from 1943 for its stone mines, laid by village militia, men and women. Clothes after photographs of north Chinese base areas (Sha Fei and others): side-fastened cotton jacket, white towel round the head, trousers tied at the ankle. She is no portrait of one of the known mine-layers. Guessed: print of the jacket, her rifle, the shoes on sticks for false tracks (told in memoirs and in the film of 1962).",
+   "sources": [
+    "Accounts of the Haiyang militia, Shandong 1943-45 [from memory, not opened for this sheet]",
+    "Photographs by Sha Fei from the Jin-Cha-Ji area, 1938-45 [from memory, not opened for this sheet]",
+    "Film 'Landmine Warfare' (1962), made with veterans' advice [from memory, not opened for this sheet]",
+    "Sha Fei, 'Eighth Route Army fighting on Futuyu Great Wall', 1938 (reference picture)"
+   ],
+   "figures": [
+    {
+     "role": "mine-layer of the village militia",
+     "people": "Han Chinese, Haiyang in Shandong",
+     "sex": "f",
+     "age": 22,
+     "build": "woman",
+     "skin": "#c08c62",
+     "face": "round, freckled by the sun, listening with the head on one side",
+     "hair": "black, bobbed at the ear lobes",
+     "beard": "",
+     "head": "White cotton towel #e2ddd0 with two thin blue end stripes #4d6a92, laid over the hair and knotted at the nape",
+     "upper": [
+      "Jacket of hand-woven indigo cotton #3d5273 with small white plum blossoms in paste-resist print, hip long, low standing collar, closed over the right side with five cloth knots, sleeves turned back showing the white lining",
+      "Grey padded waistcoat #7a7d7c, open, one patch on the shoulder"
+     ],
+     "lower": [
+      "Loose black cotton trousers #2b2a2c tied at the ankles with black tape"
+     ],
+     "feet": "Black cloth shoes #26241f with a strap, white cotton socks",
+     "gear": [
+      "Brown leather belt with one wooden-handled grenade and a pair of pliers",
+      "Blue cloth satchel with coils of fuse and pull string #c9b98d",
+      "Stone mine in a rope sling at the left hip: rough block of grey granite #8b8a84, 22 cm, drilled mouth closed with a wooden plug and wax, string hanging out"
+     ],
+     "weapon": "Old Hanyang 88 rifle, 125 cm, stock mended with wire, sling of blue cloth",
+     "other": [
+      "Short hoe stuck in the belt at the back"
+     ],
+     "fights": "Fires one aimed shot from cover, draws the enemy onto the mines, pulls the string",
+     "moves": "rifle",
+     "condition": "Earth on knees and hands, jacket washed pale at the seams"
+    }
+   ],
+   "with": "On the ground beside her: a round cast-iron mine 18 cm with raised segments, a second stone mine half buried in a small pit, a hand broom, and two sticks with old soldier's boots nailed under them for printing false tracks"
+  },
+  "MG": {
+   "name": "Type 24 Maxim Crew",
+   "year": 1943,
+   "line": "57th Division, code name 'Tiger Braves': more than 8,000 men held burning Changde for two weeks in 1943, house by house. About a hundred broke out.",
+   "basis": "texts",
+   "known": "Divisions of the time wore a two-character code name on the arm badge; the 57th was 虎賁 (Huben, 'tiger braves', the name of ancient guards), and Zhang Henshui's novel, written with survivors, has it on the sleeve. Photographs from Changde show M1935 helmets and padded winter uniforms in the rubble. The gun is a known museum type: Jinling Arsenal fixed the model in 1935 and moved to Chongqing in 1937-38 (as 21st Arsenal, from memory); the gun in the reference picture is labelled 'made in Chongqing'. Guessed: colours and layout of the badge, bandage, the glove of rags.",
+   "sources": [
+    "Zhang Henshui, Hu ben wan sui (1946) [from memory, not opened for this sheet]",
+    "Chinese Wikipedia: 常德會戰 (8,300 men at the start, breakout on 3 December 1943)",
+    "Photograph of a Type 24 machine gun by Gary Todd (reference picture)",
+    "Museum label in the reference picture: 24年式7.9毫米重机枪 (中国重庆造)",
+    "CPC News (from Study Times), article naming Jinling Arsenal as maker of the Type 24 Maxim, 1935"
+   ],
+   "machine": {
+    "type": "Type 24 (1935) heavy machine gun, Chinese Maxim MG 08; design of Jinling Arsenal, Nanjing, this gun made in Chongqing (21st Arsenal)",
+    "size_m": [
+     1.65,
+     0.75,
+     0.85
+    ],
+    "shape": [
+     "Smooth round water jacket 11 cm thick and 62 cm long, foresight block on top at the front, filler cap on top near the rear, drain plug below; the muzzle, much thinner than the jacket, ends in a small flared cone 12 cm in front of it",
+     "Rubber hose from the jacket to a square water can",
+     "Flat box receiver with a round brass plate low on its left side, brass feed block, fabric belt of 250 rounds running in from a wooden box on the right",
+     "Two wooden spade grips with thumb trigger, folding rear sight, small optical sight on the left",
+     "Steel tripod: two round front legs with hinged, clamped feet, spread low; one long tubular rear leg with two flat elbow pads and a spade foot; elevating gear with a brass-coloured screw tube between gun and rear leg",
+     "Set low behind sandbags: heap of empty cases, a broken roof beam and grey bricks as breastwork"
+    ],
+    "colours": [
+     "gun blued steel #2b2d30 worn bright at the edges",
+     "tripod dark grey-green #454b42",
+     "brass #b18f45",
+     "sandbags #a39470, grey brick rubble #83807a"
+    ],
+    "marks": [
+     "Arsenal stamp and 二四年式 (Type 24) on the receiver"
+    ],
+    "weapons": [
+     "7.92 mm, water-cooled, 600 rounds a minute"
+    ],
+    "condition": "Fired for days: jacket steaming, paint blistered at the muzzle",
+    "crew": "gunner and belt feeder",
+    "base": "Maxim MG 08 (Type 24)"
+   },
+   "figures": [
+    {
+     "role": "machine gunner",
+     "people": "Han Chinese from Shandong",
+     "sex": "m",
+     "age": 28,
+     "build": "strong",
+     "skin": "#b98a5f",
+     "face": "black with smoke, the whites of the dark eyes bright in it, cracked lips",
+     "hair": "black, cropped",
+     "beard": "four days' stubble",
+     "head": "German M1935 helmet #4b5257 worn since 1937, rim rubbed bare, half-scratched sun decal on the left, chin strap tight",
+     "upper": [
+      "Padded winter jacket of blue-grey cotton #5f6b78, quilted, standing collar, five buttons; two burnt holes with white wadding #d9d4c6 showing",
+      "White cloth badge #ddd8cc, 8 x 7 cm, on the left upper arm: blue border #2f4a86, two blue characters 虎賁"
+     ],
+     "lower": [
+      "Padded trousers of the same blue-grey cotton #5f6b78",
+      "Grey puttees #7d7b72"
+     ],
+     "feet": "Straw sandals #b79a5c over thick white foot rags",
+     "gear": [
+      "Brown leather belt, enamel mug on a string",
+      "Left hand wrapped in rags #8f8877 against the hot jacket"
+     ],
+     "weapon": "Type 24 heavy machine gun, Maxim system, 7.92 mm, on its low tripod (see machine), both hands on the wooden grips",
+     "other": [],
+     "fights": "Sits behind the gun with legs wide, short bursts, swings slowly from left to right",
+     "moves": "mgun",
+     "condition": "Brick dust and soot from head to foot, sleeve end charred"
+    },
+    {
+     "role": "belt feeder",
+     "people": "Han Chinese from Hunan",
+     "sex": "m",
+     "age": 18,
+     "build": "wiry",
+     "skin": "#b07d55",
+     "face": "thin, wide awake, blood dried at the ear",
+     "hair": "black, cropped",
+     "beard": "none",
+     "head": "White bandage #d8d2c2 round the head with a brown stain, over it a soft blue-grey field cap #5f6b78 with sun badge",
+     "upper": [
+      "Blue-grey padded jacket #6a7581 too large for him, belt tied with rope",
+      "The same white badge #ddd8cc with blue 虎賁 on the left arm"
+     ],
+     "lower": [
+      "Padded blue-grey trousers #6a7581, one knee burst open",
+      "No puttees, trouser ends tied with string #a48a63"
+     ],
+     "feet": "Black cloth shoes #26241f",
+     "gear": [
+      "Two wooden ammunition boxes #8a6a45 with rope handles",
+      "Two stick grenades in the belt"
+     ],
+     "weapon": "Cartridge belt in both hands: grey webbing #b5ab90 with brass rounds",
+     "other": [],
+     "fights": "Lifts the belt level into the feed, shouts targets, pours water into the jacket",
+     "moves": "gun_crew",
+     "condition": "White plaster dust on hair and shoulders, blue lips from the cold"
+    }
+   ]
+  },
+  "SO": {
+   "name": "X Force Raider",
+   "year": 1944,
+   "line": "In May 1944 the 112th Regiment slipped for days through the Burmese jungle, crossed a river in flood and sat down on the enemy's only road at Seton.",
+   "basis": "documented",
+   "known": "The American official history describes the secret march of the 112th Regiment, New 38th Division, and its road block at Seton at the end of May 1944 (from memory). Photographs show the Chinese Army in India with American M1 helmets, Thompson guns and khaki of British-Indian issue with British webbing. Badges are left off: we found no safe description of their colours. Guessed: this man's camouflage and the mixture of his kit.",
+   "sources": [
+    "C. F. Romanus and R. Sunderland, Stilwell's Command Problems (US Army 1956) [from memory, not opened for this sheet]",
+    "Photograph 'US equipped Chinese Army in India marching', 1943 (reference picture)",
+    "Photographs from Ramgarh training centre, 1942-44 [from memory, not opened for this sheet]"
+   ],
+   "figures": [
+    {
+     "role": "scout of a jungle column, New 38th Division",
+     "people": "Han Chinese from Anhui",
+     "sex": "m",
+     "age": 25,
+     "build": "lean",
+     "skin": "#a9744c",
+     "face": "hollow, yellowish from malaria tablets, mosquito bites, calm",
+     "hair": "black, short",
+     "beard": "three days' stubble",
+     "head": "American M1 helmet #4c5138 under a small-mesh net, stuck with bamboo leaves #6f8440 and strips of brown cloth, web chin strap hooked up behind",
+     "upper": [
+      "Cotton drill shirt dyed jungle green #5c6446, two pleated breast pockets, sleeves down, back black with sweat, no badges",
+      "Triangular scarf of olive net #5a5f3e round the neck"
+     ],
+     "lower": [
+      "Trousers of the same green drill #5c6446",
+      "Short khaki puttees #8a7f5a wound tight over the ankles against leeches"
+     ],
+     "feet": "Brown hobnailed ankle boots #4e3a29, soaked",
+     "gear": [
+      "British 1937 webbing #a08f63: belt, braces, two large pouches for Thompson magazines",
+      "Two Mk II hand grenades hooked to the braces",
+      "Rice sausage: grey cloth tube filled with rice, slung from the left shoulder",
+      "Rolled rubber ground sheet on the belt behind, American canteen in canvas cover"
+     ],
+     "weapon": "Thompson M1928A1 sub-machine gun, 85 cm: finned barrel, wooden fore-end, 20-round box magazine",
+     "other": [
+      "Machete with 46 cm blade in a canvas sheath at the left hip"
+     ],
+     "fights": "Moves bent double, signs with the flat hand, short bursts from the hip at ten metres",
+     "moves": "rifle",
+     "condition": "Wet to the chest, mud and leaf rot on the knees, torn sleeve, salt rings on the braces"
+    }
+   ]
+  },
+  "HE": {
+   "name": "Harbin Z-5",
+   "year": 1965,
+   "line": "First flown at Harbin on 14 December 1958: China's own Mi-4. For thirty years it lifted people out of floods and mountains and dropped paratroopers.",
+   "basis": "documented",
+   "known": "The Z-5 is the Mi-4 built under licence at Harbin; the early machines were withdrawn and good ones came from about 1963 (from memory). Nose, windows, flat belly, paint and the place of the number follow the photograph of an early Z-5. Guessed: star with bars, the number itself, the red warning, wear, the crew's position. Shown on relief work, hence the sacks in the door.",
+   "sources": [
+    "Photograph of an early Z-5, about 1959 (reference picture)",
+    "Harbin Z-5 / Mil Mi-4 data [from memory, not opened for this sheet]"
+   ],
+   "machine": {
+    "type": "Harbin Z-5 transport helicopter, Chinese People's Air Force",
+    "size_m": [
+     16.8,
+     21.0,
+     5.18
+    ],
+    "shape": [
+     "Round blunt nose with two dark square cooling openings on each side, cockpit perched high above it behind framed panes",
+     "Deep box-shaped cabin; on the left side four small square windows with rounded corners in a row below the cockpit, farther back the sliding door with a fifth window",
+     "Flat belly without the gondola of the Soviet army version",
+     "Four-blade main rotor 21 m on a tall streamlined hub fairing, blades drooping at rest",
+     "Rounded tail of the cabin with two clam-shell loading doors",
+     "Long tapering tail boom bent upwards at the end, three-blade tail rotor on the right, small tailplane, tubular tail skid",
+     "Four wheels on struts: two small castor wheels in front, two larger ones behind"
+    ],
+    "colours": [
+     "upper parts and sides dark olive green #3d4a36",
+     "underside light blue #6c97b5, seen best on the rear doors and below the tail boom",
+     "rotor blades grey #6a7073 with yellow tips #d3a63a",
+     "exhaust stains #2b2a26"
+    ],
+    "marks": [
+     "Red star with yellow edge and yellow 八一, red bars left and right, on both sides of the tail boom root",
+     "Number 7256 in white, 40 cm high, on the upper side of the cabin behind the cockpit",
+     "Red warning 小心尾桨 (beware of tail rotor) at the tail"
+    ],
+    "weapons": [
+     "None fitted"
+    ],
+    "condition": "Working machine: oil streaks behind the engine panels, scuffed door sill, faded roof",
+    "crew": "Two pilots in brown leather helmets; crew chief in blue padded overall kneeling in the open door between rice sacks, rope ladder rolled beside him",
+    "base": "Mil Mi-4"
+   }
+  },
+  "DD": {
+   "name": "Anshan",
+   "year": 1975,
+   "line": "Soviet-born, Chinese-armed: the new navy's first destroyer in 1954. Twenty years later she traded her torpedo tubes for four big anti-ship missiles.",
+   "basis": "documented",
+   "known": "Ex-Rekordny of the Gnevny class (built 1936-41), handed over at Qingdao on 24 October 1954 and rebuilt 1971-74 with two twin missile launchers in place of the torpedo tubes and twin 37 mm guns in place of single ones; museum ship at Qingdao since 1992; shape, number and grey follow a large photograph of her there. The red flag of the army was flown until 1992. From memory: in 1974 the navy gave up the grey of 1965, sailor dress with ribbons and white-over-blue for officers came back. Guessed: that grey and number were the same in 1975, details of the stern.",
+   "sources": [
+    "Wikipedia: Anshan-class destroyer (type 6607)",
+    "Museum ship Anshan, Naval Museum, Qingdao (reference picture)"
+   ],
+   "machine": {
+    "type": "Destroyer type 6607 (Gnevny class, Project 7, rebuilt)",
+    "size_m": [
+     112.8,
+     10.2,
+     4.0
+    ],
+    "shape": [
+     "Sharp raked bow, high forecastle over one third of the length, anchor in an open hawse pipe, one row of round portholes",
+     "Two single 130 mm guns in smooth rounded steel shields open at the back, the second raised above the first",
+     "Bridge block in two storeys with flat, angled steel faces; on top a box-shaped fire-control turret whose range-finder arms stick out on both sides, a small dome on its roof",
+     "Close behind it a heavy tripod lattice mast with two platforms one above the other, each with a broad curved radar aerial, yards above",
+     "One large round funnel leaning aft, hooped, with a black cowl; no second funnel to be seen on the rebuilt ship",
+     "Motor boats under curved davits on both sides, a square deckhouse behind them",
+     "First missile launcher: two long eight-sided steel boxes side by side, tilted, on a round drum on the main deck",
+     "After deckhouse with a tall thin pole mast, a short T-shaped aerial and railed platforms with twin 37 mm guns",
+     "Second launcher of the same kind, then another platform with twin 37 mm guns",
+     "Two more single 130 mm guns, the upper one on the deckhouse, the lower on the quarterdeck; mine rails, depth-charge racks and smoke canisters at the rounded stern"
+    ],
+    "colours": [
+     "hull and upperworks light blue-grey #9aa8b3",
+     "narrow strip at the waterline and below red-brown #6b2f2c",
+     "decks dark grey-green #4a544d",
+     "funnel cowl black #1f2022"
+    ],
+    "marks": [
+     "Black number 101, 1.8 m high, on both sides of the bow, as on the museum ship",
+     "Name 鞍山 in small red characters on the stern (鞍 on the left, 山 on the right, the new reading order)",
+     "Red flag with yellow star and 八一 at the stern"
+    ],
+    "weapons": [
+     "4 x 1 130 mm",
+     "2 x 2 HY-2 (or SY-1) anti-ship missiles",
+     "4 x 2 37 mm",
+     "depth charges, up to 60 mines"
+    ],
+    "condition": "Thirty-five-year-old ship, thick with paint: dents along the frames, rust tears at scuppers and anchor",
+    "crew": "Ten sailors in white blouses with blue collars and round caps with long ribbons along the rail; an officer in white jacket with red collar patches, dark blue trousers and soft white cap with red star on the bridge wing",
+    "base": "Gnevny-class destroyer (Project 7)"
+   }
+  },
+  "CR": {
+   "name": "Kangxi",
+   "year": 1960,
+   "line": "What if the dragon flag had lived on? A light carrier bought from Britain like those of seven other navies, her deck crew in the colours of the Eight Banners.",
+   "basis": "what-if",
+   "known": "True: seven other navies bought Britain's light fleet carriers. Australia's Melbourne came to Guangzhou for scrap in 1985 and was studied there by Chinese naval engineers. Invented: a Qing navy of 1960 with the dragon ensign, the name, crest, dress and the jets: no MiG-17 ever had an arrester hook or flew from a carrier. Kangxi is a reign name, known to everybody from his coins, so the ship's crest is that coin. Real carriers colour their deck crews by task; here the eight banners give the colours. The present picture is the real Liaoning and no model for this ship.",
+   "sources": [
+    "David Hobbs, British Aircraft Carriers (2013) [from memory, not opened for this sheet]",
+    "HMAS Melbourne, data after completion in 1955 [from memory, not opened for this sheet]",
+    "Kangxi tongbao cash coins",
+    "Regulation colours of the Eight Banners",
+    "Wikipedia: HMAS Melbourne (R21), sizes and guns"
+   ],
+   "machine": {
+    "type": "Majestic-class light fleet carrier with angled deck",
+    "size_m": [
+     213.7,
+     38.4,
+     7.6
+    ],
+    "shape": [
+     "Curved stem carrying a gilded bronze disc 4 m wide, a cash coin with square hole and the four characters 康 above, 熙 below, 通 right, 寶 left",
+     "Flight deck with rounded front edge, one steam catapult track to port with blast deflector",
+     "Angled landing deck 5.5 degrees to port with white centre line, six arrester wires, mirror landing sight on a port sponson",
+     "Two square lifts on the centre line, their frames painted with a narrow stone-blue cloud-and-wave border",
+     "Island amidships to starboard: bridge in two storeys, flying control balcony, fat round funnel growing out of it, lattice mast with two radar aerials, crane behind",
+     "On the island front a smaller coin crest 1.5 m",
+     "Slab sides with galleries, 40 mm gun sponsons, boats in recesses, safety nets along the deck edge",
+     "Aircraft parked aft and by the island: six swept-wing naval jets of MiG-17 (J-5) form with arrester hooks, one Z-5 helicopter",
+     "Round-down at the stern striped red and white; open quarterdeck with red-lacquered railing, above it 康熙 in gold (康 on the right, 熙 on the left)"
+    ],
+    "colours": [
+     "hull and island pale grey #aeb5b5",
+     "flight deck dark grey #3c4143, lines white #dcdad2 and yellow #d3a63a",
+     "funnel ring gold-yellow #dba520 with two blue dragons #2f5a8c",
+     "waterline black, below red #7f2f28",
+     "jets bare silver #a9adad, fins red #b0322a with white edge (Bordered Red Squadron)"
+    ],
+    "marks": [
+     "Dragon ensign at the stern and mast: yellow with blue dragon and red pearl",
+     "康 12 m high in white on the forward flight deck",
+     "Aircraft badge: coiled blue dragon on a yellow disc with red rim"
+    ],
+    "weapons": [
+     "21 x 40 mm Bofors guns in six twin and nine single mounts (as on Melbourne in 1959)",
+     "air group of about 20 jets and helicopters"
+    ],
+    "condition": "Two years in service: tyre marks in the wire zone, steam at the catapult, salt on the sponsons",
+    "crew": "Twenty deck hands in cloth helmets and jerseys: plain yellow directs aircraft, bordered yellow commands the deck, plain red arms, bordered red (white edge) fights fire, plain blue pushes aircraft, bordered blue works the lifts, plain white is safety, bordered white signals landings",
+    "base": "Majestic-class light carrier (HMAS Melbourne)"
+   }
+  },
+  "FI": {
+   "name": "Hawk 75 of the Republic",
+   "year": 1938,
+   "line": "Fixed wheels, simple parts, strong engine: Curtiss's cheap Hawk for rough Chinese airfields. The first reached the 25th Squadron at Hengyang in July 1938.",
+   "basis": "documented",
+   "known": "China bought the simplified Hawk 75M with fixed, faired undercarriage; the 25th Squadron at Hengyang had it first (July 1938), others followed. No source gives it a shark mouth: that belongs to the American Volunteer Group's P-40s from late 1941, so we leave it off. The same type survives as Thailand's Hawk 75N. Guessed: shade of green, the number.",
+   "sources": [
+    "warbirdforum.com, 'Tales of the Flying Tigers': Hawk 75 in China",
+    "historyofwar.org: Curtiss Model 75M",
+    "Hawk 75N in the Royal Thai Air Force Museum"
+   ],
+   "picture": {
+    "file": "File:Unmarked Curtiss H75-N Hawk ( KH11-8 ) (7880777772).jpg",
+    "licence": "CC BY-SA 3.0",
+    "author": "Aeroprints.com",
+    "why": "The only surviving Hawk 75 with the fixed, spatted wheels that China's 75M had (in Thai markings), 2304 x 1536 px; the present picture shows a P-36C with folding wheels"
+   },
+   "machine": {
+    "type": "Curtiss Hawk 75M, single-seat fighter",
+    "size_m": [
+     8.7,
+     11.38,
+     2.85
+    ],
+    "shape": [
+     "Short round nose: Cyclone engine in a smooth cowl with small bulges, three-blade metal propeller",
+     "Two gun troughs on top of the cowl",
+     "Low wing with strong taper and rounded tips, one thin gun barrel in each wing outside the propeller",
+     "Fixed undercarriage: each leg in a broad smooth fairing running down into a big drop-shaped wheel spat, only the lowest third of the tyre free",
+     "Long framed sliding canopy, behind the pilot's head hollowed sides with rear windows",
+     "Oval riveted fuselage, tapering tail, rounded fin and rudder, small fixed tail wheel",
+     "Thin aerial wire from fin to cockpit, small ring sight in front of the windscreen"
+    ],
+    "colours": [
+     "above and sides olive green #4b5238",
+     "below light grey #aab1ae",
+     "cowl front ring and spinnerless hub bare metal #a9adad",
+     "sun discs blue #274a8f and white #e8e6de"
+    ],
+    "marks": [
+     "White twelve-rayed sun on blue disc on top and underside of both wings",
+     "Rudder with six blue and six white level stripes",
+     "White number 5044 on the rear fuselage"
+    ],
+    "weapons": [
+     "12.7 mm and 7.62 mm Browning in the nose, one 7.62 mm in each wing"
+    ],
+    "condition": "Red dust of Hunan on spats and belly, chipped wing roots, black exhaust fans along the sides",
+    "crew": "Pilot: brown leather helmet, goggles, leather jacket #5a3d28, white scarf",
+    "base": "Curtiss Hawk 75 with fixed undercarriage (75M / 75N)"
+   }
+  },
+  "BM": {
+   "name": "Tupolev SB of China",
+   "year": 1938,
+   "line": "On 23 February 1938 twenty-eight of these fast Soviet bombers flew from Hankou over the sea and caught the Japanese airfield at Taipei by surprise.",
+   "basis": "documented",
+   "known": "The Soviet Union delivered SB bombers from autumn 1937; that raid was flown by Soviet volunteers, while Chinese crews used the same aircraft in the 1st Bomber Group. Chinese sun discs on the wings, striped rudder and dark green upper sides are known from photographs. Guessed: the number and the exact tones. The present picture shows a later SB with pointed propeller hubs and radiators under the engines; the aircraft of early 1938 had flat round radiators in front (from memory).",
+   "sources": [
+    "Lennart Andersson, A History of Chinese Aviation (2008) [from memory, not opened for this sheet]",
+    "Tupolev SB 2M-100A data [from memory, not opened for this sheet]",
+    "Accounts of the raid led by F. P. Polynin [from memory, not opened for this sheet]",
+    "Photograph of a Tupolev SB (reference picture)"
+   ],
+   "machine": {
+    "type": "Tupolev SB 2M-100A, twin-engine fast bomber",
+    "size_m": [
+     12.27,
+     20.33,
+     3.25
+    ],
+    "shape": [
+     "Narrow nose of flat glass panes, two upright slots with a pair of thin machine guns",
+     "Pilot's cabin well ahead of the wing with sliding framed hood",
+     "Slim round fuselage, wing at mid-height with straight taper and rounded tips",
+     "Two V-12 engines in broad blunt nacelles: flat round radiators with vertical shutters in front, three-blade propellers",
+     "Main wheels fold back into the nacelles and stay half visible behind (wheels up in flight)",
+     "Dorsal gunner's place under a sliding glass hood with one gun, small hatch gun below",
+     "Single tall rounded fin and rudder, high-set braced tailplane, tail wheel",
+     "Bomb doors open under the belly showing six 100 kg bombs"
+    ],
+    "colours": [
+     "upper sides dark green #3f4a35",
+     "below pale blue-grey #a7b6bb",
+     "radiator shutters bare metal #9b9fa0",
+     "sun discs blue #274a8f and white #e8e6de",
+     "bombs grey #5b5f60"
+    ],
+    "marks": [
+     "White twelve-rayed sun on blue disc 1.4 m on top and underside of the wings, none on the fuselage",
+     "Rudder with blue and white level stripes",
+     "White number 17 on the fin"
+    ],
+    "weapons": [
+     "Four 7.62 mm ShKAS machine guns",
+     "600 kg of bombs"
+    ],
+    "condition": "Winter operations: oil and soot streaks over the nacelles, snow slush stains under the belly",
+    "crew": "Three men in brown leather helmets and fur-collared flight jackets: navigator in the glass nose, pilot, gunner at the open hood",
+    "base": "Tupolev SB 2M-100A"
+   }
+  }
+ }
+}

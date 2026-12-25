@@ -1,0 +1,1775 @@
+{
+ "civ": "UNITED_STATES",
+ "style": {
+  "colours": [
+   "dark blue wool of the regulars #232c44, faded to #3a4660",
+   "sky-blue kersey #7d93ab",
+   "scarlet and madder facings #9c302a",
+   "cavalry yellow worsted #c99a35",
+   "unbleached linen #cfc2a2, buckskin #b08a55",
+   "olive drab paint No. 9 #4f4d35, olive drab wool #5e5236, khaki webbing OD No. 3 #a5966c",
+   "Navy Blue 5-N #2f3b4d, Haze Gray 5-H #8a9499, Deck Blue 20-B #3b4753",
+   "Air Corps blue #25698f and yellow #eaa51f"
+  ],
+  "emblems": [
+   "Flag by date, never mixed: Grand Union flag 1776 (13 stripes, British union without the red saltire); 15 stars and 15 stripes 1795-1818; 34 stars July 1861-July 1863; 35 stars to July 1865; 48 stars in six rows of eight 1912-1959; 50 stars from July 1960",
+   "Spread bald eagle with striped shield on brass buttons, belt plates and ship sterns",
+   "Plain white five-pointed star on vehicles from 1942",
+   "Aircraft: white star on blue disc with red centre to May 1942, without red to June 1943, with white bars and blue border from September 1943",
+   "Unit badges named in each sheet: Big Red One, 82nd AA, Hell on Wheels triangle, 1st Cavalry horse head, 5th Special Forces flash"
+  ],
+  "faces": "One nation of many peoples. 17th-18th century: English, Scots-Irish, German, Dutch, African; 19th century also Irish, German, Tejano; 20th century also Italian, Polish, Jewish, Scandinavian, Mexican, Chinese, Japanese, Native American. Skin from fair and sunburnt #e0b496 over #b9865f to #4f3325. 1750-1800 clean-shaven, own hair tied in a queue, no powder in the field; 1840-1865 full beards, moustaches, hair to the collar; from 1916 short back and sides, clean-shaven, stubble at the front. Privates 18-28, sergeants 30-38, trappers up to 45.",
+  "ground": {
+   "default": "grass",
+   "PS": "mud",
+   "BO": "mud",
+   "CA": "sea",
+   "FR": "sea",
+   "PR": "sea",
+   "IR": "sea",
+   "BB": "sea",
+   "SU": "sea",
+   "DD": "sea",
+   "CR": "sea",
+   "BI": "air",
+   "BM": "air",
+   "HE": "air",
+   "M2": "dry",
+   "M3": "dry",
+   "TK": "mud",
+   "AR": "snow",
+   "MG": "snow",
+   "SO": "red"
+  },
+  "patterns": "Homespun: blue-and-white checked linen, walnut brown wool, ravelled linen fringe. Lettering: serif Roman capitals on 18th-19th century transoms, stamped US in an oval on brass, white or black block stencil without serifs in the 20th century. Beadwork only where a trapper's Native wife made it.",
+  "avoid": "No ringed raccoon tail cap (1950s television); no three-cornered hat on riflemen; no cowboy hat with creased crown before 1865; no green verdigris on guns in use; no Confederate flags; no war bonnets, eagle feathers or war paint as ornament; no pin-up nose art; no 50-star flag before 1960; no red-centred star after May 1942; no bars on the star before June 1943; no swastikas, no captured trophies; victory flags only where a photograph proves them (Wahoo); no readable names of real soldiers."
+ },
+ "units": {
+  "SC": {
+   "name": "Mountain Man",
+   "year": 1837,
+   "line": "He waded icy creeks for beaver from the Yellowstone to Taos, knew every pass by heart, and later led the wagon trains west.",
+   "basis": "documented",
+   "known": "Free trapper on the autumn hunt after the Green River rendezvous of 1837. Dress and outfit follow Osborne Russell's own list of a trapper's equipment (flannel shirt, leather breeches pieced with blanket leggings, blanket strips for socks, cap of otter or buffalo), George Ruxton's description (heart-shaped pipe holder, pouch and horn under the right arm) and Alfred Jacob Miller's sketches of 1837. Rifle after surviving pieces signed J & S HAWKEN; most trappers owned cheaper rifles. Guessed: the bead pattern and carrying a hooped pelt on the back. The picture shows Jim Bridger as an old man: fringed skin coat with fur collar over store clothes, flat round hat. Use the weathered face and the shoulder fringe, not the hat.",
+   "sources": [
+    "Osborne Russell, Journal of a Trapper 1834-1843",
+    "George F. Ruxton, Adventures in Mexico and the Rocky Mountains, 1847 (the trapper's costume), and Life in the Far West, 1849",
+    "Alfred Jacob Miller, watercolours from 1837, Walters Art Museum, Baltimore",
+    "Museum of the Fur Trade, Chadron, and Museum of the Mountain Man, Pinedale (rifles, traps, hoops)"
+   ],
+   "figures": [
+    {
+     "role": "trapper",
+     "people": "American from Missouri, Scots-Irish family",
+     "sex": "m",
+     "age": 36,
+     "build": "wiry",
+     "skin": "#b57a55",
+     "face": "narrow and leathery, pale squint lines at the eyes, scar through the left eyebrow, peeling nose",
+     "hair": "dark brown #3f2d20, greasy, loose to 6 cm below the shoulders",
+     "beard": "full, 7 cm, dark brown with first grey on the chin",
+     "head": "Home-made cap of dark brown otter fur #4a3325: round flat crown 11 cm high, turned-up fur band 7 cm, ear flaps tied up on top with a thong; no tail, no feather",
+     "upper": [
+      "Shirt of red flannel #8d3b30, seen at the open neck and the wrists",
+      "Hunting shirt of smoked deerskin #b08a55, pulled over the head, slit 20 cm at the neck, to mid-thigh; fringe 10 cm long on both shoulder seams, down the outside of the sleeves and on the hem; over each shoulder a sewn band 5 cm wide of pony beads in blocks of white #dfe0d8 and sky blue #5a86ab with small red squares #9c302a"
+     ],
+     "lower": [
+      "Breeches of the same deerskin to the knee, short fringe on the outer seam",
+      "Below the knee tight leggings cut from an old white trade blanket #cbbf9f with one indigo stripe #2e3f5e, sewn to the breeches, because wet leather shrinks"
+     ],
+     "feet": "Soft one-piece moccasins of smoked elk skin #8f6b41, seam along the outside, ankle flaps wrapped with thongs; strips of blanket inside",
+     "gear": [
+      "One strap 3 cm wide from the left shoulder to the right hip: dark leather bullet pouch 18 x 16 cm with flap, scraped cow horn for powder 28 cm long with wooden plug, bone charger on a thong",
+      "Harness-leather belt 6 cm wide with iron buckle over the shirt; at the left back a butcher knife with 16 cm blade and beech handle in a buffalo rawhide sheath studded with brass tacks, at the right back a small belt axe, 40 cm hickory handle",
+      "Wooden bait box for castoreum, size of an egg, on the belt",
+      "On the chest a heart-shaped pipe holder of red cloth 8 cm wide, edged with white beads, with a short clay pipe",
+      "On the back a beaver pelt laced into a willow hoop 75 cm across, flesh side outward, cream #d2b98e with a brown fur rim: his mark at a distance"
+     ],
+     "weapon": "Hawken half-stock plains rifle, St. Louis: percussion lock, heavy octagonal browned barrel 94 cm (37 in), .54 calibre, total 136 cm, 4.8 kg; dark maple stock #4b2f1e with cheek piece, all furniture of browned iron (no brass, no patch box), two flat barrel keys with oval plates, hollow crescent butt plate, two set triggers inside a scrolled guard, hickory ramrod",
+     "other": [
+      "Hand-forged iron beaver trap with two leaf springs, jaws 16 cm, 1.5 m of chain, hung on the left hip from the belt, rust brown #5b4232"
+     ],
+     "fights": "Shoots once with great care, resting the barrel on his wiping stick, then draws the belt axe",
+     "moves": "hunter",
+     "condition": "End of a hard season: leather black and shiny with grease at cuffs, belly and thighs #5e472d, gaps in the fringe where he cut off thongs, legs wet and dark to above the knee"
+    }
+   ]
+  },
+  "MM": {
+   "name": "Colonial Provincial",
+   "year": 1757,
+   "line": "Washington's first command: Virginians in blue turned up with red, strung along 350 miles of frontier forts and drilled like the King's own foot.",
+   "basis": "texts",
+   "known": "Private of Colonel George Washington's Virginia Regiment, Fort Loudoun at Winchester, summer 1757. The first uniform of 1754 was a thin red coat; from 1755 it was blue faced red with a red waistcoat. Washington's orders of 17 September 1755 describe the officers' dress (blue coat faced and cuffed scarlet, scarlet waistcoat, blue breeches, silver lace) and those of July 1756 fix it for the regiment, with the men's clothing expected from Britain. The picture is the colonel himself, painted by Peale in 1772: gorget, crimson sash and silver lace are for officers only. The colours blue, red and red are certain, the cut is not. Guessed for the private: lapels, blue breeches (ordered in writing only for officers), hat tape, number of buttons, linen gaiters.",
+   "sources": [
+    "Washington, Orders of 17 September and 6 October 1755 and 6-8 July 1756, founders.archives.gov",
+    "Charles Willson Peale, George Washington, 1772, Washington and Lee University",
+    "Virginia Regiment size rolls 1756-1757",
+    "Howard Blackmore, British Military Firearms (Long Land Pattern 1742)"
+   ],
+   "figures": [
+    {
+     "role": "private",
+     "people": "Virginian, Ulster family from the Shenandoah Valley",
+     "sex": "m",
+     "age": 22,
+     "build": "lean",
+     "skin": "#d6a384",
+     "face": "freckled, sunburnt nose, a few smallpox scars on the left cheek",
+     "hair": "red-brown #7a4a2c, own hair, tied in a short queue with black tape, no powder",
+     "beard": "clean-shaven, two days of stubble",
+     "head": "Cocked hat of black wool felt #25221f, brim 13 cm turned up on three sides, front corner over the left eye, edge bound with white worsted tape #d9d4c4, black cockade with a small pewter button on the left side",
+     "upper": [
+      "Shirt of coarse linen #cfc3a5, black worsted stock around the neck",
+      "Waistcoat of red wool #9a342c, no sleeves, to mid-thigh as worn in the 1750s, 12 small flat pewter buttons, two flapped pockets",
+      "Coat of indigo-blue wool #2b3856, full skirts to the knee, no collar; red lapels #9a342c to the waist with 8 pewter buttons on each, round red cuffs 14 cm deep with 3 buttons, red bay lining shown by the hooked-back skirts, cross pockets with 3 buttons; buttons flat, 20 mm; no lace"
+     ],
+     "lower": [
+      "Breeches of the same blue wool, buckled just below the knee",
+      "Gaiters of grey-brown linen #9c8f74 to above the knee, a row of small horn buttons on the outside, black leather strap below the knee"
+     ],
+     "feet": "Round-toed black leather shoes with steel buckles, worn gaiter tops over the instep",
+     "gear": [
+      "Brown leather waist belt #8c6a45, 6 cm, over the waistcoat, brass buckle; in front the black leather belly box for 18 cartridges, crowned GR stamped on the flap",
+      "Double frog on the left hip with the bayonet and a hatchet; no sword",
+      "Kidney-shaped tin canteen on a hemp cord at the right hip, linen haversack #b8aa88 at the left",
+      "Grey-white blanket #b9b2a0 rolled in a woven carrying strap across the back"
+     ],
+     "weapon": "Long Land Pattern flintlock musket, model 1742 (Brown Bess): barrel 117 cm, total 157 cm, .75 inch, walnut stock #5a3a24, brass butt plate, guard and side plate, wooden ramrod with brass tip, bright iron barrel and lock; triangular bayonet 43 cm",
+     "other": [],
+     "fights": "Fires and reloads in rank, then charges with the bayonet",
+     "moves": "musket",
+     "condition": "Two years in log forts: blue faded greyish on the shoulders #4a5670, coat hem muddy, right elbow patched with newer blue cloth"
+    }
+   ]
+  },
+  "PS": {
+   "name": "Jamestown Halberdier",
+   "year": 1610,
+   "line": "When Lord De La Warr saved starving Jamestown in June 1610, fifty halberdiers in 'fair red cloaks' marched him to church every Sunday.",
+   "basis": "documented",
+   "known": "Guard of Thomas West, Lord De La Warr, in James Fort, summer 1610, and one of the old settlers who lived through the Starving Time. William Strachey reports the fifty halberdiers in the lord's livery of red cloaks. Dug up in the fort: a halberd head engraved with De La Warr's griffins (from a well, 2006), helmets, breastplates, tassets, a jack of plates, metal bandolier flasks, matchlock and snaphance parts. The company's list of necessaries names canvas suits, Irish stockings, Monmouth cap, falling bands and bandolier. Guessed: cut and length of the cloak, colours of the doublets. The picture is wrong for us: German halberdiers of Charles V, about 80 years older; take nothing from it.",
+   "sources": [
+    "William Strachey, A True Reportory, 1610 (printed 1625)",
+    "Jamestown Rediscovery, De La Warr halberd, historicjamestowne.org",
+    "Jamestown Rediscovery, Archaearium collection: Gentleman Soldiers (armour, bandolier flasks, jack of plates)",
+    "John Smith, Generall Historie, 1624: list of necessaries for Virginia"
+   ],
+   "figures": [
+    {
+     "role": "halberdier of the governor's guard (pike)",
+     "people": "English",
+     "sex": "m",
+     "age": 30,
+     "build": "strong",
+     "skin": "#d8a98a",
+     "face": "square, once broken nose, sunburnt",
+     "hair": "dark blond #7d6240, cut at the ear lobes",
+     "beard": "short pointed chin beard and brushed-up moustache",
+     "head": "Comb morion of blackened iron #35332f with bright edges: comb 11 cm high, boat-shaped brim rising to points in front and behind, row of brass rosette rivets #b08d3f round the base, leather cheek straps tied under the chin",
+     "upper": [
+      "Linen shirt #ddd4bf with plain falling band 8 cm wide laid over the steel collar and small turned-back cuffs",
+      "Doublet of buff fustian #b08c5a, narrow sleeves with 8 small pewter buttons at the wrist, pointed waist, short skirts",
+      "Corslet: steel collar, breastplate with a slight belly point, back plate, two tassets of five plates to mid-thigh; blackened #35332f, 1.5 cm bright steel bands #8d9092 along the edges, black leather shoulder straps with iron buckles",
+      "Livery cloak of fair red broadcloth #a8342a, three-quarter circle, to the knee, flat collar 10 cm, two rows of narrow red worsted lace at the edge, lined with darker red baize #84302a, open over both shoulders, tied across the chest with a red cord"
+     ],
+     "lower": [
+      "Full breeches of tawny kersey #8a5f36 gathered below the knee, one dark lace down the side",
+      "Black garters tied in a bow at the outside of the knee"
+     ],
+     "feet": "Off-white wool stockings #cbbd9d, brown leather shoes with open sides, low heel, latchets tied with a ribbon",
+     "gear": [
+      "Black leather sword belt with a three-strapped hanger at the left hip",
+      "Buff leather gloves #b99a68 tucked in the belt"
+     ],
+     "weapon": "Halberd 2.35 m long: iron head 55 cm with a long flat thrusting blade, axe with crescent edge and hooked beak, griffins engraved on both faces, two iron straps 45 cm long nailed down an eight-sided ash shaft #a3855a, red worsted tassel under the head",
+     "other": [
+      "English basket-hilted backsword, blade 86 cm, black scabbard with iron chape"
+     ],
+     "fights": "Stands with the butt on the ground, then cuts and thrusts two-handed",
+     "moves": "pike",
+     "condition": "Newly landed from England: armour oiled, cloak clean and bright, only the shoes caked with grey river clay #7d7462"
+    },
+    {
+     "role": "musketeer, survivor of the Starving Time (shot)",
+     "people": "English",
+     "sex": "m",
+     "age": 24,
+     "build": "lean",
+     "skin": "#cfa283",
+     "face": "hollow cheeks, dark rings under the eyes, cracked lips",
+     "hair": "brown #5a432c, tangled, to the collar",
+     "beard": "untrimmed, 3 cm",
+     "head": "Cabasset of rusty brown iron #6a5645: almond-shaped skull ending in a small stalk that points back, narrow flat brim, brass rosettes mostly lost; over a brown knitted Monmouth cap #5b432c showing at the ears",
+     "upper": [
+      "Linen shirt gone grey #b9ae95, no collar left, sleeves rolled to the elbow",
+      "Jack of plates: sleeveless canvas coat to the hip #a08c66, quilted over small square iron plates, sewn with a close net of hemp cord that makes a raised pattern of triangles; laced in front; rust stains #7a4c2f along the seams"
+     ],
+     "lower": [
+      "Canvas breeches #8d7c5c, baggy, tied below the knee with cord, patched on the seat"
+     ],
+     "feet": "Grey footed Irish stockings of coarse cloth #8b8778 sliding down, cracked latchet shoes tied with string",
+     "gear": [
+      "Leather bandolier from the left shoulder with 12 cylindrical flasks of tinned sheet iron #7e7f7a on cords, leather bullet bag and small priming flask at the right hip",
+      "Hank of grey match cord #a59b84 tied to the belt",
+      "Falchion-like short hanger, 55 cm blade, on a plain waist belt"
+     ],
+     "weapon": "Light English matchlock musket, about 1600: barrel 112 cm, total 150 cm, about .70 inch, plain dark beech stock #5c4029 with fishtail butt, long trigger lever, match glowing at both ends",
+     "other": [],
+     "fights": "Blows on the match, fires, reloads from a flask, clubs with the butt",
+     "moves": "musket",
+     "condition": "Clothes hang loose on a starved body, everything faded, greasy and mended"
+    }
+   ]
+  },
+  "BO": {
+   "name": "Siege Mortar of Yorktown",
+   "year": 1781,
+   "line": "From 9 October 1781 the American mortars dropped burning shells into Yorktown day and night, like fiery meteors, until Cornwallis gave up.",
+   "basis": "documented",
+   "known": "10-inch brass mortar of General Knox's siege train, served by Lamb's 2nd Continental Artillery in the first parallel, October 1781. Knox's return of February 1781 lists twenty 10-inch brass mortars; the National Park Service names 8-, 10-, 12- and 13-inch mortars and howitzers at Yorktown, on flat wooden beds with a wedge under the barrel. Artillery uniform after Washington's order of 2 October 1779. James Thacher's journal describes the shells at night as fiery meteors with blazing tails. Guessed: exact bed, its brown paint and the U.S. mark. The picture shows Coehorn mortars of 1865: much smaller, and from another war.",
+   "sources": [
+    "Knox to Washington, 17 February 1781, founders.archives.gov",
+    "National Park Service, Yorktown: Revolutionary War Artillery; Lamb's Artillery",
+    "Washington, General Orders of 2 October 1779 (uniforms)",
+    "James Thacher, Military Journal, October 1781",
+    "John Muller, A Treatise of Artillery, 1757/1780 (mortars and beds)"
+   ],
+   "machine": {
+    "type": "10-inch brass land-service mortar on an oak bed",
+    "size_m": [
+     1.5,
+     0.75,
+     1.0
+    ],
+    "shape": [
+     "Short fat bronze barrel fixed at 45 degrees: 0.80 m long, bore 25.4 cm, 36 cm across the muzzle ring; two raised bands, thick breech round the powder chamber",
+     "Two curved lifting handles (dolphins) on top, trunnions at the lowest end of the barrel, shell-shaped priming pan at the vent",
+     "Bed of two solid oak cheeks 1.5 m long and 0.35 m high, bolted together with iron, iron caps over the trunnions, four iron stubs at the corners for handspikes, wooden wedge under the barrel",
+     "Level platform 3.0 x 2.4 m of split oak planks on four sleepers",
+     "Earthwork in front: three wicker gabions 0.9 m high and 0.6 m wide filled with yellow marl, a bundle of brushwood fascines laid on top",
+     "Beside the bed: six black 10-inch shells with two iron ears and a beech fuse, small powder barrel with a drawn leather hood, two ash handspikes 1.8 m, mallet, shell hooks on a short pole"
+    ],
+    "colours": [
+     "bronze dull golden brown #8b6a38, rubbed bright at the muzzle #b08a48, soot #2b2724",
+     "bed Spanish brown #6e3b2a, worn to the wood on the edges",
+     "ironwork black #262422",
+     "planks oak #9b7f57",
+     "marl #a3885c",
+     "wicker #7d6443"
+    ],
+    "marks": [
+     "U.S. engraved on the breech and burnt into the handspikes"
+    ],
+    "weapons": [
+     "One 10-inch mortar throwing a 42 kg explosive shell in a high arc, up to about 1,200 m"
+    ],
+    "condition": "Three nights of firing: powder soot, wet clay on planks and bed, rope-worn handles",
+    "crew": "Gunner and matross as described",
+    "base": ""
+   },
+   "figures": [
+    {
+     "role": "gunner with the match",
+     "people": "New Yorker, Dutch and English family",
+     "sex": "m",
+     "age": 31,
+     "build": "average",
+     "skin": "#d2a07f",
+     "face": "broad, powder specks on the right cheek",
+     "hair": "brown #5d4430, tied behind with black ribbon",
+     "beard": "clean-shaven",
+     "head": "Black felt cocked hat #24211f edged with yellow worsted tape #cda348; black cockade with a white one set on it, the union cockade of the French alliance",
+     "upper": [
+      "White linen shirt #dcd5c2, black stock",
+      "White wool waistcoat #d3cab4, 10 small brass buttons",
+      "Regimental coat of dark blue wool #27324d to mid-thigh; collar, lapels, cuffs, lining and turned-back skirts scarlet #a02c28; edges and buttonholes bound with narrow yellow worsted tape; brass buttons #b9954a, 8 on each lapel, 4 on each cuff"
+     ],
+     "lower": [
+      "Overalls of white linen #cfc6af, tight on the calf, 4 buttons at the ankle, tongue over the shoe"
+     ],
+     "feet": "Black leather shoes under the overalls",
+     "gear": [
+      "Brass-tipped priming horn on a yellow cord at the right side",
+      "Leather tube pouch with vent pricker on a brown shoulder belt",
+      "Short brass-hilted hanger, 62 cm blade, at the left hip"
+     ],
+     "weapon": "Linstock: ash staff 1.0 m with a two-armed iron head and smouldering slow match",
+     "other": [],
+     "fights": "Leans back, touches the fuse and then the vent, turns his face away",
+     "moves": "gun_crew",
+     "condition": "Coat clean above, clay to the knees, blackened right hand"
+    },
+    {
+     "role": "matross carrying a shell",
+     "people": "African American from Connecticut",
+     "sex": "m",
+     "age": 25,
+     "build": "strong",
+     "skin": "#5b3b29",
+     "face": "round, calm, sweat on the forehead",
+     "hair": "short black curls",
+     "beard": "clean-shaven",
+     "head": "Red knitted wool cap #8e3029 rolled up over the ears",
+     "upper": [
+      "White linen shirt #d5ccb6, collar open, sleeves rolled above the elbow",
+      "White wool waistcoat #c9bfa7 hanging open, brass buttons #b9954a, smeared with soot #3a342e"
+     ],
+     "lower": [
+      "Linen overalls #bfb498, muddy to the thigh"
+     ],
+     "feet": "Black shoes hidden in clay #7a6646",
+     "gear": [
+      "Leather gunner's apron #7a5636 tied at the waist",
+      "Rope strap over the neck and both shoulders, ending in two iron shell hooks"
+     ],
+     "weapon": "",
+     "other": [
+      "Black 10-inch shell #2a2927, 25 cm across, 42 kg, hanging at belly height with the two hooks in its iron ears, both hands steadying it"
+     ],
+     "fights": "Lowers the shell into the muzzle, then heaves the bed round with a handspike",
+     "moves": "gun_crew",
+     "condition": "In the trench since dawn: wet, muddy, sleeves black"
+    }
+   ]
+  },
+  "CA": {
+   "name": "Colonial Sloop",
+   "year": 1776,
+   "line": "Once John Brown's trader Katy, the sloop Providence was John Paul Jones's first naval command and took sixteen prizes in 49 days of 1776.",
+   "basis": "documented",
+   "known": "Continental sloop Providence, ex Katy of Providence, Rhode Island, Captain John Paul Jones, on his cruise of August to October 1776. No plans of her survive: hull and rig follow other Rhode Island sloops of the 1760s, the 1976 replica by Charles Wittholz and the picture by W. Nowland Van Powell, which agree with each other. Twelve 4-pounders and fourteen swivels as in the naval histories. Guessed: varnished sides, ochre trim, red insides of the bulwarks (all common on American merchant sloops of the time).",
+   "sources": [
+    "Dictionary of American Naval Fighting Ships: Providence I",
+    "W. Nowland Van Powell, painting, US Naval Historical Center",
+    "Howard Chapelle, The History of American Sailing Ships (colonial sloops)",
+    "Sloop Providence replica, 1976: 19.8 m on deck, 6.1 m beam"
+   ],
+   "machine": {
+    "type": "Armed sloop of 12 guns, Rhode Island built",
+    "size_m": [
+     33.5,
+     6.1,
+     3.0
+    ],
+    "shape": [
+     "size_m = length with bowsprit and main boom, beam, draught; 19.8 m on deck; masthead about 27 m above the water: a very tall rig on a small round hull",
+     "Long bowsprit with jib-boom, rising 20 degrees over a plain scroll head and open head rails",
+     "Bluff bow, full middle, strong sheer; bulwark 0.9 m high with six gun ports a side; one step up to a short quarterdeck",
+     "Raking square stern with four small cabin windows and a moulded rail; rudder outside, steered with a long tiller",
+     "Single mast a third of the length from the bow, slightly raked aft, with short topmast and small platform at the crosstrees",
+     "Huge gaff mainsail on wooden hoops: boom 17 m, passing the stern by 4 m, gaff 11 m, three rows of reef points",
+     "Square topsail and small topgallant on yards high above, bare spread yard below them; three triangular headsails: fore staysail, jib, flying jib",
+     "On deck: windlass, rowing boat 4.5 m on chocks over the main hatch, two wooden pumps, companion hatch, compass box; two wooden-stocked anchors at the bow"
+    ],
+    "colours": [
+     "sides scraped and varnished with turpentine, warm brown #9a6a3d",
+     "wales black #26221f",
+     "rail and stern trim yellow ochre #c2973f",
+     "below water tallow white #d8d2bd",
+     "inside of bulwarks and gun carriages red ochre #8a3b2c",
+     "deck pine #b99c6c",
+     "mast and boom varnished pine #b98f55, tarred rigging #2e2620",
+     "flax sails cream #d9cfb6"
+    ],
+    "marks": [
+     "Grand Union flag 2.4 x 1.5 m at the gaff peak: 13 red #a32d2a and white stripes, in the corner the blue #2b3f66 British union of 1606 (white saltire, red cross, no red saltire)",
+     "Long narrow pendant striped red and white at the masthead",
+     "PROVIDENCE in small ochre serif capitals across the transom"
+    ],
+    "weapons": [
+     "Twelve iron 4-pounder guns, 1.7 m long, on low four-wheeled carriages",
+     "Fourteen half-pounder swivel guns on posts along the rail"
+    ],
+    "condition": "Six weeks at sea: sides bleached by salt, rust tears below the chain plates, mainsail with two lighter patches",
+    "crew": "About twelve of 70 seen: sailors in short brown or blue jackets, checked shirts, wide knee-length canvas slops and knitted caps; an officer in a plain dark blue coat with brass buttons and a black cocked hat beside the tiller (the Navy's uniform with red lapels was ordered only on 5 September, while she was at sea)",
+    "base": ""
+   }
+  },
+  "FR": {
+   "name": "USS Constitution",
+   "year": 1812,
+   "line": "On 19 August 1812 British shot bounced off her live-oak sides and a sailor cried that they were made of iron. Old Ironsides still floats in Boston.",
+   "basis": "documented",
+   "known": "As she fought HMS Guerriere on 19 August 1812 under Captain Isaac Hull. From the ship's log and other papers collected by Tyrone Martin: gun streak painted white in April 1811 (yellow only from February 1814); plain billet head, trail boards and stern carvings of 1808; 15 ports a side on the gun deck, because the bridle ports were cut only on 21 September 1812; trysail mast set up behind the mizzen on 1 June 1812; taffrail cut away for stern guns on 17 July and mended 5-8 August; yards blackened. Bow and stern after the model her crew made for Hull in 1812. The picture is the restored ship in 2014: stripe carried round the bow, closed bow head, bunting and 50 stars are later. Guessed: green inside the bulwarks (green paint was bought in 1810), red gun carriages.",
+   "sources": [
+    "Tyrone G. Martin, Close-up: configuration changes of USS Constitution, USS Constitution Museum",
+    "Isaac Hull model, 1812, Peabody Essex Museum, Salem",
+    "Michele Felice Corne, four paintings of the battle with Guerriere, 1812-13",
+    "Dictionary of American Naval Fighting Ships: Constitution"
+   ],
+   "machine": {
+    "type": "44-gun heavy frigate, launched at Boston 1797",
+    "size_m": [
+     93.0,
+     13.3,
+     7.0
+    ],
+    "shape": [
+     "size_m = length from flying jib-boom to spanker boom, beam, draught aft; hull 62.2 m from billet head to taffrail; mastheads above water: fore 60 m, main 67 m, mizzen 52.5 m",
+     "Bow: plain carved scroll (billet head), trail boards with simple leaf carving, open curved head rails, bowsprit with jib-boom, flying jib-boom, spritsail yard and dolphin striker",
+     "Long straight hull with sides leaning inward; 15 square gun ports a side in the white streak, which starts as a half-round behind the cathead and ends at the quarter gallery",
+     "Upper (spar) deck: solid black bulwarks with carronade ports on forecastle and quarterdeck; between them the open waist, closed only by rope nettings full of rolled hammocks under black painted cloths",
+     "Stern: flat, slightly curved transom with six windows, five carved drops between them, a white carved spread eagle above; one narrow window gallery on each quarter; new unpainted wood in the mended taffrail",
+     "Three masts, ship rig; in battle: topsails, jib and spanker set, courses hauled up to the yards, topgallants and royals furled; short trysail mast just behind the mizzen",
+     "Broad fighting tops at the lower mastheads, wide channels with rows of deadeyes outside the hull",
+     "Boats: a cutter in curved wooden davits on each quarter, one across the stern, larger ones on spare spars over the waist; two big anchors on each bow",
+     "Copper plates 36 x 102 cm below the waterline"
+    ],
+    "colours": [
+     "hull black #1d1c1b",
+     "gun streak and outside of port lids white lead #e2ddcd",
+     "bends below the streak tarry brown-black #241d18",
+     "copper tarnished brown #7d5a41, green bloom at the waterline #6f8a74",
+     "decks scrubbed pine #c7b28a",
+     "inside of bulwarks verdigris green #4f6b52",
+     "gun carriages dark red #7a332a, guns black #232221",
+     "lower masts varnished pine #b48a50, yards and tops black",
+     "sails flax and cotton #ddd5bf"
+    ],
+    "marks": [
+     "Ensign with 15 white stars on blue and 15 stripes, about 6 x 10 m, at the spanker peak, and smaller ones at all three mastheads as Hull hoisted them for battle",
+     "CONSTITUTION in white Roman capitals across the stern below the windows"
+    ],
+    "weapons": [
+     "Gun deck: thirty long 24-pounders, 15 a side, on four-wheeled carriages",
+     "Spar deck: twenty-four short 32-pounder carronades on slides (8 a side aft, 4 a side forward) and one long 18-pounder"
+    ],
+    "condition": "Hard-used but smart: a few round shot dents and splintered white paint, cut ropes hanging from the mizzen, powder smoke stains round the ports",
+    "crew": "Thirty or more of 450: gun crews in checked shirts and white duck trousers with red or black neckerchiefs, some with black varnished hats; Marines in dark blue coats with red collars in the tops; Hull in a dark blue tailcoat with gold epaulettes on the quarterdeck",
+    "base": ""
+   }
+  },
+  "PR": {
+   "name": "Baltimore Clipper",
+   "year": 1814,
+   "line": "In 1814 the schooner Chasseur sent word to London that she alone was blockading the British Isles, and came home as the Pride of Baltimore.",
+   "basis": "documented",
+   "known": "Privateer schooner Chasseur, Captain Thomas Boyle, in the English Channel, late summer 1814. Built 1812 by Thomas Kemp at Fells Point: 356 tons, 35.2 m on deck, 8.1 m beam, sixteen long 12-pounders. Boyle's mock proclamation was meant for the door of Lloyd's Coffee House. Hull form after British draughts of captured Baltimore schooners. The picture is the replica Pride of Baltimore of 1977, only 27 m on deck: right rake and sails, but build her longer, lower and with more guns. Guessed: paint, total length with spars.",
+   "sources": [
+    "Howard Chapelle, The Baltimore Clipper",
+    "Geoffrey Footner, Tidewater Triumph",
+    "Pride of Baltimore, Inc.: history of Chasseur and Thomas Boyle",
+    "National Maritime Museum, Greenwich: draughts of captured American schooners"
+   ],
+   "machine": {
+    "type": "Topsail schooner, privateer of 16 guns",
+    "size_m": [
+     56.0,
+     8.1,
+     4.2
+    ],
+    "shape": [
+     "size_m = length with bowsprit and main boom (estimate), beam, draught aft; 35.2 m on deck; main truck about 34 m above the water",
+     "Low black knife of a hull: freeboard only 1.5 m amidships, long curved raking stem, sharply raked sternpost, much deeper aft than forward, V-shaped bottom",
+     "Long low bowsprit and jib-boom, small carved scroll instead of a figurehead",
+     "Two very tall thin masts leaning backwards, the fore by 11 degrees and the main by 15: the mark of the type",
+     "Foremast: hollow-cut square topsail and topgallant, square foresail furled on the lower yard, gaff foresail without boom that overlaps the mainmast",
+     "Mainmast: enormous gaff mainsail, boom 21 m reaching 6 m past the stern, triangular gaff topsail; three headsails up to the jib-boom end",
+     "Flush deck without steps, bulwark 1 m high with eight gun ports a side, long oars lashed along the rail, one boat on deck and one at stern davits",
+     "Narrow raking transom with the name; low deadeyes on slim channels"
+    ],
+    "colours": [
+     "hull black #1f1e1c with one thin yellow ochre line #c79a45 at deck level",
+     "copper below water #8a5a3c, greenish at the waterline #6d7f6a",
+     "inside of bulwarks dull green #50664f",
+     "deck pine #c2a878",
+     "masts varnished pine #b98a4e, mastheads and yards black",
+     "American cotton sails, whiter than flax #e6dfcc",
+     "guns black #232221 on red-brown carriages #7a3a2c"
+    ],
+    "marks": [
+     "American ensign of 15 stars and 15 stripes, 4.5 x 3 m, at the main gaff",
+     "Short red bunting vane at the main truck; no navy pendant, she was a private ship",
+     "CHASSEUR and BALTIMORE in two lines of ochre Roman capitals on the transom"
+    ],
+    "weapons": [
+     "Sixteen long 12-pounders, eight a side, 2.4 m long",
+     "Racks with muskets, boarding pikes and cutlasses round the mainmast"
+    ],
+    "condition": "Fast and well kept: wet black sides, clean copper, a round shot hole darned in the mainsail",
+    "crew": "About fifteen of 150 seen: sailors in short blue jackets or checked shirts, white canvas trousers, red neckerchiefs, black varnished straw hats; the captain in a civilian dark blue tailcoat and tall beaver hat with a telescope",
+    "base": ""
+   }
+  },
+  "M1": {
+   "name": "Minuteman",
+   "year": 1775,
+   "line": "Roused before dawn, at Concord's North Bridge by nine: farmers who had promised to be ready in a minute, and started a revolution before noon.",
+   "basis": "documented",
+   "known": "Private of Captain Isaac Davis's minute company from Acton, Massachusetts, at the North Bridge in Concord, 19 April 1775. Minute men wore no uniform; the Provincial Congress asked in October 1774 for a firearm, bayonet, pouch, knapsack and thirty rounds. Davis was a gunsmith who had fitted his men's guns with bayonets, so Acton marched in front. The powder horn of James Hayward of Acton, shot through that day, survives in the town library. Clothing after New England probate lists and runaway notices of 1770-75; colours are a choice from them. The picture is a statue of 1900: the bare head and open shirt are art, but keep its stance with one foot on a field stone.",
+   "sources": [
+    "Journals of the Provincial Congress of Massachusetts, 26 October 1774",
+    "Acton Memorial Library: Isaac Davis company, Hayward powder horn",
+    "Tom Grinslade, Flintlock Fowlers: the first guns made in America",
+    "David Hackett Fischer, Paul Revere's Ride"
+   ],
+   "figures": [
+    {
+     "role": "minute man",
+     "people": "New England farmer of English descent",
+     "sex": "m",
+     "age": 28,
+     "build": "strong",
+     "skin": "#d3a07e",
+     "face": "long jaw, wind-red cheeks, calm grey eyes",
+     "hair": "light brown #7f6243, tied behind with a leather string",
+     "beard": "clean-shaven",
+     "head": "Old round hat of brown-black felt #3a2f27, low crown, brim 10 cm, left side hooked up, edge frayed, no cockade",
+     "upper": [
+      "Shirt of blue-and-white checked linen, ground #dcd8cb with checks #45618a of 1 cm, sleeves rolled above the elbow",
+      "Neckerchief of madder red linen #9a3b2e knotted in front",
+      "Sleeveless waistcoat of walnut-brown homespun wool #6b4a2c to the hip, 11 pewter buttons, two flapped pockets, back of plain linen #c8bb9b"
+     ],
+     "lower": [
+      "Breeches of tan sheepskin #b08a56, square drop front, four horn buttons at the knee, dark polish on thighs and seat"
+     ],
+     "feet": "Knitted grey-blue wool stockings #74808e with garters under the knee; cowhide shoes, rough side out #4a3626, steel buckles, hobnails",
+     "gear": [
+      "Cow powder horn 34 cm, cream #d9c9a0 with dark tip, pine plug, engraved with a tree, a house and 1775, on a leather strap from the left shoulder to the right hip, with a small leather shot bag",
+      "Waist belt with a maple cartridge block for 19 rounds under a leather flap, bayonet in a sewn leather sheath at the left",
+      "Brown and white checked blanket rolled over the left shoulder and tied at the right hip",
+      "Small staved wooden canteen, barn red #7c2f25, hickory hoops, on a hemp cord"
+     ],
+     "weapon": "New England fowling piece, about 1760: barrel 122 cm, octagonal at the breech then round, about .75 inch, total 163 cm; cherry stock #6d3a22 with drooping butt, cut back 8 cm at the muzzle for a bayonet; reused French flintlock, brass mounts; town-made socket bayonet 38 cm",
+     "other": [],
+     "fights": "Fires from behind a stone wall, reloads from the horn, falls back to the next wall",
+     "moves": "musket",
+     "condition": "Clean shirt put on for the day, shoes and stockings muddy from a six-mile march"
+    }
+   ]
+  },
+  "LI": {
+   "name": "Union Infantry",
+   "year": 1865,
+   "line": "Men from Baltimore, free-born and freed: the 4th U.S. Colored Infantry stormed New Market Heights in 1864 and three of them earned the Medal of Honor.",
+   "basis": "documented",
+   "known": "Private of Company E, 4th United States Colored Infantry, Fort Lincoln in the defences of Washington, November 1865, as in the photograph: nine-button frock coats, forage caps, belts with US plates, three-band rifle-muskets. The regiment was raised in Baltimore in 1863 and fought at Petersburg, New Market Heights (medals for Fleetwood, Hilton and Veale) and Fort Fisher. He is shown in full marching order: knapsack, haversack and canteen are added from the regulations. Guessed: brass horn and letters on the cap, too small to read in the picture.",
+   "sources": [
+    "William Morris Smith, photograph of Company E, 4th USCI, Library of Congress",
+    "Revised United States Army Regulations, 1861-63",
+    "US Quartermaster Department, uniform sample photographs, 1866",
+    "Smithsonian, National Museum of American History: frock coat, forage cap, Springfield 1861"
+   ],
+   "figures": [
+    {
+     "role": "private",
+     "people": "African American from Baltimore, Maryland",
+     "sex": "m",
+     "age": 24,
+     "build": "average",
+     "skin": "#5a3a28",
+     "face": "high cheekbones, steady look, small scar on the chin",
+     "hair": "black, cropped short",
+     "beard": "thin moustache",
+     "head": "Forage cap of dark blue wool #232c44, crown falling forward, flat top, straight black leather visor, chin strap with two small eagle buttons; on the top a brass hunting horn with 4 inside and E above it",
+     "upper": [
+      "Grey flannel shirt #9a9a94, only the collar edge seen",
+      "Frock coat of dark blue wool #232c44, single-breasted, 9 brass eagle buttons #b9954a, stand-up collar 4 cm, skirt to mid-thigh; collar and pointed cuffs edged with sky-blue cord #7d93ab, two small buttons on each cuff; no epaulettes"
+     ],
+     "lower": [
+      "Trousers of sky-blue kersey #7d93ab, straight, no stripe"
+     ],
+     "feet": "Black Jefferson bootees, ankle-high, laced, square toes, dusty",
+     "gear": [
+      "Black leather belt with oval brass US plate; cap pouch right of the plate, bayonet scabbard on the left hip",
+      "Black cartridge box for 40 rounds with oval US plate at the right hip, on a black leather sling over the left shoulder with a round brass eagle plate on the chest",
+      "Black painted canvas haversack #2b2a27 and round tin canteen in sky-blue wool cover #7d93ab with cork on a chain, white cotton strap, both at the left hip",
+      "Black painted canvas knapsack #2a2826, sky-blue overcoat rolled on top, two russet straps"
+     ],
+     "weapon": "Springfield rifle-musket model 1861: total 142 cm, barrel 102 cm, .58 calibre, three barrel bands, all iron bright, oiled walnut stock #5f3d25, brown leather sling; triangular bayonet, blade 46 cm, fixed",
+     "other": [],
+     "fights": "Fires standing in rank, bites the next cartridge, charges with the bayonet",
+     "moves": "line",
+     "condition": "Clean and proud, brass polished, light clay dust on the trouser hems"
+    }
+   ]
+  },
+  "CV": {
+   "name": "Union Cavalry",
+   "year": 1864,
+   "line": "The Wolverines of Michigan knotted red neckties so that friend and foe would know them; their seven-shot Spencers did the rest.",
+   "basis": "documented",
+   "known": "Trooper of the 6th Michigan Cavalry, Michigan Brigade, at Cedar Creek, Virginia, 19 October 1864. The red necktie was the brigade's own badge; Spencer carbines came in spring 1864. Jacket, trousers, McClellan saddle and equipment are army issue and survive in many museums. The picture is a coloured print of about 1890: good for the charge and the colours, but everybody in it looks like an officer.",
+   "sources": [
+    "James H. Kidd, Personal Recollections of a Cavalryman with Custer's Michigan Cavalry Brigade",
+    "Randy Steffen, The Horse Soldier 1776-1943, vol. 2",
+    "Ordnance Manual 1861: McClellan saddle, belts, carbine sling",
+    "Smithsonian: mounted services jacket, Spencer carbine, Model 1860 sabre"
+   ],
+   "figures": [
+    {
+     "role": "rider",
+     "people": "American from a farm near Grand Rapids, Michigan",
+     "sex": "m",
+     "age": 23,
+     "build": "lean",
+     "skin": "#d2a184",
+     "face": "narrow, weather-red, shouting",
+     "hair": "blond-brown #8a6a42, to the collar",
+     "beard": "drooping moustache, three days of stubble",
+     "head": "Dark blue forage cap #232c44, visor pushed up, brass crossed sabres with a 6 above on the flat top, chin strap down for the charge",
+     "upper": [
+      "Grey flannel shirt #8f9190 and bright red silk necktie #a8282a, loose ends flying over the left shoulder",
+      "Mounted services jacket of dark blue wool #232c44, waist-long, 12 small brass eagle buttons, low stand-up collar with two yellow loops and buttons on each side; yellow worsted braid #c99a35, 1 cm wide, round collar, front, lower edge, back seams and pointed cuffs"
+     ],
+     "lower": [
+      "Sky-blue kersey trousers #7d93ab with a second layer of cloth on the seat and inside of the legs, no stripe"
+     ],
+     "feet": "Black leather boots to below the knee, trousers inside, brass spurs with small iron rowels",
+     "gear": [
+      "Black leather sabre belt with rectangular brass plate (eagle in a silver wreath); black flap holster on the right hip, revolver butt forward; cap pouch",
+      "Carbine sling: black leather belt 6 cm wide over the left shoulder, brass buckle and tip, iron snap hook at the right hip"
+     ],
+     "weapon": "Light cavalry sabre model 1860: 104 cm, curved blade 88 cm, brass guard with three branches, leather grip; iron scabbard on two straps at the left",
+     "other": [
+      "Spencer carbine hanging muzzle down at the right side: 99 cm, .52 calibre, seven-shot tube in the butt, case-hardened frame, walnut #5f3d25",
+      "Colt Army revolver model 1860, .44"
+     ],
+     "fights": "Charges with the sabre at arm's length; at a halt fires seven quick shots from the Spencer",
+     "moves": "rider",
+     "condition": "Weeks in the Shenandoah Valley: jacket faded on the shoulders, yellow braid grubby, mud splashed to the thigh",
+     "mount": {
+      "animal": "horse",
+      "colour": "bay gelding #6e4327, black mane and lower legs, small white star, 15 hands, lean; US branded on the left shoulder",
+      "tack": [
+       "McClellan saddle: open slot along the seat, rawhide-covered tree #a08256 with black leather skirts, wooden stirrups in black leather hoods, blue wool girth",
+       "Dark blue blanket #2a3550 with orange border stripe #c06a2c and US in the middle, folded under the saddle",
+       "Black bridle with curb bit and brass bosses marked US, black halter under it, link strap",
+       "Sky-blue overcoat rolled over the pommel, grey blanket in a black rubber cloth rolled behind the cantle, black saddle bags, iron picket pin with rope, canvas nosebag, tin cup"
+      ],
+      "armour": "",
+      "tail": "black, natural, to the hocks, blown back"
+     }
+    }
+   ]
+  },
+  "FC": {
+   "name": "Napoleon Gun of Gettysburg",
+   "year": 1863,
+   "line": "The gunners' favourite of the Civil War. One of them, hit in the muzzle on 3 July 1863, still holds its last shot in Rhode Island's State House.",
+   "basis": "documented",
+   "known": "Light 12-pounder gun model 1857, Battery B, 1st Rhode Island Light Artillery, near the copse of trees on Cemetery Ridge, 3 July 1863. Its fourth gun was struck on the muzzle while being loaded; the next ball stuck fast, and the Gettysburg Gun is kept in Providence. Measurements after the Ordnance Manual. The picture shows a park gun today: the pale green comes from 140 years of rain; in service the bronze was golden brown. Paint: olive mixed from yellow ochre and lampblack.",
+   "sources": [
+    "Ordnance Manual for the Use of the Officers of the United States Army, 1861/62",
+    "John H. Rhodes, The History of Battery B, First Regiment Rhode Island Light Artillery, 1894",
+    "James C. Hazlett and others, Field Artillery Weapons of the Civil War",
+    "Instruction for Field Artillery, 1861 (posts of the gun crew)"
+   ],
+   "machine": {
+    "type": "12-pounder Napoleon, model 1857, on No. 2 field carriage",
+    "size_m": [
+     3.6,
+     1.95,
+     1.45
+    ],
+    "shape": [
+     "Smooth bronze barrel 1.83 m long with the knob, bore 11.7 cm, 557 kg: gently tapering, slight swell at the muzzle, no handles and no rings",
+     "Trunnions in the cheeks of the carriage under iron cap squares; brass elevating screw with four-armed handle under the breech",
+     "Single oak trail 2.7 m long, squared, with iron ring at the end, two trail handles, rope coiled on hooks and a round ash handspike 1.6 m standing up from the end",
+     "Two wheels 1.45 m high, 14 spokes, 7 rim pieces, iron tyre 7 cm wide, hubs with iron bands and linch pins; 1.52 m apart",
+     "Two sponge-rammers and a spiral worm hung under the axle and trail; black iron sponge bucket on a hook under the axle",
+     "Lock chain hanging between the right cheek and the right side of the trail; leather water bucket set down by the right wheel; small blade sight on the muzzle swell, seat for the hanging rear sight screwed to the breech"
+    ],
+    "colours": [
+     "bronze golden brown #a3793a, finger-dark #7c5a30, bright ring at the muzzle #c39a55",
+     "carriage olive #5b5838",
+     "ironwork black #22211f, tyres worn bright #8f8f8b",
+     "rammer staffs ash #b8976a, sponge heads sheepskin #cfc3a5"
+    ],
+    "marks": [
+     "U.S. in ornate letters 4 cm high, engraved, not raised, on top of the barrel between the trunnions",
+     "On the muzzle face small stamped number, 1862, weight and inspector's initials"
+    ],
+    "weapons": [
+     "One smoothbore firing 5.6 kg solid shot, shell, case shot and canister, about 1,500 m"
+    ],
+    "condition": "Third day of the battle: powder smears below the muzzle and vent, mud on tyres, splinter scars on one spoke",
+    "crew": "Two men of the detachment as described",
+    "base": ""
+   },
+   "figures": [
+    {
+     "role": "Number One with the sponge-rammer",
+     "people": "Irish American from Providence, Rhode Island",
+     "sex": "m",
+     "age": 27,
+     "build": "strong",
+     "skin": "#dba889",
+     "face": "broad, red with heat, soot streaks",
+     "hair": "dark red #6b3a22, short",
+     "beard": "full moustache",
+     "head": "Dark blue forage cap #232c44 pushed back, brass crossed cannons with 1 above and B below",
+     "upper": [
+      "Shirt of grey-blue flannel #858c94, sleeves rolled above the elbows, soaked with sweat",
+      "White cotton braces #cfc7b2 over the shirt"
+     ],
+     "lower": [
+      "Sky-blue kersey trousers #7d93ab, grass stains at the knees"
+     ],
+     "feet": "Black ankle boots, trousers tucked into grey socks",
+     "gear": [
+      "Tin canteen in grey cover #8d8a80 on the left hip"
+     ],
+     "weapon": "Sponge-rammer 2.0 m: ash staff, wooden rammer head at one end, wet sheepskin sponge at the other",
+     "other": [],
+     "fights": "Sponges, rams the next round, jumps clear to the right of the muzzle",
+     "moves": "gun_crew",
+     "condition": "Hands and forearms black with powder #2b2724"
+    },
+    {
+     "role": "Number Four with the lanyard",
+     "people": "Yankee mill hand from Pawtucket, Rhode Island",
+     "sex": "m",
+     "age": 21,
+     "build": "lean",
+     "skin": "#d6a588",
+     "face": "sharp nose, eyes narrowed against the blast",
+     "hair": "brown #59432d, over the ears",
+     "beard": "clean-shaven",
+     "head": "Dark blue forage cap #232c44 with the same brass badge, chin strap up",
+     "upper": [
+      "Mounted artillery jacket of dark blue wool #232c44, waist-long, 12 small brass buttons #b9954a; scarlet worsted braid #a52f28, 1 cm wide, on collar, front, lower edge, back seams and cuffs",
+      "White linen collar just showing #d8d0bd"
+     ],
+     "lower": [
+      "Sky-blue kersey trousers #7d93ab, reinforced seat"
+     ],
+     "feet": "Black leather boots under the trousers",
+     "gear": [
+      "Black waist belt with brass US plate and small leather pouch for friction primers"
+     ],
+     "weapon": "",
+     "other": [
+      "Linen lanyard 3.6 m with wooden handle, hooked to the primer in the vent"
+     ],
+     "fights": "Steps back outside the wheel, stretches the lanyard and pulls at the command",
+     "moves": "gun_crew",
+     "condition": "Dusty, jacket open at the neck, powder smoke on the face"
+    }
+   ]
+  },
+  "RA": {
+   "name": "Morgan's Rifleman",
+   "year": 1777,
+   "line": "Daniel Morgan gathered his riflemen with a turkey call. At Saratoga they climbed the trees and shot Burgoyne's officers at 200 paces and more.",
+   "basis": "documented",
+   "known": "Rifleman of Colonel Daniel Morgan's corps at Saratoga, New York, 19 September to 7 October 1777. The British officer Richard St George drew a Virginian rifleman from life in the 1777 campaign: wide-brimmed hat, fringed linen hunting shirt, powder pouch lettered Death or Liberty. John Joseph Henry, a rifleman of 1775, names the ash-coloured hunting shirt, leggings, moccasins, tomahawk and long knife; James Thacher the round hats and men over six feet. Guessed: green leggings, red garters, deer tail on the hat. The picture shows line infantry in regimental coats and cocked hats: not riflemen, do not copy it.",
+   "sources": [
+    "Richard St George, A Virginian Rifleman, 1777-78, encyclopediavirginia.org",
+    "John Joseph Henry, Account of Arnold's Campaign against Quebec, 1812",
+    "James Thacher, Military Journal, August 1775",
+    "James Wilkinson, Memoirs of My Own Times (the turkey call)",
+    "Joe Kindig, Thoughts on the Kentucky Rifle in its Golden Age"
+   ],
+   "figures": [
+    {
+     "role": "rifleman, 185 cm tall",
+     "people": "Virginian from the Blue Ridge, Ulster family",
+     "sex": "m",
+     "age": 27,
+     "build": "lean",
+     "skin": "#c98f6a",
+     "face": "long and bony, sunburnt, one eye habitually half closed",
+     "hair": "black-brown #35291f, long, tied loosely with a thong",
+     "beard": "clean-shaven, four days of stubble",
+     "head": "Round hat of black wool felt #282421, low round crown, brim 12 cm, left side looped up and pinned with a white-tailed deer's tail 20 cm long, brown and white",
+     "upper": [
+      "Linen shirt #cfc3a5, open at the neck",
+      "Hunting shirt of ash-coloured linen #b7ae99, open all down the front, wrapped over and belted, to mid-thigh; two capes one above the other over the shoulders; every edge (capes, front, cuffs, hem) ravelled into fringe 5 cm long"
+     ],
+     "lower": [
+      "Brown linen breeches #86704f to the knee, mostly hidden",
+      "Leggings of dark green wool #3c4936 from mid-thigh to ankle, free flap along the outer seam, tied below the knee with woven garters of red #9a3b2e and white"
+     ],
+     "feet": "Smoked buckskin moccasins #8f6b41 with ankle flaps wrapped by thongs",
+     "gear": [
+      "Dark leather shot pouch 20 x 18 cm, on its flap DEATH OR LIBERTY painted in white capitals, and a scraped powder horn 30 cm, both on one strap from the left shoulder to the right side; small patch knife on the strap",
+      "Leather belt 5 cm buckled at the back; tomahawk with 40 cm ash handle through it at the right back, long knife with 22 cm blade in a sheath at the left front",
+      "Grey-white blanket with one dark stripe, rolled in a woven carrying strap across the back"
+     ],
+     "weapon": "American long rifle, about 1775: octagonal browned barrel 110 cm, .50 calibre, total 150 cm, 4.2 kg; stock of curly maple #7a4a25 along the whole barrel with thick butt and sliding wooden patch box, brass butt plate and guard, flintlock, hickory ramrod; no bayonet",
+     "other": [],
+     "fights": "Leans the rifle against a tree, one slow aimed shot, long reload with patch and ramrod",
+     "moves": "hunter",
+     "condition": "Autumn in the northern woods: burrs and leaf bits in the fringe, torn hem, right hand black with powder"
+    }
+   ],
+   "picture": {
+    "file": "encyclopediavirginia.org/a-virginian-rifleman/ (no Commons file known)",
+    "licence": "Drawing of 1777-78, public domain by age; check the site's terms for the photograph",
+    "author": "Richard St George Mansergh St George",
+    "why": "The only drawing from life of such a rifleman; the present picture shows no rifleman at all"
+   }
+  },
+  "IR": {
+   "name": "USS Monitor",
+   "year": 1862,
+   "line": "A cheesebox on a raft, they laughed. On 9 March 1862 her turning turret held off the ironclad Virginia, and every wooden navy was suddenly old.",
+   "basis": "documented",
+   "known": "On the afternoon of 9 March 1862 in Hampton Roads, just after the battle. Ericsson's drawings, James Gibson's photographs of 9 July 1862 (dented turret, men on deck) and the turret raised in 2002 (Mariners' Museum) give all the details. In March the pilot house still had upright sides; the sloping armour in the photographs came later. Lists give 52.4 or 54.6 m for the length. Guessed: how dark the paint was; eyewitnesses call her black. The picture shows her low in heavy sea; it is a drawing, right in general shape.",
+   "sources": [
+    "James F. Gibson, photographs of USS Monitor, 9 July 1862, Library of Congress",
+    "The Mariners' Museum, USS Monitor Center, Newport News",
+    "Dictionary of American Naval Fighting Ships: Monitor I",
+    "William Still, Monitor Builders"
+   ],
+   "machine": {
+    "type": "Turret ironclad by John Ericsson",
+    "size_m": [
+     52.4,
+     12.6,
+     3.2
+    ],
+    "shape": [
+     "size_m = length and width of the armoured raft, draught; the deck lies only 45 cm above the water, the turret top about 3.3 m",
+     "Raft pointed at both ends like a long leaf, upright iron sides, overhanging a smaller hull out of sight below; deck of flush iron plates with rivet rows, small round iron-covered deck lights, low square hatches",
+     "Turret amidships: plain drum 6.5 m across, 2.74 m high, made of eight layers of 2.5 cm plates, the outer ones upright and overlapping with lines of flat bolt heads",
+     "Two upright oval gun ports close together, 1 m high, with iron swinging stoppers inside; in each the blunt black muzzle of a gun",
+     "Flat turret roof of railway rails and pierced plates with two hatches and light iron posts for an awning",
+     "Pilot house 17 m in front of the turret: box 1.5 x 1.3 m, 1.2 m high, of wrought-iron beams 23 cm thick notched at the corners like a log cabin, narrow slit all round, upper beam cracked by a shell",
+     "Behind the turret two square smoke boxes 1.8 m high and two square air pipes 1.4 m high, put up again after the fight",
+     "Round anchor well under the bow; short jack staff at the bow, flag staff at the stern, rope lines on thin iron posts along the edge"
+    ],
+    "colours": [
+     "raft side, turret and pilot house black #2a2b2b, salted to iron grey #45474a",
+     "deck plates #3c3d3d with brown rust #7a4a30 along seams and bolts",
+     "bare bright dents #8b8d8c",
+     "smoke boxes sooty black #1e1e1e"
+    ],
+    "marks": [
+     "No name on the hull; national flag with 34 stars and 13 stripes, 2 x 3 m, at the stern staff"
+    ],
+    "weapons": [
+     "Two 11-inch (28 cm) Dahlgren smoothbores side by side in the turret, bottle-shaped, 75 kg solid shot"
+    ],
+    "condition": "Fresh from battle: about nine round dents in the turret up to 6 cm deep, long grooves over deck and side, wet weed at the waterline",
+    "crew": "Five of 58 men: sailors in blue flannel shirts, black neckerchiefs and flat blue caps on the turret roof and deck; one officer in a dark blue double-breasted frock coat beside the pilot house",
+    "base": ""
+   }
+  },
+  "M2": {
+   "name": "Texas Ranger",
+   "year": 1847,
+   "line": "No uniform but a slouched hat and a belt of pistols: Jack Hays's Rangers rode into Mexico City in 1847 with the first giant Walker Colts.",
+   "basis": "texts",
+   "known": "Ranger of Colonel John Coffee Hays's Texas mounted regiment, Mexico City, December 1847. Eyewitnesses describe men in every sort of clothes, long beards, slouched hats, a belt of pistols; Hays's men had received the new Walker Colts at Vera Cruz that autumn. The picture is William Wallace, who rode with Hays, about 1872: use the wide hat, the fringed pouch strap and the stance; coat and rifle are 25 years younger. Guessed: red shirt, blanket and leather leggings, all common on that road.",
+   "sources": [
+    "Samuel C. Reid, The Scouting Expeditions of McCulloch's Texas Rangers, 1847",
+    "Ethan Allen Hitchcock, diary, December 1847",
+    "Frederick Wilkins, The Highly Irregular Irregulars",
+    "R. L. Wilson, The Colt Heritage (Walker model)"
+   ],
+   "figures": [
+    {
+     "role": "ranger, dismounted",
+     "people": "Texan born in Tennessee",
+     "sex": "m",
+     "age": 29,
+     "build": "wiry",
+     "skin": "#bd8460",
+     "face": "burnt red-brown, pale forehead under the hat, hard blue eyes",
+     "hair": "sandy brown #87663f, to the collar",
+     "beard": "long bushy beard to the breastbone, bleached at the ends",
+     "head": "Slouched hat of grey-brown felt #7b6a54: round crown 13 cm without any crease, brim 12 cm blown up in front and hanging at the back, dark sweat ring, leather chin string",
+     "upper": [
+      "Red flannel shirt #93332b, wide sleeves rolled once, two bone buttons at the open neck",
+      "Dark blue cotton neckerchief with white dots #2c3a5a",
+      "Saltillo blanket striped indigo #2f3f63, red #9c302a and cream #d8ccb0 with a small diamond in the middle, folded lengthwise over the left shoulder, ends under the belt"
+     ],
+     "lower": [
+      "Brown jean trousers #5f4a35, seat patched with buckskin",
+      "Mexican leather leggings #7a5030 with pressed pattern, wrapped round the calf and tied under the knee"
+     ],
+     "feet": "Scuffed brown boots, big iron Mexican spurs with 6 cm rowels",
+     "gear": [
+      "Russet belt 7 cm wide with plain brass buckle; the second Walker Colt pushed through it on the left, butt to the right",
+      "Bowie knife with 25 cm clipped blade and antler grip, brass-tipped sheath at the right hip",
+      "Fringed buckskin pouch and brass powder flask on a strap from the left shoulder to the right side",
+      "Two-bellied water gourd on a rawhide cord"
+     ],
+     "weapon": "Colt Walker revolver model 1847 in the right hand: 39.4 cm long, barrel 22.9 cm, six shots, .44, 2.07 kg; blued barrel, half octagonal, half round, grey-mottled hardened frame, square-backed brass guard, walnut grip",
+     "other": [
+      "Half-stock percussion rifle, 125 cm, brass mounts, across the back on a rawhide sling"
+     ],
+     "fights": "Fires one huge revolver, then the other, in clouds of smoke; finishes with the knife",
+     "moves": "pistol",
+     "condition": "Two months on the road from Vera Cruz: white dust in every fold, frayed cuffs, horse sweat on the inner thighs"
+    }
+   ]
+  },
+  "IN": {
+   "name": "GI",
+   "year": 1944,
+   "line": "The Big Red One: Tunisia, Sicily, Omaha Beach, the Bulge. He slept in holes, lived on coffee and K rations, and walked all the way to Bohemia.",
+   "basis": "documented",
+   "known": "Rifleman of the 1st Infantry Division in the hedgerows near Caumont, Normandy, late June 1944. Every item is standard issue of that month and survives in collections. The picture shows infantry in a Pacific mangrove swamp: same helmet and rifle, but green herringbone fatigues; our man wears the Europe dress with the light field jacket.",
+   "sources": [
+    "US Army Quartermaster Supply Catalog QM 3-1, 1943-44",
+    "Shelby Stanton, U.S. Army Uniforms of World War II",
+    "Signal Corps photographs, 1st Infantry Division, June 1944, National Archives",
+    "First Division Museum at Cantigny"
+   ],
+   "figures": [
+    {
+     "role": "rifleman, private first class",
+     "people": "Italian American from Brooklyn, New York",
+     "sex": "m",
+     "age": 22,
+     "build": "average",
+     "skin": "#c4946f",
+     "face": "dark eyes with rings under them, cigarette in the corner of the mouth",
+     "hair": "black, cropped at the sides",
+     "beard": "three days of black stubble",
+     "head": "M1 steel helmet, sand-textured olive drab #4b4b33, covered with a knotted khaki net #8f8560 with a few strips of brown and green burlap, web chin strap hooked up over the back rim",
+     "upper": [
+      "Olive drab wool flannel shirt #867650, collar open",
+      "M-1941 field jacket of light olive cotton #9c9069, hip-long, zipper under a button flap, slanting pockets, cuff tabs; Big Red One patch at the top of the left sleeve: red #a52a2a figure 1 on a dark olive shield, 9 cm high; one black-backed khaki chevron on each sleeve"
+     ],
+     "lower": [
+      "M-1937 wool serge trousers #5e5236",
+      "M-1938 canvas leggings #a39670, laced up the outside, strap under the shoe, a spoon stuck in the right one"
+     ],
+     "feet": "Russet brown service shoes #6a4128, rough side out, rubber soles",
+     "gear": [
+      "M-1923 cartridge belt, ten khaki pockets #a5966c for 80 rounds; first-aid pouch left of the buckle, canteen in cover behind the right hip",
+      "Two cotton bandoliers with six clips each crossed over the chest, two Mark II grenades hooked to the pack straps",
+      "M-1928 haversack with mess-tin pouch, T-handled shovel M-1910 hanging down the back, rolled raincoat under the flap",
+      "M1 bayonet with 25 cm blade in olive plastic scabbard on the left side of the pack"
+     ],
+     "weapon": "M1 Garand rifle: 110.7 cm, 4.3 kg, .30-06, eight-shot clip, walnut stock #6a4327, grey-green phosphated steel #4b4f49, khaki web sling",
+     "other": [
+      "Zippo lighter and folded map in the jacket pocket"
+     ],
+     "fights": "Eight quick shots, the clip pings out, dives for cover, throws a grenade",
+     "moves": "rifle",
+     "condition": "Three weeks since Omaha: salt rims on the leggings, elbows and knees dark with earth, a tear in the right sleeve"
+    }
+   ]
+  },
+  "AT": {
+   "name": "Bazooka Team",
+   "year": 1944,
+   "line": "On D-Day two bazooka teams of the 82nd Airborne stood up on the La Fiere causeway and stopped three tanks at close range.",
+   "basis": "documented",
+   "known": "Gunner and loader of Company A, 505th Parachute Infantry, at La Fiere bridge near Sainte-Mere-Eglise, 6 June 1944; the four men of the two teams received the Distinguished Service Cross. Jump uniform model 1942 with elbows and knees strengthened by the division's riggers. Not proved for this very company: the flag on the right sleeve. The picture shows the first M1 bazooka of 1943 with two grips and a box on top, held by an infantryman in overalls; in Normandy the M1A1 had one grip and no box. Heads and faces are nobody in particular.",
+   "sources": [
+    "Distinguished Service Cross citations, 505th PIR, La Fiere, 6 June 1944",
+    "Phil Nordyke, Four Stars of Valor (505th PIR)",
+    "TM 9-294, 2.36-inch A.T. Rocket Launcher M1A1",
+    "Airborne Museum, Sainte-Mere-Eglise (jump uniforms, launcher)"
+   ],
+   "figures": [
+    {
+     "role": "gunner",
+     "people": "Swedish American from Minnesota",
+     "sex": "m",
+     "age": 23,
+     "build": "strong",
+     "skin": "#dba98b",
+     "face": "broad, burnt cork smeared on cheeks and nose #3a342c",
+     "hair": "blond stubble, shaved sides",
+     "beard": "clean-shaven",
+     "head": "Paratrooper helmet, olive drab #4b4b33, small-mesh green net with brown burlap shreds, leather chin cup on forked web straps, first-aid packet tied to the front of the net",
+     "upper": [
+      "Jump jacket model 1942 of olive-tan cotton #98906a, belted, zipped, four big slanted pockets with two snaps each; dark olive canvas patches #5f6143 on the elbows; US flag with 48 stars, 11 x 7 cm, sewn on the right sleeve; on the left sleeve the red square with white AA in a blue disc and AIRBORNE tab"
+     ],
+     "lower": [
+      "Jump trousers #98906a with huge bellows pockets on the thighs, tied down with web tapes, canvas patches #5f6143 on the knees, bloused over the boots"
+     ],
+     "feet": "Russet jump boots #6b3f25, 25 cm high, laced to the top, capped toes, rubber heels",
+     "gear": [
+      "Web pistol belt and braces model 1936 #a5966c; pistol M1911A1 in brown leather holster at the right hip, canteen behind",
+      "Trench knife M3 in leather sheath strapped to the right shin",
+      "Coil of 10 m olive rope on the belt, small compass pouch"
+     ],
+     "weapon": "Bazooka M1A1, 2.36 inch: smooth steel tube 138 cm long, 6 cm bore, olive drab #4f4d35, 6 kg; wooden shoulder rest, one pistol grip, wire wound round the rear part, round wire-mesh cone at the muzzle, simple open frame sights on the left side",
+     "other": [],
+     "fights": "Stands up or kneels, waits for the tap on the helmet, fires; flame jets out behind",
+     "moves": "rocket",
+     "condition": "Awake since the night jump: marsh water to the waist, mud, grass stuck in the net"
+    },
+    {
+     "role": "loader",
+     "people": "German American from New York State",
+     "sex": "m",
+     "age": 20,
+     "build": "lean",
+     "skin": "#d3a184",
+     "face": "thin, jaw clenched, cork on forehead and chin #3a342c",
+     "hair": "brown stubble, shaved sides",
+     "beard": "clean-shaven",
+     "head": "Same helmet with green net #4b4b33, chin straps open",
+     "upper": [
+      "Same jump jacket #98906a, sleeves pushed up, flag on the right sleeve, AA badge on the left; dark olive elbow patches #5f6143"
+     ],
+     "lower": [
+      "Same jump trousers #98906a, bulging thigh pockets with K rations"
+     ],
+     "feet": "Russet jump boots #6b3f25",
+     "gear": [
+      "Canvas rocket bag M6 #8f8660 from the left shoulder to the right hip with three rockets, tail fins showing",
+      "Web belt and braces #a5966c, two magazine pouches, canteen, folding shovel M-1943 on the back of the belt",
+      "Field dressing taped to the left brace"
+     ],
+     "weapon": "Folding-stock carbine M1A1, 90 cm with the wire stock open, walnut #6a4327, slung across the back while loading",
+     "other": [
+      "Rocket M6A1 in the hands: 55 cm, pointed olive nose #5a5a3c with yellow lettering, six long tail fins"
+     ],
+     "fights": "Pushes the rocket into the rear of the tube, hooks the wire, taps the gunner's helmet and ducks aside",
+     "moves": "gun_crew",
+     "condition": "Soaked trousers, scratched hands, torn left knee patch"
+    }
+   ]
+  },
+  "TK": {
+   "name": "M4 Sherman",
+   "year": 1944,
+   "line": "Easy to build, easy to mend, always there. In July 1944 steel tusks cut from German beach obstacles took it straight through the hedgerows.",
+   "basis": "documented",
+   "known": "M4A1 with 75 mm gun, Company E, 67th Armored Regiment, 2nd Armored Division, Operation Cobra west of Saint-Lo, 26-31 July 1944. The division's M4A1 are well photographed: black bands sprayed over the olive drab, Sergeant Culin's hedgerow cutter on the bow, stars partly dirtied over, cerise air recognition panel. The picture is a museum tank with welded hull; ours has the round cast hull. Invented by the rule that names begin with the company letter: EL PASO, and the vehicle number E 9.",
+   "sources": [
+    "R. P. Hunnicutt, Sherman: A History of the American Medium Tank",
+    "Signal Corps photographs, 2nd Armored Division, July 1944, National Archives",
+    "Steven Zaloga, Armored Thunderbolt",
+    "Donald Houston, Hell on Wheels: The 2d Armored Division"
+   ],
+   "machine": {
+    "type": "Medium tank M4A1, 75 mm gun",
+    "size_m": [
+     5.84,
+     2.62,
+     2.74
+    ],
+    "shape": [
+     "Bow: cutter of welded steel angle bars, five short pointed prongs between two big triangular tusks, 0.6 m in front of the rounded three-piece bolted gearbox cover",
+     "Upper hull one smooth casting, rounded like a loaf; bulging hoods for driver and co-driver with extra armour plates welded in front, bow machine gun in a ball on the right",
+     "Low round turret with flat bustle: 75 mm gun without muzzle brake, about 2 m of the tube in front of the mantlet, the muzzle ending level with the nose of the hull; wide curved mantlet with coaxial machine gun; round split commander's hatch with heavy machine gun on its ring; pistol port on the left side; two whip aerials",
+     "Running gear: three bogies a side with paired rubber-tyred wheels and upright springs, drive sprocket in front, idler behind, rubber chevron track 42 cm wide",
+     "Sloped engine deck of solid plates with one raised armoured hood over the air intake just behind the turret (the grille doors belong to the M4A3); overhanging rear plate, below it a drum-shaped air cleaner on each side; bedrolls, tarpaulin, ration boxes and a five-gallon can tied to the turret rear and deck",
+     "Tools along the hull: axe, shovel, sledge hammer, steel tow cable; spare track links on the bow"
+    ],
+    "colours": [
+     "olive drab #4f4d35",
+     "broad sprayed bands of black #2a2a26 over hull and turret",
+     "dried mud #7a6547 on tracks and lower hull",
+     "rubber dark grey #3a3a38, track steel #5c5a55",
+     "cerise cloth panel #d2456f on the engine deck",
+     "white #dcd8cb markings"
+    ],
+    "marks": [
+     "White five-pointed star 50 cm on each hull side and turret side, smeared with mud",
+     "White star in a broken ring on the engine deck",
+     "EL PASO in 15 cm white capitals on the hull sides",
+     "On the bow in 8 cm white: 2, triangle, 67, triangle on the left; E 9 on the right"
+    ],
+    "weapons": [
+     "75 mm gun M3",
+     "one .50 Browning M2 on the turret ring, two .30 Browning M1919A4 (coaxial and bow)"
+    ],
+    "condition": "Six weeks in Normandy: hedge twigs and clods hanging in the tusks, chipped edges, oil streaks on the wheels",
+    "crew": "Commander seen to the waist in the hatch",
+    "base": "M4A1 Sherman, 75 mm gun M3, cast hull, vertical volute suspension"
+   },
+   "figures": [
+    {
+     "role": "tank commander, sergeant, waist up in the hatch",
+     "people": "Polish American from Chicago",
+     "sex": "m",
+     "age": 26,
+     "build": "average",
+     "skin": "#d2a085",
+     "face": "oil on one cheek, pale rings from the goggles",
+     "hair": "brown, cropped",
+     "beard": "clean-shaven, two days of stubble",
+     "head": "Tankers helmet M-1938 of pressed fibre and brown leather #6b5236 with four rows of holes, ear flaps with headphones, goggles pushed up on the front",
+     "upper": [
+      "Olive wool shirt #867650",
+      "Tankers winter combat jacket of olive cotton #8b8157, knitted collar, cuffs and waistband #6a6243, zipper; on the left breast the triangular 2nd Armored badge: yellow #d9a62b on top with a black 2, blue #2f4a7d at the lower left, red #a52a2a at the lower right as one looks at it, over them a black track and gun with a red lightning bolt; tab HELL ON WHEELS below",
+      "Sergeant's khaki chevrons on black"
+     ],
+     "lower": [],
+     "feet": "Hidden in the turret",
+     "gear": [
+      "Shoulder holster of brown leather with pistol M1911A1",
+      "Throat microphone and cord",
+      "Field glasses on a strap"
+     ],
+     "weapon": "Hands on the .50 machine gun",
+     "other": [],
+     "fights": "Points at the target and ducks; fires the .50",
+     "moves": "gun_crew",
+     "condition": "Sweat and yellow dust, sleeves grimy with oil"
+    }
+   ]
+  },
+  "AR": {
+   "name": "M114 Howitzer",
+   "year": 1944,
+   "line": "At Bastogne in December 1944 the Black gunners of the 969th kept their howitzers firing beside the 101st Airborne and shared its unit citation.",
+   "basis": "documented",
+   "known": "155 mm howitzer M1 (named M114 only in 1962) of the 969th Field Artillery Battalion, an African American unit of VIII Corps caught in the Bastogne perimeter, 21-27 December 1944. It received the Distinguished Unit Citation together with the 101st Airborne. The museum gun in the picture is right in every part, only its flat green paint and new tyres are later. Guessed: bed sheets as snow camouflage on this gun; Bastogne's people gave sheets to the defenders.",
+   "sources": [
+    "Ulysses Lee, The Employment of Negro Troops, US Army in World War II",
+    "TM 9-331, 155-mm Howitzer M1 and Carriages M1 and M1A1",
+    "Hugh M. Cole, The Ardennes: Battle of the Bulge",
+    "Signal Corps photographs of the 333rd and 969th Field Artillery Battalions, 1944"
+   ],
+   "machine": {
+    "type": "155 mm towed howitzer M1 on carriage M1A1",
+    "size_m": [
+     7.3,
+     2.4,
+     1.8
+    ],
+    "shape": [
+     "size_m = towed with closed trails; in action the trails spread to about 6 m between the spades and the barrel points up at 40 degrees",
+     "Smooth thick tube 3.8 m long without muzzle brake, bore 15.5 cm, slight ring at the muzzle, screw breech swinging to the right",
+     "Recoil cylinder in the sleigh below the tube, recuperator above it, two slanting spring cylinders at the sides of the cradle",
+     "Low two-part shield of 6 mm plate with sloping top edges and folding flaps, gap for the barrel, sight opening on the left",
+     "Two big single tyres 14.00-20 with military cross-country tread on steel disc wheels; in front between them the firing jack, a round pedestal that lifts the wheels clear of the ground",
+     "Two straight box-section trails with lifting handles, wide steel spades dug in, towing ring",
+     "Beside it: shells 60 cm long standing on their base, powder charges in white cotton bags, wooden rammer staff 2.5 m, ammunition cartons as a windbreak, camouflage net on poles behind"
+    ],
+    "colours": [
+     "olive drab #4c4b36, rubbed to primer on handles",
+     "white bed sheets #d9d8d2 tied over shield and barrel top",
+     "snow in the tread and on the trails #e8ebee",
+     "shells olive #55563c with yellow lettering #c9a233 and a copper driving band #a0643c",
+     "bare breech steel #7f8386"
+    ],
+    "marks": [
+     "Small white star on the left half of the shield, half covered",
+     "Yellow lettering on the shells"
+    ],
+    "weapons": [
+     "One 155 mm howitzer, 43 kg shell, range 14.6 km"
+    ],
+    "condition": "Fired hot every night: melted snow and black slush under the barrel, soot at the muzzle, icicles on the trails",
+    "crew": "Two of eleven men as described",
+    "base": "155 mm howitzer M1 (M114)"
+   },
+   "figures": [
+    {
+     "role": "cannoneer carrying a shell",
+     "people": "African American from Alabama",
+     "sex": "m",
+     "age": 24,
+     "build": "strong",
+     "skin": "#4f3325",
+     "face": "breath steaming, frost on the eyebrows",
+     "hair": "black, cropped",
+     "beard": "clean-shaven",
+     "head": "M1 helmet #4b4b33 with a strip of white sheet tied round it, over the knitted olive jeep cap #6a6243 with short peak",
+     "upper": [
+      "Long melton wool overcoat #6b6042, double-breasted, eight olive plastic buttons, collar turned up, skirts buttoned back",
+      "Olive knitted scarf #6a6243"
+     ],
+     "lower": [
+      "Wool trousers #5e5236"
+     ],
+     "feet": "Black rubber overshoes with four metal buckles over the shoes, caked with snow",
+     "gear": [
+      "Web belt #a5966c with first-aid pouch and canteen",
+      "Gloves of olive wool with brown leather palms #6d4a30"
+     ],
+     "weapon": "",
+     "other": [
+      "155 mm shell, 43 kg, 60 cm, olive #55563c with copper band, hugged against the chest"
+     ],
+     "fights": "Swings the shell onto the loading tray, steps back from the recoil",
+     "moves": "gun_crew",
+     "condition": "Frost on the shoulders, coat front dark with grease"
+    },
+    {
+     "role": "chief of section, sergeant, with the lanyard",
+     "people": "African American from Chicago",
+     "sex": "m",
+     "age": 32,
+     "build": "average",
+     "skin": "#6a4531",
+     "face": "lined, thin moustache, eyes on the aiming post",
+     "hair": "black with some grey",
+     "beard": "narrow moustache",
+     "head": "M1 helmet #4b4b33 with net #8f8560, collar and brown wool scarf up to the chin",
+     "upper": [
+      "Tan-olive mackinaw coat #857a55, thigh-long, belted, quilted, shawl collar faced with olive wool; sergeant's chevrons khaki on black on both sleeves",
+      "Olive wool shirt and high-neck sweater #6a6243"
+     ],
+     "lower": [
+      "Olive kersey-lined trousers #6b6646 tucked into the overshoes"
+     ],
+     "feet": "Black rubber four-buckle overshoes",
+     "gear": [
+      "Carbine M1 slung over the right shoulder",
+      "Field telephone handset hung on the left, whistle on a cord"
+     ],
+     "weapon": "Lanyard of white cord 1.5 m in the right hand",
+     "other": [],
+     "fights": "Raises the left arm, drops it, pulls the lanyard and turns his head away",
+     "moves": "gun_crew",
+     "condition": "A week without sleep: stiff frozen coat, powder grime on the face #3a342c"
+    }
+   ]
+  },
+  "BB": {
+   "name": "USS Iowa",
+   "year": 1944,
+   "line": "Nine guns that threw a shell as heavy as a car 38 km, on a hull that ran 33 knots: fast enough to guard the carriers across the Pacific.",
+   "basis": "documented",
+   "known": "Off the Marshall Islands, January 1944, in the dazzle paint of Measure 32, Design 1B, painted at Norfolk at the end of 1943. The port pattern is described from the Navy photograph; Norfolk's drawing names Navy Blue 5-N and Haze Gray 5-H (some modellers read the dark as Dull Black). In 1944 she still had the first, rounded open bridge round the conning tower, two catapults and three floatplanes, and, alone of her class, three 20 mm guns instead of a 40 mm tub on turret 2. The picture is from 1984: missiles, new mast and plain grey do not belong here. Guessed: the starboard pattern, drawn as a looser mirror image.",
+   "sources": [
+    "Navy photograph BB61 MS32-1B, Wikimedia Commons",
+    "usndazzle.com, Iowa BB-61",
+    "Norman Friedman, U.S. Battleships: An Illustrated Design History",
+    "Robert Sumrall, Iowa Class Battleships"
+   ],
+   "picture": {
+    "file": "File:BB61 MS32-1B.jpg on Wikimedia Commons",
+    "licence": "Public domain (US Navy)",
+    "author": "US Navy",
+    "why": "Whole port side in the 1944 camouflage of our model"
+   },
+   "machine": {
+    "type": "Fast battleship, Iowa class",
+    "size_m": [
+     270.4,
+     33.0,
+     11.0
+    ],
+    "shape": [
+     "size_m = length, beam, draught; funnels about 32 m and radar mast about 50 m above the water",
+     "Very long narrow foreship rising to a sharp clipper bow with a small gun platform at the stem; hull widens like a bottle to its full beam at turret 2",
+     "Turret 1 on deck and turret 2 above and behind it, turret 3 aft: wide low boxes with sloping faces, three 16-inch barrels, 13 m of each outside the turret, range-finder ears on the rear sides; on the roof of turret 2 three single 20 mm guns behind a low splinter shield, on the roof of turret 3 a round tub with a quadruple 40 mm gun",
+     "Round armoured conning tower with a narrow open bridge walk round it; behind it the tall slim round fire-control tower with a box-shaped director on top",
+     "Tall pole mast behind the tower carrying a square mattress radar aerial 5 m wide",
+     "Two large smooth oval funnels with slanting tops, the front one joined to the tower, the second carrying the main mast",
+     "Ten twin 5-inch gun houses, five a side on two levels; four square gun directors for them (front, rear, one on each side), each with an upright square radar frame of two half-round troughs one above the other, 1.8 m wide; no round dishes, they came after the war",
+     "Conical after control tower, then turret 3 and a long low quarterdeck with two catapults, two or three grey-blue Kingfisher floatplanes and an aircraft crane at the stern",
+     "Round tubs with quadruple 40 mm guns everywhere: along the forecastle, beside the funnels, two on the stern; rows of small single 20 mm guns behind splinter shields"
+    ],
+    "colours": [
+     "light panels Haze Gray 5-H #8a9499",
+     "dark panels Navy Blue 5-N #2f3b4d",
+     "teak decks stained Deck Blue 20-B #3b4753",
+     "waterline band black #232425, bottom red #6d2f28",
+     "port side from the bow: dark wedge along the top edge from the stem, ending in a dark four-sided panel down to the water at 30-48 m; light to 73 m; dark inverted triangle under turret 1; light to 125 m; great dark panel with slanting front and rear edges from the bridge to 210 m; light parallelogram to 245 m; dark stern",
+     "turret 1 mostly dark, turret 2 light with a dark diagonal, forward tower and funnel light, after tower and turret 3 dark, single gun houses in the opposite tone"
+    ],
+    "marks": [
+     "Small white 61, 60 cm high, on each bow",
+     "Ensign with 48 stars at the after mast",
+     "White star on blue disc with bars on the floatplanes"
+    ],
+    "weapons": [
+     "Nine 16-inch (40.6 cm) guns in three turrets, 1,225 kg shell",
+     "Twenty 5-inch guns in ten twin mounts",
+     "Nineteen quadruple 40 mm Bofors, about fifty single 20 mm Oerlikon"
+    ],
+    "condition": "At sea for weeks: rust streaks under the hawse pipes and overboard drains, paint salted, decks wet",
+    "crew": "Sailors in blue dungarees with white hats dyed blue, gun crews in grey helmets and life vests, tiny at this scale",
+    "base": ""
+   }
+  },
+  "SU": {
+   "name": "Gato-class",
+   "year": 1943,
+   "line": "Fewer than one American sailor in fifty served in submarines, yet they sank over half of Japan's merchant ships. Wahoo came home with a broom: clean sweep.",
+   "basis": "documented",
+   "known": "USS Wahoo (SS-238) entering Pearl Harbor on 7 February 1943 after her third patrol, a straw broom lashed to the periscope and small flags for the ships claimed, as photographed. Boats were painted black overall until the lighter greys of 1944. The picture is USS Gato in November 1944, after refits: tower cut lower, more guns, grey paint. Her 4-inch gun and two 20 mm guns came with the refit of autumn 1942. Guessed: place of the 4-inch gun in front of the tower in February (photographs of July 1943 show it there). Leave out the slogan pennant.",
+   "sources": [
+    "Navy photographs of USS Wahoo, 7 February and 14 July 1943, National Archives",
+    "John D. Alden, The Fleet Submarine in the U.S. Navy",
+    "Richard O'Kane, Wahoo",
+    "Dictionary of American Naval Fighting Ships: Wahoo I"
+   ],
+   "machine": {
+    "type": "Fleet submarine, Gato class",
+    "size_m": [
+     95.0,
+     8.3,
+     5.2
+    ],
+    "shape": [
+     "size_m = length, beam, draught on the surface; deck only 2-3 m above the water, periscope supports about 14 m",
+     "Long slender hull with a raised, knife-sharp flared bow, round towing ring (bullnose) at the tip, bow diving planes folded up against the sides like wings",
+     "Flat narrow deck of wooden slats with gaps on top of a casing; along its sides hundreds of small drain slots in rows",
+     "4-inch deck gun on a low round stand in front of the tower",
+     "Tower: narrow streamlined steel bulwark with small bridge, the rear part cut away to an open platform with rail and one 20 mm gun, another 20 mm on a step in front",
+     "Two tall tapering periscope tubes in a braced steel frame, lookout rings beside it, thin radar mast, radio wires fore and aft",
+     "Broom 1.6 m with yellow straw standing up on top of the periscope",
+     "Long after deck with hatches, life-line posts, engine exhausts near the waterline, low pointed stern"
+    ],
+    "colours": [
+     "everything dull black #232425, bleached by salt to dark grey #3b3d3e",
+     "rust #7a4526 at the drain slots and along the waterline",
+     "deck slats weathered black-brown #2e2a26",
+     "broom straw #c9a861",
+     "guns black-grey, muzzle caps brass #a88a4a"
+    ],
+    "marks": [
+     "No hull number in war",
+     "Eight small white flags with a red disc on a line from the periscope frame down to the bridge rail",
+     "Ensign with 48 stars on the short staff behind the tower"
+    ],
+    "weapons": [
+     "Ten 21-inch torpedo tubes: six in the bow, four in the stern, 24 torpedoes",
+     "One 4-inch gun, two 20 mm guns"
+    ],
+    "condition": "Back from 23 days at sea: scraped flanks, flaking paint, green weed at the waterline",
+    "crew": "About fifteen men: sailors in blue dungarees and white hats lined up on the foredeck, officers in khaki on the bridge, bearded faces",
+    "base": "Gato class fleet submarine"
+   }
+  },
+  "BI": {
+   "name": "Boeing P-26",
+   "year": 1938,
+   "line": "The Peashooter: the Air Corps' first all-metal monoplane fighter and its last with an open cockpit, painted like a circus over Hawaii.",
+   "basis": "documented",
+   "known": "P-26A of the commander of the 19th Pursuit Squadron, 18th Pursuit Group, Wheeler Field, Hawaii, 1938. Colours are copied from the full-size reproduction made for the National Museum of the US Air Force, and the gamecock in a ring of stars from the reference photograph of the same squadron, where the fin is still dark and cowling plain. It is a monoplane; only the game slot is called biplane. Guessed: the emblem together with this later paint, the exact number of stars (nineteen).",
+   "sources": [
+    "National Museum of the US Air Force: Boeing P-26A, 19th Pursuit Squadron markings",
+    "lonesentry.com: photograph of the P-26A reproduction",
+    "Dana Bell, Air Force Colors, vol. 1, 1926-1942",
+    "Air Force Historical Research Agency: 19th Fighter Squadron emblem (gamecock, 1928)"
+   ],
+   "machine": {
+    "type": "Boeing P-26A pursuit monoplane",
+    "size_m": [
+     7.2,
+     8.5,
+     3.05
+    ],
+    "shape": [
+     "size_m = length, wing span, height; a small fat aeroplane",
+     "Nine-cylinder Wasp radial engine, black finned cylinders open to view inside a narrow round ring cowl, yellow crankcase; two-bladed polished metal propeller",
+     "On the nose a long black gun sight tube in front of a small three-piece windscreen, thin blue aerial mast beside it, wires to fin and wing",
+     "Open cockpit; behind it a tall round-topped headrest that runs down as a ridge to the tail",
+     "Short low wing with rounded tips, held by flat wires to the fuselage above and to the undercarriage below",
+     "Fixed undercarriage in two big smooth trousers with round wheel covers, wires crossed between them",
+     "Oval riveted fuselage, rounded fin and rudder, braced tailplane, small tail wheel in a fairing"
+    ],
+    "colours": [
+     "fuselage, headrest, undercarriage and aerial mast blue #25698f",
+     "wings, tailplane and fin orange-yellow #eaa51f",
+     "cowl ring yellow with a blue V on each side",
+     "propeller polished aluminium #c9cccd, black behind the blades",
+     "non-slip patch at the wing root black #262626"
+    ],
+    "marks": [
+     "From the cowling a long yellow dart runs back along each side, narrowing to a point below the cockpit",
+     "Two slanting yellow bands round the rear fuselage and two thin ones over the headrest ridge: the squadron commander",
+     "Black 40 on the yellow fin; rudder with one upright blue band and 13 red #a52a2a and white cross stripes",
+     "White star with red centre on a blue disc, above and below on both wings; under the wings U.S. ARMY in black 60 cm letters",
+     "Halfway down the fuselage a blue disc 45 cm across with a ring of small white stars and a red fighting cock with black tail",
+     "Three small yellow lines under the cockpit: Wheeler Field, U.S. Army P-26A, serial"
+    ],
+    "weapons": [
+     "Two machine guns in the cockpit floor, one .30 and one .50, firing between the lower cylinders"
+    ],
+    "condition": "Peacetime polish, a little exhaust soot and brown oil behind the engine",
+    "crew": "Pilot in brown leather helmet, goggles and brown leather jacket, white scarf",
+    "base": ""
+   },
+   "picture": {
+    "file": "File:Boeing P-26A 070306-F-1234S-004.jpg on Wikimedia Commons",
+    "licence": "Public domain (US Air Force)",
+    "author": "US Air Force",
+    "why": "Museum photograph of the reproduction in exactly our colours; the black-and-white picture can stay for the emblem"
+   }
+  },
+  "M3": {
+   "name": "National Guard",
+   "year": 1916,
+   "line": "In 1916 more than 100,000 guardsmen left shops and farms for the Mexican border, drilled in the dust, and a year later sailed for France.",
+   "basis": "documented",
+   "known": "Private of the 2nd Missouri Infantry, National Guard, at Laredo, Texas, September 1916. The photograph shows this very regiment's staff at Laredo with colours and a white dog with a dark head: campaign hats with four dents, flannel shirts without ties, breeches, laced canvas leggings, woven cartridge belts. The regiment came from the mining and farming towns of south-west Missouri. Guessed: the red bandanna against dust, common on the border, and the exact browns of the dog.",
+   "sources": [
+    "Photograph 3687, 2nd Mo. Infantry, Laredo, Texas, 1916, National Guard collection",
+    "Regulations for the Uniform of the United States Army, 1912 and 1914",
+    "Militia Bureau, Report on Mobilization of the Organized Militia and National Guard, 1916",
+    "William S. Brophy, The Springfield 1903 Rifles"
+   ],
+   "figures": [
+    {
+     "role": "private",
+     "people": "Missourian from the lead mines of Joplin, German and Scots-Irish family",
+     "sex": "m",
+     "age": 20,
+     "build": "lean",
+     "skin": "#cf9d7c",
+     "face": "sunburnt, white band of forehead under the hat, wide grin",
+     "hair": "fair #a5834f, clipped short",
+     "beard": "clean-shaven",
+     "head": "Service hat model 1911 of olive drab felt #8a7b58: tall crown pinched in four dents to a peak, stiff flat brim 7.5 cm, light blue infantry cord #7fa6c9 with two acorns in front, brown leather strap behind the head",
+     "upper": [
+      "Olive drab flannel shirt #8d7f55, pulled over the head, buttoned to the middle of the chest, two breast pockets with flaps, sleeves rolled to the elbow, sweat-dark back",
+      "Red cotton bandanna #a03329 with white dots, knotted loosely in front"
+     ],
+     "lower": [
+      "Cotton khaki breeches model 1912 #9a8a5f, wide at the thigh, tight at the calf",
+      "Canvas leggings model 1910 #a0946d, laced up the side, strap under the shoe"
+     ],
+     "feet": "Russet leather marching shoes #7a4a2c, grey with dust",
+     "gear": [
+      "Woven rifle belt model 1910, greenish khaki #8b8560, ten pockets with bronze snaps for 100 rounds; first-aid pouch, canteen in quilted cover behind the right hip",
+      "Haversack model 1910: long narrow pack with blanket and shelter-half roll down to the seat, mess-tin pouch on top, short shovel in the middle",
+      "Bayonet model 1905 with 40 cm blade in canvas and leather scabbard on the left side of the pack"
+     ],
+     "weapon": "Springfield rifle model 1903: 109.7 cm, .30-06, five shots, straight-gripped dark walnut stock #58351f, blackened barrel, bolt handle turned down, brown leather sling model 1907",
+     "other": [],
+     "with": "Regimental mascot: slim white pointer-type dog, 58 cm at the shoulder, dark brown head and ears #4a3222 with a narrow white blaze, old khaki belt as a collar; sits or trots at his left knee",
+     "fights": "Kneels, five aimed shots, works the bolt, new clip from the belt",
+     "moves": "rifle",
+     "condition": "Summer on the Rio Grande: pale dust to the knee, salt rings under the arms"
+    }
+   ]
+  },
+  "MG": {
+   "name": "Browning Crew",
+   "year": 1950,
+   "line": "Chosin Reservoir, December 1950: oil froze, blood plasma froze, but the Marines' light Brownings held the pass at 30 degrees below zero.",
+   "basis": "documented",
+   "known": "Light machine-gun team of Fox Company, 7th Marines, on the hill above Toktong Pass, Korea, 28 November to 2 December 1950. Photographs show long hooded parkas, spotted helmet covers and shoepacs; gun oil was wiped off so that the guns would fire. The gun is the one in the picture. The division had many Mexican American reservists, among them a whole company from Tucson. Nothing important is guessed; only which side of the reversible helmet cover is out.",
+   "sources": [
+    "US Marine Corps, U.S. Marine Operations in Korea, vol. 3: The Chosin Reservoir Campaign",
+    "Bob Drury and Tom Clavin, The Last Stand of Fox Company",
+    "FM 23-55, Browning Machine Guns Caliber .30, M1917A1, M1919A4 and M1919A6",
+    "David Douglas Duncan, photographs, December 1950"
+   ],
+   "figures": [
+    {
+     "role": "gunner",
+     "people": "Mexican American reservist from Tucson, Arizona",
+     "sex": "m",
+     "age": 21,
+     "build": "average",
+     "skin": "#b07b56",
+     "face": "pale frostbite patches on the cheekbones, cracked lips, ice on lashes and eyebrows",
+     "hair": "black, hidden by the hood",
+     "beard": "ten days of black beard white with frost",
+     "head": "M1 helmet with Marine cloth cover, brown side out: sand #b59a6d with blotches of dark brown #6b4a2f and light brown #8f7348; worn over the parka hood, whose cream pile #c2b08a frames the face",
+     "upper": [
+      "Long hooded parka of olive cotton #6a6542 to the knee, cream pile lining, zipper and flap, two big patch pockets, skirt stiff with ice",
+      "Olive wool shirt and sweater #6e6545 at the neck"
+     ],
+     "lower": [
+      "Windproof olive over-trousers #6b6646 over wool trousers, wide and stiff"
+     ],
+     "feet": "Shoepacs: brown leather legs #5f3f28 on black rubber feet, laced to the calf, two pairs of wool socks folded over the top",
+     "gear": [
+      "Web belt #a5966c with pistol M1911A1 in brown leather holster and Ka-Bar knife with leather-ring grip",
+      "Olive shell mittens with separate trigger finger, brown leather palms #7a5636"
+     ],
+     "weapon": "Browning M1919A4 machine gun, .30: 96 cm long, 14 kg, slotted round barrel jacket, square grey-black receiver #3b3d3d with grip at the rear, on low three-legged M2 tripod #4b4b33; cloth belt of 250 brass rounds from the left",
+     "other": [
+      "Low wall of frozen clods, stones and snow in front of the gun",
+      "Heap of empty brass cases melting into the snow"
+     ],
+     "fights": "Lies or sits behind the gun, short bursts, shifts the tripod",
+     "moves": "mgun",
+     "condition": "Five days without shelter: hoar frost #e6ebee on shoulders and helmet, knees white with ice, powder-black mitten"
+    },
+    {
+     "role": "assistant gunner",
+     "people": "Irish American from Boston",
+     "sex": "m",
+     "age": 19,
+     "build": "lean",
+     "skin": "#e0b197",
+     "face": "red windburnt cheeks, runny nose, very young",
+     "hair": "red-brown under the cap",
+     "beard": "thin reddish stubble with frost",
+     "head": "Olive cap with brown pile ear flaps #6b4c33 tied under the chin, spotted-cover helmet on top (sand #b59a6d, brown #6b4a2f), hood thrown back",
+     "upper": [
+      "The same long parka #6a6542, pile lining #c2b08a showing, collar up",
+      "Khaki scarf cut from a blanket #7a6a48"
+     ],
+     "lower": [
+      "Windproof olive over-trousers #6b6646"
+     ],
+     "feet": "Shoepacs #5f3f28 wrapped in strips of burlap",
+     "gear": [
+      "Two green steel ammunition boxes of 250 rounds #4f5236 with yellow stencilling",
+      "Carbine magazine pouch and two grenades on the web belt",
+      "Spare barrel in a canvas roll across the back"
+     ],
+     "weapon": "M2 carbine, .30, 90 cm, slung over the right shoulder, muzzle taped",
+     "other": [
+      "Holds the cartridge belt flat with both hands"
+     ],
+     "fights": "Feeds the belt, points out targets, throws a grenade when they come close",
+     "moves": "gun_crew",
+     "condition": "Snow to the thighs, frozen breath on the scarf"
+    }
+   ]
+  },
+  "SO": {
+   "name": "Green Beret",
+   "year": 1967,
+   "line": "Twelve-man teams learned the language, lived in hill camps and trained whole battalions of mountain people. Motto: to free the oppressed.",
+   "basis": "documented",
+   "known": "Team sergeant of a 5th Special Forces Group A-team, Mobile Strike Force, Pleiku, Central Highlands of Vietnam, dry season 1967. Tiger-stripe cloth, black flash with the South Vietnamese colours, crest and jungle boots survive in many collections. In the forest a soft hat replaced the beret; he wears it as in the picture, in camp among his troops. Some veteran sergeants were East Europeans who had enlisted under the Lodge Act. The brass bracelets were gifts of friendship from Montagnard villages.",
+   "sources": [
+    "Shelby Stanton, Special Forces at War: An Illustrated History, Southeast Asia 1957-1975",
+    "Richard D. Johnson, Tiger Patterns (camouflage)",
+    "US Army Institute of Heraldry: 5th Special Forces Group flash and crest",
+    "JFK Special Warfare Museum, Fort Bragg"
+   ],
+   "figures": [
+    {
+     "role": "team sergeant",
+     "people": "Hungarian-born American",
+     "sex": "m",
+     "age": 35,
+     "build": "strong",
+     "skin": "#c08a66",
+     "face": "deep tan, crow's feet, grey-blue eyes, small scar on the upper lip",
+     "hair": "dark blond going grey #8a7a5c, crew cut",
+     "beard": "clean-shaven",
+     "head": "Rifle-green wool beret #2f4a39 pulled down over the right ear, black leather rim; above the left eye a shield-shaped flash 6 cm high: black with white border and a broad yellow band #e0a92f with three thin red #b3202c stripes, slanting from upper left to lower right as one looks at it; on it the silver crest of crossed arrows and dagger",
+     "upper": [
+      "Tiger-stripe jacket, close fit: horizontal brush strokes of black #23241f, dark green #3f4a32 and pale olive #8a8358, two flapped chest pockets, sleeves rolled above the elbow",
+      "On the left shoulder a teal #2f7f86 arrowhead patch with yellow sword crossed by three lightning bolts, black and gold AIRBORNE tab above",
+      "Olive triangular bandage worn as a neck cloth #5b5a3c"
+     ],
+     "lower": [
+      "Tiger-stripe trousers of the same cloth with thigh pockets, bloused"
+     ],
+     "feet": "Jungle boots: black leather foot, olive nylon leg #55583f, cleated soles full of red clay",
+     "gear": [
+      "Olive web belt and H-shaped braces model 1956 #55573a, four magazine pouches, two canteens, compass pouch and field dressing taped upside down on the left brace",
+      "Two smooth M26 grenades, one smoke grenade with violet top, snap link and coil of green rope",
+      "Small olive canvas rucksack of the local troops with poncho roll"
+     ],
+     "weapon": "Colt Commando carbine XM177E1: 72 cm with the stock pushed in, short barrel with fat flash hider, black #252627, 20-round magazine, green cloth sling",
+     "other": [
+      "Three thin brass bracelets on the right wrist, steel watch on the left",
+      "Fighting knife with 18 cm blade in a brown leather sheath, handle down, on the left brace"
+     ],
+     "fights": "Short aimed bursts from the shoulder, moves in bounds, throws smoke",
+     "moves": "rifle",
+     "condition": "Cloth faded at the shoulders, red laterite dust #9a4f33 on boots, knees and pack"
+    }
+   ]
+  },
+  "HE": {
+   "name": "UH-1 Huey",
+   "year": 1965,
+   "line": "On 14 November 1965 the Hueys of the 229th flew into Landing Zone X-Ray under fire again and again: ammunition and water in, wounded out.",
+   "basis": "documented",
+   "known": "UH-1D of Company A, 229th Assault Helicopter Battalion, 1st Cavalry Division (Airmobile), Ia Drang Valley, 14 November 1965. The Army photograph of such a machine at X-Ray shows plain dark olive, doors open, no readable white lettering on the boom and one small light sign low on the pilot's door. In the division dark blue meant the 229th and a triangle Company A. Guessed: exact place and size of triangle and horse-head badge. The picture is a former Argentine UH-1H in Britain: same shape, wrong markings, no guns.",
+   "sources": [
+    "US Army photograph, Major Crandall's UH-1D, Ia Drang, November 1965",
+    "HeraldNet: Identifying helicopter battalions, a matter of color and shape",
+    "Harold Moore and Joseph Galloway, We Were Soldiers Once... and Young",
+    "TM 55-1520-210-10, Operator's Manual UH-1D/H"
+   ],
+   "picture": {
+    "file": "File:Bruce Crandall's UH-1D.jpg on Wikimedia Commons",
+    "licence": "Public domain (US Army)",
+    "author": "US Army",
+    "why": "The right battalion on the right day of the war, landing infantry"
+   },
+   "machine": {
+    "type": "Bell UH-1D Iroquois",
+    "size_m": [
+     12.8,
+     2.6,
+     4.4
+    ],
+    "shape": [
+     "size_m = fuselage without rotor, cabin width, height; two-bladed main rotor 14.63 m across, blades 53 cm wide",
+     "Blunt rounded nose, two big windscreen panes, clear chin windows below the pedals, roof windows of green glass",
+     "Pilot doors shut; both sliding cabin doors with two square windows run right back, so one sees straight through the wide square cabin",
+     "Hump behind the cabin roof: rotor mast 1.5 m high with the thin stabiliser bar and its two weights at right angles to the blades, engine air intake, short round exhaust pipe pointing back",
+     "Slim tapering tail boom with small tailplane, swept fin, two-bladed tail rotor 2.6 m on its left side, tail skid",
+     "Two long tubular skids on bowed cross tubes, steps, cargo hook below",
+     "Machine gun on a post in the rear corner of each door opening, belt running from a box on the floor",
+     "Whip aerials on roof and nose, anti-collision light on the roof"
+    ],
+    "colours": [
+     "dark olive drab, slight gloss #3e4230",
+     "rotor blades black above #262826, olive below, yellow tips #d2a32c",
+     "cabin lined with grey-green quilting #6f7563",
+     "red dust #9a5a3a along the belly and skids",
+     "clear glass, greenish roof panes #5f7a66"
+    ],
+    "marks": [
+     "Dark blue triangle #2a3f6b with thin white edge, 30 cm, low on both pilots' doors",
+     "UNITED STATES ARMY on the tail boom in dull black, 25 cm high, hardly visible",
+     "Small yellow 1st Cavalry shield #d9a62b with black diagonal bar and horse head, 25 cm, on the nose",
+     "Serial number in small black figures on the fin"
+    ],
+    "weapons": [
+     "Two 7.62 mm M60 machine guns in the doors"
+    ],
+    "condition": "Weeks from a dirt field: dusty belly, scratched door sills, oil film behind the exhaust, two taped bullet holes in the boom",
+    "crew": "Two pilots in olive flight helmets with dark visors; crew chief and gunner in the same helmets, olive fatigues and armour vests at the guns; four riflemen of the 7th Cavalry with M16 rifles, spotted helmet covers and rolled ponchos sitting in the doors, boots on the skids",
+    "base": "Bell UH-1D/H Iroquois (long cabin)"
+   }
+  },
+  "DD": {
+   "name": "Fletcher-class",
+   "year": 1945,
+   "line": "Named for an admiral, adopted by a pirate: with his widow's leave USS Kidd's crew painted Captain Kidd on the funnel and flew the Jolly Roger.",
+   "basis": "documented",
+   "known": "USS Kidd (DD-661) off Okinawa, early April 1945, after her winter refit and before the kamikaze hit of 11 April. Blue and grey Measure 22, armament for February to May 1945: five 5-inch, ten 40 mm, seven 20 mm, ten torpedo tubes. Painted pirates 2.4 m high stood on both sides of the forward funnel; Mrs Inez Kidd obtained the Navy's permission. She is a museum ship in Baton Rouge. The picture is her sister Erben in the 1950s: big shaded numbers and all-grey paint are post-war. The pirate is copied from Navy photograph 80-G-202517, only his colours are guessed. She has the later square bridge; compare the Commons photographs USS Kidd (DD-661) underway off Roi on 12 June 1944 and those of the museum ship. Not settled: whether the winter refit had already changed the director's Mark 4 radar aerial for the similar Mark 12 with a narrow curved Mark 22 beside it.",
+   "sources": [
+    "US Navy photograph 80-G-202517: the pirate on the funnel",
+    "USS Kidd Veterans Museum, usskidd.com",
+    "Wikipedia: USS Kidd (DD-661), armament table and paint history",
+    "Norman Friedman, U.S. Destroyers: An Illustrated Design History",
+    "Alan Raven, Fletcher-Class Destroyers"
+   ],
+   "machine": {
+    "type": "Destroyer, Fletcher class",
+    "size_m": [
+     114.8,
+     12.1,
+     5.4
+    ],
+    "shape": [
+     "size_m = length, beam, draught; mast top about 30 m above the water",
+     "Slim hull with one unbroken deck, raking bow high, stern low",
+     "Five single 5-inch guns in square-shouldered closed houses: one on the foredeck, one above and behind it, then aft two on the long deckhouse and one on the main deck",
+     "Bridge block three decks high with flat front and square corners, portholes and an open walk all round the front; on top the square gun director with an upright square radar frame of two half-round troughs one above the other, 1.8 m wide; no round dish, that came after the war",
+     "Single pole mast behind the bridge with yard, bedspring-shaped radar aerial and a small one at the tip",
+     "Two large raked oval funnels, tops cut slanting and open, black caps; whaleboats in curved davits beside the first, small platform with siren on its front, thin steam pipes behind",
+     "Two rotating banks of five torpedo tubes, one between the funnels, one behind the second",
+     "Twin 40 mm guns in round tubs: two beside the bridge front, two beside the second funnel, one on the after deckhouse; seven single 20 mm guns amidships and at the stern",
+     "Stern: two sloping racks of depth charges, six throwers along the after deckhouse, smoke pots, coiled ropes"
+    ],
+    "colours": [
+     "hull Navy Blue 5-N #2f3b4d up to one level line at the lowest point of the deck edge",
+     "everything above Haze Gray 5-H #8a9499",
+     "decks Deck Blue 20-B #3b4753",
+     "waterline band black #232425, bottom red #6d2f28",
+     "funnel caps and mast top black"
+    ],
+    "marks": [
+     "White 661, 60 cm high, on both bows and small on the stern",
+     "High on each side of the forward funnel a pirate captain 2.4 m tall, facing outward, legs apart, hands on hips: tall dark hat with a big curled feather, moustache, white #e3ddcb belted tunic to the thigh, long pale cape #cbbf9f hanging behind to the ankles, high brown boots #4a3024, sword at the left hip",
+     "Black flag with white skull and crossed bones, 1.2 x 1.8 m, at the foremast yard; ensign with 48 stars at the gaff"
+    ],
+    "weapons": [
+     "Five 5-inch/38 guns",
+     "Five twin 40 mm Bofors, seven 20 mm Oerlikon",
+     "Ten 21-inch torpedo tubes, six depth-charge throwers, two racks"
+    ],
+    "condition": "Weeks on picket duty: salt-streaked blue sides, rust at the anchors and gun splinter shields",
+    "crew": "Gun crews in grey helmets and kapok life vests, dungarees, a signalman with flags on the bridge wing",
+    "base": "Fletcher class destroyer"
+   }
+  },
+  "CR": {
+   "name": "USS Enterprise",
+   "year": 1942,
+   "line": "The Big E: at Midway her dive bombers set two Japanese carriers ablaze within minutes. Twenty battle stars, more than any other American ship.",
+   "basis": "documented",
+   "known": "USS Enterprise (CV-6) on the morning of 4 June 1942 north of Midway, turning into the wind with Dauntless dive bombers ready on deck. She was then listed in Measure 11, Sea Blue overall; some researchers think the paint was the darker Navy Blue, so a dark, faded blue is right either way. Eight 5-inch guns, four quadruple 1.1-inch, new 20 mm guns. The picture shows her in September 1945 after the refit with bulged hull, deck number and forty more guns: use the island shape, not the number or paint.",
+   "sources": [
+    "Naval History and Heritage Command, Enterprise CV-6 photographs and Midway action report",
+    "Norman Friedman, U.S. Aircraft Carriers: An Illustrated Design History",
+    "Steve Ewing, USS Enterprise (CV-6)",
+    "Dictionary of American Naval Fighting Ships: Enterprise VII"
+   ],
+   "machine": {
+    "type": "Aircraft carrier, Yorktown class",
+    "size_m": [
+     251.4,
+     33.4,
+     7.9
+    ],
+    "shape": [
+     "size_m = length, greatest width, draught; flight deck about 245 x 26 m, 17 m above the water, mast top 45 m",
+     "Long flat wooden flight deck, planks laid crosswise with steel strips between, curved down at both ends, resting on girders over an open bow and stern",
+     "Hangar below with open sides: large square openings, some closed by grey roller shutters, dark inside, with boats and spare aircraft",
+     "Island on the starboard side, narrow and tall: bridge with open wings, heavy tripod mast with top and a square bedspring radar aerial, one very wide flat-sided funnel, pole mast behind",
+     "Three lifts on the centre line, arrester wires across the after third, folding wind screen of slats, crane beside the island",
+     "Gun galleries sticking out below the deck edge at the four corners, two open 5-inch guns in each; rows of 20 mm guns along the edge; four square tubs with quadruple 1.1-inch guns before and behind the island",
+     "Aircraft on the after half of the deck, wing tip to wing tip: about eighteen Dauntless with perforated dive flaps and a big bomb below, behind them six Devastators with folded wings; two Wildcats in front",
+     "Heavy cable along the upper edge of the hull; rounded stern"
+    ],
+    "colours": [
+     "hull and island dark sea blue #42536a, bleached to #5b6b7c in patches",
+     "flight deck stained blue-grey #4c5a66, worn to bare wood #8a7a62 along the landing lane",
+     "waterline band black #232425, bottom red #6d2f28",
+     "aircraft blue-grey above #56687a, light grey below #b5b8b5",
+     "yellow, red, green and blue jerseys and cloth helmets of the deck crew"
+    ],
+    "marks": [
+     "No number on deck or hull",
+     "Aircraft: plain white star on a blue disc #2b3f63, no red centre, no tail stripes; small white numbers on the fuselage",
+     "Ensign with 48 stars at the mainmast, signal flags on the island"
+    ],
+    "weapons": [
+     "Eight single 5-inch/38 guns",
+     "Four quadruple 1.1-inch guns, about thirty single 20 mm guns",
+     "79 aircraft: Dauntless, Devastator, Wildcat"
+    ],
+    "condition": "Six months of war without a dockyard: rust from every scupper, tyre marks and oil on the deck, chalky paint",
+    "crew": "Deck crew in coloured jerseys pushing aircraft and holding wheel chocks, officers in khaki on the bridge wing",
+    "base": ""
+   }
+  },
+  "BM": {
+   "name": "B-29 Superfortress",
+   "year": 1944,
+   "line": "First home from the first B-29 raid on Tokyo, 24 November 1944. Her crew had painted themselves on the nose, their pilot in football boots.",
+   "basis": "documented",
+   "known": "Waddy's Wagon, serial 42-24598, 869th Squadron, 497th Bomb Group, 73rd Bomb Wing, Isley Field, Saipan, 24 November 1944. Nose art and data block are copied from the Air Force photograph in which the crew pose with a cart below the painting; tail code A, square, 5. Plane and crew were lost on 9 January 1945 while helping another damaged bomber: keep the little cartoon men friendly and without portraits. The picture is the restored museum aircraft Doc: right shape, other markings. Not settled: whether the small square in the tail code was solid or only outlined.",
+   "sources": [
+    "USAAF photograph, crew of Waddy's Wagon, November 1944",
+    "pacificwrecks.com, B-29 42-24598",
+    "controltowers.co.uk, Waddy's Wagon: the story behind an iconic B-29 crew photo",
+    "Boeing B-29 Field Service Manual, 1944"
+   ],
+   "picture": {
+    "file": "File:B-29 Wadddys Wagon nose art 1944.jpg on Wikimedia Commons (three d in the name)",
+    "licence": "Public domain (US Army Air Forces)",
+    "author": "US Army Air Forces",
+    "why": "Our very aircraft with its nose art and crew"
+   },
+   "machine": {
+    "type": "Boeing B-29 Superfortress",
+    "size_m": [
+     30.2,
+     43.1,
+     8.5
+    ],
+    "shape": [
+     "size_m = length, wing span, height; body a smooth tube 2.9 m thick with no step at the windscreen",
+     "Nose a rounded greenhouse of framed panes, continued by the pilots' side windows; flat bomb-aimer's pane low in front",
+     "Four big radial engines in long oval nacelles, four-bladed propellers 5.05 m across; the inner nacelles hang past the rear edge of the wing and hold the wheels",
+     "Very long narrow straight wing with rounded tips, slightly raised outward",
+     "Low round gun turrets without windows: two on the back, two on the belly; three clear sighting domes amidships (top, left, right)",
+     "Two bomb bays, small radar dome between them, crew door in the nose-wheel bay",
+     "Huge rounded fin with a long fillet running forward; glazed tail gunner's box below the rudder",
+     "Undercarriage of three twin-wheeled legs, folded away in flight"
+    ],
+    "colours": [
+     "bare aluminium, panel by panel different #b9bcbe, #a7abad, #c8cbcc",
+     "black rubber strips on the front edges of wings and tail #262626",
+     "brown-black exhaust stains behind each engine #3a342f",
+     "propeller blades black with 10 cm yellow tips #d2a32c",
+     "insignia blue #2b3f63 and white #e6e5df"
+    ],
+    "marks": [
+     "Left side of the nose, 3.5 m long: WADDY'S WAGON in fat balloon letters outlined white, in an arch; below it a small flat farm cart with two black wheels, two men in shorts pulling in front (the first in football boots), nine more in caps and dark or white shirts piled on top, the last one aiming a gun backwards; a puppy runs under the cart",
+     "On both sides of the fin, black, one above the other: A 1.8 m high, small solid square, 5; small serial 224598",
+     "White star with white bars, blue disc and blue border on both sides of the rear fuselage, on top of the left wing and under the right",
+     "Five lines of tiny black data text below the cockpit window"
+    ],
+    "weapons": [
+     "Turrets with .50 machine guns: four in the upper front one, two in each of the other three",
+     "Tail: two .50 machine guns and one 20 mm cannon",
+     "Up to 9 t of bombs"
+    ],
+    "condition": "Two months old: shining, but coral dust #d8cfb8 on the belly and oil streaks on the nacelles",
+    "crew": "Pilots with headsets and peaked caps behind the glass, bombardier in the nose, a gunner's head in each side dome",
+    "base": "Boeing B-29 Superfortress"
+   }
+  }
+ }
+}

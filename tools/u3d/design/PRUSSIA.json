@@ -1,0 +1,1861 @@
+{
+ "civ": "PRUSSIA",
+ "style": {
+  "colours": [
+   "Prussian blue coat cloth, nearly navy #22304f",
+   "ponceau red of collars, linings and hussar bags #b02e24",
+   "siskin green of Frederick's foot Jäger, light and yellowish #6c7a3e (18th century); dark green of the Guard Jäger #263a2c (19th century)",
+   "off-white kersey and pipe-clayed leather #e4dfd0",
+   "straw and buff leather #d3ae6c",
+   "tombak, the golden-brown brass of helmets and stars #b8863b",
+   "field grey of 1914-1918 #6b7064",
+   "blue-grey artillery paint #5f7180",
+   "Brandenburg eagle red on white linen #a8302a on #e6e1d3",
+   "Bundeswehr olive #5b5a3e"
+  ],
+  "emblems": [
+   "Until 1701 and on the Elector's ships: red eagle of Brandenburg on white, wings spread, golden beak, claws and wing clasps",
+   "Prussia 1701-1918: black crowned eagle, sceptre in one claw, orb in the other",
+   "Star of the Order of the Black Eagle, eight points, silver, orange centre with small black eagle: badge of the Guard",
+   "Crowned royal cyphers FWR, FR, WR in brass or white metal",
+   "Landwehr cross of 1813: small cross of white tin with raised rim, 'Mit Gott für König und Vaterland'",
+   "Quartered black and white shield of the Hohenzollern",
+   "Skull in half profile over crossed bones, only for the Life Hussars",
+   "Straight-armed black cross with white edges (Balkenkreuz) on tanks and aircraft from spring 1918",
+   "Cockades: black-white (Prussia), black-white-red (Empire), black-red-gold (Federal Republic)"
+  ],
+  "faces": "Brandenburgers, Pomeranians, East Prussians, Silesians, Westphalians: fair to ruddy skin #dcae90 to #b9815f, hair straw blond to mid brown, grey or blue eyes. 15th century: hair to the ears. 17th century: hair to the shoulders, small moustache and chin tuft. 1713-1786: chins shaved, own hair in a stiff queue bound with black ribbon, one curl over each ear, powder only on parade. 1813: short tousled hair, side-whiskers. 1866-1871: moustaches, side-whiskers, full beards in the field. 1914-1918: cropped hair, clean chins or small moustaches, full beards only for the old Landsturm men. 1980s: clean-shaven, hair above the collar.",
+  "ground": {
+   "default": "grass",
+   "MM": "sand",
+   "BO": "snow",
+   "M1": "mud",
+   "LI": "snow",
+   "CV": "mud",
+   "CU": "stone",
+   "RA": "mud",
+   "M2": "mud",
+   "IN": "mud",
+   "AT": "mud",
+   "TK": "mud",
+   "MG": "mud",
+   "M3": "snow",
+   "CA": "sea",
+   "FR": "sea",
+   "PR": "sea",
+   "IR": "sea",
+   "BB": "sea",
+   "DD": "sea",
+   "CR": "sea",
+   "BI": "air",
+   "HE": "air",
+   "FI": "air",
+   "BM": "air",
+   "PS": "dry"
+  },
+  "patterns": "Plain, tightly cut wool cloth, wealth of colour only in facings, lace and metal. White or yellow double bars (Guard Litzen) on collar and cuffs of the Guard. Red wolf-tooth edging on hussar saddle cloths. Lettering: Gothic minuscule in 1414, Dutch baroque capitals on ships, Fraktur or plain white block letters after 1800. Ship carving in Dutch baroque style, painted ochre-gold.",
+  "avoid": "No swastika, SS rune or party badge anywhere (Bf 109 fin, Graf Zeppelin flags and aircraft tails stay without). No spiked helmet before 1842, no field grey before 1907, no steel helmet before 1916. No monocles or caricature faces. In this set the parade eagle belongs only on the Garde du Corps helmet. Reference pictures that mislead: SC is a Hessian Jäger of about 1840, BO is a mortar from Rhodes, FI is a late Bf 109 G with round wing tips, SO is a wartime paratrooper, M3 is a colonial company in East Africa.",
+  "notes": "Opened for these sheets: Merck's portrait of a giant grenadier, German and English Wikipedia (Faule Grete, Brandenburg navy, Garde du Corps, Life Hussars, Regiments 6 and 26, König Wilhelm, König, A7V, Mephisto, Big Bertha, Gotha G.V, Graf Zeppelin), kaisersbunker.com, Baccus painting guide 1870, a blog on JG 53, a Volksstimme article on the peasant flag, and the project's reference pictures. Second reading: uniform plate of Regiment 26 (1756, after Kronoskaf) and Schmalen's engraving of 1759, German Wikipedia on the ship Berlin of 1675, on the A7V and on Airborne Brigade 27, English Wikipedia on the Gotha G.V, miniatures.de on siskin green. The other printed works in 'sources' were not opened; they are named as the standard books to check against."
+ },
+ "units": {
+  "SC": {
+   "name": "Feldjäger",
+   "year": 1760,
+   "line": "Gamekeepers and foresters' sons who knew every forest path: Frederick's foot Jäger scouted ahead of the army and picked off officers with their own hunting rifles.",
+   "basis": "documented",
+   "known": "Corps raised in 1744 from hunters and foresters' sons, about 800 men in the Seven Years War. The light siskin green of the coat follows a colour note based on Bleckwenn's plates (the plates themselves were not opened), the red facings German Wikipedia. Green waistcoat, buckskin breeches, boots, rifle without bayonet and hunting sword follow the printed literature from memory; button numbers and the shoulder cord are not checked. Guessed: the hound, the spruce sprig, the personal carrying of the horn (normally the company horn player's), wear. The reference picture is a Hessian Jäger of about 1840: do not copy.",
+   "sources": [
+    "Adolph Menzel, Die Armee Friedrichs des Grossen in ihrer Uniformierung",
+    "Horvath, Friedrichs II. Armee-Montirungen, plate 22 (Feldjäger zu Fuss)",
+    "Knötel and Sieg, Handbuch der Uniformkunde",
+    "Mollo, Uniforms of the Seven Years War, plates 40-41",
+    "miniatures.de, colour note on siskin green (after Bleckwenn)"
+   ],
+   "figures": [
+    {
+     "role": "foot Jäger",
+     "people": "Brandenburger, a gamekeeper's son",
+     "sex": "m",
+     "age": 28,
+     "build": "wiry",
+     "skin": "#c8946f",
+     "face": "narrow, long nose, crow's feet from squinting along a barrel",
+     "hair": "dark blond #8a6b45, unpowdered, short queue with black ribbon, one loose curl over each ear",
+     "beard": "shaved, two days of stubble",
+     "head": "Small black felt tricorne #23211f without lace, black cockade under a green loop and brass button on the left brim; on the right side a fresh spruce sprig, the hunter's sign of a kill",
+     "upper": [
+      "Coarse linen shirt #d8d0bd, black cloth neck stock #1f1e1c",
+      "Coat of light siskin green cloth #6c7a3e (Zeisiggrün, much lighter and yellower than the later Guard Jäger's), knee length, buttoned to the waist with 8 brass buttons #b08d45, no lapels, small turned-down collar and round cuffs of red cloth #a8322a, two buttons on each cuff, skirts hooked back front and rear so that the red lining shows as four triangles",
+      "Plaited green wool cord with two brass tags from the right shoulder, looped under the arm",
+      "Hip-length waistcoat of the same green, ten small brass buttons"
+     ],
+     "lower": [
+      "Tight buckskin breeches, straw yellow #cdb078, darker and shiny on the thighs"
+     ],
+     "feet": "Soft black boots #25211e to just under the knee, narrow strap at the top, low heel, no spurs",
+     "gear": [
+      "Brown leather waist belt #6b4526 with a small belly box for 20 patched balls in front",
+      "Flattened cow-horn powder flask #9a7b50 with brass spout on a thin green cord at the right hip",
+      "Fringed net game bag over brown leather #7a5a38 behind the left hip, holding bread and a rolled cloth",
+      "Semicircular brass hunting horn #b08d45, 28 cm across, green wool cord with two tassels, on the back"
+     ],
+     "weapon": "Short flintlock hunting rifle (Jägerbüchse), 111 cm long, browned octagonal barrel 73 cm, bore about 15 mm, full walnut stock #5d3d24 with cheek-piece and sliding wooden patch box, brass butt plate and trigger guard, double set trigger, wooden ramrod with horn tip, brown sling, no bayonet",
+     "other": [
+      "Straight hunting sword (Hirschfänger) with 55 cm blade, brass cross guard, stag-horn grip, brown leather scabbard, in a frog at the left hip"
+     ],
+     "fights": "Kneels behind cover, takes a long aim and fires single shots; draws the hunting sword when caught",
+     "moves": "hunter",
+     "condition": "Wet to the knee from the meadows, coat faded to #8a9159 on the shoulders, pine needles and burrs on the skirts, boots scuffed grey"
+    }
+   ],
+   "with": "Brandenburg leash hound (Schweisshund), 55 cm at the shoulder, red-brown #7a4a2c with dark muzzle and long folded ears, wide brown leather collar, long leash of plaited leather coiled and hooked to the hunter's belt"
+  },
+  "MM": {
+   "name": "Potsdam Giant",
+   "year": 1719,
+   "line": "Frederick William I collected tall men as others collect paintings: hired, bought or kidnapped from all over Europe, few under 1.88 metres, drilled before his palace windows.",
+   "basis": "documented",
+   "known": "Copied item by item from the life-size portrait of the giant grenadier Schwerid Rediwanoff of the Red Life Battalion by J. C. Merck, Potsdam 1718/19. Guessed: back of the cap, rear of the coat, cypher on the pouch plate. The reference picture (Röchling) shows ordinary infantry of 1745 and is no guide. Make him 2.10 m tall: with the cap he must tower a full head and more over every other Prussian figure.",
+   "sources": [
+    "Merck, portrait of grenadier Schwerid Rediwanoff, 1718/19 (German Historical Museum, Berlin)",
+    "Kloosterhuis, Legendäre Lange Kerls",
+    "Fuhrmann, Die Langen Kerls"
+   ],
+   "picture": {
+    "file": "File:Langer Kerl Schwerid Rediwanoff.jpg on Wikimedia Commons",
+    "licence": "Public domain",
+    "author": "Johann Christof Merck, 1718/19",
+    "why": "painted from life, full length, every item of the uniform visible; the present picture shows other troops 26 years later"
+   },
+   "figures": [
+    {
+     "role": "grenadier of the Red Life Battalion",
+     "people": "Russian from near Moscow, a gift of Tsar Peter to the king",
+     "sex": "m",
+     "age": 26,
+     "build": "strong",
+     "skin": "#cf9a7b",
+     "face": "long, big-jawed, slightly bored, reddened by cold air",
+     "hair": "fair #b8945c, waved to below the ears, tied behind",
+     "beard": "clean-shaven",
+     "head": "Mitre cap of scarlet cloth #b8382a, 33 cm high, stiff rounded front without metal plate: at the top a crown in gold thread #b8923f, below it the embroidered silver star of the Black Eagle #d9d6cb with orange centre and small black eagle, at the brow a small turned-up flap with the motto SEMPER TALIS in gold thread round a gold flaming grenade; thin gold edging; low back flap of dark blue cloth; orange-red wool pompon #c8573a, 6 cm, on the tip",
+     "upper": [
+      "White linen shirt #e8e3d6 with a long pleated frill hanging out of the waistcoat, white neckcloth wound high",
+      "Coat of dark Prussian blue #1f2a44, knee length, full skirts, worn open; narrow red collar edged with gold lace, fronts turned back as red facings #b8382a with large brass buttons in groups of three on each side, wide red cuffs edged on top with 1 cm gold lace #b8923f, two large buttons on each, red lining in the skirts",
+      "Waistcoat of the same scarlet, to mid-thigh, closed by small brass buttons at the belly and open above"
+     ],
+     "lower": [
+      "Tight scarlet knee breeches #b8382a"
+     ],
+     "feet": "White linen gaiters #ece8dc pulled over the knee, narrow black leather garter below the knee, strap under the instep, black shoes #221f1d with broad blunt toes",
+     "gear": [
+      "Buff shoulder belt #d3ae6c, 10 cm broad, from the left shoulder to the right hip, on the chest a pierced brass match case #a87b3c with a small coil of slow match",
+      "Black leather grenade pouch 30 by 25 cm at the right hip, flap bound in red leather, a brass flaming grenade in each corner, a large oval brass plate in the middle",
+      "Black belly cartridge box 22 by 11 cm on a buff waist belt, red binding, oval brass plate with crowned cypher FWR"
+     ],
+     "weapon": "Flintlock infantry musket of the pattern before 1723, 157 cm, bright barrel pinned into a walnut stock #5a3a22, brass mounts, new iron ramrod, no bayonet fixed; carried on the left shoulder at drill",
+     "other": [
+      "Curved grenadier sabre with brass shell hilt, white sword knot with tassel, in a buff frog at the left hip",
+      "Two iron hand grenades #3a3835, 8 cm, with wooden fuse plugs, in the pouch"
+     ],
+     "fights": "Lights the fuse at the match case and hurls a grenade, then fires by command and goes in with the butt",
+     "moves": "musket",
+     "condition": "Parade state: freshly whitened gaiters and belt, polished brass, only fine Potsdam sand on the shoes"
+    }
+   ]
+  },
+  "PS": {
+   "name": "Brandenburg Pikeman",
+   "year": 1656,
+   "line": "On 30 July 1656, third day of the battle of Warsaw, General Sparr's Brandenburg foot stormed the Praga wood beside the Swedes: the first great victory of the Great Elector's young army.",
+   "basis": "extrapolated",
+   "known": "Blackened pikeman's armour, 5 m pikes and plain matchlocks survive in German arsenals; blue cloth is recorded early for the Elector's own foot guard, other regiments were still mixed. Guessed: light blue sash over the armour, oak leaves as field sign, cut and lining of the coats. The reference picture is misleading: at Fehrbellin (1675) the Elector fought with horse, dragoons and guns, without pikemen.",
+   "sources": [
+    "Curt Jany, Geschichte der Preussischen Armee, vol. 1",
+    "Riese, Die dreitägige Schlacht bei Warschau 1656",
+    "pikemen's armours in the German Historical Museum, Berlin",
+    "drill figures after Jacob de Gheyn, used in German reprints"
+   ],
+   "figures": [
+    {
+     "role": "pikeman",
+     "people": "Brandenburger from the Mark",
+     "sex": "m",
+     "age": 31,
+     "build": "strong",
+     "skin": "#c8926f",
+     "face": "broad, red cheeks, scar through one eyebrow",
+     "hair": "light brown #7d5c3a, to the shoulders",
+     "beard": "moustache and small chin tuft",
+     "head": "Pikeman's pot of blackened iron #2b2b2a with low comb, brim 4 cm wide sloping down all round, brass rosette rivets #a88a4a, leather-lined cheek pieces tied under the chin; a sprig of green oak leaves in the plume tube",
+     "upper": [
+      "Linen shirt with plain falling collar, 8 cm wide #ddd5c2, spread over the gorget",
+      "Coat of coarse blue cloth #35507a to mid-thigh, undyed white-grey lining, its full sleeves and pewter cuff buttons showing under the armour",
+      "Half armour of blackened iron #2b2b2a: gorget, ridged breastplate with short waist point, back plate, leather shoulder straps with iron scales, two broad tassets of six riveted lames each to mid-thigh; all edges filed bright #8d8c86, double rows of brass-headed rivets",
+      "Light blue taffeta sash #5f86b3, 25 cm wide, from the right shoulder to the left hip, knotted there with fringed ends"
+     ],
+     "lower": [
+      "Straight wool breeches #6c6152 to below the knee, tied with tape"
+     ],
+     "feet": "Rust-red knitted stockings #7d4a38, brown cowhide shoes with latchets and low heel",
+     "gear": [
+      "Natural leather sword belt #8a6236 over the hips",
+      "Linen bread bag #cfc4a8 on the back"
+     ],
+     "weapon": "Pike 5.2 m long, ash shaft #a98a5c, 3.5 cm thick in the middle and tapering, leaf-shaped steel head 18 cm with two iron straps 60 cm down the shaft",
+     "other": [
+      "Plain infantry sword with iron shell guard, 85 cm blade, black scabbard, left hip"
+     ],
+     "fights": "Butt against the right foot, pike low against horsemen; at push of pike thrusts from the shoulder",
+     "moves": "pike",
+     "condition": "Third day of battle: dust on the black iron, rust bloom at the rivets, trampled hem, blue faded at the elbows"
+    },
+    {
+     "role": "musketeer",
+     "people": "Brandenburger",
+     "sex": "m",
+     "age": 23,
+     "build": "lean",
+     "skin": "#cd9a78",
+     "face": "freckled, black powder smears on the right cheek and eyebrow",
+     "hair": "straw blond #b0905a, to the collar",
+     "beard": "thin moustache",
+     "head": "Grey-brown felt hat #4a4238, round crown, 10 cm brim turned up on the left, light blue ribbon and oak sprig",
+     "upper": [
+      "Shirt with small falling collar #ddd5c2",
+      "Coat of blue cloth #35507a to just above the knee, 18 small pewter buttons #a9a69c, turned-back cuffs showing white-grey lining; no armour at all"
+     ],
+     "lower": [
+      "Wide knee breeches of brown-grey wool #6c6152"
+     ],
+     "feet": "Grey stockings, latchet shoes of brown leather #6a4a30",
+     "gear": [
+      "Bandolier of natural leather #8a6236 over the left shoulder with eleven turned wooden powder chargers covered in black leather, bullet bag and priming flask at its lowest point",
+      "Spare lengths of match looped at the belt"
+     ],
+     "weapon": "Matchlock musket 150 cm, barrel 108 cm, plain beech stock #7b5a3a with fishtail butt, glowing match in the serpentine; light enough to be fired without a forked rest",
+     "other": [
+      "Short sword at the left hip"
+     ],
+     "fights": "Fires in ranks, reloads from the wooden chargers, clubs the musket when charged",
+     "moves": "musket",
+     "condition": "Sweat-stained, black fingers, burnt holes from match sparks on the cuffs"
+    }
+   ]
+  },
+  "BO": {
+   "name": "Faule Grete",
+   "year": 1414,
+   "line": "One borrowed monster broke the robber barons: in February 1414 Lazy Greta's half-metre stone balls opened the castles of Friesack and Plaue to the first Hohenzollern.",
+   "basis": "texts",
+   "known": "Accounts give: cast in bronze in 1409 at the Marienburg by Heynrich Dumechen, 250 cm long with a 100 cm chamber, ball 50 cm and 150-170 kg, weight 4,600 kg, lent by the Teutonic Order to Frederick of Hohenzollern (older histories name the Landgrave of Thuringia as the lender). No picture survives. Wall thickness is calculated from the weight; rings and form follow the Rhodes piece of 1480 (reference picture, smaller) and the Brunswick Faule Mette of 1411; bed, shield and lifting gear follow 15th-century gunners' books. The cast shield and lettering are guessed.",
+   "sources": [
+    "German Wikipedia, Faule Grete (dimensions from the Order's accounts)",
+    "Schmidtchen, Bombarden, Befestigungen, Büchsenmeister",
+    "engraving and description of the Faule Mette of Brunswick",
+    "Feuerwerkbuch manuscripts, 15th century"
+   ],
+   "machine": {
+    "type": "Bronze stone-throwing bombard on an oak bed in siege position",
+    "size_m": [
+     4.2,
+     2.2,
+     1.9
+    ],
+    "shape": [
+     "Front part of the barrel 150 cm long, 72 cm thick, bore 52 cm, a stone ball just visible in the mouth",
+     "Muzzle with three stepped rings swelling to 84 cm, chipped and bright at the lower lip",
+     "Smooth tube with two pairs of narrow raised rings; on top a small cast shield with the plain straight cross of the Teutonic Order, in whose foundry she was cast; palm-sized Gothic letters in a band behind it",
+     "Clear step down to the powder chamber: 100 cm long, 58 cm thick, bore 22 cm, two rings, flat closed end, touch-hole with small bowl on top",
+     "Four cast lifting loops, two on the barrel and two on the chamber, with rope ends still in them",
+     "Oak bed 4.2 m long of two squared baulks 40 by 40 cm, hollowed to half the barrel, slightly raised in front by wedges",
+     "Three iron straps with wedges and six turns of 5 cm hemp rope over the barrel",
+     "Behind the chamber two oak cross baulks against four rammed posts with slanting struts to take the recoil",
+     "In front a hinged plank shield (8 cm oak, 2.2 m wide) between two posts, swung up by a rope for the shot, arrow stubs in it, lower edge scorched",
+     "Beside it five granite balls, two powder kegs under a cowhide, a wooden plug, mallet, and a lifting tripod of three trunks with a pulley"
+    ],
+    "colours": [
+     "old bronze brown #5e5638 with greenish hollows #5f6d52, golden wear #a8823f on rings and muzzle",
+     "oak bed #7a5c3c, fresh cuts #b08a58",
+     "wrought iron #3b3733",
+     "granite balls #8d8a84 with chisel marks",
+     "hemp rope #b7a27a",
+     "soot #26221f at mouth and touch-hole"
+    ],
+    "marks": [
+     "Small square banner on a shield post, quartered white #e6e1d3 and black #211f1d, white in the upper corner at the pole (Hohenzollern)"
+    ],
+    "weapons": [
+     "One stone ball of 150-170 kg, only a few shots a day; loaded with powder in the chamber, a wooden plug, then the ball wedged with straw and clay"
+    ],
+    "condition": "Hauled over frozen roads by dozens of horses: mud and ice on the bed, snow swept off the barrel, straw trodden into the snow around it",
+    "crew": "two men, the master gunner and a carpenter",
+    "base": ""
+   },
+   "figures": [
+    {
+     "role": "master gunner (Büchsenmeister)",
+     "people": "Franconian in the service of Frederick of Hohenzollern",
+     "sex": "m",
+     "age": 45,
+     "build": "strong",
+     "skin": "#c08c6b",
+     "face": "singed eyebrows, small powder scars on one cheek",
+     "hair": "grey-brown #6d5a47, cut round at the ears",
+     "beard": "short, grizzled",
+     "head": "Hood of thick black wool #26231f with shoulder cape and short tail, over a grey felt cap #7b7468",
+     "upper": [
+      "Linen shirt #d5cbb4",
+      "Quilted wool jacket to mid-thigh, close at the waist, parted lengthwise black #26231f and white #ddd6c4 in Hohenzollern colours, 12 small pewter buttons, tight forearms",
+      "Leather apron #7a5533 to the knee, burnt spots"
+     ],
+     "lower": [
+      "Joined wool hose, left leg grey #7d776b, right leg black #26231f"
+     ],
+     "feet": "Ankle shoes of brown leather #5e4128 on wooden pattens, straw stuffed in",
+     "gear": [
+      "Belt with knife, powder measure of horn and a small bag of priming powder",
+      "Mittens of sheepskin #c9b793 hung on a cord"
+     ],
+     "weapon": "Iron firing rod 1.6 m with hooked, glowing tip #c8552a (Loseisen), wooden grip",
+     "other": [
+      "Iron brazier with charcoal at his feet"
+     ],
+     "fights": "Orders the shield up, touches the glowing iron to the hole and leaps aside",
+     "moves": "gun_crew",
+     "condition": "Soot to the elbows, snow on the hood, breath steaming"
+    },
+    {
+     "role": "siege carpenter",
+     "people": "townsman of Brandenburg on the Havel",
+     "sex": "m",
+     "age": 27,
+     "build": "average",
+     "skin": "#d0a081",
+     "face": "round, frost-red nose",
+     "hair": "straw blond #b0935f, to the ears",
+     "beard": "clean, stubble",
+     "head": "Brown felt cap #6b543c with turned-up brim, wool scarf #8b8371 round the neck",
+     "upper": [
+      "Knee-length smock of undyed grey wool #8b8371",
+      "Sleeveless sheepskin jerkin #cdbb98, fleece inside, laced in front"
+     ],
+     "lower": [
+      "Brown wool hose #5f4c38, patched at one knee"
+     ],
+     "feet": "Low laced boots #5a3f29 wrapped with straw and cord",
+     "gear": [
+      "Rope over the shoulder, two wooden wedges in the belt"
+     ],
+     "weapon": "Long-handled wooden mallet, head 25 cm #8a6a44, for driving the wedges",
+     "other": [
+      "Carpenter's axe in the belt"
+     ],
+     "fights": "Hauls the shield rope and re-drives the wedges after the shot",
+     "moves": "gun_crew",
+     "condition": "Wood chips and snow on the clothes, chapped hands"
+    }
+   ]
+  },
+  "CA": {
+   "name": "Red Lion of Brandenburg",
+   "year": 1680,
+   "line": "The Great Elector had hardly a harbour worth the name, but he wanted a navy. The little Roter Löwe carried his red eagle into the English Channel and hunted Spanish ships.",
+   "basis": "texts",
+   "known": "The fleet lists name the frigate Rother Löwe, 20-22 guns, one of the Dutch-built ships hired from the shipowner Benjamin Raule. No plan or portrait of her is known. Hull, rig, flags and boats follow Verschuier's painting of the Brandenburg fleet (1684, reference picture) and Dutch models of 20-gun ships; dimensions are scaled up from the recorded ones of the Berlin (80 feet, 16 guns). Guessed from the name: lion figurehead, stern board, red upper works.",
+   "sources": [
+    "Lieve Verschuier, Die kurbrandenburgische Flotte, 1684",
+    "German Wikipedia, Kurbrandenburgische Marine (ship list)",
+    "Szymanski, Brandenburg-Preussen zur See 1605-1815",
+    "Dutch ship models of the 1670s, Rijksmuseum"
+   ],
+   "machine": {
+    "type": "Small Dutch-built three-masted frigate, one gun deck",
+    "size_m": [
+     26.5,
+     6.9,
+     3.0
+    ],
+    "shape": [
+     "Sizes: hull about 26.5 m between stem and sternpost, beam 6.9 m, draught 3.0 m; 37 m long with beakhead and bowsprit, main truck about 29 m above the water",
+     "Low curved beakhead with open rails; figurehead a leaping red lion, 2 m long, gilded mane and claws",
+     "Steep bowsprit with a square spritsail under it and a tiny mast with a second sail at its tip",
+     "Round full Dutch bow, two anchors at the catheads",
+     "Strong sheer: the deck line sweeps from the low waist up to a narrow high stern, two thick black wales follow it, the sides lean inwards above the ports",
+     "Eight gun ports on each side in one row, lids open with red inner faces, two smaller ports on each side in the bulwark of the quarterdeck",
+     "Open waist with gratings, ship's boat on chocks, red inner bulwarks, small belfry on the forecastle",
+     "Foremast and mainmast with course and topsail and round tops, mainmast also with topgallant; mizzen with slanting lateen sail and small square topsail; everything set, wind from astern",
+     "Narrow flat stern: carved board with a red lion rampant 2 m high between two sea men, four small windows below, one large lantern on top"
+    ],
+    "colours": [
+     "oiled oak hull #8a5f38, silvery at the waist",
+     "wales and lower side black tar #25211d",
+     "upper works lion red #9c2f24 with thin ochre mouldings",
+     "carving ochre-gold #c1963f",
+     "bottom whitish tallow coat #cfc9b8",
+     "flax sails warm off-white #d9cfb4",
+     "masts pine #b58d58, tops black"
+    ],
+    "marks": [
+     "White ensign 4 by 3 m at the stern with red eagle #a8302a, golden beak and claws, small blue breast shield with golden sceptre",
+     "Same flag small at the bow, long white pennant at the main truck"
+    ],
+    "weapons": [
+     "16 iron six-pounders on the gun deck, 4 three-pounders on the quarterdeck, red-painted oak trucks; two swivel guns on each rail"
+    ],
+    "condition": "Autumn cruise: salt-bleached planks, one patched square in the fore course, weed at the waterline, dull gilding",
+    "crew": "about 80 Dutch, East Frisian and Pomeranian sailors, about fifteen seen on deck in blue-grey jackets, wide trousers and red or brown knitted caps, four musketeers in blue coats, captain with feathered hat",
+    "base": ""
+   }
+  },
+  "FR": {
+   "name": "Berlin",
+   "year": 1680,
+   "line": "Sixteen small guns and the name of a town far from any sea: the Berlin sailed with the squadron that seized the Spanish Carolus Secundus off Ostend on 18 September 1680.",
+   "basis": "documented",
+   "known": "Recorded: built in Zeeland in 1674, in service from 1675, 80 feet (22.65 m) by 22 feet (6.23 m), three masts; 15 guns in 1676 (ten 4-, two 3-, three 2-pounders), 16 in 1680; Captain Claes Sibrantz, 50 sailors and about 20 soldiers of the Regiment Kurprinz; present at the capture of the Carolus Secundus. The only period picture is Verschuier's painting of 1684, where she is seen from astern: blue stern board with a view of the town of Berlin. Bear or town arms there are a later legend. Guessed: draught, mast heights, figurehead, green upper works, places of the light guns. The reference picture is a model of the far bigger Friedrich Wilhelm zu Pferde (1684, two gun decks): do not copy its size or ports. In 1687/88 the same ship was used in the slave trade off Guinea; nothing of that is shown.",
+   "sources": [
+    "German Wikipedia, Berlin (Schiff, 1675): dimensions, guns, crew, stern",
+    "Lieve Verschuier, Die kurbrandenburgische Flotte, 1684",
+    "German Wikipedia, Kurbrandenburgische Marine",
+    "Szymanski, Brandenburg-Preussen zur See 1605-1815"
+   ],
+   "machine": {
+    "type": "Small Dutch-built pinnace-ship used as a frigate, one gun deck, 16 guns",
+    "size_m": [
+     22.65,
+     6.23,
+     2.7
+    ],
+    "shape": [
+     "Sizes: hull 22.65 m between stem and sternpost, beam 6.23 m, draught about 2.7 m; 33 m long with beakhead and bowsprit, main truck about 26 m above the water: clearly the smallest of the three Brandenburg ships",
+     "Short beakhead with open rails; figurehead the Dutch builders' usual small crouching lion, ochre-gold",
+     "Bowsprit with spritsail furled and a tiny sprit topmast with a small flag",
+     "Round bow, low forecastle, open waist with the main hatch, quarterdeck and a short high poop: the deck line climbs steeply to a narrow stern",
+     "Five gun ports on each side in the only gun deck, guns run out, lids red inside; one gun on each side of the quarterdeck, two very small ones on each side on the rails of forecastle and poop",
+     "Upper works painted dull green with narrow ochre-gold mouldings, two thick black wales below",
+     "Three masts in fighting trim: topsails set and full, lower sails hauled up in folds under the yards, lateen mizzen set",
+     "Small closed side galleries with bell-shaped roofs at the stern",
+     "Narrow flat stern: blue board with a painted view of the town of Berlin in the middle, 1.6 m wide (river, wall, roofs and three church spires), in a carved ochre-gold frame; one row of four small windows below, one large lantern on top",
+     "Longboat towed astern"
+    ],
+    "colours": [
+     "stern board blue #3f5f86",
+     "town view: walls grey #a39a86, roofs brick red #9a4a34, spires copper green #6f8f7c",
+     "upper works green #3f6146",
+     "oak hull #7d5733, wales black #25211d",
+     "carving ochre-gold #c1963f",
+     "port lids inside and gun carriages red #96302a",
+     "bottom whitish #cfc9b8",
+     "sails cream #dcd3ba"
+    ],
+    "marks": [
+     "Large white ensign with the red eagle #a8302a at the stern",
+     "Long narrow white pennant at the main truck, small white jack at the bow"
+    ],
+    "weapons": [
+     "10 iron four-pounders (8.5 cm) on the gun deck, 2 three-pounders on the quarterdeck, 4 two-pounders (6 cm) on the rails of forecastle and poop; muskets in the tops"
+    ],
+    "condition": "In action: powder smoke stains round the ports, two shot holes in the main topsail, otherwise well kept",
+    "crew": "50 Dutch and Pomeranian sailors and about 20 musketeers in blue coats; gun crews in shirts and coloured waistcoats at the ports, the captain with a light blue sash on the quarterdeck",
+    "base": ""
+   }
+  },
+  "PR": {
+   "name": "Brandenburg Raider",
+   "year": 1681,
+   "line": "Spain owed the Great Elector a fortune and would not pay, so in 1681 his raiders lay in wait off Cape St Vincent for the silver fleet. This one is called the Fuchs, the Fox.",
+   "basis": "texts",
+   "known": "Frigate Fuchs, 20 guns, built at Kolberg in 1678 (fleet list). The unpaid subsidies and Thomas Alders's fight with a stronger Spanish squadron off Cape St Vincent on 30 September 1681 are recorded; whether the Fuchs was there is not certain. Appearance is extrapolated from Verschuier's painting and from Dutch and Flemish privateers. Guessed: dimensions (scaled from the recorded Berlin), black hull, sweeps, fox carvings, captured flag.",
+   "sources": [
+    "German Wikipedia, Kurbrandenburgische Marine (Pillau and Kolberg ship list)",
+    "Verschuier's fleet painting, 1684 (reference picture)",
+    "Dutch and Flemish prints of privateers, 1670-1690"
+   ],
+   "machine": {
+    "type": "Low, fast frigate built for commerce raiding, 20 guns",
+    "size_m": [
+     26.0,
+     6.6,
+     2.7
+    ],
+    "shape": [
+     "Sizes: hull about 26 m between stem and sternpost, beam 6.6 m, draught 2.7 m; 36 m long with beakhead and bowsprit, main truck about 29 m above the water",
+     "Slim low hull with little sheer, no raised forecastle, only a short low quarterdeck: clearly lower and leaner than Berlin and Roter Löwe",
+     "Figurehead a running fox stretched flat along the stem, tail forming the scroll",
+     "Bowsprit less steep, spritsail and one triangular staysail to the foremast set",
+     "Nine gun ports on each side in a broad ochre band, one more on each side aft",
+     "Small closed oar ports between the guns; the long sweeps for calm weather lashed along the rail",
+     "Three masts with a slight rake aft, courses, topsails and topgallants set, extra narrow sails boomed out beside the main topsail",
+     "Iron grapnels hanging from the ends of the lower yards, boarding axes and pikes racked round the mainmast",
+     "Low stern with one row of windows and a painted carved board: a fox carrying off a goose; single lantern",
+     "Boat towed close astern; a boarding party of twelve armed men waits at the rail"
+    ],
+    "colours": [
+     "hull tarred black #24211e",
+     "band along the ports ochre #c08a3a",
+     "fox-red figurehead and stern board #a5522b",
+     "deck pine #a88a5e",
+     "bottom dirty white #c5bfae",
+     "sails of different age: cream #d8ceb3, weathered grey #b3a78c with patches"
+    ],
+    "marks": [
+     "White ensign with the red eagle #a8302a at the stern, long white pennant at the main",
+     "Below the ensign on the same halyard a captured Spanish flag, white with the red ragged cross of Burgundy"
+    ],
+    "weapons": [
+     "18 iron six-pounders and 2 three-pounders, 4 swivel guns, muskets, pistols, boarding axes"
+    ],
+    "condition": "Months at sea: tar runs, salt crust, frayed rope ends, scraped side where a prize lay alongside",
+    "crew": "about 90 men, crowded on deck: sailors in striped waistcoats, knitted caps and cloth head wraps, a few soldiers in blue coats",
+    "base": ""
+   }
+  },
+  "M1": {
+   "name": "Landwehr of the Mark",
+   "year": 1675,
+   "line": "'We are peasants of small estate and serve our gracious Elector with our blood', said their flags when the Altmark villagers held the Drömling marsh against the Swedes.",
+   "basis": "texts",
+   "known": "The peasant flag of Dannefeld (1675, white linen with a painted eagle and inscription) still exists; chronicles tell of peasants holding the crossings of the Drömling marsh with scythes, spears and hunting guns. Dress is extrapolated from North German and Dutch pictures of country people of the 1670s. Guessed: that a small copy of the flag is tied to his spear, the sheepskin and the reeds on the hat. The reference picture shows Landsknecht mercenaries of about 1530, 150 years too early.",
+   "sources": [
+    "Peasant flag of 1675, church of Dannefeld (Altmark); article in Volksstimme on its examination",
+    "Die Bauernfahne von Dannefeld, in: Konnex (Waxmann)",
+    "accounts of the Swedish invasion of Brandenburg 1674/75"
+   ],
+   "figures": [
+    {
+     "role": "armed peasant",
+     "people": "Altmark marsh farmer, Low German",
+     "sex": "m",
+     "age": 42,
+     "build": "strong",
+     "skin": "#b98260",
+     "face": "wind-burnt, deep lines, missing tooth, stubborn look",
+     "hair": "straw blond going grey #a08a64, to the collar, cut at home",
+     "beard": "short full beard, reddish #8f6a42",
+     "head": "Wide felt hat #6e675c, round crown, limp 12 cm brim turned up in front, green reeds and an oak twig in the cord as field sign",
+     "upper": [
+      "Unbleached linen shirt #cfc4a8, open at the neck",
+      "Knee-length frock of undyed brown frieze #7b6a54, six horn buttons, sleeves rolled once",
+      "Sleeveless sheepskin jerkin #cdbb98, fleece inside and curling out at the edges"
+     ],
+     "lower": [
+      "Baggy knee breeches of tow linen #a89a7c with a dark patch #5f5342 on the left knee"
+     ],
+     "feet": "Foot cloths tied crosswise with bast cord #9c8a62, big alder clogs #b8925e stuffed with straw, mud to the calf",
+     "gear": [
+      "Broad cowhide belt #6d4a2d with a wood axe pushed through behind",
+      "Cow-horn powder flask and a small leather bag of shot at the right hip",
+      "Linen sack with a rye loaf on a cord across the back"
+     ],
+     "weapon": "Boar spear, 215 cm: ash shaft wound with leather strips and nailed, leaf blade 28 cm with iron crossbar; below it a small white linen flag 55 by 45 cm #e2dbc6 with the painted red eagle #a8302a, black lettering and the year 1675",
+     "other": [
+      "Old long fowling gun, 145 cm, repaired stock #5a4028, slung on a rope across the back"
+     ],
+     "fights": "Braces the spear against riders at the causeway and stabs; the fowling gun is for the reeds",
+     "moves": "spear",
+     "condition": "Marsh water and peat to the knees, hands cracked, everything mended"
+    }
+   ]
+  },
+  "LI": {
+   "name": "Prussian Line Infantry",
+   "year": 1757,
+   "line": "At Leuthen, 5 December 1757, the king himself pointed this regiment at the enemy's abatis and warned its ensign not to march too fast, or the army could not follow.",
+   "basis": "documented",
+   "known": "Infantry Regiment No. 26 (Meyerinck): coat after the uniform plate for 1756 (Kronoskaf) and Schmalen's engraving of a private of 1758: no lapels, six pointed yellow loops in pairs on the plain blue breast, two loops above each round red cuff, red collar and neck stock, white small clothes, black gaiters. It stood in the advance guard at Leuthen, and Frederick's words are told by its ensign Barsewisch. Guessed: knapsack and canteen details, state of the clothing in December. The reference picture (Röchling, before 1913) is a later reconstruction of Hohenfriedeberg, grenadiers with metal caps, useful only for posture.",
+   "sources": [
+    "Uniform plate of the Meyerinck regiment, 1756 (after Kronoskaf), and Schmalen, engraving of a private, 1759, both on Wikimedia Commons",
+    "Bleckwenn, Die friderizianischen Uniformen 1753-1786",
+    "Menzel, Die Armee Friedrichs des Grossen",
+    "E. F. R. von Barsewisch, Meine Kriegs-Erlebnisse 1757-1763",
+    "German Wikipedia, Altpreussisches Infanterieregiment No. 26"
+   ],
+   "figures": [
+    {
+     "role": "musketeer",
+     "people": "Brandenburger from the regiment's own recruiting district round Lebus and Beeskow",
+     "sex": "m",
+     "age": 24,
+     "build": "average",
+     "skin": "#d3a081",
+     "face": "narrow, cold-reddened nose and ears, black powder at the corner of the mouth",
+     "hair": "brown #5f4630, unpowdered, one stiff curl over each ear, queue to the shoulder blades bound in black ribbon",
+     "beard": "clean-shaven",
+     "head": "Small, tight tricorne of black felt #211f1d, corners only 10 cm high, 1.5 cm white wool lace on the edge, black cockade under a brass button, white wool pompon with red centre, a small white-and-red tuft in each side corner, snow on top",
+     "upper": [
+      "White linen shirt, red cloth neck stock #a92d23 with white edge",
+      "Narrow coat of Prussian blue cloth #22304f to just above the knee, without lapels: plain blue breast with six pointed loops of yellow braid #cda23c in three pairs, a brass button on each; red turned-down collar, round red cuffs with two more yellow loops on the sleeve above each, one blue shoulder strap on the left, thin red piping on the pockets, skirts hooked back with red lining #b02e24",
+      "White cloth waistcoat #e0dac8 to the hip, ten small brass buttons #b08d45"
+     ],
+     "lower": [
+      "White cloth breeches #e0dac8, tight"
+     ],
+     "feet": "Black linen gaiters #24221f above the knee, 24 small brass buttons on the outer side, black leather garter below the knee, black square-toed shoes with hobnails, caked snow",
+     "gear": [
+      "Whitened leather belt #e2dccb, 9 cm, over the left shoulder, black cartridge box for 60 rounds at the right hip, oval brass plate with eagle",
+      "Calfskin knapsack, hair outside, red-brown and white #7a4a2c, on a narrow white strap over the right shoulder, hanging at the left side of the back",
+      "Grey linen bread bag, tin canteen #9a9a92 with cord"
+     ],
+     "weapon": "Potsdam musket M1740: 146 cm, bright barrel 105 cm held by pins, walnut stock #54351f, brass mounts, iron ramrod with a thicker, conical striking end (the cylindrical one came only in 1773), red-brown leather sling, triangular socket bayonet 37 cm fixed at all times",
+     "other": [
+      "Short curved infantry sabre with one-piece brass hilt, brown scabbard, woollen sword knot, on the white waist belt, left"
+     ],
+     "fights": "Loads and fires by platoons on command, elbow to elbow, then advances with levelled bayonet",
+     "moves": "line",
+     "condition": "Winter march: snow on hat and knapsack, splashed gaiters, breath frozen on the collar, whitening washed off the belts"
+    }
+   ]
+  },
+  "CV": {
+   "name": "Death's Head Hussar",
+   "year": 1870,
+   "line": "Raised by Frederick the Great in 1741, they wore the skull to say that they neither gave nor asked for quarter; in 1870 their patrols rode far ahead of the army.",
+   "basis": "documented",
+   "known": "1st Life Hussars No. 1, Loire campaign, autumn 1870. Documented: low busby since 1865 with scarlet bag (the 2nd Regiment's is white), nickel-silver skull in half profile, scroll above it since 1860, black attila with white cords, white-and-black sash, black shabraque with scarlet teeth, Guard star on the pouch. The pelisse was abolished in 1853 and returned only in 1895, so it is left out. Frederick's first regiment wore a felt wing cap, not fur. Guessed: wear, horse gear details. The reference picture shows the regiment about 1910.",
+   "sources": [
+    "German Wikipedia, 1. Leib-Husaren-Regiment Nr. 1 (uniform chapter)",
+    "Knötel, Uniformenkunde",
+    "Krippenstapel and Knötel, Die Preussischen Husaren",
+    "Baccus painting guide, Prussian cavalry 1870"
+   ],
+   "figures": [
+    {
+     "role": "hussar",
+     "people": "West Prussian from the Vistula",
+     "sex": "m",
+     "age": 25,
+     "build": "lean",
+     "skin": "#cb9674",
+     "face": "sharp cheekbones, reckless look, unwashed after patrol",
+     "hair": "dark blond #7a5f3f, short",
+     "beard": "full moustache brushed sideways, stubble",
+     "head": "Low cylindrical busby of black sealskin #1c1b1a, 13 cm high: nickel-silver skull #cfcfc8, 6 cm, in half profile over crossed bones, above it a white-metal scroll 'Mit Gott für König und Vaterland'; scarlet cloth bag #b3261e hanging on the left, oval black-white wool badge at the upper edge, white-metal scale chin strap",
+     "upper": [
+      "Attila, a close hip-length jacket of black cloth #1e1d1f: five rows of white wool cord #e3ded0 across the chest with loops at the outer ends and white-metal toggles, white cord on collar, edges and back seams, trefoil knots above the pointed cuffs, plaited white shoulder cords",
+      "Barrel sash of white cords shot with black, tied behind, tassels at the left"
+     ],
+     "lower": [
+      "Blue-black riding breeches #30333b, white cord down the outer seam, black leather on the inner legs"
+     ],
+     "feet": "Black hussar boots to below the knee, top edge cut in a shallow heart shape with white cord and small rosette, steel spurs",
+     "gear": [
+      "Two white leather shoulder belts #dcd6c6 over the left shoulder, black cartridge pouch at the back with nickel Guard star, steel carbine hook",
+      "Black leather sabretache on three straps at the left calf, crowned cypher FWR in white metal"
+     ],
+     "weapon": "Cavalry sabre M1852: slightly curved blade 92 cm, pierced iron basket hilt, black grip, steel scabbard with two rings, red-brown leather sword knot; drawn",
+     "other": [
+      "Needle-fire carbine M1857, 81 cm, walnut stock, in a short leather boot at the right side of the saddle"
+     ],
+     "fights": "Gallops in loose order, stands in the stirrups and cuts to both sides",
+     "moves": "rider",
+     "condition": "Clay up to the horse's belly, cords greyed, one toggle missing",
+     "mount": {
+      "animal": "horse",
+      "colour": "dark bay East Prussian (Trakehner) #4f3220, black mane, tail and legs, small white star",
+      "tack": [
+       "Black leather hussar bridle with curb and snaffle bits, crossed face straps with small brass boss",
+       "Wooden Hungarian saddle under a black cloth shabraque #1f1e1f, round in front, long pointed rear corners, edge of scarlet wolf teeth #b3261e bordered in white cord, crowned FWR in white in the corners",
+       "Grey cloak rolled over the pommel, round grey valise behind the saddle, hay net and mess tin",
+       "Black breastplate strap with heart-shaped boss, crupper"
+      ],
+      "armour": "",
+      "tail": "black, long, cut straight at the hocks"
+     }
+    }
+   ]
+  },
+  "CU": {
+   "name": "Garde du Corps",
+   "year": 1871,
+   "line": "The king's own bodyguard, white coats and golden armour: on 16 June 1871 they rode through the Brandenburg Gate under silver eagles while the crowd threw flowers.",
+   "basis": "documented",
+   "known": "Documented for the regiment: white tunic with ponceau facings and white Guard bars, tombak helmet with nickel-silver fittings, spike replaced by a silver eagle on parade, iron cuirass covered with brass, white belts, black jackboots, uniformly dark brown horses. In the field the eagle was never worn; the ribbed lobster-tail neck guard came only with the helmet of 1889. Guessed: oak leaves on the helmet and flowers on the horse for the victory parade. The reference picture mixes the years 1740-1926; use the rider with golden cuirass and eagle.",
+   "sources": [
+    "German Wikipedia, Regiment der Gardes du Corps (uniform chapter)",
+    "kaisersbunker.com, Kürassier uniforms",
+    "Knötel, Uniformenkunde",
+    "helmets and cuirasses in the German Historical Museum, Berlin"
+   ],
+   "figures": [
+    {
+     "role": "guardsman (cuirassier)",
+     "people": "Westphalian farmer's son",
+     "sex": "m",
+     "age": 22,
+     "build": "strong",
+     "skin": "#d8a588",
+     "face": "square, sunburnt, proud",
+     "hair": "fair #a98753, short",
+     "beard": "large moustache with turned ends",
+     "head": "Helmet of polished tombak #b8863b with long, smooth, flared neck guard and small front peak, nickel-silver edging; on the front the silver eight-pointed Guard star, on top a silver-white crowned eagle with raised wings #d9d9d4, 15 cm high; tombak scale chin strap, small sprig of oak leaves tucked behind the star",
+     "upper": [
+      "Koller: short tunic of white kersey #e6e0cf, hooked in front, white lace with ponceau-red edges, 3 cm wide, down the front and round collar and cuffs; red cuffs and collar #b3261e with double white Guard bars, white shoulder straps piped red, white-metal buttons",
+      "Cuirass of front and back plate, iron covered with polished tombak #b8863b, row of white-metal rivets along the edge, scalloped red cloth lining showing at neck and arms, shoulder straps with metal scales, white leather waist strap"
+     ],
+     "lower": [
+      "Tight white breeches #e8e3d4"
+     ],
+     "feet": "Stiff black jackboots to mid-thigh, widening above the knee, steel buckle spurs",
+     "gear": [
+      "White leather cross belt over the left shoulder, small black cartridge box with silver star at the back",
+      "White gauntlets with stiff 15 cm cuffs",
+      "White leather sword belt"
+     ],
+     "weapon": "Cuirassier sword (Pallasch) M1854: straight blade 96 cm, brass guard with four bars, black grip, steel scabbard with two rings, red-brown leather sword knot; carried upright at the shoulder",
+     "other": [],
+     "fights": "Rides knee to knee at the trot, then the gallop, thrusting with the straight sword",
+     "moves": "rider",
+     "condition": "Parade gloss: mirror-bright metal, chalked belts, a few petals on the shoulders",
+     "mount": {
+      "animal": "horse",
+      "colour": "tall dark brown Holstein gelding #3b2519, 172 cm, glossy, no white marks",
+      "tack": [
+       "Black leather bridle with curb and snaffle, white-metal bosses and curb chain",
+       "Square ponceau-red shabraque #b3261e with two white lace borders, silver Guard star in the rear corners and on the two red holster covers in front",
+       "White rolled cloak behind, black breast strap",
+       "Wreath of oak leaves and blue cornflowers #4a68a8 round the neck"
+      ],
+      "armour": "",
+      "tail": "dark, combed, long to the fetlocks"
+     }
+    }
+   ]
+  },
+  "FC": {
+   "name": "Krupp Field Gun",
+   "year": 1870,
+   "line": "At Sedan on 1 September 1870 hundreds of steel guns ringed a whole French army: Krupp's breech-loaders fired faster and farther than any bronze gun there.",
+   "basis": "documented",
+   "known": "Prussian 4-pounder C/64 (8 cm) with Krupp cast-steel barrel, the light field gun of 1866 and 1870/71; Guard Field Artillery on the heights of Givonne. Barrel, bore and breech type are recorded; overall size measured from pictures (about). The reference picture is a later Krupp gun on a metal carriage at Peles castle: use it only for the steel barrel.",
+   "sources": [
+    "Müller, Die Entwickelung der preussischen Feld-Artillerie",
+    "guns C/64 in German museums",
+    "Baccus painting guide, Prussian artillery 1870 (blue carriages, black iron)"
+   ],
+   "machine": {
+    "type": "8 cm field gun C/64 (4-pounder), Krupp steel breech-loader on wooden carriage",
+    "size_m": [
+     3.5,
+     1.9,
+     1.5
+    ],
+    "shape": [
+     "Slim cast-steel barrel 1.94 m long, bore 78.5 mm, slightly tapered, no swell at the muzzle, thicker cylinder at the breech",
+     "Square breech end with the sliding double wedge sticking out to the left and a crank handle",
+     "Small front sight, tall brass tangent sight on the right of the breech",
+     "Trunnions high in a wooden carriage of two oak cheeks that run together into one trail, iron bands, bolts and lunette ring at the end",
+     "Elevating screw with hand wheel under the breech",
+     "Two twelve-spoked wooden wheels, about 1.47 m high (measured on the sister 6-pounder C/61), slightly dished, iron tyres and hubs",
+     "Two small gunner's seats with iron arms on the axle, one on each side of the barrel",
+     "Handspike standing in its bracket on the trail end, sponge staff and bucket under the trail",
+     "Beside the gun an open black ammunition box with long shells in thin lead jackets, two powder bags"
+    ],
+    "colours": [
+     "carriage and wheels blue-grey #5f7180",
+     "ironwork black #26282a",
+     "steel barrel dark grey-brown #4b4a48 with bright wedge #8e908e",
+     "brass sight #b08d45",
+     "shells dull lead grey #77787a"
+    ],
+    "marks": [
+     "Engraved crowned cypher WR on the barrel and 'Fried. Krupp Essen' with number on the breech"
+    ],
+    "weapons": [
+     "78.5 mm explosive shell of about 4.3 kg to 3,400 m, up to ten rounds a minute"
+    ],
+    "condition": "In action since dawn: powder smears round the breech, trail dug into stubble, wheel ruts",
+    "crew": "two of the five gunners",
+    "base": "Krupp 8 cm field gun C/64"
+   },
+   "figures": [
+    {
+     "role": "gun commander (Unteroffizier)",
+     "people": "Berliner",
+     "sex": "m",
+     "age": 29,
+     "build": "average",
+     "skin": "#d09a7a",
+     "face": "alert, squinting into the smoke",
+     "hair": "brown #5e4630, short",
+     "beard": "full beard, brown",
+     "head": "Black leather helmet #1f1e1d with brass ball instead of a spike, brass Guard star #b08d45, brass scales, black-white cockade",
+     "upper": [
+      "Dark blue tunic #232c45, single row of eight brass buttons, black collar and round cuffs piped red, each with two yellow Guard bars, NCO's gold lace on collar and cuffs, red shoulder straps"
+     ],
+     "lower": [
+      "Blue-black trousers #2b2e38 piped red, tucked into the boots"
+     ],
+     "feet": "Black boots to below the knee, muddy",
+     "gear": [
+      "White leather waist belt with brass plate, field-glass case on a strap",
+      "Grey greatcoat rolled over the left shoulder"
+     ],
+     "weapon": "Artillery sabre with brass guard in steel scabbard at the left hip; field glasses in the hand",
+     "other": [],
+     "fights": "Watches the fall of shot, corrects the elevation, arm raised for 'Fire'",
+     "moves": "gun_crew",
+     "condition": "Dust, powder grime on the face"
+    },
+    {
+     "role": "loader",
+     "people": "Brandenburger",
+     "sex": "m",
+     "age": 22,
+     "build": "strong",
+     "skin": "#cf9877",
+     "face": "round, sweating",
+     "hair": "blond #a8885a, cropped",
+     "beard": "thin moustache",
+     "head": "Round peakless field cap of dark blue cloth #232c45 with black band piped red and black-white cockade",
+     "upper": [
+      "Dark blue tunic #232c45 open at the collar, black collar and cuffs with yellow Guard bars, red shoulder straps, sleeves pushed up over a grey shirt #b5ad9c"
+     ],
+     "lower": [
+      "Blue-black trousers #2b2e38 in the boots"
+     ],
+     "feet": "Black knee boots",
+     "gear": [
+      "White waist belt, brown leather pouch with friction primers and lanyard"
+     ],
+     "weapon": "78.5 mm shell held in both arms",
+     "other": [
+      "Short artillery side arm in black scabbard"
+     ],
+     "fights": "Slides shell and powder bag into the breech, closes the wedge, steps clear of the wheel",
+     "moves": "gun_crew",
+     "condition": "Black hands, sweat stains"
+    }
+   ]
+  },
+  "RA": {
+   "name": "Garde-Jäger",
+   "year": 1866,
+   "line": "Foresters in the king's green coat: in the rain of 3 July 1866 the Guard's marksmen held on at Chlum, reloading their needle rifles lying down.",
+   "basis": "documented",
+   "known": "Guard Jäger Battalion at Königgrätz (Sadowa). Documented: low shako since the 1850s with tombak star, dark green tunic with red collar and cuffs and yellow Guard bars, black belts. The needle rifle M1865 with hunting-sword bayonet was adopted in March 1865; that the battalion already carried it in July 1866 is assumed (its forerunner M1854 had a rod bayonet under the barrel instead). The badger-skin pack flap was the mark of the Prussian Jäger battalions, its use as early as 1866 is assumed. The reference picture shows an officer of the 1840s in spiked helmet with plume, too early for this rifle.",
+   "sources": [
+    "Knötel, Uniformenkunde",
+    "Pietsch, Formations- und Uniformierungsgeschichte des preussischen Heeres",
+    "Götz, Die deutschen Militärgewehre 1800-1870"
+   ],
+   "figures": [
+    {
+     "role": "Jäger",
+     "people": "forester's son from the Uckermark",
+     "sex": "m",
+     "age": 24,
+     "build": "wiry",
+     "skin": "#c9946f",
+     "face": "lean, calm, pale eyes, rain running down",
+     "hair": "brown #604731, short",
+     "beard": "moustache and short side-whiskers",
+     "head": "Low shako of black felt and lacquered leather #1d1c1b, 13 cm in front and higher behind, peaks front and back, tombak eight-pointed Guard star #b8863b, oval black-white wool badge at the top edge, black chin strap",
+     "upper": [
+      "Single-breasted tunic of dark green cloth #263a2c to mid-thigh, eight brass buttons, red piping down the front, red collar and round red cuffs #a92d23 with two yellow Guard bars each #cda94a, red shoulder straps",
+      "Grey greatcoat #6f6f6a rolled into a horseshoe over the left shoulder, ends strapped at the right hip"
+     ],
+     "lower": [
+      "Black-grey trousers #35363a with red piping, tucked into the boots"
+     ],
+     "feet": "Black leather boots to mid-calf, hobnailed",
+     "gear": [
+      "Black leather waist belt #1f1d1b with brass plate (crown and 'Gott mit uns'), two black cartridge pouches in front",
+      "Knapsack with flap of badger skin, grey bristles and the black-white striped head in the middle, black straps, tin mess kit on top",
+      "White linen bread bag, flat glass flask in leather"
+     ],
+     "weapon": "Needle-fire Jäger rifle M1865 (Dreyse), 125 cm, browned barrel, turning bolt with ball handle, walnut stock #54351f with cheek-piece, brass butt plate and guard, set trigger, black sling",
+     "other": [
+      "Straight sword bayonet (Hirschfänger) M1865, 50 cm blade, brass hilt, black leather scabbard with brass tips, green-and-white sword knot, left hip"
+     ],
+     "fights": "Lies or kneels behind a bank, aims, fires, opens the bolt and reloads without standing up",
+     "moves": "rifle",
+     "condition": "Soaked: cloth almost black at the shoulders, wet grain stuck to boots and knees, powder on the right cheek"
+    }
+   ]
+  },
+  "IR": {
+   "name": "König Wilhelm",
+   "year": 1870,
+   "line": "Ordered by the Sultan, bought by King William of Prussia and one of the mightiest ironclads afloat: in 1870 she guarded the Jade with nine great Krupp guns on each side.",
+   "basis": "documented",
+   "known": "Laid down 1865 at the Thames Ironworks for the Ottoman navy, bought in 1867, flagship in the war of 1870/71. Dimensions, rig (2,600 sq m), two funnels and guns are recorded. The reference photograph (1880s, Gravesend) shows hull, masts and white bow scrolls with the telescopic funnels lowered. Guessed: buff colour of masts and funnels, height of the raised funnels.",
+   "sources": [
+    "Gröner, Die deutschen Kriegsschiffe, vol. 1",
+    "English Wikipedia, SMS König Wilhelm",
+    "photograph at Gravesend, 1880s"
+   ],
+   "machine": {
+    "type": "Armoured broadside frigate with full ship rig",
+    "size_m": [
+     112.2,
+     18.3,
+     8.56
+    ],
+    "shape": [
+     "Sizes: length, beam, draught; main truck about 50 m above the water",
+     "Stem upright above water, running forward below it into a blunt ram",
+     "White and gilt scrollwork with a crowned eagle shield on both bows, bowsprit with long jib-boom and four stays to the foremast",
+     "Long, low, wall-sided black iron hull with almost no sheer, flush upper deck behind a man-high bulwark, white canvas hammock covers along the top",
+     "Nine large square gun ports on each side close together amidships, 24 cm muzzles standing out",
+     "Near the stern on each side a half-round armoured tower at upper deck height with one 21 cm gun; one more chase gun behind a port on each bow",
+     "Foremast, mainmast, mizzen, all square-rigged with three yards each, tops with railings; topsails set, lower sails furled white on the yards",
+     "Two round funnels one behind the other between foremast and mainmast, raised, light brown smoke",
+     "Narrow bridge across the deck behind the second funnel, compass, a brass engine telegraph",
+     "Eight white boats in davits, a steam launch on deck, big ventilator cowls",
+     "Rounded stern with gilt mouldings and the name KÖNIG WILHELM; one four-bladed screw 7 m wide and large rudder below"
+    ],
+    "colours": [
+     "hull black #1f2022 with a thin white line under the bulwark",
+     "masts and funnels buff #c29a5b, funnel tops black",
+     "hammock covers and boats white #dedacd",
+     "deck pine #b99c6c",
+     "below water red lead brown #7b3a2e",
+     "carving gilt #c9a24d"
+    ],
+    "marks": [
+     "War ensign of the North German Confederation at the gaff: white, black cross with the crowned eagle in a white disc, upper corner black-white-red with small black cross",
+     "Vice-Admiral Jachmann's white flag with black cross at the foremast"
+    ],
+    "weapons": [
+     "18 Krupp 24 cm breech-loaders in the armoured battery, nine on each side; 5 of 21 cm: two in the half-round towers near the stern, two as chase guns near the bow, one right aft"
+    ],
+    "condition": "Flagship: fresh black paint, polished brass, rust tears at the anchor pipes, coal dust round the funnels",
+    "crew": "730 men; seen: sailors in blue blouses, white trousers and flat caps at the rails and in the tops, officers in blue frock coats on the bridge",
+    "base": ""
+   }
+  },
+  "M2": {
+   "name": "Landwehr 1813",
+   "year": 1813,
+   "line": "Farm hands in homespun, half of them barefoot: at Hagelberg on 27 August 1813 rain soaked their powder, so they turned their muskets round and won with the butts.",
+   "basis": "documented",
+   "known": "Kurmark Landwehr at Hagelberg (the 'battle of the butts'). Documented: knee-length blue Litewka, red collar and cap band with yellow buttons for the Kurmark, cap with white tin Landwehr cross, linen trousers, mixed captured muskets, missing shoes. The first rank had carried pikes in spring. The reference picture is a painted board at the battlefield; man A is the right type. Guessed: patches, hatchet, waxed cloth on the lock.",
+   "sources": [
+    "painted information board at Hagelberg (reference picture)",
+    "Pietsch, Formations- und Uniformierungsgeschichte des preussischen Heeres",
+    "Knötel, plates of the Landwehr 1813-1815"
+   ],
+   "figures": [
+    {
+     "role": "militiaman (Wehrmann)",
+     "people": "Kurmark farm hand",
+     "sex": "m",
+     "age": 20,
+     "build": "average",
+     "skin": "#c68e69",
+     "face": "round boyish face, sunburnt, rain-wet, shouting",
+     "hair": "straw blond #b5965c, wet strands under the cap",
+     "beard": "none, soft down",
+     "head": "Peaked cap of dark blue cloth #2f3f63 with wide flat crown, red band #b03a2c, black leather peak, above it the white tin cross #cfcdc4, 4.5 cm, with raised rim and the words 'Mit Gott für König und Vaterland 1813'",
+     "upper": [
+      "Litewka: loose coat of coarse blue cloth #2f3f63 to the knee, unevenly dyed, two rows of seven brass buttons, red standing collar, plain blue cuffs, red shoulder straps, a grey patch on the left elbow",
+      "Coarse linen shirt #d6ccb4 showing at the neck, black neckcloth"
+     ],
+     "lower": [
+      "Wide unbleached linen trousers #d5cbb2, rolled to mid-calf, brown with mud to the knee"
+     ],
+     "feet": "Barefoot, mud between the toes, a pair of worn-out shoes tied to the bread bag",
+     "gear": [
+      "Natural leather belt over the shoulder #8a6236 with plain black cartridge box",
+      "Grey linen sack as knapsack on a cord, tin cup"
+     ],
+     "weapon": "Captured French musket M1777, 152 cm, bright barrel with three iron bands, dark walnut stock #50331f, waxed rag round the lock, no bayonet; carried across the body, in the mêlée gripped by the barrel with both hands and swung as a club",
+     "other": [
+      "Farm hatchet in a belt loop, left hip"
+     ],
+     "fights": "Runs in shouting and strikes with the butt from above, fires only when the powder is dry",
+     "moves": "musket",
+     "condition": "Drenched and muddy, blue dye running into the shirt collar"
+    }
+   ]
+  },
+  "IN": {
+   "name": "Stormtrooper",
+   "year": 1918,
+   "line": "No more long lines of men: small squads with sandbags full of stick grenades slipped through the gaps in the fog of 21 March 1918, as Captain Rohr had taught them.",
+   "basis": "documented",
+   "known": "Assault battalion man after the model of Rohr's Sturm-Bataillon No. 5, first day of the spring offensive. Documented: puttees and ankle boots instead of jackboots, leather patches on elbows and knees, two sandbags of grenades round the neck, carbine 98a, spade. Painted camouflage on helmets was ordered only in July 1918, so this helmet is plain. Guessed: number of grenades, way the pack is tied. The reference photograph (1916) shows a tired front soldier with one grenade bag: good for face, helmet and dirt.",
+   "sources": [
+    "Gruss, Die deutschen Sturmbataillone im Weltkrieg",
+    "Kraus, Die deutsche Armee im Ersten Weltkrieg, Uniformierung und Ausrüstung",
+    "Bundesarchiv Bild 183-R05148 (reference picture)"
+   ],
+   "figures": [
+    {
+     "role": "assault infantryman",
+     "people": "Rhinelander",
+     "sex": "m",
+     "age": 21,
+     "build": "lean",
+     "skin": "#c2947a",
+     "face": "hollow cheeks, dark rings under the eyes, mud smeared on purpose over nose and forehead",
+     "hair": "brown, cropped to the skin",
+     "beard": "stubble",
+     "head": "Steel helmet M1916, matt field grey-green #5f6656, ventilation lugs, brown leather chin strap, smeared with clay",
+     "upper": [
+      "Field blouse M1915 of field-grey cloth #6b7064 to the hip: hidden buttons, turn-down collar of grey-green cloth #58604f, straight cuffs, shoulder straps rolled in, brown leather patches #6b4a30 on both elbows",
+      "Grey knitted collar scarf"
+     ],
+     "lower": [
+      "Stone-grey trousers #77776d with brown leather patches on the knees"
+     ],
+     "feet": "Grey-brown wool puttees #7f7a68 from ankle to knee, laced ankle boots of brown greased leather, 30 hobnails",
+     "gear": [
+      "Two hessian sandbags #a58d63 tied together at the necks and hung round his neck, bulging under both arms, wooden grenade handles sticking out, about six in each",
+      "Blackened leather belt with steel buckle, three-part cartridge pouches left and right #3a2f26",
+      "Gas-mask tin, field-grey cylinder 15 cm, high on the chest on a cloth strap",
+      "Short spade in a leather carrier at the left hip with the bayonet strapped to it, wire cutters in the belt",
+      "Felt-covered water bottle, bread bag, mess tin with rolled tent cloth #6f6a55 on the back"
+     ],
+     "weapon": "Carbine 98a, 109 cm, 7.92 mm bolt-action, full walnut stock with finger grooves, turned-down bolt handle, stacking hook under the muzzle, side sling",
+     "other": [
+      "Stick grenade M1917: 36 cm, grey steel pot, beech handle, one ready in the belt"
+     ],
+     "fights": "Runs bent from crater to crater, throws grenades, fires from the hip or kneeling",
+     "moves": "rifle",
+     "condition": "Crawled through wet chalk: grey-white mud on the front of the body, torn left sleeve"
+    }
+   ]
+  },
+  "AT": {
+   "name": "Tankgewehr Team",
+   "year": 1918,
+   "line": "The first rifle built to stop tanks: 13 millimetres, almost as long as a man is tall and with such a kick that the two soldiers took turns to fire it.",
+   "basis": "documented",
+   "known": "Mauser 13.2 mm T-Gewehr M1918, issued from spring 1918; scene in August 1918 on the Somme. Weapon, two-man crew and ammunition are documented, as is the painted helmet camouflage of the order of 7 July 1918. Guessed: folded sandbag as shoulder pad, the helper's soft cap, exact pattern of the helmet patches. The reference picture shows only the rifle.",
+   "sources": [
+    "T-Gewehr M1918 in museum collections (reference picture)",
+    "Kraus, Die deutsche Armee im Ersten Weltkrieg",
+    "order on coloured paint for helmets and weapons, July 1918"
+   ],
+   "figures": [
+    {
+     "role": "gunner",
+     "people": "Pomeranian",
+     "sex": "m",
+     "age": 27,
+     "build": "strong",
+     "skin": "#c6957a",
+     "face": "heavy jaw, clenched teeth before the shot",
+     "hair": "fair, cropped",
+     "beard": "stubble",
+     "head": "Steel helmet M1916 painted in sharp-edged patches of ochre #b08a45, green #56663b and rust brown #7a4a2e, each divided by a finger-wide black line",
+     "upper": [
+      "Field blouse M1915, field grey #6b7064, faded greenish, hidden buttons, plain turn-down collar of grey-green cloth #58604f without bars",
+      "Folded sandbag #a58d63 tied over the right shoulder as a pad"
+     ],
+     "lower": [
+      "Field-grey trousers #6f7068, worn at the knees"
+     ],
+     "feet": "Marching boots of blackened leather to mid-calf, hobnails, chalk mud",
+     "gear": [
+      "Belt with six small cartridge pouches #3a2f26",
+      "Gas-mask tin on the back of the hip",
+      "Wire-tied bunch of grass on the belt for camouflage"
+     ],
+     "weapon": "Mauser Tankgewehr M1918: single-shot bolt-action rifle, 169 cm long, 17 kg, bore 13.2 mm, barrel 98 cm with step rings, huge bolt with ball handle, oiled walnut stock #5a3a22 with separate pistol grip and steel butt plate, forked steel bipod under the fore-end, simple blade sight",
+     "other": [],
+     "fights": "Lies or kneels behind the bipod on a parapet, aims at the tank's side, takes the recoil with the whole body",
+     "moves": "mgun",
+     "condition": "Dusty August chalk, sweat lines on the face, bruised cheek"
+    },
+    {
+     "role": "helper and loader",
+     "people": "Silesian miner",
+     "sex": "m",
+     "age": 33,
+     "build": "average",
+     "skin": "#bf8d70",
+     "face": "narrow, blue coal scar on the forehead",
+     "hair": "dark brown, cropped",
+     "beard": "small moustache",
+     "head": "Round peakless field cap #6b7064 with red band #9b3129, two small cockades (black-white-red above black-white), pushed back",
+     "upper": [
+      "Field blouse M1915, field grey #6b7064, open collar, grey shirt, sleeves turned up"
+     ],
+     "lower": [
+      "Stone-grey trousers #77776d"
+     ],
+     "feet": "Grey puttees and brown ankle boots, dusty",
+     "gear": [
+      "Canvas satchel #8b815f with twenty 13.2 mm cartridges, each as long as a hand, brass #b08d45 with pointed bullets in bright steel jackets",
+      "Steel helmet with the same three-coloured paint hanging on the belt",
+      "Pistol 08 in brown holster",
+      "Gas-mask tin on the chest"
+     ],
+     "weapon": "One long cartridge held ready in the right hand, field glasses in the left",
+     "other": [
+      "Wooden ammunition box #8a7a55 with rope handles beside him"
+     ],
+     "fights": "Points out the target, pushes the next round into the open breech, takes over the rifle when the gunner's shoulder gives up",
+     "moves": "gun_crew",
+     "condition": "Shirt soaked, hands black with oil"
+    }
+   ]
+  },
+  "TK": {
+   "name": "A7V",
+   "year": 1918,
+   "line": "Thirty tons of steel and eighteen men or more: this A7V is called 'Alter Fritz', Old Fritz, after Frederick the Great. It fought until October 1918, when its own crew blew it up.",
+   "basis": "documented",
+   "known": "Hull, hatches, rivets and guns after the only survivor, No. 506 Mephisto (reference picture; its present paint dates from 1988). Chassis lists give the name Alter Fritz to 560 of Abteilung 1 (perhaps earlier also to 526). It was at Villers-Bretonneux on 24 April 1918 and was blown up by its crew after shell hits on 11 October 1918 near Iwuy, the day of the last A7V action; shown in its last autumn. Straight crosses replaced the curved ones in spring and summer 1918. The skull badge that Abteilung 1 painted on the bow is left out on purpose. Guessed: camouflage patches, lettering and place of the name, dress and flag of the commander. Whoever prefers Mephisto: white name and red devil with a British tank under its arm on the front.",
+   "sources": [
+    "Hundleby and Strasheim, The German A7V Tank",
+    "Australian War Memorial and Queensland Museum, Mephisto",
+    "lists of A7V chassis numbers",
+    "landships research pages, 1918 actions",
+    "German Wikipedia, A7V (camouflage order, crosses, history of 560)"
+   ],
+   "machine": {
+    "type": "Sturmpanzerwagen A7V, chassis 560",
+    "size_m": [
+     7.34,
+     3.06,
+     3.3
+    ],
+    "shape": [
+     "Riveted steel box, almost symmetrical front to back, hanging like a skirt down to knee height over hidden tracks",
+     "Front: one tall plate leaning slightly back; below it the lower plates slope in under the hull and are folded in the middle to a blunt keel, so that the riveted seam rises to a point like a flat gable",
+     "In the middle of the front a short 57 mm gun in a curved shield behind a wide rectangular opening",
+     "Beside the gun two hinged vision flaps with slits, hinges and locking bars standing out, two towing hooks below",
+     "Flat side walls with rows of domed rivets every 10 cm along all edges and down the middle",
+     "Two machine guns on each side in half-round swinging shields: on the left side one just behind the door and one near the rear, on the right side one near the front and one just before the door; small pistol ports between",
+     "Two narrow iron doors about 1.2 m high with grab handles: on the left side at the front corner (as on Mephisto), on the right side at the rear corner; long iron step rails below",
+     "Rear plate like the front, with two machine guns",
+     "Roof slightly sloped with ventilation grilles, in the middle the raised commander's box 60 cm high with flaps on all four sides",
+     "Tracks 50 cm wide, only the lowest road wheels and links visible, ground clearance about 20 cm in front",
+     "On the roof a coil of tow rope, spare track links, shovel, folded tarpaulin"
+    ],
+    "colours": [
+     "base field grey-green #6b7058",
+     "large irregular patches ochre #a8894f and rust brown #6e4632 with hard edges, finger-wide black lines #1f1f1d between them (order of 7 July 1918)",
+     "bare worn steel #77736b on steps, door edges and tracks",
+     "tracks brown mud #5b4a38",
+     "gun barrels black #242424"
+    ],
+    "marks": [
+     "Straight black cross with white edges, 60 cm, on front, rear and in the middle of both sides",
+     "'Alter Fritz' in white letters 12 cm high on the front plate, upper left",
+     "Small white 560 on the lower front plate"
+    ],
+    "weapons": [
+     "57 mm Maxim-Nordenfelt gun in the front",
+     "Six 7.92 mm MG 08: two on each side, two at the rear"
+    ],
+    "condition": "Half a year of front service: dented front, bullet splashes, exhaust soot along the lower sides, mud to the edge of the skirt",
+    "crew": "18 to 26 men inside, driver and commander sit in the roof box",
+    "base": ""
+   },
+   "figures": [
+    {
+     "role": "commander, seen to the waist in the roof hatch",
+     "people": "Berliner, lieutenant of the motor troops",
+     "sex": "m",
+     "age": 25,
+     "build": "lean",
+     "skin": "#c4937a",
+     "face": "oil-smeared, eyes red from fumes",
+     "hair": "dark blond, short",
+     "beard": "clean-shaven",
+     "head": "Field-grey peaked cap #6b7064 with grey-green band, two cockades, motor goggles pushed up, brown leather straps",
+     "upper": [
+      "One-piece grey drill overall #7d7a70 with stand collar and buttoned front, oil stains, over the tunic",
+      "Grey silk scarf #a5a096"
+     ],
+     "lower": [
+      "Lower part of the overall #7d7a70, not visible"
+     ],
+     "feet": "Black ankle boots with leather gaiters, not visible",
+     "gear": [
+      "Field glasses on the chest, brown leather belt with pistol holster #5b3b26"
+     ],
+     "weapon": "Pistol 08 in the holster, signal flag white over red in the right hand",
+     "other": [],
+     "fights": "Points and shouts orders down into the noise, ducks and shuts the flaps under fire",
+     "moves": "pistol",
+     "condition": "Sweat and engine oil, soot round the nose"
+    }
+   ]
+  },
+  "AR": {
+   "name": "Big Bertha",
+   "year": 1914,
+   "line": "Two secret guns from Essen: when their 810-kilo shells fell on Fort Loncin near Liège on 15 August 1914, the magazine blew up and the fort was gone.",
+   "basis": "documented",
+   "known": "42 cm M-Gerät (kurze Marinekanone 14 L/12), one of the two prototypes sent to Liège. Assembled 10 m long, 4.7 m wide, 4.5 m high, 42.6 t. The prototypes had spoked wheels and no crew platform before the shield; solid wheels and platform came later. The reference picture is a model in late-war camouflage of that later form: take the shapes, not wheels, platform or paint. Guessed: clothing details of the two men, branches and rope on the crane.",
+   "sources": [
+    "English Wikipedia, Big Bertha (howitzer)",
+    "Schindler, Eine 42 cm Mörser-Batterie im Weltkrieg",
+    "Taube, Deutsche Steilfeuer-Geschütze",
+    "model in the Musée de l'Armée, Paris (reference picture)"
+   ],
+   "machine": {
+    "type": "42 cm M-Gerät siege howitzer on wheeled carriage, firing position",
+    "size_m": [
+     10.0,
+     4.7,
+     4.5
+    ],
+    "shape": [
+     "Short, very thick barrel, 5.04 m long, bore 42 cm, stepped hoops, raised to about 60 degrees",
+     "Recoil cylinder on top of the barrel and two below, in a heavy cradle",
+     "Curved armour shield 4 m wide between muzzle and breech with a slot for the barrel",
+     "Two huge ten-spoked steel wheels, 2 m high, with a ring of flat hinged steel feet (Radgürtel) round each rim",
+     "Under the wheels a riveted steel ground plate, 40 cm thick, sunk into the earth",
+     "Box trail running back to a broad steel spade and a cross rail for turning the gun, with handwheels",
+     "Sliding wedge breech with bronze handles, behind it a loading tray on rails",
+     "Curved crane arm on the left side behind the shield, with chain hoist and a shell in its grab",
+     "Iron ladders and narrow plank walkways on both sides of the breech, elevating wheels and toothed arc",
+     "Beside it a low trolley with two upright shells as high as a man's chest and a wicker basket with the brass cartridge"
+    ],
+    "colours": [
+     "whole gun field-grey paint #6f7568, dusty",
+     "bare steel #8a8984 on breech block, rails and hand wheels",
+     "bronze fittings #a07c3f",
+     "shells dark grey #45484a with copper bands #a5653a",
+     "planks #9a825c",
+     "fresh earth #6d5338 round the ground plate"
+    ],
+    "marks": [
+     "Small white stencilled weights and the word 'Krupp' on the maker's plate, nothing else: the guns were top secret"
+    ],
+    "weapons": [
+     "42 cm shell of 810 kg to about 9 km, about eight shots an hour, fired electrically from 300 m away"
+    ],
+    "condition": "Freshly assembled in a cornfield after six hours' work: grease, trampled stalks, branches laid over the crane",
+    "crew": "two men of a battery of about 240 for two guns",
+    "base": ""
+   },
+   "figures": [
+    {
+     "role": "foot artilleryman at the crane",
+     "people": "Westphalian",
+     "sex": "m",
+     "age": 26,
+     "build": "strong",
+     "skin": "#cf9775",
+     "face": "sunburnt, sweat running, cotton wool in the ears",
+     "hair": "brown, cropped",
+     "beard": "moustache",
+     "head": "Leather helmet with ball top hidden under a reed-green cloth cover #7c7a5a, black chin strap",
+     "upper": [
+      "Field-grey tunic M1907/10 #7a7f73, eight nickel buttons, turn-down collar and cuffs piped red, plain shoulder straps, opened at the neck"
+     ],
+     "lower": [
+      "Field-grey trousers #7a7f73 with red piping"
+     ],
+     "feet": "Natural brown marching boots #6d4a2f, hobnailed",
+     "gear": [
+      "Brown leather belt with brass plate, small cartridge pouches, water bottle"
+     ],
+     "weapon": "Chain of the shell hoist in both hands",
+     "other": [
+      "His short carbine 98 stands in a stack with others behind the gun"
+     ],
+     "fights": "Swings the shell to the breech; before the shot everybody runs back and lies down with open mouth",
+     "moves": "gun_crew",
+     "condition": "August heat: dust and grease, dark sweat on the back"
+    },
+    {
+     "role": "Krupp fitter in uniform",
+     "people": "Rhinelander from Essen",
+     "sex": "m",
+     "age": 41,
+     "build": "average",
+     "skin": "#cb9a80",
+     "face": "round, steel spectacles, attentive",
+     "hair": "grey-brown, thinning",
+     "beard": "clipped grey moustache",
+     "head": "Round field-grey field cap #7a7f73 with black band piped red, two cockades",
+     "upper": [
+      "Collarless striped shirt #cfc8b6 with blue-grey stripes #6d7a8a, sleeves rolled, braces",
+      "Leather apron #6a4a30"
+     ],
+     "lower": [
+      "Field-grey trousers #7a7f73"
+     ],
+     "feet": "Brown marching boots #6d4a2f",
+     "gear": [
+      "Long spanner and oil can, pocket watch on a chain"
+     ],
+     "weapon": "Large iron spanner, 80 cm, used on the breech",
+     "other": [],
+     "fights": "Checks the breech wedge and the recoil gauge, gives the all-clear with a raised hand",
+     "moves": "gun_crew",
+     "condition": "Oil to the elbows, spectacles dusty"
+    }
+   ]
+  },
+  "BB": {
+   "name": "SMS König",
+   "year": 1917,
+   "line": "First in the German line at Jutland, ten heavy hits and still home again; in October 1917 the König outgunned the Russian battleship Slava in the narrow waters of Moon Sound.",
+   "basis": "documented",
+   "known": "Dimensions, armament and hits are recorded; state of autumn 1917 with heavy tubular foremast and without torpedo nets, as in the reference picture (a painted postcard). Probable, not proved for this month: white rings on the end turrets, eagle shield on the bow (each ship wore a different shield).",
+   "sources": [
+    "Gröner, Die deutschen Kriegsschiffe, vol. 1",
+    "Staff, German Battleships 1914-18, vol. 2",
+    "English Wikipedia, SMS König",
+    "reference postcard, British Naval Intelligence 1918"
+   ],
+   "machine": {
+    "type": "Dreadnought battleship, König class",
+    "size_m": [
+     175.4,
+     29.5,
+     9.19
+    ],
+    "shape": [
+     "Sizes: length, beam, draught; foremast top about 40 m above the water",
+     "Straight stem, slightly cut back at the foot, painted shield with crowned black eagle on both bows, three anchors in hawse pipes",
+     "Long bare forecastle with breakwater, chain cables and capstans",
+     "Two twin turrets forward, the second firing over the first: low, broad, faceted, sloping roof edges, 15 m barrels",
+     "Round armoured conning tower with range-finder, narrow stepped bridge, behind it a thick tubular foremast with two round spotting tops",
+     "First round funnel close to the foremast, two boat cranes with swan-necked arms beside it",
+     "Third twin turret on the centre line between the two funnels",
+     "Second round funnel, thin pole mainmast with searchlight platforms and gaff",
+     "Aft two twin turrets, again the inner one raised over the outer one",
+     "On each side seven 15 cm guns in casemates along the upper deck step, behind the funnels four small anti-aircraft guns on open mounts",
+     "Low wide quarterdeck, rounded stern with ensign staff"
+    ],
+    "colours": [
+     "hull dark grey #62686b",
+     "turrets, superstructure and funnels light grey #9aa09f, funnel tops black",
+     "turret roofs dark grey #4a4e50, white ring on the first and last",
+     "boot topping black-grey #2c2e30, below water red-brown #6a2f2a",
+     "teak deck greyed #9c8a6b"
+    ],
+    "marks": [
+     "Imperial war ensign at the gaff: white, black cross with eagle disc, black-white-red corner with small black cross",
+     "Vice-Admiral Behncke's flag at the foremast: white with black cross and one black ball in the upper corner by the staff"
+    ],
+    "weapons": [
+     "Ten 30.5 cm SK L/50 in five twin turrets on the centre line",
+     "Fourteen 15 cm SK L/45 in casemates",
+     "Four 8.8 cm anti-aircraft guns",
+     "Five 50 cm torpedo tubes under water"
+    ],
+    "condition": "War service: salt film, rust streaks under the hawse pipes, heat-blistered paint on the muzzles, dense coal smoke",
+    "crew": "about 1,130; a few sailors in dark blue on the bridge and at the anti-aircraft guns",
+    "base": ""
+   }
+  },
+  "BI": {
+   "name": "Fokker Triplane",
+   "year": 1918,
+   "line": "It climbed like a lift and turned on the spot: in the Fokker triplane the Red Baron won 19 of his 80 victories, the last two on 20 April 1918, the day before he fell.",
+   "basis": "documented",
+   "known": "Fokker Dr.I 425/17 of Manfred von Richthofen, Jagdgeschwader 1, Somme, April 1918: the machine that was red all over with white rudder. Eyewitness reports, photographs of the wreck and surviving fabric support the colours. The crosses had been changed to the straight form a few weeks before. The reference picture shows another triplane in streaky olive with the old markings: use it for the shapes only. Slightly uncertain: thickness of the cross arms.",
+   "sources": [
+    "Imrie, The Fokker Triplane",
+    "fabric fragments of 425/17 in museums",
+    "reference photograph of a Dr.I, 1917/18"
+   ],
+   "machine": {
+    "type": "Fokker Dr.I single-seat fighter triplane",
+    "size_m": [
+     5.77,
+     7.19,
+     2.95
+    ],
+    "shape": [
+     "Sizes: length, span of the top wing, height",
+     "Two-bladed laminated wooden propeller, 2.62 m, brown and honey stripes, steel hub",
+     "Round metal cowling, open at the bottom, with two round holes above the shaft like a face; behind it the nine cylinders of the 110 hp rotary engine",
+     "Two machine guns side by side on top of the nose, pierced jackets, right in front of the pilot",
+     "Three stacked thick wings of decreasing span: 7.19, 6.23 and 5.73 m, rounded front edge, scalloped rear edge",
+     "One slim strut on each side joining all three wings, V-struts from the nose to the top wing, only two crossed bracing wires",
+     "Ailerons only on the top wing, their balance horns standing out beyond the tips",
+     "Small winglet round the wheel axle, two spoked wheels with cloth covers",
+     "Curved ash skids under the tips of the lowest wing",
+     "Slab-sided fuselage tapering to a knife edge, open cockpit with padded rim under the top wing's cut-out",
+     "Triangular tailplane, no fin, small comma-shaped rudder, wooden tail skid"
+    ],
+    "colours": [
+     "whole aircraft dull blood red #9e2a22, brush streaks showing, slightly darker over the old olive",
+     "rudder white #e6e2d6",
+     "propeller walnut and ash #7a5230 and #c9a66b",
+     "tyres grey rubber #8a8680",
+     "gun metal #2f3032"
+    ],
+    "marks": [
+     "Straight black crosses with white edges on top of the upper wing, under the lowest wing and on both fuselage sides",
+     "Black straight cross on the white rudder",
+     "Small black maker's lettering 'Fok. DR.I 425/17' on the fuselage"
+    ],
+    "weapons": [
+     "Two 7.92 mm LMG 08/15 firing through the propeller, 500 rounds each"
+    ],
+    "condition": "Front-line machine: oil film and exhaust stains behind the cowling, grass marks on skids and wheels",
+    "crew": "one pilot, only head and shoulders: brown leather helmet, goggles, fur collar, grey wool scarf; no portrait",
+    "base": ""
+   }
+  },
+  "M3": {
+   "name": "Landsturm",
+   "year": 1914,
+   "line": "Fathers of families, forty and older, in caps of black oilcloth and coats from the attic: they guarded bridges and railways while the young men marched off.",
+   "basis": "documented",
+   "known": "Landsturm battalion from Potsdam (3rd Army Corps) guarding a railway bridge, December 1914. Documented: black oilcloth cap with Landwehr cross, old dark blue tunics with brass corps and battalion figures on the collar, old rifles 88 with the early large pouches. Guessed: battalion figure 9, scarf, wrist warmers, pipe, lantern. The reference picture shows the colonial Landsturm of German East Africa in tropical dress: do not copy.",
+   "sources": [
+    "Kraus, Die deutsche Armee im Ersten Weltkrieg",
+    "surviving Landsturm oilcloth caps",
+    "period postcards of Landsturm guards, 1914/15"
+   ],
+   "figures": [
+    {
+     "role": "bridge guard",
+     "people": "master baker from Potsdam",
+     "sex": "m",
+     "age": 44,
+     "build": "heavy",
+     "skin": "#d29f86",
+     "face": "round, red-cheeked, bags under kind eyes, steel-rimmed glasses",
+     "hair": "grey-brown, thin",
+     "beard": "full beard, brown and grey #7d6a56, frost in it",
+     "head": "Peaked cap of black shiny oilcloth #1e1f20 with stiff round crown and black leather peak; brass Landwehr cross #b08d45, 4 cm, in front, small black-white cockade below it",
+     "upper": [
+      "Old dark blue infantry tunic #27324d, eight brass buttons straining over the belly, red collar #a92d23 with brass figures III and 9, red-piped cuffs, plain blue shoulder straps",
+      "Grey woollen scarf #8b8a84 crossed over the chest, grey knitted wrist warmers"
+     ],
+     "lower": [
+      "Black-grey trousers #38393d piped red, stuffed into the boots"
+     ],
+     "feet": "Heavy black marching boots, straw at the tops",
+     "gear": [
+      "Old black leather belt #26221f with brass 'Gott mit uns' plate and two large box pouches",
+      "Linen bread bag with sausage and newspaper",
+      "Railway signal whistle on a cord"
+     ],
+     "weapon": "Rifle 88, 124.5 cm, 8 mm, thin steel jacket round the barrel, straight bolt handle, magazine housing in front of the trigger, walnut stock #5a3a22, long bayonet M71 with brass hilt fixed; carried slung on the right shoulder",
+     "other": [
+      "Railway hand lantern of black tin with yellow light #e0a040 in the left hand",
+      "Short curved pipe in the corner of the mouth"
+     ],
+     "fights": "Calls 'Halt, who goes there?', then fires slowly and carefully from cover",
+     "moves": "rifle",
+     "condition": "Long night watch: hoarfrost on cap and beard, tunic smelling of mothballs, brass still polished"
+    }
+   ]
+  },
+  "MG": {
+   "name": "MG 08 Crew",
+   "year": 1917,
+   "line": "Heavy as a man, thirsty and hard to silence: the MG 08 fired belt after belt from its sledge as long as the crew kept bringing water, ammunition and courage.",
+   "basis": "documented",
+   "known": "Machine-gun crew in Flanders, autumn 1917. Gun, sledge mount and water hose as in the reference photograph (gun only). Plate armour (Grabenpanzer) and the brow plate for the helmet were made for sentries and machine gunners and survive in museums; both together on one man is a choice for a clear silhouette. Gas mask of leather M1917 documented. Guessed: how much of it was worn on a normal day.",
+   "sources": [
+    "reference photograph of an MG 08 on sledge 08",
+    "Kraus, Die deutsche Armee im Ersten Weltkrieg",
+    "trench armour in the Imperial War Museum and the Bavarian Army Museum"
+   ],
+   "machine": {
+    "type": "7.92 mm Maxim machine gun MG 08 on sledge mount 08",
+    "size_m": [
+     1.75,
+     0.65,
+     0.95
+    ],
+    "shape": [
+     "Smooth cylindrical water jacket, 11 cm thick, muzzle cone and flat round flash disc in front",
+     "Rectangular receiver box with two upright wooden spade grips and thumb trigger at the rear",
+     "Telescopic sight ZF 12 on the left of the receiver, folded leaf sight on top",
+     "Fabric belt with 250 rounds feeding from the right out of an open steel box, empty belt hanging down on the left",
+     "Sledge of two steel runners: long front legs swung forward, round toothed cradle in the middle, elevating gear and two padded elbow rests behind",
+     "Rubber steam hose from the jacket's underside to a square water can"
+    ],
+    "colours": [
+     "gun and sledge field-grey paint #666b5d, worn to steel #7c7b76 on edges",
+     "wooden grips #6b4a2e",
+     "belt linen #c4b48c, brass cartridges #b08d45",
+     "hose black #2b2a28",
+     "water can grey-green #5f6656"
+    ],
+    "marks": [
+     "Engraved maker's line and year 1917 on the receiver"
+    ],
+    "weapons": [
+     "400-500 rounds a minute, sights to 2,000 m, water jacket holds 4 litres"
+    ],
+    "condition": "Mud on the runners, steam at the hose, burnt oil round the muzzle",
+    "crew": "two of the five to seven men",
+    "base": "Maxim MG 08 on sledge mount 08"
+   },
+   "figures": [
+    {
+     "role": "gunner",
+     "people": "East Prussian",
+     "sex": "m",
+     "age": 28,
+     "build": "strong",
+     "skin": "#c08f74",
+     "face": "broad, narrowed eyes, soot round the nose",
+     "hair": "dark blond, cropped",
+     "beard": "thick moustache",
+     "head": "Steel helmet M1916, field grey-green #5f6656, with the heavy steel brow plate hung over the two side lugs in front and strapped behind",
+     "upper": [
+      "Field blouse M1915 #6b7064, collar turned up",
+      "Trench armour over it: curved breastplate with two shoulder hooks, below it three overlapping belly plates on webbing, dull grey-green steel #62695a with rust edges #7a4a32, felt pads between"
+     ],
+     "lower": [
+      "Stone-grey trousers #77776d, clay-coated"
+     ],
+     "feet": "Marching boots, clay to the top",
+     "gear": [
+      "Leather pulling strap with hook over the shoulder for dragging the sledge",
+      "Gas-mask tin on the hip",
+      "Pistol 08 in brown holster #5b3b26"
+     ],
+     "weapon": "Both hands on the spade grips of the MG 08, thumbs on the trigger",
+     "other": [],
+     "fights": "Sits low behind the gun with elbows on the rests and sweeps from left to right in short bursts",
+     "moves": "mgun",
+     "condition": "Flanders clay up to the chest, armour scratched by splinters"
+    },
+    {
+     "role": "belt feeder",
+     "people": "Berliner",
+     "sex": "m",
+     "age": 20,
+     "build": "lean",
+     "skin": "#cfa189",
+     "face": "hidden by the mask, only the eyes behind round glasses",
+     "hair": "brown, cropped",
+     "beard": "none",
+     "head": "Steel helmet M1916 with sackcloth cover #9a855f; leather gas mask M1917 #6d6148 with round eyepieces and grey screw-on filter drum",
+     "upper": [
+      "Field blouse M1915 #6b7064, grey blanket strip #8b8a84 round the neck",
+      "Tent cloth #6f6a55 worn as rain cape, buttoned at the throat"
+     ],
+     "lower": [
+      "Field-grey trousers #6f7068"
+     ],
+     "feet": "Grey puttees and ankle boots, clay-coated",
+     "gear": [
+      "Two steel belt boxes with leather handles, one open",
+      "Spade in the belt",
+      "Water can within reach"
+     ],
+     "weapon": "Cartridge belt guided flat with both hands into the feed slot",
+     "other": [
+      "Carbine 98a slung on the back"
+     ],
+     "fights": "Kneels right of the gun, feeds the belt, clears jams, refills the water jacket",
+     "moves": "gun_crew",
+     "condition": "Wet cape, shaking hands in torn gloves"
+    }
+   ]
+  },
+  "SO": {
+   "name": "Fallschirmjäger",
+   "year": 1983,
+   "line": "Heirs in a democratic army: West German paratroopers in maroon berets jumped from Transall aircraft with everything they needed for days on their own backs.",
+   "basis": "documented",
+   "known": "Paratrooper of the Bundeswehr's Airborne Brigade 27, whose battalions 271 and 273 lay at Iserlohn in Westphalia, until 1946 a Prussian province; autumn exercise. Documented: maroon beret with diving eagle (since 1971), olive moleskin suit before the spotted camouflage of 1990, rifle G3 with sliding stock, para jump badge. Guessed: load and scarf. The reference picture shows a wartime paratrooper of 1943 and must not be copied: none of his badges, helmet or smock.",
+   "sources": [
+    "Bundeswehr dress regulations ZDv 37/10",
+    "Bundeswehr Museum of Military History, Dresden",
+    "Heckler & Koch G3 manuals"
+   ],
+   "figures": [
+    {
+     "role": "paratrooper (Obergefreiter)",
+     "people": "West German, Westphalian",
+     "sex": "m",
+     "age": 21,
+     "build": "strong",
+     "skin": "#d2a184",
+     "face": "young, clear-cut, stripes of dark green and brown face paint",
+     "hair": "dark blond, short, over the ear tops",
+     "beard": "clean-shaven",
+     "head": "Maroon wool beret #6a2230 pulled down to the right, black leather rim; over the left eye a silver-grey metal badge: diving eagle in an oak wreath, tiny black-red-gold bar below",
+     "upper": [
+      "Olive moleskin jacket #5b5a3e: covered front buttons, two breast pockets with flaps, shoulder loops with two slanted grey bars, small black-red-gold flag on both upper sleeves, grey-white cloth parachute badge with wings over the right breast pocket",
+      "Olive T-shirt, loose olive net scarf #6a6a4c"
+     ],
+     "lower": [
+      "Olive moleskin trousers #5b5a3e with thigh pockets, gathered over the boots"
+     ],
+     "feet": "Black leather jump boots #1f1e1d, high laced, thick rubber soles, wet and grass-stained",
+     "gear": [
+      "Olive webbing #66654a: belt, Y-straps, two double magazine pouches, folding spade, water bottle with cup, gas-mask bag at the left hip",
+      "Large olive rucksack with rolled poncho; the rimless para steel helmet with net #4e5038 strapped on it",
+      "Small olive hand radio with short aerial on the left shoulder strap"
+     ],
+     "weapon": "Rifle G3A4, 7.62 mm: black steel receiver #26282a, sliding shoulder stock pulled out, 102 cm, olive plastic handguard #55583f, 20-round magazine, drum rear sight and ringed front sight, no telescope, olive sling",
+     "other": [
+      "Gravity knife with olive grips on a cord in the right thigh pocket",
+      "Two olive hand grenades on the straps"
+     ],
+     "fights": "Moves crouched from tree to tree, aims over the drum sight, single shots and short bursts",
+     "moves": "rifle",
+     "condition": "Just off the drop zone: grass and dew on the knees, face paint smeared by sweat"
+    }
+   ]
+  },
+  "HE": {
+   "name": "Bo 105",
+   "year": 1988,
+   "line": "Small, rigid-rotored and able to fly a loop: the army's Bo 105 hid behind the treetops, showed only its roof sight and struck with six wire-guided HOT missiles.",
+   "basis": "documented",
+   "known": "Bo 105 P, the anti-tank version PAH-1 of the West German army aviation, 212 built; regiment at Fritzlar in Hesse, Prussian from 1866 to 1945. Three-colour NATO paint of the later 1980s. The reference picture shows an orange rescue Bo 105 with bigger rear windows: same airframe, but without sight, missiles and army paint. Guessed: the serial number.",
+   "sources": [
+    "MBB Bo 105 P type data",
+    "German Army Aviation Museum, Bückeburg",
+    "Lang, Flugzeuge der Bundeswehr"
+   ],
+   "machine": {
+    "type": "MBB Bo 105 P (PAH-1) light anti-tank helicopter",
+    "size_m": [
+     8.56,
+     2.53,
+     3.02
+    ],
+    "shape": [
+     "Sizes: fuselage length, cabin with skids, height; four-bladed rotor 9.84 m across, with turning rotors 11.86 m long, 3.4 m wide over the missiles",
+     "Round, bulging glazed nose like an egg, two large front panes, two windows by the pilots' feet, wire cutters above and below",
+     "Box-shaped stabilised sight on the left side of the cabin roof, two round lenses in front",
+     "Two hinged front doors, behind them sliding side doors with small windows",
+     "Deep, short cabin ending in two shell doors at the rear under the tail",
+     "Flat engine housing on the roof with two exhaust pipes bent outwards, short thick mast, hingeless hub with four slender blades drooping slightly",
+     "Tube frames across the cabin carrying three missile tubes on each side, stacked in a triangle and tilted up",
+     "Slim high tail boom from the roof line, flat stabiliser with two upright end plates",
+     "Swept tail fin with a two-bladed tail rotor high on the left",
+     "Simple tubular landing skids, aerials under the boom"
+    ],
+    "colours": [
+     "dark green #3d4735, brown #58443a and black #232423 in large soft-edged patches",
+     "missile tubes olive #55583f with black caps",
+     "rotor blades grey-black #2c2d2e with yellow tips #d2a93a",
+     "interior light grey #8b8f8e"
+    ],
+    "marks": [
+     "Army aviation cross of the Federal Republic, black with white edges, on the rear doors",
+     "Small black-red-gold flag on the fin",
+     "'HEER' in black on the tail boom, number 87+25 on the fuselage"
+    ],
+    "weapons": [
+     "Six HOT wire-guided anti-tank missiles, range 4 km"
+    ],
+    "condition": "Exercise weather: soot behind the exhausts, mud on the skids, scratched panes",
+    "crew": "pilot and gunner in olive flying suits and white-grey helmets with dark visors",
+    "base": "MBB Bo 105"
+   }
+  },
+  "DD": {
+   "name": "Hamburg-class",
+   "year": 1984,
+   "line": "Named after an old Prussian province, the destroyer Schleswig-Holstein watched the Baltic approaches for thirty years with guns, Exocet missiles and a forest of radar aerials.",
+   "basis": "documented",
+   "known": "Destroyer D 182 Schleswig-Holstein, Type 101A, in service 1964-1994, state after the refit of the 1970s: Exocet launchers in place of the third gun, Breda instead of Bofors 40 mm guns, closed bridge. The reference photograph (1992) shows exactly this ship. Guessed: only the number of men on deck and small wear.",
+   "sources": [
+    "Gröner, Die deutschen Kriegsschiffe",
+    "photograph by JOC M. Gallagher, US Navy, 1992 (reference picture)",
+    "Jane's Fighting Ships, 1980s",
+    "English Wikipedia, Hamburg-class destroyer"
+   ],
+   "machine": {
+    "type": "Type 101A destroyer, Hamburg class",
+    "size_m": [
+     133.7,
+     13.4,
+     4.8
+    ],
+    "shape": [
+     "Sizes: length, beam, draught; mast top about 40 m above the water",
+     "High sharp bow with strong flare, black anchor high on the side, small painted shield near the stem",
+     "Two smooth egg-shaped 100 mm single turrets, the second one deck higher",
+     "Behind them on the deckhouse two four-barrelled 375 mm anti-submarine rocket launchers side by side",
+     "Tall, slab-sided closed bridge across the whole width with one row of rectangular windows",
+     "Fire-control tower with white ball domes above the bridge",
+     "Massive black lattice foremast: large curved mesh air-search aerial, black drum-shaped height-finder, two black egg-shaped pods on side arms, thin pole on top",
+     "First funnel growing out behind the mast, second funnel separate, both with slanted black caps",
+     "Amidships grey boats, life-raft drums, torpedo tubes on each side, twin 40 mm Breda anti-aircraft guns on round open mounts",
+     "Short aft mast with a second gun director",
+     "Two double box launchers for Exocet missiles angled out to both sides",
+     "One 100 mm turret on the long low quarterdeck, mine rails to the flat stern"
+    ],
+    "colours": [
+     "hull and superstructure light grey #9aa2a4",
+     "decks dark grey-green #4d5550",
+     "mast, aerials and funnel caps black #26282a",
+     "boot topping black, below water red-brown #6d2f28",
+     "domes white #dcdcd6"
+    ],
+    "marks": [
+     "D 182 in white figures with thin black shade on both sides under the bridge and at the stern",
+     "Service flag at the stern: black-red-gold swallowtail with golden shield and black eagle",
+     "Shield of Schleswig-Holstein: two blue lions on gold, white nettle leaf on red"
+    ],
+    "weapons": [
+     "Three 100 mm guns model 53",
+     "Four Exocet MM38 missiles",
+     "Four twin 40 mm Breda guns",
+     "Two four-barrelled 375 mm rocket launchers, torpedo tubes, depth charges, mines"
+    ],
+    "condition": "Well kept, rust tears at the anchor, sooty funnel caps, wet foredeck",
+    "crew": "284; about twenty sailors in light blue shirts and dark blue forage caps along the rail",
+    "base": ""
+   }
+  },
+  "CR": {
+   "name": "Graf Zeppelin",
+   "year": 1943,
+   "line": "Launched in 1938 and never finished, Germany's only aircraft carrier ended as a store for timber and as a Soviet target. Here she puts to sea at last.",
+   "basis": "extrapolated",
+   "known": "Hull, casemates, hangar openings and plans are documented; work stopped for good in early 1943 and she never sailed under her own power. The sheet shows the last plan (side bulges, clipper bow) as if completed. Guessed: paint, deck lines, aircraft on deck, bow shield. No flags at all: the ensign of those years bore the party mark; the reference picture of the launch shows it and must not be copied. Aircraft tails stay bare.",
+   "sources": [
+    "Breyer, Flugzeugträger Graf Zeppelin",
+    "Gröner, Die deutschen Kriegsschiffe",
+    "English Wikipedia, German aircraft carrier Graf Zeppelin",
+    "launch photograph, Kiel, 8 December 1938"
+   ],
+   "machine": {
+    "type": "Fleet aircraft carrier, completed as planned in 1942",
+    "size_m": [
+     262.5,
+     36.2,
+     8.5
+    ],
+    "shape": [
+     "Sizes: length, beam over the bulges, draught; flight deck about 22 m above the keel, island top 40 m",
+     "Sharp raked clipper bow, open forecastle with anchors under the overhanging front of the flight deck",
+     "Flight deck about 242 by 30 m, rounded front end, two catapult tracks side by side at the front, three octagonal lifts on the centre line, four arrester wires aft",
+     "Long, narrow island on the starboard edge amidships: stepped bridge in front, one broad funnel with slanting cap, tubular mast with mattress-shaped radar aerial, two domed gun directors",
+     "Six twin 10.5 cm anti-aircraft guns with shields on the island's base, three before and three behind",
+     "At the four corners of the hull, one deck below the hangar, two armoured casemates each, every one with two 15 cm guns: sixteen in all",
+     "High hull side with two rows of portholes and a line of tall rectangular hangar openings, some shutters half open",
+     "Narrow gallery with 3.7 cm twin guns and rolled nets along the deck edge",
+     "Smooth bulge at the waterline along two thirds of the length",
+     "Rounded stern below the open rear end of the flight deck",
+     "On deck: five Bf 109 T fighters aft, square wing tips; four Ju 87 C dive bombers with folded wings beside the island"
+    ],
+    "colours": [
+     "hull grey #7c8487, lower band dark grey #4f5558",
+     "island and guns light grey #a3a9a7, funnel cap black",
+     "planked deck brown-grey #8d7a5c with black tyre streaks",
+     "below water red-brown #6a2f2a",
+     "aircraft dark green #4c5340 above, light blue #8fa5ab below"
+    ],
+    "marks": [
+     "White dashed centre line and thin white outlines round the lifts",
+     "On both bows the arms of the Counts of Zeppelin, a white donkey's head on blue #3c5a86",
+     "Straight black-and-white crosses on wings and fuselages of the aircraft, tails plain",
+     "Flag staffs empty"
+    ],
+    "weapons": [
+     "Sixteen 15 cm SK C/28 in paired casemates",
+     "Twelve 10.5 cm SK C/33 anti-aircraft guns in twins",
+     "Twenty-two 3.7 cm and many 2 cm guns",
+     "About 42 aircraft"
+    ],
+    "condition": "Just completed: clean paint, first rust at the hawse pipes, oil stains on the deck",
+    "crew": "about 1,700; twenty deck hands in grey-blue working suits and life vests pushing aircraft",
+    "base": ""
+   }
+  },
+  "FI": {
+   "name": "Messerschmitt Bf 109",
+   "year": 1940,
+   "line": "In 1940 Göring took the ace of spades from the noses of JG 53. Some of its pilots answered by painting over the party's mark on their tails, and by November the ace was back.",
+   "basis": "documented",
+   "known": "Bf 109 E-4 of III. Gruppe, Jagdgeschwader 53, Channel coast, November 1940. Photographs show machines of this group with the restored ace of spades and the tail mark painted over; so a real, honest reason exists for a fin without it. Guessed: the number 5 and the white part of the spinner. The reference picture is a late Bf 109 G with round wing tips, bulges, gun pods and the forbidden mark: copy nothing from it. Square wing tips and strutted tailplane belong to the E.",
+   "sources": [
+    "Prien, Jagdgeschwader 53, vol. 1",
+    "falkeeins blog, Rote Ringe: red bands and JG 53 (photograph of November 1940)",
+    "Radinger and Schick, Messerschmitt Bf 109 A-E"
+   ],
+   "machine": {
+    "type": "Messerschmitt Bf 109 E-4 single-seat fighter",
+    "size_m": [
+     8.64,
+     9.87,
+     2.5
+    ],
+    "shape": [
+     "Sizes: length, span, height with the tail on the ground",
+     "Blunt spinner with a hole in its tip, three metal propeller blades 3.1 m across",
+     "Narrow angular cowling, flat sides, two machine-gun troughs on top, air intake on the left side, row of six short exhaust stubs on each side",
+     "Rectangular chin radiator bath under the nose, square coolant radiators under both wings",
+     "Small three-piece cockpit hood with thick straight frames and flat top, aerial mast behind it",
+     "Straight tapered low wings with clipped square tips, slats along the outer front edge, a cannon barrel standing out of each",
+     "Slim fuselage, long and round to the tail",
+     "Small fin with rounded top, tailplane set high on it and held by a slanting strut on each side",
+     "Narrow, forward-splayed undercarriage retracting outwards, fixed tail wheel"
+    ],
+    "colours": [
+     "cowling and rudder yellow #d3a42c",
+     "upper sides angular fields of dark green #4c5340 and grey-green #6f7264",
+     "sides and underside light blue #8fa5ab, sides stippled with grey-green spots",
+     "spinner black-green #30362e with one white third",
+     "propeller black-green #30362e",
+     "fresh grey-blue patch #7f9196 on the fin where the mark was painted out"
+    ],
+    "marks": [
+     "Ace of spades: black spade on a white diamond, 45 cm, on both sides of the yellow cowling",
+     "Straight black crosses with broad white edges on wings and fuselage",
+     "White 5 with thin black edge before the fuselage cross, white upright bar behind it (III. Gruppe)",
+     "Nothing on the fin"
+    ],
+    "weapons": [
+     "Two 7.92 mm MG 17 above the engine",
+     "Two 20 mm MG FF/M cannon in the wings"
+    ],
+    "condition": "Busy season: exhaust soot along the wing roots, paint chipped at the wing walk, oil streaks under the nose",
+    "crew": "one pilot: dark brown leather helmet with goggles, yellow life vest over grey-blue tunic",
+    "base": "Messerschmitt Bf 109 E"
+   }
+  },
+  "BM": {
+   "name": "Gotha Heavy Bomber",
+   "year": 1918,
+   "line": "In the night of 19 May 1918 the Gothas made their last great raid on London: three men in open cockpits, hours of cold and dark, bombs under the wings.",
+   "basis": "documented",
+   "known": "Gotha G.Va of Bombengeschwader 3, Ghent airfields, May 1918: all 25 of this type went to this wing, while the heavier G.Vb reached it only in June 1918. Documented: nose slightly shorter than on the G.V, engines free between the wings, pusher propellers, box tail with two rudders, tandem shock undercarriage on all machines of this wing, dark polygon night camouflage, straight crosses. Guessed: exact arrangement of the polygon colours; that the G.Va's small nose wheel was gone once the shock undercarriage was fitted. The reference picture shows a slightly older machine being loaded, with single tail and old outlined crosses.",
+   "sources": [
+    "Grosz, Gotha! (Windsock Datafile)",
+    "English Wikipedia, Gotha G.V (shock undercarriage, box tail)",
+    "Fredette, The First Battle of Britain 1917-1918",
+    "Sanke postcard 1061 (reference picture)"
+   ],
+   "machine": {
+    "type": "Gotha G.Va twin-engined night bomber",
+    "size_m": [
+     12.36,
+     23.7,
+     4.5
+    ],
+    "shape": [
+     "Sizes: length (figure of the G.V, the G.Va was a little shorter in the nose), span, height",
+     "Long plywood fuselage with square section, rounded open gunner's nest in the nose with a machine gun on a ring and a tall bomb-sight tube",
+     "Pilot's open cockpit just before the wings on the left side, wheel-type control visible",
+     "Third cockpit behind the wings with a gun on a post; a sloping tunnel through the fuselage floor lets it fire down and back",
+     "Two long, slightly swept-back wings, the upper one a little longer, three pairs of struts on each side, dense bracing wires, big ailerons",
+     "Two egg-shaped engine nacelles standing on struts half-way between the wings, upright six-cylinder engines with vertical exhaust stacks, radiators in front",
+     "Two pusher propellers behind the wings, each two-bladed, 3.1 m across; cut-outs in the rear edges of the wings give them room",
+     "Shock undercarriage (Stossfahrgestell): under each engine four wheels, two in front and two behind; none under the nose",
+     "Box tail: two horizontal surfaces one above the other, two fins and two rudders between them, tail skid",
+     "Bomb racks under the fuselage and inner wings: six 50 kg bombs, slim with curved tail vanes"
+    ],
+    "colours": [
+     "polygons 60 cm wide in dark blue-grey #36414f, violet-brown #4b3d45, dark green #3d4a3a and black-grey #2a2c30 on wings, fuselage and tail",
+     "nacelles and struts dark grey #45494b",
+     "propellers varnished walnut #6b4526",
+     "bombs grey #6a6d6c",
+     "tyres grey #7a7772"
+    ],
+    "marks": [
+     "Straight black crosses with thin dull white edges on the upper wing's top, the lower wing's underside, fuselage sides and both rudders"
+    ],
+    "weapons": [
+     "Two or three 7.92 mm Parabellum machine guns",
+     "Six 50 kg bombs, 300 kg in all, the usual load for London"
+    ],
+    "condition": "Night machine: oil and soot behind the engines, patched fabric, mud on the wheels",
+    "crew": "three men in fur-collared leather coats, helmets and goggles: observer-bomber in the nose, pilot, rear gunner",
+    "base": ""
+   }
+  }
+ }
+}

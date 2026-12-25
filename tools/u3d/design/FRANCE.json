@@ -1,0 +1,1908 @@
+{
+ "civ": "FRANCE",
+ "style": {
+  "colours": [
+   "king's blue (bleu de roi) #2b4a8b",
+   "madder red (garance) #a3312a",
+   "scarlet (écarlate) #b02c28",
+   "grey-white uniform wool (gris-blanc) #cbc4b2",
+   "imperial blue of 1805-1815 #262d4a",
+   "aurore, the orange-yellow of the Guard cavalry #d98a3d",
+   "olive green of Gribeauval gun carriages #5c5f35",
+   "horizon blue of 1915 #8c9cab",
+   "French khaki of 1935-1940 #7f6f48",
+   "navy blue of the Marine nationale #1f2a44",
+   "fleur-de-lis gold #c9a24a"
+  ],
+  "emblems": [
+   "three gold fleurs-de-lis on blue, royal crown (to 1792)",
+   "white cross on blue or red (ships and regiments, 16th-17th c.); white sash as French field sign",
+   "radiant sun of Louis XIV with the motto NEC PLVRIBVS IMPAR",
+   "plain white ensign of the royal navy (1661-1790)",
+   "tricolour: blue at the staff; on aircraft rudders blue in front, red at the trailing edge; roundel with blue centre, white, red rim",
+   "crowned N and eagle (Empire), flaming grenade (grenadiers, artillery, Legion), hunting horn (voltigeurs, chasseurs), anchor (colonial troops, navy)",
+   "white stork of squadron SPA 3",
+   "Cross of Lorraine (Free French, FFI)",
+   "knight's closed helmet on two crossed cannon barrels (tank troops, 1940)"
+  ],
+  "faces": "French from Normandy to Provence and Corsica: skin #dcae90 (north, indoor trades) to #c08a63 (south, sailors, long campaigns); hair mostly brown #4a3323 to black #231d1a, some dark blond #8a6a44. 1640s: hair to the collar, moustache and small chin tuft (royale). 1660s-1690s: long own hair, thin moustache or none. 1780-1792: clean-shaven, queue. Empire: elite troops with moustache, side-whiskers, queue and gold earrings in the Old Guard. 1870s: waxed moustache and imperial. 1914-1918: moustache and stubble. 1940-1980: mostly clean-shaven, cropped neck. The French army of 1940-1942 was also West African (skin #3b281e to #5a3c2b) and, in the Legion, Spanish, German, Polish and more.",
+  "ground": {
+   "default": "grass",
+   "SC": "river",
+   "MM": "dry",
+   "PS": "grass",
+   "BO": "mud",
+   "CA": "sea",
+   "FR": "sea",
+   "PR": "sea",
+   "M1": "stone",
+   "CV": "dry",
+   "CU": "mud",
+   "FC": "grass",
+   "RA": "river",
+   "IR": "sea",
+   "M2": "stone",
+   "IN": "mud",
+   "AT": "grass",
+   "TK": "stone",
+   "AR": "dry",
+   "BB": "sea",
+   "SU": "sea",
+   "BI": "air",
+   "M3": "grass",
+   "MG": "sand",
+   "SO": "red",
+   "HE": "air",
+   "DD": "sea",
+   "CR": "sea",
+   "FI": "air",
+   "BM": "air"
+  },
+  "patterns": "Fleur-de-lis strewn on blue; flame rays between the arms of the musketeers' cross; trophies, scrolls and acanthus in cast bronze; gold or worsted galloon along edges; lettering in Roman capitals with V for U until about 1700, later plain sans-serif white capitals on tanks, aircraft and ships.",
+  "avoid": "No tricolour before 1789 (on ships before 1790-94 the ensign is plain white); no feathered film musketeers with a small tabard and bare chest: the casaque is a cloak of four panels; no striped 'Hudson's Bay' coat and no arrow-patterned sash in the 1690s; no horizon blue and no Adrian helmet in 1914; no regime or party badges of 1940-44 and no yellow-red Vichy stripes on aircraft; no skull flags or eye-patches for corsairs, who sailed under the national flag with a letter of marque; no jack at the bow of a warship under way (it is flown only at anchor); no colonial caricature: African soldiers are shown as the equal comrades and skilled gunners they were."
+ },
+ "units": {
+  "SC": {
+   "name": "Coureur des Bois",
+   "year": 1696,
+   "line": "He slipped away without the king's licence, paddled for months to the beaver country and wintered with his Native partners: half trader, half outlaw.",
+   "basis": "documented",
+   "known": "Known: the engraving of a Canadian on snowshoes with gun and pipe in Bacqueville de La Potherie (printed 1722, shows about 1690-1700), Lahontan's letters (1703), Montreal trade invoices and estate lists (capots, mitasses, brayets, tuques, Tulle guns). In 1696 Louis XIV closed the western trade, so every such man was outside the law. Guessed: the choice of colours for this one man. The picture (Hider, about 1900-1930) is romantic; its fringed buckskin and tall boots are not of 1696.",
+   "sources": [
+    "Bacqueville de La Potherie, Histoire de l'Amérique septentrionale, 1722 (plate)",
+    "Baron de Lahontan, Nouveaux voyages, 1703",
+    "Bouchard, Les armes à feu en Nouvelle-France (Tulle contracts of 1695-96)",
+    "Back, 'The Canadian Capot', Museum of the Fur Trade Quarterly"
+   ],
+   "figures": [
+    {
+     "role": "fur trader and canoe man",
+     "people": "French Canadian, born near Trois-Rivières",
+     "sex": "m",
+     "age": 27,
+     "build": "wiry",
+     "skin": "#bf8a63",
+     "face": "burnt by sun and smoke, pale squint lines at the eyes, thin scar through the left eyebrow, cracked lips",
+     "hair": "dark brown #3a281c, to the shoulders, tied at the nape with an eel-skin strip",
+     "beard": "three days of stubble (Canadians shaved; their Native partners disliked beards)",
+     "head": "Knitted wool tuque, madder red #a0342a, 38 cm long, lower edge rolled up 6 cm, the tip hanging to the left; felted and faded to pale brick #b25a48 on top",
+     "upper": [
+      "Coarse linen shirt #d3c8ae hanging to mid-thigh outside everything, square-cut sleeves gathered in a narrow wristband, neck slit open",
+      "Capot of thick fulled blue wool #3d5070, knee-long, wrapped right over left without a row of buttons: one pewter button at the throat, pointed hood lying on the back, 12 cm turned-back cuffs showing the pale grey inside #a9a293; hem singed by camp fires",
+      "Plain woven wool sash, madder red #8f3029 with two thin white stripes, 12 cm wide, twice round the waist, knotted at the right with fringed ends to the knee"
+     ],
+     "lower": [
+      "Breechclout (brayet): strip of dark red stroud #6f2a25 passed between the legs and over a thong, flaps 30 cm long front and back",
+      "Mitasses: tube leggings of dark green wool #3f4a35 from ankle to mid-thigh, tied to the waist thong, 4 cm outer flap with the white selvedge #d8cfb8; the upper thigh stays bare and tanned",
+      "Woven garters below the knee, red #8f3029 and white #d8cfb8, ends hanging 10 cm"
+     ],
+     "feet": "Soft moose-hide moccasins, smoked brown #8a6238, puckered round toe, ankle flaps wrapped and tied; strips of blanket #cfc6b0 as socks",
+     "gear": [
+      "Cow-horn powder horn, 28 cm, on a narrow strap at the right hip",
+      "Deerskin shot pouch with one band of red, white and black porcupine quillwork, made by an Algonquin partner",
+      "Neck knife: 12 cm blade in a rawhide sheath on the breast",
+      "French trade axe with round eye and 15 cm flared blade pushed under the sash at the back",
+      "Pack of a dozen folded beaver pelts #5a3a24 on the back, carried by a leather tumpline across the chest while he stands"
+     ],
+     "weapon": "Flintlock hunting gun (fusil de chasse) of Tulle: barrel 119 cm, octagonal then round, 28-bore (14.5 mm), overall 157 cm; walnut stock #5b3b24 with a drooping 'cow's foot' butt, iron fittings, no bayonet",
+     "other": [
+      "Canoe paddle of maple, 1.55 m, narrow 13 cm blade with a painted red band, pushed blade up under the tumpline beside the pelts, so that both hands are free for the gun"
+     ],
+     "fights": "Kneels behind cover, one careful aimed shot, reloads from the horn, then axe",
+     "moves": "hunter",
+     "condition": "Third month away from the Saint Lawrence: capot patched at the elbow with red cloth, grease on the thighs, black spruce gum under the nails"
+    }
+   ],
+   "with": "Bow end of a birchbark canoe drawn up beside him: Algonquin type, bark brown side out #a97c4e, white cedar gunwales lashed with spruce root, seams blackened with gum #2a211a; if space is short only the paddle and the fur pack"
+  },
+  "MM": {
+   "name": "Musketeer of the Guard",
+   "year": 1667,
+   "line": "The Grey Musketeers, young nobles in the king's blue cloak: under d'Artagnan they guarded Louis XIV and stormed the outworks of Lille in 1667.",
+   "basis": "documented",
+   "known": "Known: blue wool casaque lined red, on each panel a white velvet cross with fleur-de-lis ends edged in gold and silver; from 1663 the first company has red flames in three rays between the arms (the second: yellow, five rays). A red uniform came only in 1673 and the sleeveless soubreveste in 1688, so in 1667 they still wear their own clothes under the casaque; those clothes, the hat and the light musket without rest are guessed from paintings of the 1660s and from the plate for 1663 by Marbot and Noirmont (proposed here as the picture). The present picture shows re-enactors of the 1620s, not the king's musketeers.",
+   "sources": [
+    "Musée de l'Armée, exhibition 'Mousquetaires !' (2014), quoted by Guichet du Savoir, Lyon, 2018",
+    "Père Daniel, Histoire de la milice françoise, 1721",
+    "Van der Meulen's paintings of the campaign of 1667",
+    "Marbot and Dunoyer de Noirmont, Costumes militaires français, plate 'Mousquetaires 1663', Musée de l'Armée"
+   ],
+   "picture": {
+    "file": "File:1663-Louis-XIV -Maison-Du-Roi -Mousquetaires.jpg on Wikimedia Commons",
+    "licence": "Public domain (PD-Art)",
+    "author": "Gustave David after J.-E. Dunoyer de Noirmont, 1830-1860, Musée de l'Armée",
+    "why": "Shows exactly this casaque with cross and flame rays, front and back, first and second company; the present picture shows re-enactors of another army"
+   },
+   "figures": [
+    {
+     "role": "musketeer of the first company (mousquetaires gris, named after their grey horses)",
+     "people": "French, a younger son from Gascony",
+     "sex": "m",
+     "age": 23,
+     "build": "lean",
+     "skin": "#cf9c78",
+     "face": "long straight nose, dark brows, confident look, healed cut on the left cheekbone",
+     "hair": "own hair, dark brown #3b281d, loose curls to the shoulder blades",
+     "beard": "thin line of moustache",
+     "head": "Black felt hat #2a2522, low crown, 12 cm brim turned up in front and at the sides, edge of silver galloon #b9b6aa; short scarlet plumes #a8332c laid all along the brim and one full white ostrich plume #ebe5d6 over the crown, tip hanging behind",
+     "upper": [
+      "Shirt of fine linen #e8e1d0, wide sleeves with small lace frill at the wrist; falling collar (rabat) of linen with needle lace, 14 cm deep, tied with two tasselled cords",
+      "Buff coat #c7a369 of thick oiled ox-hide with buff sleeves, hooks in front under a silver galloon, skirts to mid-thigh",
+      "Casaque of king's blue wool #2b4a8b, lined scarlet #a92f2b, reaching the knee: one front and one back panel and two loose shoulder capes to the elbow, all edges with 2 cm silver galloon #cfcdc2. On front, back and each cape a white velvet cross #ece8dd, 32 cm high on the body and 20 cm on the capes, arms ending in fleurs-de-lis, outlined in gold cord; between the arms scarlet flames #b32d2a of three rays each. The capes are thrown back over the shoulders so that the red lining shows"
+     ],
+     "lower": [
+      "Full knee breeches of grey-brown wool #6c5f50, a bunch of scarlet ribbon loops at each outer knee"
+     ],
+     "feet": "Black waxed riding boots #1f1a17, stiff leg, wide bucket tops turned down below the knee over white linen boot hose with a lace edge, square toes, stacked heels; iron spurs on broad butterfly leathers",
+     "gear": [
+      "Bandolier of buff leather #b9935a edged with silver braid from the left shoulder, twelve wooden charges covered in black leather, ball bag and small priming flask at the right hip",
+      "Sword baldric 10 cm wide, buff with embroidered silver scrolls, from the right shoulder, under the casaque; only the hilt looks out at the left hip",
+      "Buff gauntlets #c9ab78 tucked in the belt"
+     ],
+     "weapon": "Light French matchlock musket: barrel 113 cm, overall 150 cm, about 17 mm, slim walnut stock #5a3822 with fishtail butt, no fork rest; smouldering match in the left hand",
+     "other": [
+      "Sword of about 1660: straight 90 cm blade, pierced double-shell guard, wire grip, black scabbard at the left hip"
+     ],
+     "fights": "Blows on the match, fires standing, then draws the sword and storms",
+     "moves": "musket",
+     "condition": "First week of a summer siege: brushed and proud, chalk dust on the boots, powder smudge on the right cheek"
+    }
+   ]
+  },
+  "PS": {
+   "name": "Picardy Pikeman",
+   "year": 1643,
+   "line": "The oldest regiment of France and proud of it: at Rocroi in 1643 the pikes and muskets of Picardy helped to break the legend of the Spanish tercios.",
+   "basis": "documented",
+   "known": "Known: Régiment de Picardie in the first line at Rocroi (19 May 1643); white sash as French sign; its company colours red with a white cross; French pikes of 14 to 18 feet; armour of pikemen in museums and in de Gheyn's and Lostelneau's drill books. Guessed: coat colours, because there was no uniform yet; contracts of the 1640s name grey, brown and red cloth. The picture shows Dutch re-enactors; armour is right, the green flag is not French.",
+   "sources": [
+    "Lostelneau, Le Mareschal de Bataille, 1647",
+    "Callot, Les Misères et les malheurs de la guerre, 1633",
+    "Musée de l'Armée, corselets of about 1620-1640",
+    "Susane, Histoire de l'infanterie française"
+   ],
+   "figures": [
+    {
+     "role": "pikeman",
+     "people": "French, from Picardy",
+     "sex": "m",
+     "age": 35,
+     "build": "strong",
+     "skin": "#cd9a77",
+     "face": "square jaw, broken nose, grey eyes, front tooth missing",
+     "hair": "dark blond #7a5b3a, to the collar",
+     "beard": "full moustache brushed up, chin tuft (royale)",
+     "head": "Pikeman's pot of forged iron #84878a: low comb, 4 cm brim dipping to a point in front and behind, row of brass rosettes, cheek plates tied under the chin with red tape; short white cock feathers in the rear plume holder",
+     "upper": [
+      "Linen shirt with plain falling band #e2dac6, 9 cm deep, lying over the gorget",
+      "Doublet of madder red wool #93372c, only sleeves and collar visible, 12 small pewter buttons on each forearm",
+      "Corselet: iron gorget, breastplate with a middle ridge and rolled edges, backplate, two broad tassets of six riveted lames to mid-thigh; polished iron #85888b with brown stains at the edges #6d5a48, brass rivets, buff shoulder straps",
+      "White taffeta sash #ece7da, 35 cm wide, from the right shoulder to a big bow on the left hip, fringed ends to the knee"
+     ],
+     "lower": [
+      "Full breeches of grey wool #78736a, gathered below the knee under red ribbon garters #9b332b"
+     ],
+     "feet": "Thick knitted stockings #b5a88a, straight-last brown leather shoes with latchets, low heels",
+     "gear": [
+      "Ox-hide waist belt with iron buckle and sword hanger",
+      "Buff gauntlet on the left hand",
+      "Linen bread bag #b9aa88 on a cord at the back"
+     ],
+     "weapon": "Pike 5.0 m long: tapered ash shaft #b08d5a, 38 mm thick, leaf-shaped steel head of 14 cm with two 60 cm iron straps, iron butt cap (may be cut to 4.2 m if the game frame demands it)",
+     "other": [
+      "Plain straight sword, 85 cm blade, iron shell guard, brown scabbard, left hip",
+      "If the squad carries a colour: square taffeta flag of 2.2 m, red #a32c29 with an upright white cross #ece7da 25 cm wide, on a 3 m staff"
+     ],
+     "fights": "Levels the pike at shoulder height with braced rear foot, short hard thrusts",
+     "moves": "pike",
+     "condition": "Spring campaign: grass stains, rust bloom on the tassets, sash greyed at the folds"
+    },
+    {
+     "role": "musketeer",
+     "people": "French, from Picardy",
+     "sex": "m",
+     "age": 24,
+     "build": "lean",
+     "skin": "#d2a07e",
+     "face": "narrow, sooty round the eyes, burn mark on the chin from the match",
+     "hair": "brown #4a3323, uncombed, to the jaw",
+     "beard": "first moustache",
+     "head": "Wide hat of brown-black felt #3b332c, 12 cm brim drooping at the back and pinned up in front, white ribbon band, small white cock feather",
+     "upper": [
+      "Linen shirt with small collar #d8cfb8",
+      "Loose hip-long coat (casaque) of blue-grey wool #5d6d7d, open false sleeves hanging behind the arms, 14 pewter buttons, white lining",
+      "White sash #ece7da tied round the waist, not across the body"
+     ],
+     "lower": [
+      "Breeches of brown-red wool #7d3d2e, open at the knee"
+     ],
+     "feet": "Grey knitted stockings #8d877a rolled down to the calf, worn brown leather shoes tied with cord",
+     "gear": [
+      "Bandolier of brown leather with twelve wooden charges painted red #8c3a2e, bullet bag, priming flask",
+      "Two metres of spare match coiled at the belt"
+     ],
+     "weapon": "Heavy matchlock musket: barrel 120 cm, overall 158 cm, about 19 mm, club butt, stock of beech #7a5534; forked rest of 1.3 m with iron head looped to the left wrist",
+     "other": [
+      "Short plain sword at the left hip"
+     ],
+     "fights": "Sets the rest, fires over it, steps back behind the pikes to reload, clubs with the butt",
+     "moves": "musket",
+     "condition": "Unwashed, powder-black right hand, coat torn at the pocket"
+    }
+   ]
+  },
+  "BO": {
+   "name": "Keller Siege Gun",
+   "year": 1693,
+   "line": "Cast at Douai by the Keller brothers and signed like a sculpture. Near the muzzle stood the Sun King's grim motto: 'the last argument of kings'.",
+   "basis": "documented",
+   "known": "Known: the Keller guns kept at the Invalides: 'Le Protecteur', 24-pounder, 1683, 151 mm, about 2,270 kg, animal-shaped handles; 'Le Solide', a 12-pounder of 1688, with name and VLTIMA RATIO REGVM near the muzzle, arms of the Grand Master on the chase, arms of France under a sun with NEC PLVRIBVS IMPAR. Carriage and all sizes follow the scaled drawing in the picture. ATTENTION: ochre wood, blue iron and green barrel in that drawing are the engineers' colour code, not paint; French carriages of the time were, as far as known, painted red with black iron. Guessed: the exact order of the ornaments on this one gun. The gunners' grey coats lined and cuffed blue over red are known from lists of Royal-Artillerie in the 1690s.",
+   "sources": [
+    "Musée de l'Armée, 'Cannons, emblems and mottos' (Google Arts & Culture)",
+    "Surirey de Saint-Remy, Mémoires d'artillerie, 1697",
+    "Scaled drawing 'Canon classique français' (the reference picture)",
+    "Musée de l'Armée, object sheet 'Le canon classique français' (proportions and order of the ornaments)"
+   ],
+   "machine": {
+    "type": "24-pounder bronze siege gun (canon de 24) cast by Jean-Jacques Keller at Douai, 1683, on a wooden two-cheek siege carriage",
+    "size_m": [
+     5.3,
+     2.1,
+     1.6
+    ],
+    "shape": [
+     "Barrel 3.20 m from muzzle to button, bore 151 mm, about 2,270 kg, in three steps that get thicker to the breech (from the breech: 2/7, 1/7 and 4/7 of the length), each step with a band of mouldings; muzzle flared like a trumpet with an acanthus ring",
+     "30 cm behind the muzzle two raised scrolls: the gun's name LE PROTECTEVR and below it VLTIMA RATIO REGVM",
+     "On the chase, just before the trunnions, the arms of the Grand Master of the Artillery (in 1683 the Duke of Lude: a shield with a cross with scalloped edges) on two crossed cannon",
+     "Two lifting handles above the trunnions, cast as arched scaly sea-beasts with open jaws and curled tails (dolphins, on this gun almost dragons)",
+     "On the breech half the crowned shield with three fleurs-de-lis between laurel branches, above it a sun face with rays and the ribbon NEC PLVRIBVS IMPAR; free surfaces strewn with small fleurs-de-lis",
+     "Base ring with the signature KELLERI TIGVRO on one side of the touch-hole and DOVAY 1683 on the other; touch-hole in a small raised shell; round button on a leaf-covered cascabel",
+     "Carriage of two elm cheeks 14 cm thick and 3.9 m long, bent slightly downward, joined by four cross-pieces, open between them; wedge (quoin) under the breech",
+     "Iron straps across the cheeks with ends forged as fleurs-de-lis, long bolts, hinged caps over the trunnions, ring and pintle hole in the last cross-piece for the limber",
+     "Two dished wheels of 1.57 m with twelve spokes and six felloes, iron strakes in separate pieces with rose-headed nails, long turned hubs with iron hoops, linch-pins",
+     "Around it: plank platform, two wicker gabions 1 m high filled with earth, pyramid of iron balls, water bucket, copper powder ladle on a pole"
+    ],
+    "colours": [
+     "bronze, golden brown #8b6b39 with green in the hollows #6d7a55 and rubbed bright edges #b58c49",
+     "carriage and wheels dull red ochre oil paint #8c3c2b, worn to wood #9a7c54 at the grips",
+     "ironwork black #252220 with rust #6a4129",
+     "gabions #8d774d, wet clay #7b6247"
+    ],
+    "marks": [
+     "all marks are cast in relief: name, royal arms, sun, founder's signature"
+    ],
+    "weapons": [
+     "iron ball of 24 French pounds (11.7 kg), breaching fire at 100 to 300 m, about 100 shots a day"
+    ],
+    "condition": "Second week of the siege of Charleroi: mud up to the hubs, soot fan at muzzle and vent, one cheek splintered by a ball",
+    "crew": "gun captain and one helper",
+    "base": ""
+   },
+   "figures": [
+    {
+     "role": "gun captain (canonnier) of the Régiment Royal-Artillerie",
+     "people": "French",
+     "sex": "m",
+     "age": 42,
+     "build": "strong",
+     "skin": "#c89270",
+     "face": "heavy brows, blue powder grains under the skin of the right cheek, deep frown lines",
+     "hair": "own hair, black going grey #4a4440, tied loosely back",
+     "beard": "short moustache",
+     "head": "Black felt hat #26221f, 11 cm brim turned up on two sides, edge bound in yellow worsted #c39a3e, white ribbon knot on the left",
+     "upper": [
+      "Linen shirt and long white cravat #e2dbca twisted and stuck through a buttonhole (the new Steinkerque fashion)",
+      "Justaucorps of grey-white wool #cbc4b2, no collar, waisted, flared to the knee, one row of 24 flat brass buttons with only the middle ones closed, horizontal pocket flaps, huge cuffs turned back to the elbow in king's blue #33508a with four buttons; blue lining shows at the hooked-back skirts",
+      "Long waistcoat of madder red #9c332c, a hand shorter than the coat, 20 small brass buttons"
+     ],
+     "lower": [
+      "Madder red breeches #9c332c to the knee"
+     ],
+     "feet": "Red wool stockings #a23b32 rolled over the knee with black leather garters, black square-toed shoes with high tongue and small brass buckle",
+     "gear": [
+      "Buff waist belt with brass buckle",
+      "Curved brass-bound priming horn on a red cord",
+      "Leather pouch with iron priming wires"
+     ],
+     "weapon": "Linstock: ash staff #b59a6c of 1.2 m, forked black iron head #2a2725 with two glowing ends of match #c9582a, iron spike below",
+     "other": [
+      "Short straight sword with brass hilt at the left hip"
+     ],
+     "fights": "Sights along the barrel, steps aside, touches the vent at arm's length",
+     "moves": "gun_crew",
+     "condition": "Clay to the knees, right cuff scorched"
+    },
+    {
+     "role": "helper with rammer",
+     "people": "French, infantryman on battery duty",
+     "sex": "m",
+     "age": 26,
+     "build": "strong",
+     "skin": "#d0a07f",
+     "face": "round, sweating, blinking from the smoke",
+     "hair": "chestnut #6a4429, tied up",
+     "beard": "clean-shaven, two days of stubble",
+     "head": "Blue-and-white checked kerchief #7f8fa6 knotted at the back; hat left on the gabion",
+     "upper": [
+      "Coarse shirt #d0c5a9, sleeves rolled above the elbow, open at the neck",
+      "Sleeveless red wool waistcoat #9c332c, unbuttoned"
+     ],
+     "lower": [
+      "Undyed grey-white breeches #bdb5a0, clay-stained"
+     ],
+     "feet": "Grey stockings #9a9384 slipped to the ankle, black shoes tied with string",
+     "gear": [
+      "Canvas apron #a89873 with a pocket for wads"
+     ],
+     "weapon": "Rammer and sponge on one 3.4 m ash pole: wooden head of 14 cm at one end, wet sheepskin #b8ad92 at the other (shorten to 2.8 m if needed)",
+     "other": [
+      "Oak handspike of 1.8 m leaning on the wheel"
+     ],
+     "fights": "Sponges, rams, heaves the trail round with the handspike",
+     "moves": "gun_crew",
+     "condition": "Shirt wet through, forearms black"
+    }
+   ]
+  },
+  "CA": {
+   "name": "La Dauphine",
+   "year": 1524,
+   "line": "In this royal ship from Normandy Verrazzano looked for a way to China in 1524 and became the first European known to sail into the bay of New York.",
+   "basis": "extrapolated",
+   "known": "Known: ship of the French crown, built at Le Havre about 1518-19, 100 tons, 50 men, provisions for eight months, 'arms and munitions of war' (Verrazzano's letter to Francis I). No plan or picture of her exists. Guessed after Norman ships on the Dieppe sea charts and after other small carracks of 1500-1530: hull, rig, sizes and paint; the dolphin head follows from her name (the Dauphin, born 1518), the salamander from Francis I. Better picture than the Santa María: the old model of the Dauphine herself in New York; its blue strake, shields and painted mainsail are the model maker's idea and are used here with care.",
+   "sources": [
+    "Verrazzano's letter to Francis I, 8 July 1524 (Morgan Library, Cèllere Codex)",
+    "Ships on the Dieppe charts (Vallard Atlas, 1547)",
+    "Model in the Museum of the City of New York",
+    "Musée maritime de Rouen, project of a reconstruction"
+   ],
+   "picture": {
+    "file": "File:Carrack model La Dauphine sailed by Verrazzano 1524 Museum of NYC.jpg on Wikimedia Commons",
+    "licence": "Public domain (according to Commons)",
+    "author": "Museum of the City of New York, postcard of 1933",
+    "why": "Shows a model of the Dauphine herself instead of Columbus's Santa María"
+   },
+   "machine": {
+    "type": "Three-masted Norman nef (small carrack) of 100 tonneaux",
+    "size_m": [
+     25.0,
+     7.3,
+     3.0
+    ],
+    "shape": [
+     "Round full bow; short beak ending in a carved gilded dolphin's head with a blue crest and a small open crown",
+     "One-storey triangular forecastle jutting 2 m over the stem, its sides pierced with small arches and shot holes",
+     "Low open waist; along the rail a row of twelve wooden shields a side, alternately blue with three gold fleurs-de-lis and white with a crowned F",
+     "Carvel oak hull with strong sheer, three thick dark wales, upright skids, five deadeyes a side on narrow channels for the main shrouds",
+     "Half deck from the mainmast aft, above it a short poop cabin with an arched door, tiller below; stern lantern",
+     "Flat stern with a painted panel: Francis I's crowned salamander in gold flames on blue; big outboard rudder on iron pintles",
+     "Mainmast 24 m high with one huge square course (two laced-on bonnets) and a small topsail above the round basket top; foremast 15 m with one square sail; mizzen with a lateen sail; bowsprit with a small spritsail",
+     "On deck: boat of 5.5 m in the waist, windlass under the forecastle, two anchors with wooden stocks on the bows, brick hearth, water casks"
+    ],
+    "colours": [
+     "oak planking under pine tar #5b3e27, wales black #2a211b",
+     "castles and upper strake king's blue #2f4d86 with ochre-gold mouldings #c69d45",
+     "inside of the rails red ochre #8b3a2a",
+     "bottom white-grey tallow and lime #d6cfba with green weed at the waterline",
+     "flax sails #d5c9ad, salt-stained",
+     "deck pine #a98c61"
+    ],
+    "marks": [
+     "main top: square banner, blue with three gold fleurs-de-lis, 1.8 m",
+     "fore and mizzen: long swallow-tailed streamers, blue with a white cross at the staff",
+     "mainsail: painted shield of France, 3 m high, colours faded (after the New York model, guess)",
+     "no tricolour"
+    ],
+    "weapons": [
+     "six wrought-iron swivel breech-loaders (berches) on the castles",
+     "four small bronze falcons in the waist",
+     "crossbows, pikes and a few arquebuses in the tops"
+    ],
+    "condition": "Fifty days on the Atlantic: paint bleached and scraped, patched mainsail, rust tears below the anchors",
+    "crew": "ten to twelve men: Norman sailors in red and brown knitted caps, short tarred jackets and loose canvas breeches; the pilot in a dark cloak with a cross-staff on the poop; one man pointing from the main top",
+    "base": "small carrack of about 1500 (same hull family as the Santa María)"
+   }
+  },
+  "FR": {
+   "name": "Hermione",
+   "year": 1780,
+   "line": "The 'frigate of liberty' took Lafayette to Boston in 1780 with news that a French army would follow. A full-size replica has sailed again since 2014.",
+   "basis": "documented",
+   "known": "Known: plans of her sister Concorde, log book, Rochefort dockyard papers; coppered in December 1779; the replica built at Rochefort 1997-2014 (the picture). Guessed: the exact paint of 1780; the blue and ochre scheme and the lion follow the replica. The replica flies today's tricolour; in 1780 the ensign was plain white.",
+   "sources": [
+    "Association Hermione-La Fayette, Rochefort",
+    "Boudriot, La frégate: marine de France 1650-1850",
+    "Wikipedia, French frigate Hermione (1779): sizes, guns, coppering"
+   ],
+   "machine": {
+    "type": "12-pounder frigate of the Concorde class, Rochefort 1779, ship-rigged",
+    "size_m": [
+     44.2,
+     11.24,
+     5.78
+    ],
+    "shape": [
+     "Long bowsprit with jib-boom, spritsail yard and three headsails",
+     "Figurehead: springing crowned lion, all yellow, front paws on an oval shield with three fleurs-de-lis; two curved head rails with small carved leaves",
+     "Low, long, nearly level hull; one covered gun deck with 13 square ports a side, lids hinged up, red inside",
+     "Above it forecastle and quarterdeck joined by narrow gangways along the open waist, where the longboat stands on spare spars; quarterdeck rail with six small gunports",
+     "Three tall masts in three parts with black tops; courses, topsails, topgallants; mizzen with gaff sail; staysails between; main truck 47 m above the water",
+     "Eight pairs of shrouds with ratlines on fore and main, wide channels, black deadeyes",
+     "Rolled hammocks in nettings on the rails; belfry with ironwork behind the foremast; double steering wheel; two capstans",
+     "Quarter galleries with three small windows; stern with six tall windows under a carved arch: crowned arms of France between flags, anchors and two sea nymphs, yellow on blue; one large copper lantern",
+     "Two bower anchors with wooden stocks hanging from catheads on each bow"
+    ],
+    "colours": [
+     "lower side from waterline to gun deck dark blue #28345c",
+     "gun band yellow ochre #cfa65a between two thin black wales #23201f",
+     "quarterdeck strake and stern king's blue #2d4588 with carvings yellow #d9b04a",
+     "copper bottom red-brown #95583b turning green #5f7d6b at the waterline",
+     "inside bulwarks and port lids red ochre #8f3b2c",
+     "masts oiled pine #b98550, yards black",
+     "flax sails #d8ceb4"
+    ],
+    "marks": [
+     "plain white ensign, 4.5 by 6.7 m, on the stern staff, long white pennant at the main truck; no jack while the jibs are set",
+     "name L'HERMIONE in yellow letters on a blue board under the stern windows"
+    ],
+    "weapons": [
+     "26 long 12-pounders on the gun deck",
+     "6 long 6-pounders on quarterdeck and forecastle",
+     "swivel guns and musketoons on the rails"
+    ],
+    "condition": "A month at sea: clean and taut, salt bloom on the blue, one new pale main yard (the old one broke in the gale of 13 March 1780)",
+    "crew": "about twenty in view: sailors in short brown and blue jackets, striped trousers, red caps; two officers in dark blue coats with scarlet waistcoats and gold lace; on the quarterdeck a young general in a blue American coat with buff facings",
+    "base": "French 12-pounder frigate of 1770-1790"
+   }
+  },
+  "PR": {
+   "name": "Corsair of Saint-Malo",
+   "year": 1800,
+   "line": "On 7 October 1800 Robert Surcouf of Saint-Malo laid the low corvette Confiance alongside the much bigger Indiaman Kent and took her by boarding.",
+   "basis": "documented",
+   "known": "Known: the shipyard drawings made by the Royal Navy after her capture (Royal Museums Greenwich J6068 decks, J6069 profile and lines, both on Commons), her sizes and guns, and the paintings by Garneray, who by his own account had sailed with Surcouf: black hull, broad yellow band, black port lids. Built at Bordeaux in 1797; the Saint-Malo part is her captain and officers. Guessed: carved details of the stern and the places of the boarding gear.",
+   "sources": [
+    "CONFIANCE FL.1805 (FRENCH), RMG J6068 and J6069, Wikimedia Commons (British plans made after her capture, dated 1807)",
+    "Garneray, Prise du Kent, versions of 1836 and 1852",
+    "Wikipedia, Confiance (1797 ship): 35.86 x 9.53 x 4.3 m, 491 tons burthen, pierced for 24 guns, armament of May 1800"
+   ],
+   "picture": {
+    "file": "File:Ambroise-Louis Garneray - The Taking of the 'Kent' by Robert Surcouf in the Gulf of Bengal.jpg on Wikimedia Commons",
+    "licence": "Public domain (Public Domain Mark 1.0; painter died 1857)",
+    "author": "Ambroise-Louis Garneray, 1852, oil on canvas, 132 x 162 cm, Musée d'Histoire de la Ville et du Pays malouin, Saint-Malo (D.1975.2.1)",
+    "why": "The low black-and-yellow corsair boarding the high Indiaman, painted by a man who had sailed with Surcouf. Builders should also use the plan File:CONFIANCE FL.1805 (FRENCH) RMG J6069.jpg (profile) and J6068 (decks), public domain"
+   },
+   "machine": {
+    "type": "Three-masted, flush-decked privateer corvette La Confiance",
+    "size_m": [
+     35.86,
+     9.53,
+     4.3
+    ],
+    "shape": [
+     "Very sharp, raking bow with a long light beak: two thin head rails, cutwater ending in a carved scroll with leaves, no figure; low bowsprit with a long jib-boom, together 20 m",
+     "One continuous deck from stem to stern without forecastle or poop, softly curved sheer, solid bulwark only 1.2 m high",
+     "Twelve square gunports a side, evenly spaced, lids hinged at the top",
+     "V-shaped hull, narrow below, steep floors; keel deeper aft; hull widest just before the mainmast",
+     "Three masts raked slightly aft, very lofty for the hull: courses, topsails, topgallants, royals; big gaff sail on the mizzen, three jibs; main truck 36 m above the water; shrouds to narrow channels with deadeyes at port level",
+     "Raked flat stern with two square stern ports and small windows, shallow false quarter galleries with louvres, rudder hung outside, small stern boat on davits",
+     "On deck from aft: tiller, companion hatch, oval skylight, capstan, main hatch under the longboat and spars, galley chimney, belfry before the foremast",
+     "Boarding gear: iron grapnels on chains swinging from the lower yardarms, a spare topmast laid over the rail as a bridge, racks of pikes round the masts, baskets of grenades in the tops, nets triced up on the free side"
+    ],
+    "colours": [
+     "hull black #24211e",
+     "gun band yellow ochre #c9a04c, 90 cm high, black port lids making a chequer",
+     "thin ochre line under the rail",
+     "copper bottom #8a5b40 with green streaks #64806f",
+     "inside bulwarks red ochre #8a3a2b",
+     "deck and spare spars pine #b4986a",
+     "lower masts pale varnish #c6a470, tops and yards black",
+     "flax sails warm tan #c9b58c, two of them patched"
+    ],
+    "marks": [
+     "tricolour ensign at the gaff, 3 by 4.5 m, blue at the staff, torn by shot",
+     "long tricolour pennant at the main truck",
+     "white letters LA CONFIANCE across the stern"
+    ],
+    "weapons": [
+     "six long 8-pounders",
+     "sixteen long 6-pounders",
+     "two 36-pounder brass obusiers (carronade-like)",
+     "four swivel guns on the rail"
+    ],
+    "condition": "Six months in the Indian Ocean: paint dull and scraped at the channels, weed on the copper, fresh shot scars in the bulwark, a drift of gun smoke",
+    "crew": "thirty to forty figures crowding the rail and the fore shrouds ready to jump: Bretons, Provençals and Creole sharpshooters of Réunion; bare feet, red caps and knotted headscarves, striped trousers, short blue jackets, boarding axes, pikes, pistols; an officer in a dark blue tail coat and round hat pointing forward with a sabre",
+    "base": ""
+   }
+  },
+  "M1": {
+   "name": "Milice Bourgeoise",
+   "year": 1648,
+   "line": "27 August 1648: within two hours Paris raised 1,200 barricades, and shopkeepers came out with halberds and helmets their grandfathers had worn.",
+   "basis": "texts",
+   "known": "Known from Cardinal de Retz's memoirs of the day of the barricades: over 1,200 barricades of chains, casks and paving stones, a lance 'from the old war with the English', a gilded gorget. The ward officers (quarteniers, dizainiers) kept the keys of the street chains. The militia had no uniform; the halberd marked the sergeant. Guessed: his trade, the apron and the sash in the City's colours blue and red. The picture is Rembrandt's Amsterdam company; a Paris ward guard was plainer and older in its arms.",
+   "sources": [
+    "Cardinal de Retz, Mémoires (August 1648)",
+    "Musée de l'Armée, etched halberds and cabassets of about 1580-1600",
+    "Abraham Bosse, engravings of Paris trades and dress, 1630s-1640s"
+   ],
+   "figures": [
+    {
+     "role": "sergeant of a street company of the Paris militia, a master baker",
+     "people": "French, from Paris",
+     "sex": "m",
+     "age": 49,
+     "build": "heavy",
+     "skin": "#d8a283",
+     "face": "broad and flushed, double chin, alert small eyes, flour dust in the eyebrows",
+     "hair": "grey-brown #6b5b4a, thin, to the collar",
+     "beard": "moustache and chin tuft, streaked grey",
+     "head": "Old cabasset of the League wars, about 1590: almond-shaped one-piece steel bowl 19 cm high with a small stalk on top, narrow flat brim, ring of brass rosettes, traces of etched bands; dark steel #6d6e70 over a white linen cap #e2dccd",
+     "upper": [
+      "Shirt with a plain broad falling collar #ebe5d6, 12 cm deep, starched, tied with two cords",
+      "Short doublet of black-brown wool #2f2926, 18 small buttons closed only on the breast so that the shirt swells out at the waist, slit sleeves lined ochre #b08a4a",
+      "Gorget of gilded copper #b98f42 with engraved scrolls, worn over the collar, a family piece",
+      "Taffeta sash 25 cm wide, one half blue #35508c, one half red #a8322c, right shoulder to left hip, knotted with short fringe",
+      "White linen baker's apron #ddd6c6, one corner tucked up under the belt"
+     ],
+     "lower": [
+      "Full breeches of black-brown serge #3a322c, tied below the knee with black ribbon bows"
+     ],
+     "feet": "White knitted stockings #d8cfba, the left one slipping, black leather latchet shoes with 2 cm heels",
+     "gear": [
+      "Ox-hide belt with iron buckle",
+      "Iron ring with three big keys for the street chains, handed out by the dizainier of the ward",
+      "Purse of brown leather"
+     ],
+     "weapon": "Halberd of about 1590: 2.2 m, narrow crescent axe blade pierced with small crosses and stars, beak behind, 45 cm four-edged spike; steel #77797a etched with worn gilding #a98a4a, square ash shaft #8d6c45 with brass nails, faded red-and-white wool tassel #a2564b under the head",
+     "other": [
+      "Swept-hilt rapier of his grandfather, rust-brown, at the left hip"
+     ],
+     "fights": "Bars the way with the shaft, chops and thrusts from behind the barricade",
+     "moves": "two_hand",
+     "condition": "Called away from the oven on a Thursday: good black suit under the apron, paving dust on knees and hands, sweat under the helmet"
+    }
+   ],
+   "with": "A corner of a barricade: two upright wine casks (oak #8b6a44, hoops of split chestnut) filled with earth, a heap of square paving stones #7f7a72 and a heavy iron street chain hooked across"
+  },
+  "CV": {
+   "name": "Chasseur à Cheval",
+   "year": 1812,
+   "line": "Napoleon's own escort; he wore their green coat almost daily and was buried in it. Géricault was twenty-one when he painted this officer in 1812.",
+   "basis": "documented",
+   "known": "Rests on Géricault's 'Officier de chasseurs à cheval de la garde impériale chargeant' (Louvre, 1812) and on surviving dolmans and pelisses of the regiment. An officer in full dress is shown because the picture shows him. For rank-and-file riders beside him: aurore wool #d98a3d instead of gold, black fur on the pelisse, bay horse, green cloth saddle cover with aurore braid instead of leopard skin.",
+   "sources": [
+    "Géricault, Louvre INV 4885",
+    "Musée de l'Armée, dolman and pelisse of the Chasseurs à cheval de la Garde",
+    "Rousselot, L'armée française, plates on the Chasseurs of the Guard"
+   ],
+   "figures": [
+    {
+     "role": "rider, lieutenant of the Chasseurs à cheval of the Imperial Guard",
+     "people": "French",
+     "sex": "m",
+     "age": 28,
+     "build": "lean",
+     "skin": "#d0a07c",
+     "face": "calm, narrow, turned back over the shoulder, light eyes, sunburnt cheekbones",
+     "hair": "dark blond #8a6a44, thin braid at each temple, short queue",
+     "beard": "long blond moustache",
+     "head": "Colback of black bearskin #1d1a18, 26 cm high, wider at the top; scarlet cloth bag #b5302a with gold piping and tassel hanging to the right; dark green plume #24382b of 45 cm with scarlet tip in a gold tulip socket above a tricolour cockade; gold flat cord across the front; gilt scale chin chain",
+     "upper": [
+      "Dolman of dark green cloth #22392c, tight, ending at the waist: eighteen rows of gold cord #c39a45 on the chest with five rows of gilt ball buttons, gold galloon on all seams of the back, green collar, pointed scarlet cuffs #b02e28 with gold knots",
+      "Pelisse of scarlet cloth #b02e28 with the same gold cords, edged with thick silver-grey fur #bdb6a8, hung on the left shoulder by gold cords and flying behind him",
+      "Hussar sash of scarlet #b02e28 and gold #c39a45 barrels, 12 cm wide, three turns round the waist",
+      "Cartridge-box belt in gold galloon #c39a45 over red leather #8e2f28 from the left shoulder, small black box #1c1917 on the back"
+     ],
+     "lower": [
+      "Tight breeches of pale deerskin #e3d7bc without ornament"
+     ],
+     "feet": "Black Hungarian boots #1c1917 to below the knee, heart-shaped top with gold lace and tassel, gilt spurs screwed to the heel",
+     "gear": [
+      "Red-brown leather field sabretache with a gilt crowned eagle on three straps at the left calf",
+      "White gauntlets #e6dfce"
+     ],
+     "weapon": "Light cavalry officer's sabre: curved blade 84 cm #aeb2b5 with blued #2f3f5e and gilt upper third, gilt single-bow guard #c39a45, black grip with gold wire; steel scabbard with gilt bands on two red slings",
+     "fights": "Turns in the saddle at the gallop and cuts backhand",
+     "moves": "rider",
+     "condition": "In mid-charge: dust on the boots, fur blown flat, powder smoke behind",
+     "mount": {
+      "animal": "horse",
+      "colour": "dapple-grey stallion of Arab type, 1.52 m: silver-grey coat #b7b3ab, dark dapples #77736d on shoulder and quarters, legs dark grey #55524e, nose pinkish, nostrils wide",
+      "tack": [
+       "black leather Hungarian bridle with gilt bosses, cross-shaped face straps and a gilt crescent at the throat, curb bit with curved branches, gold-and-green reins",
+       "leopard-skin saddle cover #c79a58 with black rosettes, the animal's head with ears and whiskers lying flat on the horse's right hip (the side seen in the painting); scalloped inner border of scarlet cloth, gold galloon, outer frill of green cloth #2d5a40",
+       "gilt stirrups, breast strap and crupper of black leather with gilt studs, scarlet-and-green girth"
+      ],
+      "armour": "",
+      "tail": "long, cream white #e4dccb, streaming; mane the same, unplaited"
+     }
+    }
+   ]
+  },
+  "CU": {
+   "name": "Cuirassier",
+   "year": 1875,
+   "line": "Big men on big horses in polished steel. After the hopeless charge of Reichshoffen in 1870 they kept the breastplate and rode to war in it even in 1914.",
+   "basis": "documented",
+   "known": "Rests on de Neuville's painting of about 1875 and on museum pieces: helmet model 1874, cuirass model 1855, sabre model 1854, tunic of the 1870s. The regiment is set as the 8th, one of the two that made the famous 'Reichshoffen' charge through the village of Morsbronn on 6 August 1870. He wears field dress as in the painting: no epaulettes, short gloves, red cuff flaps in sight. Guessed: the exact saddle packing. Not to be mixed with Napoleon's cuirassiers: no black fur turban on the helmet, no tall red plume, no white breeches.",
+   "sources": [
+    "Alphonse de Neuville, French Cuirassiers, about 1875",
+    "Musée de l'Armée, casque de cuirassier modèle 1874, cuirasse modèle 1855, sabre modèle 1854",
+    "Lienhart and Humbert, Les uniformes de l'armée française"
+   ],
+   "figures": [
+    {
+     "role": "rider, trooper of the 8e Régiment de Cuirassiers",
+     "people": "French, from Lorraine",
+     "sex": "m",
+     "age": 25,
+     "build": "strong",
+     "skin": "#d3a07f",
+     "face": "square, ruddy, chin held high by the scales",
+     "hair": "black #2a2320, cropped",
+     "beard": "waxed moustache and small imperial",
+     "head": "Helmet model 1874: skull of polished steel #b8bcbf, brass band with laurel and grenade in front, high brass crest #c39a47 with scale pattern, ending in front in a small Medusa mask with a short scarlet horse-hair tuft #b02c28; black horse-hair mane #1c1a19 falling 60 cm down the back; steel peak with brass rim; brass chin scales on round brass bosses",
+     "upper": [
+      "Tunic of dark blue cloth #24283c: madder red collar #a2312c and cuff flaps, white-metal buttons #b9bab6, short skirts below the cuirass; NO epaulettes, they belong to full dress",
+      "Cuirass model 1855: breastplate with a middle ridge and backplate of polished steel #b4b9bc, a close row of brass rivets round the edge, brass scale shoulder straps #b8923f hooked on two studs, black waist strap; scarlet cloth lining #b02c28 edged white, showing as a 2 cm rim at neck, armholes and waist"
+     ],
+     "lower": [
+      "Madder red riding trousers #a2312c with dark blue piping, from below the knee covered with black leather 'false boots' #1f1c1a strapped under the foot"
+     ],
+     "feet": "Black ankle boots #1f1c1a, steel spurs with short straight necks",
+     "gear": [
+      "Short white leather gloves #e4dcc6 that leave the red cuff flaps free (stiff gauntlets only in full dress)",
+      "Fawn leather sword belt under the cuirass",
+      "Revolver model 1873 in a black flap holster at the right hip, white lanyard"
+     ],
+     "weapon": "Straight heavy sabre model 1854: blade 99 cm #b1b5b8 with two fullers, brass guard #c39a47 with four bars, black grip with wire; steel scabbard #a5a9ac with two rings, hanging long at the left side of the saddle",
+     "fights": "Charges knee to knee with the straight arm and the point first",
+     "moves": "rider",
+     "condition": "Autumn manoeuvres in rain: water beads on the steel, mud splashes to the stirrup",
+     "mount": {
+      "animal": "horse",
+      "colour": "big bay half-bred gelding from Normandy, 1.64 m, red-brown body #5a3423, black legs, mane and tail, small white star; belly and legs muddy",
+      "tack": [
+       "brown leather saddle model 1861/74 with high pommel, two saddle bags in front, brown #6b442a",
+       "folded dark blue saddle blanket #2a3048 without lace",
+       "rolled blue-grey cloak #7b8693 behind the saddle with a mess tin and a net of hay",
+       "black bridle with curb and snaffle, brass bosses with a grenade, steel chain halter",
+       "steel stirrups"
+      ],
+      "armour": "",
+      "tail": "black, cut square at the hocks"
+     }
+    }
+   ]
+  },
+  "FC": {
+   "name": "Grande Batterie",
+   "year": 1813,
+   "line": "'The Emperor's beautiful daughters': at Lützen in 1813 Drouot rolled eighty guns with these 12-pounders forward and shot the enemy's centre open.",
+   "basis": "documented",
+   "known": "Known: the Gribeauval 12-pounder (many survive), its olive paint and drill; dress of the Foot Artillery of the Imperial Guard from museum pieces, Marbot's print and Rousselot. The present picture shows the Guard's horse artillery with hussar-like dress and leopard skins; these men are the foot gunners in bearskins. Guessed: which decoration stands on this very barrel.",
+   "sources": [
+    "Guard Foot Artillery 1808, print in the Vinkhuijzen Collection, New York Public Library",
+    "Musée de l'Armée, canon de 12 de bataille, système Gribeauval",
+    "Rousselot, L'armée française, artillerie à pied de la Garde"
+   ],
+   "picture": {
+    "file": "File:Guard Foot Artillery 1808.jpeg on Wikimedia Commons",
+    "licence": "Public domain (PD-Art)",
+    "author": "19th-century lithograph after Alfred de Marbot, New York Public Library (Vinkhuijzen Collection)",
+    "why": "Shows exactly this unit: two bearskinned foot gunners of the Guard serving a 12-pounder on a green carriage"
+   },
+   "machine": {
+    "type": "Gribeauval 12-pounder field gun (canon de 12 de bataille) of the Foot Artillery of the Imperial Guard, unlimbered",
+    "size_m": [
+     4.4,
+     2.0,
+     1.46
+    ],
+    "shape": [
+     "Smooth bronze barrel 2.29 m long, bore 121 mm: muzzle swell with one ring, plain chase, two steps with narrow mouldings, round button",
+     "Two plain eight-sided handles above the trunnions",
+     "Engraved on the breech half a crowned N in a laurel wreath, on the base ring place and year (DOVAY 1809), weight figures on the trunnion ends",
+     "Carriage of two elm cheeks side by side, 3.1 m long: level under the barrel, bent downward behind the axle, narrowing to a rounded trail; two pairs of trunnion notches, the rear pair for travelling",
+     "Screw with a four-armed brass handle under the breech on a hinged wooden sole",
+     "Two slightly dished wheels of 1.46 m with fourteen spokes and seven felloes, iron strakes, iron axle in a wooden bed",
+     "Trail end with iron shoe, ring and four sockets for two wooden handspikes of 1.9 m sticking out to the rear",
+     "Hooks and chains on both cheeks, sponge bucket hanging under the axle, rammer in brackets on the left cheek",
+     "On the ground: leather cartridge pouch, three tin canister rounds, a stack of six balls on their wooden sabots"
+    ],
+    "colours": [
+     "bronze, polished golden #b58a45, black at muzzle and vent",
+     "all wood olive green #5c5f35 (yellow ochre and black in oil), dusty edges #857f5c",
+     "ironwork black #211f1d",
+     "leather #5a3a24"
+    ],
+    "marks": [
+     "crowned N engraved on the barrel; no painted signs on the carriage"
+    ],
+    "weapons": [
+     "solid shot of 5.9 kg, effective to 900 m; canister from 700 m inward; one to two rounds a minute"
+    ],
+    "condition": "Towards evening on 2 May 1813, an hour in action: dust on the hubs, scorched grass before the muzzle, smears of wet powder on the chase",
+    "crew": "two gunners of the Old Guard",
+    "base": "Gribeauval 12-pounder (also used by Napoleon's allies)"
+   },
+   "figures": [
+    {
+     "role": "first gunner on the right with sponge and rammer",
+     "people": "French",
+     "sex": "m",
+     "age": 36,
+     "build": "strong",
+     "skin": "#c98f6b",
+     "face": "long, weathered, sabre scar across the chin, half deaf stare",
+     "hair": "dark brown #3d2b1f, powdered queue of 15 cm bound in black ribbon; small gold ring in each ear",
+     "beard": "thick moustache",
+     "head": "Bearskin of the Guard foot artillery #1e1b19, 32 cm high, with a black leather peak and no metal plate; scarlet plaited cord #b2302b round the front with two tassels at the right, scarlet plume of 38 cm above a tricolour cockade at the left, scarlet cloth patch with yellow grenade on the crown",
+     "upper": [
+      "Long-tailed coat of imperial blue #262d4a: blue lapels, collar and shoulder flaps all piped scarlet, scarlet cuffs with blue three-button flaps, scarlet tail turnbacks with blue grenades, gilt eagle buttons",
+      "Scarlet worsted epaulettes with thick fringe #b2302b",
+      "Blue waistcoat #262d4a piped scarlet, white shirt edge at the black stock",
+      "Broad drag-strap (bricole) of whitened buff #ddd5c0 over the right shoulder with 2.5 m of rope and an iron hook looped at the hip"
+     ],
+     "lower": [
+      "Blue cloth breeches #2b3352"
+     ],
+     "feet": "Black wool gaiters #242120 to over the knee with twenty brass buttons, black square-toed nailed shoes",
+     "gear": [
+      "White buff cross-belts #ddd5c0",
+      "Black cartridge box with brass crossed cannon under a crowned eagle",
+      "Brown cowhide knapsack with a rolled blue greatcoat strapped on top"
+     ],
+     "weapon": "Sponge-rammer: ash staff of 2.55 m, wet sheepskin sponge #a89f8c on one end, turned wooden rammer head on the other",
+     "other": [
+      "Guard short sabre with brass one-piece hilt and scarlet knot at the left hip",
+      "Musket slung across the back, muzzle up"
+     ],
+     "fights": "Swabs, turns the staff, rams home, jumps clear of the wheel; against cavalry he fights with handspike and sabre",
+     "moves": "gun_crew",
+     "condition": "Face and right sleeve black with powder, belts still white: pride of the Guard"
+    },
+    {
+     "role": "second gunner with portfire",
+     "people": "French, from Alsace",
+     "sex": "m",
+     "age": 31,
+     "build": "average",
+     "skin": "#d4a384",
+     "face": "snub nose, pale lashes, concentrated",
+     "hair": "sandy #9a7348, queue, gold earrings",
+     "beard": "reddish moustache",
+     "head": "Same peaked bearskin #1e1b19 with scarlet cord, plume in its black oilcloth sleeve strapped to the side",
+     "upper": [
+      "Double-breasted blue greatcoat #2f3a5a, two rows of six gilt buttons, scarlet epaulettes on it, skirts hooked back",
+      "White buff cross-belts #ddd5c0"
+     ],
+     "lower": [
+      "Loose blue cloth trousers #2b3352 to the ankle, dust-grey at the hem"
+     ],
+     "feet": "Black nailed shoes #242120",
+     "gear": [
+      "Red leather tube case with spare portfires",
+      "Leather pouch of quill primers and an iron priming wire on a chain at the belt"
+     ],
+     "weapon": "Portfire holder: 55 cm wooden stick #a58457 with a clamped burning paper fuse, bright yellow sparks #f0c45a; in the other hand a primer",
+     "other": [
+      "Short sabre with scarlet knot"
+     ],
+     "fights": "Pricks the cartridge, sets the primer, fires at arm's length on the captain's sign",
+     "moves": "gun_crew",
+     "condition": "Greatcoat dusty and singed at the cuff"
+    }
+   ]
+  },
+  "RA": {
+   "name": "Voltigeur",
+   "year": 1809,
+   "line": "The smallest men of the regiment made its boldest skirmishers: 1.58 m tall, they slipped ahead of the line and were first over the Danube at Wagram.",
+   "basis": "documented",
+   "known": "Known: voltigeur companies from 1804-05, men under about 1.60 m; yellow collar, green-and-yellow epaulettes and plume; dragoon musket; the boats with voltigeurs in the night of 4 to 5 July 1809 (the picture). Regiment set as the 57e de ligne, 'le Terrible', which fought in that corps. Guessed: the shako with yellow band and chevrons is taken from the picture; regiments differed.",
+   "sources": [
+    "Print 'Voltigeurs crossing the Danube before Wagram' (the reference picture)",
+    "Rousselot, L'armée française, infanterie de ligne, voltigeurs",
+    "Musée de l'Armée, shako model 1806 and fusil de dragon an IX"
+   ],
+   "figures": [
+    {
+     "role": "voltigeur, skirmisher",
+     "people": "French, from the Auvergne",
+     "sex": "m",
+     "age": 22,
+     "build": "wiry",
+     "skin": "#c8926d",
+     "face": "quick dark eyes, sharp nose, sunburn; SMALL: 1.58 m, clearly shorter than a grenadier",
+     "hair": "black #2a211c, cropped, side-whiskers",
+     "beard": "small moustache and tuft under the lip",
+     "head": "Black felt shako #201e1d, 20 cm high, wider at the top: yellow wool band #d2a637 round the top edge, yellow V-chevron on each side, brass lozenge plate with eagle and 57, yellow plaited cord across the front with tassels at the right, black peak, tricolour cockade; plume 38 cm, yellow with the upper third green #3f6b3c",
+     "upper": [
+      "Coat of imperial blue #2a3152 with short tails: white lapels #ddd7c8 piped scarlet, buff-yellow collar #d8a94a piped scarlet, scarlet cuffs #a8322c piped white with blue three-button flaps piped scarlet, white turnbacks with yellow hunting horns, brass buttons",
+      "Epaulettes with green straps #3f6b3c and yellow crescents and fringe #d2a637",
+      "White wool waistcoat #ddd7c8, black stock #231f1d"
+     ],
+     "lower": [
+      "White cloth breeches #dcd5c2, damp and grey at the seat"
+     ],
+     "feet": "Black wool gaiters #262321 buttoned over the knee, wet to the calf, black nailed shoes",
+     "gear": [
+      "White buff cross-belts #d9d2be",
+      "Black cartridge box with brass hunting horn",
+      "Cowhide knapsack, brown-white hair, rolled beige greatcoat #a8987a on top, spare shoes under the flap",
+      "Dried gourd as water flask on a cord"
+     ],
+     "weapon": "Dragoon musket model an IX: 141.7 cm, 17.5 mm, walnut stock #5f3d26, brass bands and butt plate, white sling; socket bayonet of 41 cm in the scabbard or fixed",
+     "other": [
+      "Short sabre with brass hilt and green-yellow knot at the left hip, kept although an order of October 1807 had taken it from the voltigeurs"
+     ],
+     "fights": "Runs crouched, kneels, one aimed shot at an officer, reloads lying on his side behind cover",
+     "moves": "hunter",
+     "condition": "Just out of the boat: river mud on gaiters, rain-dark shoulders, plume slightly bent"
+    }
+   ]
+  },
+  "IR": {
+   "name": "La Gloire",
+   "year": 1860,
+   "line": "One wooden frigate wrapped in twelve centimetres of iron: when La Gloire went to sea in 1860, every wooden battle fleet in the world was out of date.",
+   "basis": "documented",
+   "known": "Known: the model in the Musée de la Marine (colours, light first rig, yellow funnel, white boats), the photograph of 1869 (the picture, with later masts), sizes and guns. Shown as first completed at Toulon with the light barquentine rig of 1,096 square metres; the photograph shows her after two changes of rig. The copper bottom up to the waterline is copied from the model.",
+   "sources": [
+    "Model of La Gloire, Musée national de la Marine, Paris (File:LaGloireModel.jpg on Commons)",
+    "Photograph of 1869 (the picture)",
+    "Gille, Cent ans de cuirassés français",
+    "Wikipedia, French ironclad Gloire (sizes, light barquentine rig of 1,096 square metres, full rig later)"
+   ],
+   "machine": {
+    "type": "Broadside ironclad frigate, wooden hull with 120 mm wrought-iron plates, screw steamer with light barquentine rig",
+    "size_m": [
+     78.22,
+     17.0,
+     8.48
+    ],
+    "shape": [
+     "Straight upright stem without figurehead or ram, short bowsprit with a long jib-boom running out almost level from the deck",
+     "High wall-sided hull of iron plates about 1.7 by 0.7 m: rows of flush butt joints and countersunk bolt heads visible in raking light; belt reaches 2 m under water",
+     "One long row of seventeen small square gunports a side, less than 2 m above the water, lids open upward, inside white, black muzzles run out",
+     "Low bulwark with a thin white rail line; accommodation ladder amidships",
+     "Three masts far apart, slim for the big hull: foremast with three square sails; main and mizzen with gaff sails and bare pole topmasts, no yards (the yards on all masts in the photograph belong to her later rig); two long jibs",
+     "One round funnel between fore and main mast, yellow with black top, steam pipe behind it",
+     "Low oval armoured conning tower behind the funnel, open navigating bridge with wheel aft",
+     "Six white boats on davits along the after half",
+     "Rounded overhanging stern with a row of small white-framed cabin windows, big rudder, one six-bladed bronze screw below"
+    ],
+    "colours": [
+     "iron sides black with a blue-grey sheen #34383b",
+     "rail line and boats off-white #e4dfd1",
+     "copper bottom #8c5a3e",
+     "funnel ochre yellow #c48f35, top black #1f1d1b",
+     "masts and gaffs oiled pine #a9783f",
+     "deck #b39a70",
+     "sails #d6ccb2"
+    ],
+    "marks": [
+     "tricolour ensign on the stern staff, tricolour pennant at the main",
+     "gilt letters GLOIRE on the stern",
+     "brass letters HONNEUR ET PATRIE on the quarterdeck beam"
+    ],
+    "weapons": [
+     "thirty-six 164.7 mm rifled muzzle-loaders model 1858: thirty-four in the battery, two chase guns on deck"
+    ],
+    "condition": "New: black paint shining, first rust tears under the ports, light coal smoke",
+    "crew": "small groups in dark blue jackets, white trousers and straw hats or red-tufted caps on deck, two officers with gold cap bands on the bridge",
+    "base": ""
+   }
+  },
+  "M2": {
+   "name": "National Guard",
+   "year": 1792,
+   "line": "When the alarm bells rang in September 1792, clerks, grocers and apprentices of the Paris National Guard took their muskets and marched to the front.",
+   "basis": "documented",
+   "known": "Known: the National Guard dress ordered in 1789-91 (blue coat, white lapels, scarlet collar), the musket of 1777, belt plates and buttons in museums; Cogniet's painting of the march over the Pont Neuf. The present picture is a caricature of another corps, a Garde mobile officer of 1870. Guessed: the king's name filed off his buttons after 10 August 1792 (done on many surviving objects) and the loaf on the bayonet, a favourite motif of prints.",
+   "sources": [
+    "Decree on the uniform of the National Guard, 19 July 1790 and 1791",
+    "Cogniet, La Garde nationale de Paris part pour l'armée, 1836, Versailles MV 2333",
+    "Lesueur, gouaches of the Revolution, Musée Carnavalet"
+   ],
+   "picture": {
+    "file": "File:Léon Cogniet - La Garde nationale de Paris.jpg on Wikimedia Commons",
+    "licence": "Public domain (PD-Art, painter died 1880)",
+    "author": "Léon Cogniet, 1836, Palace of Versailles",
+    "why": "Shows this National Guard in blue coats and white breeches in September 1792; the present picture is an officer of 1870"
+   },
+   "figures": [
+    {
+     "role": "fusilier of a Paris section battalion, a lawyer's clerk",
+     "people": "French, from Paris",
+     "sex": "m",
+     "age": 23,
+     "build": "lean",
+     "skin": "#dcae90",
+     "face": "pale indoor skin, flushed with excitement, long chin, spectacles mark on the nose",
+     "hair": "chestnut #6b4526, no powder, loose over the ears, queue with black ribbon",
+     "beard": "clean-shaven",
+     "head": "Black felt bicorne #221f1e worn slightly aslant, edge bound in black silk, tricolour wool cockade of 8 cm on the left with a yellow loop, above it a short plume of blue, white and red feathers and a sprig of oak leaves #5e7440",
+     "upper": [
+      "Coat of king's blue wool #2a3f74, tails to the back of the knee, cut away in front: white lapels #e3dccd piped scarlet, standing scarlet collar piped white, scarlet cuffs #b03029 with white three-button flaps, white turnbacks piped scarlet; yellow metal buttons LA NATION LA LOI LE ROI, the last word filed off",
+      "White wool waistcoat #e3dccd, single row of ten small brass buttons #b8923f, square bottom edge",
+      "White neckcloth #e8e1d2 tied in a knot over the collar"
+     ],
+     "lower": [
+      "White cloth breeches #e3dccb, tight, knee band with brass buckle"
+     ],
+     "feet": "White linen gaiters #dfd8c6 over the knee, a row of brass buttons outside, black garters; black shoes, still polished, dust on the toes",
+     "gear": [
+      "Two white buff belts #ddd6c4 crossed on the chest, oval brass plate with a liberty cap on a pike",
+      "Black cartridge box with a brass star on the right hip",
+      "New cowhide knapsack #7a5233 with a rolled blue-and-white striped blanket, tin cup hanging from it"
+     ],
+     "weapon": "Infantry musket model 1777: 152.5 cm, 17.5 mm, walnut stock #6a4429, bright iron fittings, brass pan, red-brown sling; bayonet of 38 cm fixed, a round loaf #a8733f spiked on it and a tricolour ribbon tied below",
+     "other": [
+      "Short infantry sabre with brass hilt and scarlet knot at the left hip"
+     ],
+     "fights": "Fires in line shoulder to shoulder, then goes forward with the bayonet, singing",
+     "moves": "line",
+     "condition": "First day of the march: everything clean and a little too big, only the shoes dusty"
+    }
+   ]
+  },
+  "IN": {
+   "name": "Poilu",
+   "year": 1916,
+   "line": "'They shall not pass.' Mud to the hips, cold soup once a day, shells day and night: the men in horizon blue held Verdun for ten months in 1916.",
+   "basis": "documented",
+   "known": "All pieces exist in museums and in hundreds of photographs. Set as a man of the 137e Régiment d'Infanterie (the 'Trench of Bayonets' regiment) near Thiaumont on 12 June 1916: it had gone up in the night of 9 to 10 June and lost more than 1,500 men that month. The single-breasted greatcoat is chosen, the double-breasted one of 1915 was worn beside it. Typical errors avoided: no red trousers of 1914, leather gear brown and not blue, no cloth cover on the helmet (given up in 1916 because scraps of it infected wounds), a long needle bayonet and not a knife.",
+   "sources": [
+    "Mirouze, L'armée française dans la Première Guerre mondiale: uniformes, équipements, armement",
+    "Musée de la Grande Guerre, Meaux: helmet model 1915, capote 1914-15, M2 mask",
+    "Photograph from the Illustrated London News, 1917 (the picture)"
+   ],
+   "figures": [
+    {
+     "role": "infantryman 2nd class of the 137e RI",
+     "people": "French, farmer from the Vendée",
+     "sex": "m",
+     "age": 33,
+     "build": "average",
+     "skin": "#c99a7a",
+     "face": "hollow cheeks, red-rimmed eyes with deep lines, dry lips, mud on the forehead",
+     "hair": "brown #4d3626, matted, just over the ears",
+     "beard": "heavy drooping moustache and four days of stubble",
+     "head": "Adrian helmet model 1915, grey-blue #7b8b99, dull: round shell, separate front and rear brims, 18 cm steel crest riveted over the top, stamped grenade with RF in front, thin brown leather chin strap; chipped to bare steel at the crest, clay smear dried on one side",
+     "upper": [
+      "Greatcoat (capote 'Poiret') of horizon blue wool #8c9cab, faded to pale blue-grey #a3aaa8 at the shoulders, one row of six painted grenade buttons, turn-down collar with small slanted patches of the same cloth: 137 in dark blue #2a3350 and behind it two parallel dark blue cords, shoulder rolls to hold the straps, front skirts buttoned back so that the knees are free",
+      "Brown wool scarf #6f5540 wound twice, ends inside",
+      "Tunic collar of the same blue, grey flannel shirt #97948a"
+     ],
+     "lower": [
+      "Horizon blue breeches #8494a3 with thin yellow piping, knees brown with clay"
+     ],
+     "feet": "Horizon blue puttees #7d8c9a from ankle to knee, brown hobnailed ankle boots under a crust of yellow-grey clay #8a785c",
+     "gear": [
+      "Brown leather belt with Y-shaped braces #6b4529, two cartridge pouches in front and one behind",
+      "Two canvas haversacks #a08c66 crossed over the chest, one with a round loaf, one with grenades",
+      "Two-litre canteen with two spouts in horizon blue cloth at the right hip, dented aluminium mug hooked to it",
+      "Gas mask M2 in its flat tin box, painted grey-blue #7b8b99, on the chest",
+      "Tent cloth and blanket rolled into a long sausage from the left shoulder to the right hip",
+      "Short spade #5a4a38 on the left of the belt, two F1 grenades on the braces"
+     ],
+     "weapon": "Lebel rifle model 1886/93, 8 mm: 130.7 cm, two-piece walnut stock #5c3b25, tube magazine under the barrel, long bolt handle straight out to the right, brown sling; needle bayonet 'Rosalie' fixed: cross-shaped blade of 52 cm, white-metal grip",
+     "fights": "Aimed fire from the parapet, throws a grenade, bayonet thrust with the full reach of 1.8 m",
+     "moves": "rifle",
+     "condition": "Third day in the front line under constant shelling: clay to the hips in dry and wet layers, torn pocket, one button missing, weapon clean with a rag round the bolt"
+    }
+   ]
+  },
+  "AT": {
+   "name": "Canon de 25 Crew",
+   "year": 1940,
+   "line": "Low, quiet and deadly at 400 metres. With such guns African and French soldiers of the colonial infantry held Airaines for two days in June 1940.",
+   "basis": "documented",
+   "known": "Known: the gun (museum piece in the picture); a photograph of Senegalese tirailleurs training on a 25 mm gun between Aisne and Meuse in spring 1940; the 53e Régiment d'Infanterie Coloniale Mixte Sénégalais at Airaines on the Somme, 5 to 7 June 1940, where men of both origins fought in one unit. Guessed: that the guns at Airaines had exactly such a crew (twelve guns per regiment were the rule), and shirt-sleeves because of the June heat.",
+   "sources": [
+    "Chemins de mémoire, 'Senegalese tirailleurs in the battle of France' (photo of the 25 mm gun)",
+    "Croix de guerre et valeur militaire no. 331, 2018, Airaines",
+    "Ferrard, France 1940: l'armement terrestre",
+    "Musée des Blindés, Saumur (the picture)"
+   ],
+   "machine": {
+    "type": "Hotchkiss 25 mm anti-tank gun, canon de 25 mm SA modèle 1934",
+    "size_m": [
+     3.7,
+     1.05,
+     1.1
+    ],
+    "shape": [
+     "Very long thin barrel of 1.80 m (72 calibres), slightly tapering, with a cone-shaped flash hider at the muzzle",
+     "Recuperator cylinder under the rear half of the barrel, small vertical-sliding breech",
+     "Low thin shield in three parts: high middle plate with a wavy upper edge, two smaller side wings set forward and rounded off",
+     "Small notch in the shield left of the barrel for the x4 telescope sight, elevating and traversing hand-wheels on the left side of the breech",
+     "Two small wheels with fat pneumatic tyres, 70 cm across, plain pressed hubs",
+     "Split tubular trail in a wide V with narrow spades dug in, carrying handles and a towing eye",
+     "Beside it a flat steel ammunition chest, open, with rows of small bottle-necked cartridges; empty brass cases in the grass; cut beech branches over the shield"
+    ],
+    "colours": [
+     "French army green #4b5338 with hand-brushed patches of brown #6a4a30",
+     "breech and recoil slide bare steel #7f8386",
+     "tyres #2b2927, dusty",
+     "cartridge brass #b78f3f, black projectiles with a green band #4f6b45"
+    ],
+    "marks": [
+     "small white anchor of the colonial troops painted by hand on the left wing of the shield (guess)",
+     "maker's plate on the cradle"
+    ],
+    "weapons": [
+     "25 x 194 mm R tungsten-core shot, 918 m/s, 40 mm of armour at 400 m, 15 to 20 rounds a minute"
+    ],
+    "condition": "Dug in at the edge of a village orchard: dust, one bright bullet splash on the shield",
+    "crew": "gunner on the left behind the shield, loader on the right",
+    "base": "Hotchkiss 25 mm SA 34"
+   },
+   "figures": [
+    {
+     "role": "gunner (tirailleur de 1re classe)",
+     "people": "Bambara from French Sudan, today Mali",
+     "sex": "m",
+     "age": 25,
+     "build": "strong",
+     "skin": "#3f2a1f",
+     "face": "high cheekbones, three fine vertical scars on each cheek, one eye narrowed for the sight, calm",
+     "hair": "black, cropped to the skin",
+     "beard": "clean-shaven",
+     "head": "Helmet model 1926 in khaki #6a6243, bowl and brim pressed in one piece, separate low crest on top, badge of the colonial troops (anchor over a grenade) painted over, brown chin strap",
+     "upper": [
+      "Khaki cotton shirt #a3905f, collar open, sleeves rolled above the elbow, two breast pockets, sweat-dark back",
+      "Madder red wool waist sash #9c3029, 40 cm wide, wound flat round the waist and showing above and below the belt",
+      "Oval identity plate #8b8d8c on a thin chain round the left wrist"
+     ],
+     "lower": [
+      "Khaki wool golf trousers model 1938 #7f6f48, bloused below the knee"
+     ],
+     "feet": "Khaki puttees #7a6b49, brown hobnailed boots #5a3b26",
+     "gear": [
+      "Fawn leather belt and Y-braces model 1935 #8a5a34 with two cartridge pouches",
+      "Machete (coupe-coupe) with 40 cm blade in a leather sheath at the left hip",
+      "Gas mask model ANP 31 in a khaki canvas bag at the right side",
+      "Red chéchia #8e2a24, folded, pushed under the belt at the back"
+     ],
+     "weapon": "Lays the gun: left hand on the elevating wheel, right hand on the firing lever, eye at the telescope",
+     "fights": "Kneels low, tracks, fires single shots, corrects with the wheel",
+     "moves": "gun_crew",
+     "condition": "Two days in action: dust on arms and helmet, dried sweat lines, red eyes"
+    },
+    {
+     "role": "loader, corporal",
+     "people": "French, from Brittany",
+     "sex": "m",
+     "age": 22,
+     "build": "lean",
+     "skin": "#d9a88a",
+     "face": "freckles, sunburnt nose, mouth open shouting the range",
+     "hair": "sandy #a07a4c, short, stuck to the forehead",
+     "beard": "none",
+     "head": "Same helmet model 1926 #6a6243, pushed back, leaves tucked under the strap",
+     "upper": [
+      "Wool tunic model 1938 #7d6d47 worn open over the shirt: six brown buttons, collar patches khaki with a red anchor and the number 53, red corporal's stripes on the lower sleeve"
+     ],
+     "lower": [
+      "Khaki golf trousers #7f6f48, one knee torn"
+     ],
+     "feet": "Khaki puttees, brown boots #5a3b26",
+     "gear": [
+      "Leather belt and pouches #8a5a34",
+      "Binoculars on a strap round the neck",
+      "Aluminium canteen in khaki cloth"
+     ],
+     "weapon": "25 mm cartridge, about 26 cm long, brass case #b78f3f with black shot #2a2a2b, in the right hand ready to load; short 8 mm carbine M 16 slung over the back",
+     "fights": "Feeds round after round, ducks, points out the next target",
+     "moves": "gun_crew",
+     "condition": "Dusty, bandaged left thumb"
+    }
+   ]
+  },
+  "TK": {
+   "name": "Char B1",
+   "year": 1940,
+   "line": "At Stonne on 16 May 1940 the tank 'Eure' drove along a halted German column, destroyed thirteen tanks and came home with 140 dents and no hole.",
+   "basis": "documented",
+   "known": "Known: B1 bis no. 337 'Eure' of the 41e Bataillon de Chars de Combat; the type is preserved at Saumur (the picture, tank 'Rhône'). Guessed: her colours; no reliable colour description was found, so the hard-edged three-colour scheme of the Saumur tank is used, and unit signs are left out except name, number and tricolour plate. Typical error: nobody stands in the cupola. It does not open; the commander sat on the open hatch flap at the back of the turret.",
+   "sources": [
+    "Musée des Blindés, Saumur, B1 bis (the picture)",
+    "Billotte, Le temps des armes",
+    "Danjou, Renault B1 bis (Trackstory)",
+    "Deutsches Panzermuseum Munster, French tank helmet, 1940 (badge)"
+   ],
+   "machine": {
+    "type": "Renault heavy tank Char B1 bis, no. 337 'Eure'",
+    "size_m": [
+     6.37,
+     2.46,
+     2.79
+    ],
+    "shape": [
+     "Tall narrow hull between two tracks that run right round it from ground to roof; the track horns stand out in front like shoulders",
+     "In the right half of the bow, low down: 75 mm gun, short and thick, in a tall slot, moving only up and down",
+     "On the left the cast armoured driver's box with a slit visor and two small side ports; between them towing hook and lifting chain",
+     "Riveted and bolted 60 mm front plates, big bolt heads round the edges",
+     "Cast rounded turret APX 4 in front of the middle, with a 47 mm gun of 1.5 m and a machine-gun beside it, dome cupola with three periscope slits that turns by hand but does not open; the only hatch is in the back wall of the turret and folds down as a seat",
+     "Left side: long armoured grille with vertical slats for the radiators, oval recess with a towing shackle; right side: square crew door",
+     "Side skirts with rivet rows and four mud chutes on each side; wide flat track plates, 63 a side, polished steel on the edges",
+     "Sloping rear deck with louvres; on it two long round silencers lying side by side lengthwise, their ends over the stern; long tool boxes, tow cable, wooden beam and spare track plates"
+    ],
+    "colours": [
+     "ochre-brown #a57445, dark olive green #4a5243, dark brown #4b3529 in big cloud shapes with hard edges",
+     "tracks #5b5650 with bright worn rims #9a9a95",
+     "silencers rust #6e4a33",
+     "stone and plaster dust #b8ab93 over the lower half"
+    ],
+    "marks": [
+     "EURE in white capitals 18 cm high on both sides of the turret",
+     "blue-white-red plate, 30 by 20 cm, on the bow and on the stern",
+     "white number 337 low on the bow plate",
+     "small black registration plate with white figures"
+    ],
+    "weapons": [
+     "75 mm SA 35 in the hull, 74 rounds",
+     "47 mm SA 35 in the turret, 50 rounds",
+     "two 7.5 mm Reibel machine-guns"
+    ],
+    "condition": "Back from the village street: dozens of bright round gouges and long scratches on bow, turret and skirts, one bent fender, roof tiles and laths on the rear deck, soot at both muzzles",
+    "crew": "commander sitting on the rear turret hatch",
+    "base": "Char B1 bis"
+   },
+   "figures": [
+    {
+     "role": "tank captain, sitting on the open rear flap of the turret, half turned",
+     "people": "French",
+     "sex": "m",
+     "age": 34,
+     "build": "average",
+     "skin": "#d3a283",
+     "face": "oil-smeared, pale rings where the goggles sat, tired smile",
+     "hair": "dark brown #3b2a20, short, combed back",
+     "beard": "clean-shaven, evening shadow",
+     "head": "Motor troops' helmet model 1935 #5f5a42: smooth bowl with a neck guard but no front brim, thick brown leather brow pad #5a3a26, badge of the tank troops: a knight's closed helmet on two crossed cannon barrels; goggles pushed up",
+     "upper": [
+      "Three-quarter coat of brown leather model 1935 #5a3a26, double-breasted, big collar, belt with buckle",
+      "Khaki shirt #a08d62 with khaki tie #8a7a52",
+      "Three small gold captain's bars #c9a24a on a dark cloth tab on the chest"
+     ],
+     "lower": [
+      "Khaki breeches #7f6f48 with leather-patched seat"
+     ],
+     "feet": "Brown leather leggings and ankle boots #4f3322",
+     "gear": [
+      "Binoculars",
+      "Brown holster with a Ruby 7.65 mm pistol on the left hip",
+      "Brown leather map case #5a3a26 on a strap over the right shoulder"
+     ],
+     "weapon": "none in the hand: map in the left hand, right hand on the turret edge",
+     "fights": "Drops into the turret and shuts the flap; only the tank fights",
+     "moves": "gun_crew",
+     "condition": "Sweat, gun smoke, plaster dust on the shoulders"
+    }
+   ]
+  },
+  "AR": {
+   "name": "French 75",
+   "year": 1914,
+   "line": "'Our glorious 75': its oil-and-air brake swallowed the recoil, so a crew could fire fifteen shells a minute. On the Marne in 1914 it helped to save Paris.",
+   "basis": "documented",
+   "known": "Known: the gun (Musée de l'Armée, the picture), the drill for six men, the dark blue dress of 1914. Set as a battery of the 5e Régiment d'Artillerie de Campagne, which rolled its guns in front of the infantry on the Ourcq, 6 to 7 September 1914. No horizon blue and no helmets yet. Guessed: the linen smock of the loader is fatigue dress, seen in many photographs of batteries.",
+   "sources": [
+    "Musée de l'Armée, canon de 75 modèle 1897 (the picture)",
+    "Règlement de manœuvre de l'artillerie de campagne, 1910",
+    "Mirouze and Dekerle, L'armée française dans la Première Guerre mondiale, vol. 1, 1914"
+   ],
+   "machine": {
+    "type": "75 mm field gun, matériel de 75 mm modèle 1897, in firing position",
+    "size_m": [
+     4.5,
+     2.0,
+     1.4
+    ],
+    "shape": [
+     "Slim steel barrel of 2.69 m; under the slightly thickened muzzle two small bronze rollers that catch the slide at full recoil",
+     "Long square box under the barrel with the oil and air brake; the barrel runs back 1.2 m on it",
+     "Round breech turned by one handle on the right (eccentric screw), firing hammer with lanyard",
+     "Flat steel shield in two halves with rounded top corners, sighting slot at the left, hinged lower flap",
+     "Two wooden wheels of 1.33 m with fourteen spokes and seven felloes, iron tyres, bronze hub caps; iron brake shoes dropped under both wheels as chocks",
+     "Two small iron seats on the carriage: layer at the left, breech man at the right, their backs to the wheels",
+     "Single narrow box trail to a broad spade dug into the earth, wooden handspike standing up from its end",
+     "At the left the ammunition wagon tipped on its end with both armoured doors open: honeycomb of 72 brass bases; a heap of empty cases in the stubble"
+    ],
+    "colours": [
+     "blue-grey artillery paint #7d8f9e on carriage, shield and wheels, chipped at the edges",
+     "barrel same colour, muzzle, slide and breech bright steel #8d9194",
+     "bronze parts #a07a3c",
+     "brass cases #b8923f; high-explosive shells yellow #c69d3a, shrapnel shells brick red #9a4333"
+    ],
+    "marks": [
+     "maker, year and number engraved on the breech ring (BOURGES 1909)",
+     "crossed-cannon badge and 5 stencilled in white on the wagon door"
+    ],
+    "weapons": [
+     "75 x 350 mm R: shrapnel shell of 7.2 kg, high-explosive shell of 5.5 kg, range 6.8 km from the carriage; 15, in need 25 rounds a minute"
+    ],
+    "condition": "Barrel paint blistered brown behind the muzzle, wheels white with field dust, sheaves of wheat leaned on the shield",
+    "crew": "layer and loader (two of the six men)",
+    "base": "canon de 75 modèle 1897 (also US, Poland, Romania and others)"
+   },
+   "figures": [
+    {
+     "role": "layer (maître-pointeur), corporal of the 5e RAC, on the left seat",
+     "people": "French, from the Franche-Comté",
+     "sex": "m",
+     "age": 24,
+     "build": "average",
+     "skin": "#d0a080",
+     "face": "concentrated, one eye at the sight, soot in the ears",
+     "hair": "black #29211c, cropped",
+     "beard": "short moustache",
+     "head": "Kepi model 1884, dark blue #22273a, with scarlet piping #b02c28 on seams and top, scarlet 5 on the front, black peak; blue-grey cover folded in the pocket",
+     "upper": [
+      "Tunic of dark blue wool #252a3e, single row of seven brass buttons with crossed cannon, stand collar with scarlet patches and dark blue 5, scarlet cuff piping, two scarlet corporal's stripes on the forearm, crossed-cannon layer's badge in red on the left sleeve"
+     ],
+     "lower": [
+      "Dark blue riding trousers #252a3e with two broad scarlet stripes #b02c28 and thin piping between them"
+     ],
+     "feet": "Black leather leggings and ankle boots #221d1a, white with dust",
+     "gear": [
+      "Black leather belt, holster with revolver model 1892 on the right hip",
+      "One-litre canteen in blue-grey cloth #7a8691",
+      "Linen haversack #b3a27c"
+     ],
+     "weapon": "Hands on the two laying wheels of the 75, eye at the collimator sight",
+     "fights": "Turns the wheels, calls 'prêt!', leans away from the slide",
+     "moves": "gun_crew",
+     "condition": "Third week of retreat and fighting: sweat rings, dust, unshaven"
+    },
+    {
+     "role": "loader (chargeur)",
+     "people": "French, from Burgundy",
+     "sex": "m",
+     "age": 21,
+     "build": "strong",
+     "skin": "#c9946f",
+     "face": "broad, dripping with sweat, teeth clenched, mouth open against the blast",
+     "hair": "chestnut #6a4629, wet",
+     "beard": "none",
+     "head": "Same dark blue kepi #22273a, peak turned to the back",
+     "upper": [
+      "Unbleached linen smock (bourgeron) #cfc3a3, hip-long, sleeves rolled to the shoulder, black oil stains, scarlet flannel waistband #a8322c round the middle"
+     ],
+     "lower": [
+      "Dark blue trousers #252a3e with the double scarlet stripe #b02c28"
+     ],
+     "feet": "Black ankle boots #221d1a without leggings, trouser ends stuffed in grey socks",
+     "gear": [
+      "Leather cartridge glove on the right hand #6b4529"
+     ],
+     "weapon": "Complete 75 mm high-explosive round, about 60 cm long, yellow shell #c69d3a in a brass case #b8923f, held in both arms before the breech",
+     "fights": "Slams the round into the open breech with the flat hand, turns for the next one",
+     "moves": "gun_crew",
+     "condition": "Arms black to the elbow, small burn on the wrist"
+    }
+   ]
+  },
+  "BB": {
+   "name": "Richelieu",
+   "year": 1943,
+   "line": "Eight 38-centimetre guns in two giant turrets, all in front. She fled unfinished in 1940, was completed in New York and came back to fight.",
+   "basis": "documented",
+   "known": "Known: sizes, guns and the photograph of 26 August 1943 during trials after the refit at New York (the picture): US-style camouflage of large angular fields. Guessed: the three tones; the photograph is black and white, sources only say 'Measure 32 type', so pale grey, middle grey and very dark blue-grey are used.",
+   "sources": [
+    "US Navy photograph 80-G-78789, 26 August 1943 (the picture)",
+    "Jordan and Dumas, French Battleships 1922-1956",
+    "Wikipedia, French battleship Richelieu (places of the light guns after the refit)"
+   ],
+   "machine": {
+    "type": "Fast battleship Richelieu after the New York refit",
+    "size_m": [
+     247.85,
+     33.0,
+     9.63
+    ],
+    "shape": [
+     "Long raked bow with strong flare, breakwater, anchors in hawse pipes; new tubs with light guns on the forecastle",
+     "Two huge low turrets, the second firing over the first, 33 m between them: each with four 380 mm barrels in two pairs and a wide gap in the middle, flat roof, sloping face",
+     "Armoured conning tower, then a tall round tower with stacked smooth platforms, big directors with rangefinder arms on top; on the foremast the square 'mattress' of the SA-2 radar and the small round SF radome",
+     "One funnel only, growing out of the back of the after tower and bent to the rear at 45 degrees",
+     "Six twin 100 mm mounts in open-backed shields, three a side amidships",
+     "Three triple 152 mm turrets aft: one on the centre line a deck higher, two on the sides below it",
+     "Fourteen quadruple 40 mm mounts in round tubs: two abreast of the second big turret, two on each side of the forward tower, two on each side of the after tower, four on the quarterdeck where the catapults had stood",
+     "Single 20 mm guns: nine behind the breakwater on the forecastle, four on the roof of the second big turret, nine on the former aircraft hangar, the rest along the superstructure; long flat quarterdeck without catapults or aircraft, rounded stern with a flat cut",
+     "Two boats and life-raft stacks amidships"
+    ],
+    "colours": [
+     "pale grey #b7bcbd: bow wedge, upper towers, tall slanting panels on the side",
+     "middle grey #7f8a91: most of the hull",
+     "very dark blue-grey #343c46: angular patches under the turrets and along the waterline",
+     "decks grey-blue #66717a, turret roofs paler #a4aaab",
+     "below water dark red #6a2f29"
+    ],
+    "marks": [
+     "tricolour ensign at the main mast; no jack at the bow, she is under way",
+     "no number and no name visible"
+    ],
+    "weapons": [
+     "8 x 380 mm in two quadruple turrets",
+     "9 x 152 mm in three triple turrets",
+     "12 x 100 mm",
+     "56 x 40 mm Bofors, 48 x 20 mm Oerlikon"
+    ],
+    "condition": "Fresh from the yard: clean paint, crisp edges of the fields, faint salt streaks at the bow",
+    "crew": "many small groups along the rails, sailors in white summer dress and dark blue collars, round caps with a red pompom",
+    "base": ""
+   }
+  },
+  "SU": {
+   "name": "Surcouf",
+   "year": 1937,
+   "line": "The largest submarine of her time bore a corsair's name: two cruiser guns in a watertight turret, a folding seaplane in the hangar, a lock-up for prisoners.",
+   "basis": "documented",
+   "known": "Known: photographs of 1934-35 (the picture), sizes, Prussian blue paint from 1932-34 (sources differ) until the end of 1940, when two greys and the number 17P came. The Besson MB.411 replaced an older seaplane from about 1935. Sources also differ on the turning torpedo mounts aft (six or eight 550 mm tubes in all); they lie hidden under the deck. Guessed: colour below water and how far the blue had faded. Photographs show no catapult: the seaplane went over the side by derrick, although many texts speak of one.",
+   "sources": [
+    "Photograph 1934-35 (the picture)",
+    "Huan, Le croiseur sous-marin Surcouf",
+    "Wikipedia, French submarine Surcouf"
+   ],
+   "machine": {
+    "type": "Cruiser submarine Surcouf (N N 3)",
+    "size_m": [
+     110.0,
+     9.0,
+     7.25
+    ],
+    "shape": [
+     "High straight knife stem, flat narrow foredeck with wire rail on thin posts, anchor recess at the starboard side",
+     "Long black-blue hull; one line of small flooding holes along the whole side, below it the smooth bulge of the ballast tanks at the waterline",
+     "Gun house like a lying barrel, about 4 m high and as wide as the deck: two 203 mm guns side by side out of a rounded front, 6 m of each barrel showing, watertight muzzle caps",
+     "The barrel runs without a step into the conning tower: closed bridge with small round windows, turning rangefinder on top, two periscopes, tall wireless mast",
+     "Behind it the cylindrical aircraft hangar, 7 m long and 2 m wide, round pressure door at the after end; on its roof two single 37 mm guns and two twin 13.2 mm machine-guns",
+     "Flat after deck with rails and a derrick; under gratings two turning torpedo mounts",
+     "Low tapering stern, rudder, two bronze screws, diving planes",
+     "Optional: Besson MB.411, small low-wing seaplane with one central float, on its trolley in front of the open hangar"
+    ],
+    "colours": [
+     "everything above water Prussian blue #26354b, faded to #3d4c60 on the upper curves",
+     "deck strips and gratings nearly black #1f2329",
+     "below water dull red-brown #653228",
+     "brass rims #9f7d3c",
+     "seaplane silver-grey #b3b6b4"
+    ],
+    "marks": [
+     "tricolour ensign on a short staff behind the tower, long commissioning pennant on the mast",
+     "brass letters SURCOUF on both sides of the tower",
+     "seaplane with tricolour rudder and roundels with an anchor"
+    ],
+    "weapons": [
+     "2 x 203 mm model 1924",
+     "four 550 mm torpedo tubes in the bow, more tubes of 550 and 400 mm in two turning mounts under the after deck (not visible)",
+     "2 x 37 mm, 4 x 13.2 mm",
+     "observation seaplane"
+    ],
+    "condition": "Peacetime parade state, paint slightly chalky, brown rust tears from the flooding holes",
+    "crew": "eight sailors in white in a row on the foredeck, two officers in dark blue on the bridge",
+    "base": ""
+   }
+  },
+  "BI": {
+   "name": "SPAD XIII",
+   "year": 1918,
+   "line": "Strong, fast and painted with the white stork of squadron SPA 3: in fighters like this the 'Cigognes' became the best known airmen of France.",
+   "basis": "documented",
+   "known": "Known: the type (several survive), the factory five-colour camouflage, the stork with lowered wings of SPA 3. ATTENTION: the museum aircraft in the picture wears American markings (94th Aero Squadron); hat-in-the-ring, star wheel covers and the 1 must not be copied. Guessed: the number 7 and the serial stand for no particular pilot.",
+   "sources": [
+    "Musée de l'Air et de l'Espace, Le Bourget, SPAD XIII and SPAD VII",
+    "National Museum of the US Air Force (the picture)",
+    "Bruce, SPAD XIII C1 (Windsock Datafile)"
+   ],
+   "machine": {
+    "type": "SPAD S.XIII C.1 fighter with Hispano-Suiza 8B V8 of 220 hp",
+    "size_m": [
+     6.25,
+     8.08,
+     2.6
+    ],
+    "shape": [
+     "Round flat nose: circular radiator with upright shutters, two-bladed propeller of laminated walnut, 2.45 m, no spinner",
+     "Metal cowling with two long bulges over the cylinder rows and rows of cooling slots; straight exhaust pipes along both sides ending behind the cockpit",
+     "Two Vickers machine-guns on top of the cowling right before the pilot",
+     "Two equal wings without stagger, straight, square-cut tips, slightly wavy trailing edges; one real bay, but slim extra struts where the wires cross make it look like two",
+     "Undercarriage of two V-struts, fabric-covered wheels of 66 cm, one axle",
+     "Open cockpit below a cut-out of the upper wing, padded leather rim, small windscreen, streamlined head-rest",
+     "Flat-sided deep fuselage tapering to an upright wedge; low triangular fin with a rounded rudder, triangular tailplane, wooden tail skid"
+    ],
+    "colours": [
+     "upper and side surfaces in patches with fairly sharp edges, as on the museum aircraft: dark green #48573a, light green #7f8757, sand #b79d6d, chestnut brown #684630, black #2b2927",
+     "undersides cream-yellow #d8c99f",
+     "cowling panels same patches with bare metal scratches #9a9c9b",
+     "struts varnished spruce #a87b45, propeller walnut #6a4024 with a clear gloss"
+    ],
+    "marks": [
+     "white stork with lowered wings, black wing tips, red legs and beak, 80 cm long, on both fuselage sides",
+     "red number 7 with thin white edge behind it and on the upper wing",
+     "roundels on the wing tips: blue centre, white, red",
+     "rudder blue, white, red from front to back, with small black lettering SPAD XIII S 7921"
+    ],
+    "weapons": [
+     "two 7.7 mm Vickers firing through the propeller, 400 rounds each"
+    ],
+    "condition": "Summer at the front: oil film behind the cowling, exhaust soot to the cockpit, patched bullet hole in the lower wing",
+    "crew": "pilot in brown leather coat with fur collar, leather helmet, goggles, long white silk scarf",
+    "base": "SPAD XIII (also flown by the USA, Italy and Belgium)"
+   }
+  },
+  "M3": {
+   "name": "Maquis",
+   "year": 1944,
+   "line": "Clothed from a raided depot, armed by parachute: on 11 November 1943 the maquisards of the Ain even marched through occupied Oyonnax in broad daylight.",
+   "basis": "documented",
+   "known": "Known: photographs of the Maquis de l'Ain (leather jackets, green trousers and boots from the raid on the youth-work-camp depot at Artemare, 10 September 1943), Sten guns and grenades dropped by parachute, FFI armbands of 1944. Set in July 1944 in the Jura hills. Guessed: the scarf from container-parachute silk for this man. The picture shows town fighters near Boulogne in September 1944; the woman with the shoulder bag there reminds us that women served too (a second figure could be such a liaison agent).",
+   "sources": [
+    "Musée de la Résistance et de la Déportation de l'Ain, Nantua",
+    "Photographs of the parade at Oyonnax, 11 November 1943",
+    "Donald I. Grant, La Trésorerie, September 1944 (the picture)"
+   ],
+   "figures": [
+    {
+     "role": "maquisard, group leader",
+     "people": "French, railwayman's son from the Jura",
+     "sex": "m",
+     "age": 21,
+     "build": "lean",
+     "skin": "#cb9973",
+     "face": "narrow, sunburnt, bright alert eyes, cigarette behind the ear",
+     "hair": "dark blond #87663f, wavy, too long",
+     "beard": "light stubble",
+     "head": "Very wide mountain beret of black-blue wool #20242e pulled down over the right ear, small tin Cross of Lorraine pinned in front",
+     "upper": [
+      "Short jacket of brown leather #5e3b26 to the waist, five leather-covered buttons, two slanted breast pockets, knitted cuffs, scuffed pale at the elbows",
+      "Light blue work shirt #9fb1bf, open at the neck",
+      "Scarf of parachute silk, orange-red #c4552f, knotted loosely",
+      "Armband on the left upper arm: white cotton #e3dfd3 with blue and red edge, black Cross of Lorraine, letters FFI and a purple ink stamp"
+     ],
+     "lower": [
+      "Forest green wool plus-fours #465237 from the youth camps, gathered below the knee, darned"
+     ],
+     "feet": "Thick pale grey wool socks #a8a596 turned down over nailed mountain boots #4d3423",
+     "gear": [
+      "British canvas bandolier #a29468 with seven narrow pockets for Sten magazines across the chest",
+      "French leather belt model 1935 with a sheath knife, one Gammon bomb in its dark cloth bag and one Mills grenade hanging from it",
+      "Small canvas haversack #8c7c55 with a folded map and a heel of dark bread"
+     ],
+     "weapon": "Sten Mk II sub-machine gun, 9 mm, 76 cm, blackened steel tube #3a3c3d, 32-round magazine sticking out to the left, skeleton butt, sling of parachute cord",
+     "fights": "Ambush: springs up from the edge of the wood, two short bursts from the hip, throws the bomb, is gone",
+     "moves": "rifle",
+     "condition": "Sleeping in barns for weeks: grass and resin stains, boots grey with limestone dust, weapon oiled"
+    }
+   ]
+  },
+  "MG": {
+   "name": "Hotchkiss Gun Crew",
+   "year": 1942,
+   "line": "At Bir Hakeim in 1942 legionnaires in white kepis held a desert crossroads for sixteen days with Hotchkiss guns left over from the last war.",
+   "basis": "documented",
+   "known": "Known: 76 Hotchkiss machine-guns in the garrison of Bir Hakeim (26 May to 11 June 1942); the 13e Demi-Brigade de Légion Étrangère with white kepis in battle, British shorts, shirts and short gaiters (photograph IWM E 13313, 'File:Free French Foreign Legionnairs.jpg' on Commons, public domain: good for the clothes). The gun itself is the one in the picture; its cooling rings are steel, the brass rings of many models belong to the older Hotchkiss of 1897. Guessed: that this very pair wore kepis at the gun under fire; steel helmets lie at hand. The blue Legion sash was not worn in the desert battle.",
+   "sources": [
+    "Imperial War Museums photograph E 13313, Bir Hakeim, 12 June 1942",
+    "Theatrum Belli, 'Après Narvik, les képis blancs' (dress of the 13e DBLE)",
+    "French Army manual on the Hotchkiss machine-gun model 1914; museum gun in the reference picture"
+   ],
+   "machine": {
+    "type": "Hotchkiss 8 mm machine-gun model 1914 on tripod model 1916",
+    "size_m": [
+     1.75,
+     0.95,
+     0.8
+    ],
+    "shape": [
+     "Smooth heavy barrel of 78 cm with a small blade sight",
+     "Five thick round cooling rings like discs, of the same dark steel as the barrel, where it enters the body: the mark of this gun",
+     "Gas cylinder below the barrel, almost as long, with a round regulator at its front end",
+     "Flat steel body, feed opening on the left: a stiff metal strip with 24 rounds goes in left and comes out empty on the right",
+     "Pistol grip with trigger under the back plate, leaf rear sight on top",
+     "Tripod: two splayed front legs, long rear leg with spade foot, round traversing head with clamp levers and elevating wheel",
+     "Position: low wall of sandbags and desert stones, sand-coloured net with rag strips above, two flat steel boxes with twelve strips each, water can, spent strips in the sand"
+    ],
+    "colours": [
+     "gun dark blued steel #3b3e42, rubbed bright on the edges",
+     "cooling rings, gas cylinder and body in the same dark steel, worn grey on the edges #6d7073; pistol grip brown #7a5030",
+     "tripod old army green #5b5f3f, sand in every corner #c8ad7c",
+     "strips brass #b18b42",
+     "sandbags #b99f70"
+    ],
+    "marks": [
+     "maker's text HOTCHKISS ORDNANCE on the body"
+    ],
+    "weapons": [
+     "8 x 50 mm R Lebel, 450 rounds a minute, 24-round strips"
+    ],
+    "condition": "Two weeks under bombs and sand storms: dry, no oil, blasted by sand, wiped with a rag",
+    "crew": "gunner and loader",
+    "base": "Hotchkiss M1914 (also USA, Spain, Poland, Belgium, Greece)"
+   },
+   "figures": [
+    {
+     "role": "gunner, legionnaire 1st class",
+     "people": "Spaniard, veteran of the Republic",
+     "sex": "m",
+     "age": 33,
+     "build": "wiry",
+     "skin": "#b27c57",
+     "face": "deep lines, black brows white with dust, cracked lips, white crow's feet",
+     "hair": "black #28201b, short",
+     "beard": "moustache and four days of stubble",
+     "head": "Kepi with bleached cotton cover, chalk white #e9e4d6 with sweat-yellow edge #cdbd97, black leather peak and chin strap with two brass buttons; dust goggles with brown strap pushed up on it",
+     "upper": [
+      "British khaki drill shirt #bfa676, short sleeves, open to the breast bone, two pockets, salt marks on the back",
+      "Sand-coloured scarf (chèche) #cbb68c wound loosely round the neck"
+     ],
+     "lower": [
+      "British khaki drill shorts #b99e6c, wide, to a hand above the knee; bare brown legs, scratched knees"
+     ],
+     "feet": "Grey-white wool socks #d0c8b4 turned down over short bleached canvas gaiters #d8cdb0, sand-scoured ankle boots #7a5a3b",
+     "gear": [
+      "Webbing belt model 1937, scrubbed to cream #d6c9a4, with one small pouch and water-bottle",
+      "Blue tattoo of a seven-flamed grenade on the right forearm #4b5a66"
+     ],
+     "weapon": "Hotchkiss model 1914, dark blued steel #3b3e42: right hand on the pistol grip, left hand on the elevating wheel",
+     "fights": "Sits flat behind the rear leg with spread knees and fires bursts of eight, traversing slowly",
+     "moves": "mgun",
+     "condition": "Skin and cloth powdered with pale dust #cdb68a, clean patches round the eyes from the goggles"
+    },
+    {
+     "role": "loader",
+     "people": "German exile",
+     "sex": "m",
+     "age": 25,
+     "build": "strong",
+     "skin": "#cf8f6c",
+     "face": "burnt red nose and shoulders, pale brows, watching the sky",
+     "hair": "straw blond #b8935a, stiff with dust",
+     "beard": "blond stubble",
+     "head": "Same white-topped kepi #e3dcc9, dirtier, chin strap down",
+     "upper": [
+      "Bare chest, sun-red; identity disc on a cord; webbing braces #d6c9a4 straight over the skin",
+      "Scarf #c3ab7c knotted as a cap-cloth under the kepi against the sun, ends on the neck"
+     ],
+     "lower": [
+      "Khaki drill shorts #b99e6c, one leg torn"
+     ],
+     "feet": "Bare shins, socks rolled down, canvas gaiters #d8cdb0, brown boots #6e4f34",
+     "gear": [
+      "British steel helmet Mk II painted sand #b79c69 lying beside him on the sandbags",
+      "Bandage #d9d2bf round the left hand"
+     ],
+     "weapon": "Full 24-round brass strip #b18b42 in both hands at the feed opening; short rifle MAS 36 leaning on the wall",
+     "fights": "Feeds strips into the left side, throws empty ones away, points at targets",
+     "moves": "mgun",
+     "condition": "Dust stuck to sweat, black oil on the fingers"
+    }
+   ]
+  },
+  "SO": {
+   "name": "Colonial Paratrooper",
+   "year": 1954,
+   "line": "They dropped on Dien Bien Phu in November 1953, and once more in March 1954 when it was already doomed: the 6th Colonial Parachute Battalion.",
+   "basis": "documented",
+   "known": "Known: 'lizard' camouflage jump suits, MAT 49, jump boots and red berets of the colonial paratroops in Indochina; two jumps of the 6e BPC (20 November 1953 and 16 March 1954). In battle many wore helmets, bush hats or the battalion's peaked cloth cap; the red beret is chosen because it makes the unit recognisable and was carried by all. The man is nobody in particular: do not copy the portrait in the picture.",
+   "sources": [
+    "Musée des Parachutistes, Pau",
+    "Gaujac, Histoire des parachutistes français",
+    "Pissardy, Paras d'Indochine",
+    "Army photographs of Dien Bien Phu, 1953-54 (ECPAD)"
+   ],
+   "figures": [
+    {
+     "role": "section leader of the 6e Bataillon de Parachutistes Coloniaux",
+     "people": "French, from Corsica",
+     "sex": "m",
+     "age": 27,
+     "build": "lean",
+     "skin": "#c08d67",
+     "face": "hollow cheeks, sharp cheekbones, sleepless dark eyes, fever-yellow tinge",
+     "hair": "black #241e1a, clipped to a few millimetres",
+     "beard": "three days of stubble",
+     "head": "Red wool beret #8c2230, small, pulled down to the left ear; over the right eye a round gilt badge: winged arm with a dagger on an anchor",
+     "upper": [
+      "Jump smock model 1947/52 in 'lizard' camouflage: grey-green ground #8d8c64 with long horizontal brush strokes in dark green #46513a and red-brown #6b432d; collar open, four bellows pockets with press studs, zip under a fly, sleeves rolled above the elbow, tail flap hanging loose behind",
+      "Olive T-shirt #5f6146",
+      "Small dark cloth tab #2b2d2a with a sergeant's gold chevron #c9a24a on the chest"
+     ],
+     "lower": [
+      "Trousers of the same camouflage (grey-green #8d8c64, dark green #46513a, red-brown #6b432d), big thigh pockets, tied at the ankle, both knees dark with mud"
+     ],
+     "feet": "French jump boots model 1950, dark brown #3e2a1e, high lacing, two-part rubber sole",
+     "gear": [
+      "American web belt and braces #6d6a4b",
+      "Two canvas pouches for five long MAT magazines each on the front of the belt",
+      "Two water-bottles in felt covers at the back",
+      "Two dark green hand grenades #46503a on the braces, field dressing taped to the left brace",
+      "Dagger in a leather sheath strapped to the right calf",
+      "Rolled red-brown parachute nylon scrap #8a5a3c as a scarf"
+     ],
+     "weapon": "MAT 49 sub-machine gun, 9 mm: 66 cm with wire stock pulled out, black-grey pressed steel #3b3d3f, long 32-round magazine as front grip, canvas sling",
+     "fights": "Short bursts while running from crater to crater, throws a grenade, waves the others on",
+     "moves": "rifle",
+     "condition": "Weeks in the trenches of the eastern hills: red-brown clay #8a4f33 on knees, elbows and boots, camouflage faded, weapon clean"
+    }
+   ]
+  },
+  "HE": {
+   "name": "Alouette III",
+   "year": 1975,
+   "line": "A glass cabin, a howling little turbine and endless patience: for 59 years the navy's blue Alouettes hunted submarines and pulled sailors from the sea.",
+   "basis": "documented",
+   "known": "Known: the navy's SA 319B, first Alouette III 1963, last one 2022; Flottille 34F formed in 1974 with this type for anti-submarine frigates; colours from the picture (no. 100). Guessed: two light torpedoes as load, usual for the type at sea but not seen on this machine. Typical error: the open lattice tail belongs to the smaller Alouette II. The Alouette III has a closed sheet-metal boom.",
+   "sources": [
+    "Photograph of Alouette III no. 100, 2003 (the picture)",
+    "helis.com, Flottille 34F",
+    "Vertical, 'French Armed Forces wave goodbye to the Alouette', 2022"
+   ],
+   "machine": {
+    "type": "Aérospatiale SA 319B Alouette III, Flottille 34F of the Aéronautique navale",
+    "size_m": [
+     12.84,
+     11.02,
+     3.0
+    ],
+    "shape": [
+     "Big round nose and cabin almost all of clear curved panes with thin frames, windows down to the feet, two pilots in front, bench behind",
+     "Two doors a side, the rear one sliding; rescue winch on a short arm above the left door",
+     "Emergency float packs in orange-red cases: one long case high on each side behind the door, one low along the undercarriage",
+     "Astazou XIV turbine lying open on the roof behind the rotor mast, round intake grille in front, short exhaust pipe to the rear",
+     "Rotor of 11.02 m with three narrow blades on a head with visible dampers and control rods",
+     "Closed slim conical tail boom of sheet metal with a hump for the drive shaft on top",
+     "Small tailplane with two oval end fins; three-bladed tail rotor of 1.9 m inside a hoop of thin tube",
+     "Fixed three-wheel undercarriage: two main wheels on side struts, one castoring nose wheel",
+     "Two torpedoes of 2.6 m side by side under the belly on a frame"
+    ],
+    "colours": [
+     "navy blue, half gloss #1f2a44",
+     "float cases and winch hook orange-red #d5532e",
+     "tail rotor blades and hoop orange-red and white bands #e8e4da",
+     "rotor blades dark grey #3b3d40 with red tips",
+     "cabin inside pale grey #a7aaa8, seats dark blue",
+     "torpedoes dull green #5c6650 with an orange nose"
+    ],
+    "marks": [
+     "white 100 and MARINE on both sides of the tail boom",
+     "navy roundel: blue, white, red with a black anchor, behind the door",
+     "yellow DANGER with arrow at the tail rotor"
+    ],
+    "weapons": [
+     "two light anti-submarine torpedoes of 324 mm, or winch and rescue strop"
+    ],
+    "condition": "Salt-washed: dull streaks under the turbine, soot on the boom, clean panes",
+    "crew": "pilot and winch man in dark blue flying suits, orange life-jackets and white helmets; the winch man looks out of the open left door",
+    "base": "Alouette III (SA 316B / SA 319B)"
+   }
+  },
+  "DD": {
+   "name": "Le Fantasque",
+   "year": 1944,
+   "line": "Fastest destroyers ever built: a sister made 45 knots in 1935. In 1944 Le Fantasque raced up the Adriatic by night and was gone before dawn.",
+   "basis": "documented",
+   "known": "Known: photograph with pennant X 101 after the refit at Boston in 1943 (the picture), sizes, guns, raids in the Adriatic with Le Terrible and Le Malin in 1944. The two-tone paint fits US Measure 22 (dark blue up to the level of the main deck, haze grey above). At Boston she got one quadruple and two twin 40 mm mounts, eight 20 mm guns, SA and SF radar, and lost her after torpedo tubes. Guessed: exact places of the light guns aft.",
+   "sources": [
+    "US Navy photograph, 1943 (the picture)",
+    "Jordan and Moulin, French Destroyers: Torpilleurs d'escadre and Contre-torpilleurs 1922-1956",
+    "Whitley, Destroyers of World War Two",
+    "Wikipedia, French destroyer Le Fantasque (refit at Boston in 1943)"
+   ],
+   "machine": {
+    "type": "Large destroyer (contre-torpilleur, from 1943 rated light cruiser) Le Fantasque",
+    "size_m": [
+     132.4,
+     12.0,
+     4.5
+    ],
+    "shape": [
+     "Tall knife bow with strong flare, two stockless anchors close to the stem, wire rails; high forecastle as far as the bridge, then a full deck lower to the stern",
+     "Two single 138.6 mm guns forward, the second firing over the first, in tall box shields open at the back",
+     "Bridge like a rounded block of three storeys with a row of windows, on top a director with rangefinder arms",
+     "Lattice pole mast behind the bridge carrying a wide rectangular 'mattress' radar aerial (SA) and a small round radome (SF), yard with signal lines",
+     "Two broad low funnels with sloping tops, the first close to the bridge, the second far behind, boat and life-rafts between them",
+     "Two triple torpedo tubes of 550 mm, one on each side between the funnels; the third set on the centre line behind the second funnel is gone since 1943",
+     "Third 138.6 mm gun behind the second funnel on a deck-house, two more aft, one above the other",
+     "New light guns in round tubs: one quadruple and two twin 40 mm mounts round the after deck-houses, eight single 20 mm guns along the bridge wings and funnel sides",
+     "Low after deck with depth-charge rails, narrow stern, white wake as high as the deck"
+    ],
+    "colours": [
+     "hull navy blue #2d3a4f from the waterline up to the level of the after deck, straight horizontal upper edge",
+     "bow above that line, bridge, funnels haze grey #8f9ba3",
+     "gun shields paler #bfc4c3",
+     "decks blue-grey #42505f",
+     "black waterline band #1d1f22, below water red-brown #6b332c"
+    ],
+    "marks": [
+     "white number X 101 on both bows",
+     "tricolour ensign aft; no jack at the bow, she is under way"
+    ],
+    "weapons": [
+     "5 x 138.6 mm model 1929",
+     "6 torpedo tubes of 550 mm in two triple mounts",
+     "8 x 40 mm Bofors (one quadruple, two twin mounts), 8 x 20 mm Oerlikon",
+     "depth charges"
+    ],
+    "condition": "At full speed: bow lifted, spray to the bridge, paint scoured off at the stem, salt on the funnels",
+    "crew": "gun crews in blue working dress and steel helmets at the forward guns, look-outs in duffel coats on the bridge wings",
+    "base": ""
+   }
+  },
+  "CR": {
+   "name": "Clemenceau",
+   "year": 1981,
+   "line": "For 36 years, from 1961 to 1997, her steam catapults hurled Crusaders and Étendards into the sky, from the Pacific to Lebanon and the Gulf.",
+   "basis": "documented",
+   "known": "Known: sizes, equipment, air group and the aerial photograph of 1981 (the picture) with the two fan-shaped sets of deck stripes and three jets parked at the stern. Guessed: which aircraft stand where, and the exact shade of the deck. No large deck letter is visible in the photograph, so none is given.",
+   "sources": [
+    "US Navy photograph, 1981 (the picture)",
+    "navypedia.org, Clemenceau aircraft carriers",
+    "Moulin, Les porte-avions Clemenceau et Foch"
+   ],
+   "machine": {
+    "type": "Fleet aircraft carrier Clemenceau (R 98)",
+    "size_m": [
+     265.0,
+     51.2,
+     8.6
+    ],
+    "shape": [
+     "Closed bow under the flight deck, short horn at the front edge that catches the launching wires, anchors on both bows",
+     "Flight deck of 257 m: straight front part with the first 50 m steam catapult on the port side, landing deck turned 8 degrees to port with the second catapult",
+     "Four arrester wires across the landing deck, mirror landing aid on the port edge, safety nets all round",
+     "Two lifts: one inboard before the island, one on the starboard deck edge behind it",
+     "Island at starboard, narrow and long: three bridge levels, one funnel built into it with a raked black cap, tall mast with a flat air-search aerial and dish aerials",
+     "Large white ball-shaped radome on the after end of the island (landing radar)",
+     "Four side platforms below deck level, each with two single 100 mm turrets: two forward, two aft",
+     "Hull side with openings for boats, long gallery walks, vertical flare under the landing deck",
+     "On deck: four Crusaders, five Super Étendards and two Alizés with folded wings, yellow tractors, one Alouette III hovering beside the stern as rescue helicopter"
+    ],
+    "colours": [
+     "hull and island light grey #98a2a7",
+     "flight deck dark grey #3f4346 with black rubber streaks",
+     "deck lines white #dcdcd6, edge stripes yellow #c8a13a",
+     "funnel cap black #242526, radome off-white #e2e0d8",
+     "waterline black, below water red-brown #6d3229",
+     "Crusaders pale grey #a3a9ab, Super Étendards blue-grey #56677a with white undersides"
+    ],
+    "marks": [
+     "white R 98 on both sides near the bow",
+     "two fans of white stripes and a white centre line on the landing deck as in the photograph",
+     "tricolour at the mast, navy roundels with anchor on the aircraft"
+    ],
+    "weapons": [
+     "8 x 100 mm model 1953",
+     "air group of about 40: F-8E(FN) Crusader, Super Étendard, Étendard IVP, Alizé, Super Frelon"
+    ],
+    "condition": "Months at sea: rust lines below the scuppers and the anchor, oily landing area",
+    "crew": "tiny deck crews in yellow, green, brown and red jerseys round the catapult and the parked jets",
+    "base": "Clemenceau class (also Foch, later Brazil's São Paulo)"
+   }
+  },
+  "FI": {
+   "name": "Dewoitine D.520",
+   "year": 1940,
+   "line": "France's best fighter came weeks too late. On 15 June 1940 Pierre Le Gloan shot down five Italian aircraft over Provence in one flight, in number 6.",
+   "basis": "documented",
+   "known": "Known: the type (three survive), Le Gloan's aircraft no. 277 of Groupe de Chasse III/6 with a white 6 and the mask badge of the 5th squadron, as repainted on the Le Bourget aircraft (the picture). Camouflage patches were laid on by hand and differ from aircraft to aircraft. No yellow-red stripes: they came later, under Vichy.",
+   "sources": [
+    "Musée de l'Air et de l'Espace, Le Bourget (the picture)",
+    "Danel and Cuny, Le Dewoitine D.520",
+    "Ketley, French Aces of World War 2"
+   ],
+   "machine": {
+    "type": "Dewoitine D.520 C.1 no. 277, Hispano-Suiza 12Y-45 of 935 hp",
+    "size_m": [
+     8.6,
+     10.2,
+     2.57
+    ],
+    "shape": [
+     "Long slender pointed nose; big conical spinner with the hole of the 20 mm cannon in its tip, three-bladed metal propeller of 3 m",
+     "Row of short exhaust stubs in a narrow slot high on each side of the engine",
+     "Radiator bath under the belly just behind the wheels, below the trailing edge of the wing, clean chin without a big scoop, supercharger intake at the left wing root",
+     "Low straight-edged wing with rounded tips and slight upward slope, two gun openings in each wing",
+     "Cockpit set far back behind the wing, framed sliding canopy that flows into a glazed step and a narrow spine",
+     "Very slim round rear fuselage, tall oval fin and rudder, tailplane set on the fin root",
+     "Wide undercarriage folding inward, long single legs with door plates, small tail wheel, tall wire aerial mast"
+    ],
+    "colours": [
+     "upper and side surfaces in large irregular patches: dark blue-grey #56646d, khaki green #5c6243, dark brown #594233",
+     "undersides light blue-grey #a7b8c0",
+     "spinner blue-grey, propeller blades black-grey #2f3234 in front",
+     "canopy frames blue-grey, exhaust stubs burnt brown #5e4636"
+    ],
+    "marks": [
+     "large white 6 on the fuselage before the tail",
+     "fuselage roundel about 60 cm wide, without yellow rim as on the museum aircraft: light blue centre #3f78a8, white #e8e6df, red #b8322c; roundels above and below the wings",
+     "rudder blue, white, red with black lettering DEWOITINE D.520 C1 No 277",
+     "small white grinning theatre mask on the fin (5e escadrille, GC III/6)"
+    ],
+    "weapons": [
+     "one 20 mm Hispano-Suiza HS.404 through the propeller hub, 60 rounds",
+     "four 7.5 mm MAC 34 M 39 in the wings"
+    ],
+    "condition": "Two weeks old: clean paint, soot from the exhausts to the cockpit, oil film under the nose, dust from the grass field of Le Luc",
+    "crew": "pilot in brown leather helmet, goggles and oxygen mask, yellow life-vest over a dark blue tunic",
+    "base": ""
+   }
+  },
+  "BM": {
+   "name": "LeO 451",
+   "year": 1940,
+   "line": "Perhaps the most beautiful bomber of 1940 and as fast as many a fighter: 495 km/h, a cannon in its back, sent out by day against columns and bridges.",
+   "basis": "documented",
+   "known": "Known: photographs (the picture), sizes, armament; groups GB I/12 and II/12 first struck German columns in Belgium on 11 May 1940, where one was shot down and eight were badly damaged. No complete LeO 451 in this state survives. Guessed: the camouflage pattern after the standard French three colours; no squadron badge is given because none is certain.",
+   "sources": [
+    "Photograph of a LeO 451 in flight (the picture)",
+    "Danel and Cuny, LeO 45, Amiot 350 et autres B4",
+    "Aircraft in Profile no. 173, Lioré et Olivier LeO 45 series"
+   ],
+   "machine": {
+    "type": "Lioré et Olivier LeO 451 B4 medium bomber, two Gnome-Rhône 14N-48/49 radials of 1,140 hp",
+    "size_m": [
+     17.17,
+     22.52,
+     5.24
+    ],
+    "shape": [
+     "Long glass nose of many small framed panes, bluntly pointed, for the observer lying at the bomb sight; one fixed machine-gun and a long pitot tube",
+     "Raised pilot's canopy a little behind the nose, radio man's side windows behind it, thin aerial mast hanging down under the cockpit as in the photograph",
+     "Slim oval fuselage tapering evenly to a thin tail, like a cigar",
+     "Two engines in very tight round cowlings with a big streamlined hub cap and small front opening; three-bladed propellers of 3.2 m turning in opposite directions; long pointed nacelles behind the wing",
+     "Mid-low wing with straight inner part and strongly raised, tapering outer panels with small round tips",
+     "Behind the wing on the back a retractable mount with a 20 mm cannon pointing to the rear under a raised glass screen",
+     "Under the belly a retractable round gun tub with a machine-gun",
+     "Tailplane with marked upward angle; two oval fins at its ends, with most of their surface hanging below the tailplane",
+     "Undercarriage folded into the nacelles, tail wheel out of sight"
+    ],
+    "colours": [
+     "upper and side surfaces in large soft patches: dark blue-grey #56646d, khaki green #5c6243, dark brown #594233",
+     "undersides light blue-grey #a7b8c0",
+     "propeller hub caps and cowling rings bare aluminium #a9adad, exhaust-stained",
+     "gun barrels #3a3c3e"
+    ],
+    "marks": [
+     "roundels above and below the wings and small ones on the rear fuselage: blue centre, white, red",
+     "both rudders blue, white, red from front to back with small black type lettering LEO 451",
+     "white individual number 5 on the nose (guess)"
+    ],
+    "weapons": [
+     "one 20 mm Hispano-Suiza HS.404 in the back, drums of 60 rounds",
+     "one 7.5 mm in the nose, one or two 7.5 mm in the belly tub",
+     "bombs up to 1,500 kg: seven of 200 kg"
+    ],
+    "condition": "Low over the front: flak splinter holes with bright edges in one wing, oil streaks behind both engines, sooty cannon",
+    "crew": "four men: observer in the nose, pilot, radio man, gunner; leather helmets visible through the panes",
+    "base": ""
+   }
+  }
+ }
+}

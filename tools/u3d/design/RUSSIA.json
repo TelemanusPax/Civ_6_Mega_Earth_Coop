@@ -1,0 +1,1794 @@
+{
+ "civ": "RUSSIA",
+ "style": {
+  "colours": [
+   "streltsy red #a3302b",
+   "streltsy yellow #c89a3a",
+   "streltsy light green lining #8fa56c",
+   "peasant undyed wool grey #8a8578",
+   "indigo-dyed hemp canvas (krashenina) #3f5266",
+   "tarred pine and larch #4a3829",
+   "gun bronze new #a67c45, weathered #7d5f38",
+   "artillery red #a8352b with black #23211f",
+   "Guards dark green #2b3b2f",
+   "Guards red #a8322c",
+   "jager light green #6f8355 with fire colour #c2502a",
+   "kolet white #e6e0cf",
+   "St Andrew blue #3a6ea5",
+   "Red Army summer cotton, washed out #a1976b",
+   "Red Army wadded khaki #75704c",
+   "protective green 4BO #4a5235",
+   "naval ball-grey #8b979c",
+   "Soviet deck red-brown #7a4033",
+   "sailor black #23252b",
+   "telnyashka navy blue #2b3a5c, airborne blue #6f9fc4",
+   "red star #b3261e"
+  ],
+  "emblems": [
+   "Double-headed eagle: 16th-17th c. with small raised wings and three crowns; 1808-1814 brass Guard eagle with spread wings, laurel wreath and thunderbolts",
+   "Yellow tsar's standard (1703): black double-headed eagle holding four white sea charts",
+   "St Andrew's flag of the navy (1712-1917): white, light blue diagonal cross; red jack at the bow: blue diagonal cross edged white over a white upright cross",
+   "Eight-pointed silver or brass Star of St Andrew (Guards only)",
+   "Militia cross of 1812 in brass with the words ЗА ВЕРУ И ЦАРЯ and the cipher A I: a uniform badge, only on that unit",
+   "Plain red five-pointed star; on aircraft from summer 1943 with a white and an outer thin red edge",
+   "Guards badge (from May 1942): 46 x 34 mm, gilt laurel wreath round a white enamel field with a red star, red banner across the top with ГВАРДИЯ in gilt, small plate СССР at the foot; always on the right breast"
+  ],
+  "faces": "Mostly Russians: fair to ruddy skin #cf9f80 to #c08a68, broad cheekbones, grey, blue or brown eyes, dark blond to brown hair. Before 1700 every grown man wears a full beard and hair cut round at the ear lobes. From Peter I until late in the 19th century regular soldiers shave the chin; up to 1813 a moustache marks grenadiers, bombardiers and much of the cavalry; militia of 1812 keep their beards. Black Sea Cossacks: darker #b57a55, long drooping moustache, cropped head. Red Army: cropped to stubble, shaved, all peoples of the union (Tatars, Kazakhs, Ukrainians, Georgians ...). Ages 19-50.",
+  "ground": {
+   "default": "grass",
+   "SC": "mud",
+   "PS": "snow",
+   "BO": "stone",
+   "FC": "dry",
+   "CU": "dry",
+   "RA": "mud",
+   "M2": "snow",
+   "IN": "snow",
+   "AT": "dry",
+   "TK": "stone",
+   "AR": "mud",
+   "M3": "snow",
+   "MG": "beach",
+   "SO": "dry",
+   "CA": "sea",
+   "FR": "sea",
+   "PR": "sea",
+   "IR": "sea",
+   "BB": "sea",
+   "SU": "sea",
+   "DD": "sea",
+   "CR": "sea",
+   "BI": "air",
+   "FI": "air",
+   "BM": "air",
+   "HE": "air"
+  },
+  "patterns": "Plain cloth, colour comes from regiment and lining. 17th c.: horizontal cord loops with tassels, narrow embroidered shirt collars, plant scrolls engraved on axes. Lettering: Slavonic ligature script (vyaz) in raised bands before 1700; pre-reform spelling until 1917 (ПЕТРЪ ВЕЛИКIЙ, ГАНГУТЪ); plain block Cyrillic afterwards (КИЕВ, На Берлин!). KZS mesh of the 1980s: pale birch-leaf blotches on yellow-green.",
+  "avoid": "No icons, church banners or altar crosses as props. No hammer and sickle and no party emblem: plain red stars only; on the Soviet naval flag show just the red star in the half next to the staff and leave the other half white. No shoulder boards before 1943, no AK before 1949, no loose black-and-orange ribbon on Red Army cloth (it exists only as ribbon of the Order of Glory, from November 1943, and on caps of Guards ships), no crossed cartridge belts on sailors of 1943 (a film image of 1917). No 1835 iron carriage under the Tsar Cannon, no eagle helmet for the Chevalier Guards of 1812 (eagle came in 1845). No bears, balalaikas, vodka, onion domes. Zaporozhian and Black Sea Cossacks are Ukrainian by origin: do not dress them as Don Cossacks.",
+  "sources_note": "In every sources list: 'read' = page opened for this sheet, 'excerpt' = only a search excerpt was seen, 'seen' = project picture looked at, 'memory' = general knowledge, not opened or checked here."
+ },
+ "units": {
+  "SC": {
+   "name": "Plastun",
+   "year": 1854,
+   "line": "Cossack foot scouts of the Kuban reeds, in patched coats and boar-hide shoes. Their rule of war: a fox's tail and a wolf's jaws.",
+   "basis": "texts",
+   "known": "Ivan Popko, an officer of the same Host, described them in 1858: Circassian coat with patches of any cloth and even leather, worn reddish papakha pushed to the nape, shoes of wild-boar hide with the bristles outside, rusk bag, rifle, its sword-bayonet carried in front of the belt, and at the sides powder horn, bullet bag, screwdriver, horn awl, sometimes a small kettle (his list quoted from memory). Popko writes of a shtutser with its own sword-bayonet; the army's usual rifle of that kind was the Luttich carbine of 1843, so it is taken here, though no text found names it. Guessed: exact colours, number of patches, the reeds tied on his back. The Repin picture shows their 17th-century forefathers and must not be copied.",
+   "sources": [
+    "read: College Hill Arsenal, Russian Model 1843 Luttich carbine (barrel, mounts, sight, bayonet)",
+    "excerpt: article on the plastuns, CyberLeninka (dressed like highlanders, and like the poorest of them; first in the Host to get rifles with bayonets)",
+    "memory: Ivan Popko, Chernomorskie kazaki, St Petersburg 1858, for the list of dress and gear; overall length of the rifle"
+   ],
+   "figures": [
+    {
+     "role": "scout (plastun), Black Sea Cossack Host, Kuban cordon line, late autumn",
+     "people": "Black Sea Cossack, of Ukrainian Zaporozhian stock",
+     "sex": "m",
+     "age": 41,
+     "build": "wiry",
+     "skin": "#b57a55",
+     "face": "narrow, leathery, deep squint lines, old frost scar on the left cheek",
+     "hair": "dark brown, cropped to stubble",
+     "beard": "long drooping dark moustache with grey in it, three days of stubble",
+     "head": "Papakha of black lambskin gone rusty brown #4a3526, 14 cm high, bald in two places, cloth top faded red #8f3a30, pushed far back on the head; two dry reed blades #a89a62 stuck in it",
+     "upper": [
+      "Under-coat (beshmet) of washed-out blue printed cotton #5a6878, standing collar 4 cm, hooked, frayed edge",
+      "Circassian coat (cherkeska) of brown-grey homespun #6e6151, no collar, open V on the chest, hooked at the waist, wide sleeves turned back once, skirt to the knee with a torn wet hem",
+      "On each breast a row of 8 wooden cartridge tubes with bone caps #c9b88f, three of them missing",
+      "At least nine patches with coarse white stitches: grey #8d8778, rust #8a5236, dark blue #3a4657, two of raw leather #8b6a45 on elbow and shoulder"
+     ],
+     "lower": [
+      "Grey-brown wool trousers #5b5347, knees dark with mud",
+      "Leggings of thick felt #6b5138 from ankle to knee, tied below the knee with a thong"
+     ],
+     "feet": "Soft heelless shoes (chuvyaki) of raw wild-boar hide, dark bristles outside #3b3029, drawn together on the instep with a thong, stuffed with dry grass",
+     "gear": [
+      "Narrow leather belt with iron tips #5e4630; at the right side a cow-horn powder flask, leather bullet bag and iron screwdriver, at the left an awl with a goat-horn handle",
+      "Canvas rusk bag #a8987a on one strap across the back, a soot-black copper kettle 13 cm wide tied under it",
+      "Sheaf of dry late-autumn reeds #a89a62 with a few green blades #7f8a4a, 60 cm, tied crosswise over the back as a screen"
+     ],
+     "weapon": "Luttich carbine Model 1843: percussion rifle, two-groove browned barrel 76.7 cm, .70 calibre (17.8 mm), overall about 123 cm; full dark walnut stock #4f3423, brass patch-box, nose cap and trigger guard #b08a45, back-action lock, tall leaf sight to 1,200 paces; greasy rag wrapped round the lock",
+     "other": [
+      "Heavy sword-bayonet of the carbine with ribbed brass hilt, broad straight blade about 50 cm, in a leather-covered wooden sheath thrust in front through the belt"
+     ],
+     "fights": "Creeps, kneels, one aimed shot, shifts place; at close quarters the sword-bayonet",
+     "moves": "hunter",
+     "condition": "Three nights in the reeds: soaked to the thigh, mud on belly and elbows, scratched hands"
+    }
+   ]
+  },
+  "MM": {
+   "name": "Strelets",
+   "year": 1674,
+   "line": "Moscow's standing guard, who kept shops between campaigns. Red kaftan, yellow boots, a musket to shoot and a crescent axe to rest it on.",
+   "basis": "documented",
+   "known": "Regimental colours from Erik Palmquist's drawings of 1674: Yuri Lutokhin's regiment, red kaftan, red lining, crimson loops, dark grey hat, yellow boots (crimson may stand for gold braid). The picture is a plate of the 1840s for Lutokhin's and Ivan Poltev's men and agrees in cut. Guessed: colour of trousers and sash, which were not regulated. Shooting from the axe as a rest is the usual account; no drill text was found for it.",
+   "sources": [
+    "read: Russian Wikipedia, Streltsy, table of regimental colours after Erik Palmquist 1674; bandolier, gauntlets",
+    "read: Russian Wikipedia, Berdysh (blades 60-80 cm, shafts of two arshins, use as a gun rest)",
+    "seen: Viskovatov, vol. 1, plate 108 (picture)",
+    "memory: sizes of the musket, number of loops"
+   ],
+   "figures": [
+    {
+     "role": "strelets of Lutokhin's regiment at a spring review",
+     "people": "Russian, Moscow",
+     "sex": "m",
+     "age": 34,
+     "build": "strong",
+     "skin": "#c99673",
+     "face": "broad, ruddy, thick eyebrows, small scar through the left one",
+     "hair": "dark blond, cut round at the ear lobes",
+     "beard": "full, combed, squared, 10 cm, dark blond #7a5a38",
+     "head": "High soft cap of dark grey cloth #4b4c50, crown 24 cm, the point falling back to the left, band of brown fox fur 7 cm #6a4629",
+     "upper": [
+      "White linen shirt, 2 cm of standing collar with red thread embroidery visible",
+      "Long kaftan of red broadcloth #a3302b to mid-calf, lined with the same red, small standing collar, edge to edge in front, seven pairs of crimson cord loops #7d1f37, 20 cm wide with short tassels, over round pewter buttons from throat to below the waist; side slits 30 cm, each with one loop; long narrow sleeves in folds at the wrist",
+      "Woven sash of moss green wool #6a7a4a, 8 cm, wound twice, fringed ends at the left side",
+      "Gauntlet gloves of brown leather #7a5434 with stiff 14 cm cuffs"
+     ],
+     "lower": [
+      "Loose trousers of dark blue wool #35415a, seen only in the side slits"
+     ],
+     "feet": "Yellow ochre morocco boots #c08a2e to below the knee, slightly raised toes, low iron-shod heels",
+     "gear": [
+      "Bandolier (berendeika) of brown leather 5 cm wide from the left shoulder to the right hip, eleven wooden powder tubes covered in black leather on cords, bullet bag, priming horn, bag with match",
+      "Sabre belt of narrow leather under the sash"
+     ],
+     "weapon": "Matchlock musket, calibre about 19 mm, barrel 108 cm, overall 148 cm, dark birch stock #5a3d28 with broad butt, iron lock with serpentine; smouldering match cord #b8a98a in the left hand",
+     "other": [
+      "Berdysh slung across the back: crescent blade 62 cm, polished edge, row of small holes along the back, ash shaft 142 cm (two arshins, up to the shoulder) with iron foot spike, about 1.75 m in all",
+      "Sabre with plain iron cross-guard in a black leather scabbard at the left hip"
+     ],
+     "fights": "Plants the berdysh, lays the barrel in the notch between the top of the shaft and the back of the blade, fires, then takes the axe in both hands",
+     "moves": "musket",
+     "condition": "Clean parade clothes, only the boots spattered"
+    }
+   ]
+  },
+  "PS": {
+   "name": "Berdysh Guard",
+   "year": 1674,
+   "line": "When the Swedish embassy drove into wintry Moscow, whole regiments in yellow, blue and orange lined the road, each man behind a crescent blade.",
+   "basis": "documented",
+   "known": "Nikifor Kolobov's regiment after Palmquist, who came with that embassy in the winter of 1673-74: yellow kaftan, light green lining, dark crimson loops, dark grey hat, red boots. Large engraved ceremonial (embassy) berdyshes survive in Moscow; pieces of up to about 170 cm are recorded, and papers of the time name shafts of two arshins (142 cm). The picture is the same as for the strelets. Guessed: winter gloves, tucked-up skirts, shaft colour, and that a corporal carried such a large axe.",
+   "sources": [
+    "read: Russian Wikipedia, Streltsy, table of regimental colours after Erik Palmquist 1674",
+    "read: Russian Wikipedia, Berdysh (blades 60-80 cm, shafts of two arshins, ceremonial pieces up to 170 cm, use as a gun rest)",
+    "seen: Viskovatov, vol. 1, plate 108 (picture)",
+    "memory: Swedish embassy of 1673-74; large engraved ceremonial berdyshes"
+   ],
+   "figures": [
+    {
+     "role": "pike: corporal of ten with the great berdysh",
+     "people": "Russian, Moscow",
+     "sex": "m",
+     "age": 48,
+     "build": "heavy",
+     "skin": "#c58e6b",
+     "face": "heavy-boned, red from frost, pouches under the eyes",
+     "hair": "brown going grey, round at the ears",
+     "beard": "broad grizzled beard to the breastbone #8a7a68",
+     "head": "High cap of dark grey cloth #4b4c50 with an 8 cm band of dark marten-like fur #3f2c20, crown falling back",
+     "upper": [
+      "Yellow broadcloth kaftan #c89a3a to mid-calf, light green lining #8fa56c, small standing collar, seven pairs of dark crimson cord loops #6e1a33 with tassels and round brass buttons",
+      "Both front corners of the skirt tucked up into the sash, so that two light green triangles show over the thighs",
+      "Crimson silk sash #8a2436 with fringe, over a leather sabre belt",
+      "Brown leather gauntlets #7a5434"
+     ],
+     "lower": [
+      "Quilted trousers of grey-blue wool #56606b"
+     ],
+     "feet": "Red morocco boots #96302a to below the knee, raised toes, iron heels",
+     "gear": [
+      "No bandolier; a small leather purse and a knife in a birch-bark sheath at the belt"
+     ],
+     "weapon": "Embassy berdysh, 1.7 m in all: crescent blade 85 cm long and 12 cm wide, steel, engraved with plant scrolls, 20 round holes along the back, standing 35 cm above the shaft head, lower tip nailed and lashed to an eight-sided ash shaft 135 cm long painted dark red #6e2a24, tassel of crimson silk #8a2436 below the blade, iron foot spike",
+     "other": [
+      "Sabre in a black scabbard with brass mounts at the left hip"
+     ],
+     "fights": "Long sweeping cuts with both hands, then thrusts with the upper point",
+     "moves": "axe",
+     "condition": "Brushed for the embassy; frost on beard and fur, snow on the boots"
+    },
+    {
+     "role": "shot: young musketeer using his axe as a rest",
+     "people": "Russian, Moscow",
+     "sex": "m",
+     "age": 22,
+     "build": "average",
+     "skin": "#cf9f80",
+     "face": "round, freckled, chapped lips",
+     "hair": "straw blond, round at the ears",
+     "beard": "first thin fair beard",
+     "head": "Same dark grey cap #4b4c50 with a plain sheepskin band #b7a88c",
+     "upper": [
+      "Same yellow kaftan #c89a3a with light green lining #8fa56c, crimson loops #6e1a33, skirt hanging down, a little too large for him",
+      "Plain green wool sash #5f7347",
+      "Brown leather gauntlets #7a5434, the right one stuck in the sash"
+     ],
+     "lower": [
+      "Brown wool trousers #5f4a38"
+     ],
+     "feet": "Red morocco boots #96302a, scuffed at the toes",
+     "gear": [
+      "Brown leather bandolier over the left shoulder with ten wooden powder tubes, bullet bag, priming horn and match bag"
+     ],
+     "weapon": "Matchlock musket, overall 148 cm, birch stock #5a3d28, resting in the notch above the shaft head of a plain service berdysh (blade 60 cm, ash shaft 142 cm); its foot spike stands in the snow in front of him, the barrel lies at shoulder height",
+     "other": [
+      "Sabre with iron cross-guard in a black scabbard"
+     ],
+     "fights": "Fires from the axe rest, reloads from the bandolier, pulls the axe out of the ground when it comes to blows",
+     "moves": "musket",
+     "condition": "Clean, breath frozen on the fur band, powder smudge on the right cheek"
+    }
+   ]
+  },
+  "BO": {
+   "name": "Tsar Cannon",
+   "year": 1591,
+   "line": "Cast by Andrei Chokhov in 1586: 39 tonnes of bronze, bore 89 cm, meant to sweep Red Square with stone shot. It became famous without firing in battle.",
+   "basis": "documented",
+   "known": "The barrel stands in the Kremlin and can be copied exactly. Moment: July 1591, when Khan Ghazi Giray stood before Moscow and the gun lay on Red Square. The ornate iron carriage with lion masks and the iron balls in the picture were made only in 1835 and are left out on purpose. Transport by ropes through eight cast brackets, log rollers and some 200 horses is told of the gun; the oak sledge-bed under it is a reconstruction. The lion-mask breastplates of Moscow gunners are later 17th century, so not used.",
+   "sources": [
+    "seen: photograph of the gun in the Kremlin (picture)",
+    "memory: measurements, relief and inscriptions of the barrel, date 1835 of carriage and balls, transport on rollers, raid of 1591"
+   ],
+   "machine": {
+    "type": "Great stone-throwing bombard (drobovik) on an oak sledge-bed with log rollers",
+    "size_m": [
+     6.4,
+     2.3,
+     2.1
+    ],
+    "shape": [
+     "Barrel 5.34 m long, 1.20 m thick, almost a plain cylinder; muzzle collar 1.34 m across with a cast band of ornament; bore 89 cm at the mouth, wall 15 cm, narrowing far inside to a 45 cm powder chamber",
+     "Right side just behind the muzzle: relief of Tsar Fyodor Ivanovich on horseback in profile, crowned, sceptre in hand, about 60 cm high, with raised Slavonic lettering above him",
+     "Four broad cast belts of twining leaves and palmettes divide the barrel; between them smooth fields",
+     "Eight thick cast rope brackets, four on each side in two pairs, for hauling ropes",
+     "On top two raised inscriptions in Slavonic letters, left one ending ДЕЛАЛЪ ПУШКУ ПУШЕЧНОЙ ЛИТЕЦЪ ОНДРЕЙ ЧОХОВЪ; touch-hole near the flat breech, no knob",
+     "Bed: two oak baulks 6.4 m x 45 x 60 cm, turned up at the front like sledge runners, five cross-beams, barrel sunk to one third, muzzle raised about 8 degrees on a wedge block, breech against a stack of three oak beams bound with iron",
+     "Four pine log rollers 40 cm thick under the baulks, 2.3 m long, ends split",
+     "Four hemp hauling ropes 6 cm thick from the brackets, coiled in front",
+     "Three hewn balls of pale limestone, 85 cm, on straw beside the bed; a wooden loading trough and two iron crowbars"
+    ],
+    "colours": [
+     "bronze five years old, brown-gold #a67c45",
+     "recesses and underside brown #7d5f38 with first green streaks #7f8a68",
+     "oak #6e5a42",
+     "iron straps #3a3836",
+     "hemp #b49c72",
+     "limestone #c2baa6"
+    ],
+    "marks": [
+     "Only the cast inscriptions and the horseman; no flag"
+    ],
+    "weapons": [
+     "One smooth-bore 890 mm barrel for stone shot of about 800 kg or stone grape"
+    ],
+    "condition": "Well greased, straw and mud on the runners, hands have polished the brackets",
+    "crew": "One gunner with linstock beside the breech",
+    "base": ""
+   },
+   "figures": [
+    {
+     "role": "master gunner (pushkar) of the Gunners' Quarter",
+     "people": "Russian, Moscow",
+     "sex": "m",
+     "age": 46,
+     "build": "heavy",
+     "skin": "#bd8763",
+     "face": "powder specks in the right cheek, singed eyebrows, squint",
+     "hair": "brown, round at the ears",
+     "beard": "full brown beard with grey, tip singed",
+     "head": "Conical grey felt cap #7d7a72, 18 cm, brim turned up in front, narrow sheepskin edge #b7a88c",
+     "upper": [
+      "Linen shirt #d8cdb4 with a side-buttoned collar",
+      "Kaftan of azure-blue cloth #4a6a83 to below the knee, seven pewter buttons with short white cord loops, sleeves pushed up, skirts tucked into the sash",
+      "Red wool sash #9a3a2c",
+      "Leather apron #6f4d31 with scorch marks"
+     ],
+     "lower": [
+      "Brown wool trousers #5f4a38"
+     ],
+     "feet": "Black cowhide boots #2b2522 to the knee, straw stuck to them",
+     "gear": [
+      "Large priming horn with iron nozzle on a strap, vent pick and iron scraper in the sash, coil of spare match over the shoulder"
+     ],
+     "weapon": "Linstock: ash staff 1.9 m #8a6b47 with iron spear-point and two serpent arms holding burning match, iron foot spike",
+     "other": [
+      "Short knife in a leather sheath"
+     ],
+     "fights": "Touches off the charge at arm's length, turns away with a hand over the ear",
+     "moves": "gun_crew",
+     "condition": "Soot on face and hands, sweat-dark collar, July dust"
+    }
+   ]
+  },
+  "CA": {
+   "name": "Pomor Koch",
+   "year": 1648,
+   "line": "A nutshell for the ice: pressed, she rose instead of breaking. In boats like this Semyon Dezhnev rounded the eastern tip of Asia 80 years before Bering.",
+   "basis": "texts",
+   "known": "No whole koch survives. Customs books and expedition papers list planks, sails, clamps and gear; ship timbers and a scratched drawing of a koch came out of the ground at Mangazeya; Mikhail Belov worked out hulls of 16-19 m. Moment: summer 1648, Dezhnev's and Popov's fleet from the Kolyma. Guessed: exact lines, cabin, wind-vane, colours. The museum model in the picture is right for the dark round hull and heavy stem, but one mast with one square sail is the safer rig.",
+   "sources": [
+    "seen: museum model (picture)",
+    "excerpt: Wikipedia, Koch (boat): egg-shaped hull, second skin of planks, one or two masts; seams sewn with roots in some boats",
+    "memory: M.I. Belov on Mangazeya and hull sizes, voyage of 1648, iron clamps and sail"
+   ],
+   "machine": {
+    "type": "Seagoing koch, single-masted Arctic sailing and rowing boat",
+    "size_m": [
+     18.0,
+     4.8,
+     1.5
+    ],
+    "shape": [
+     "Stem: one heavy larch beam, strongly raked, standing 1 m above the rail, square head with an iron ring",
+     "Hull like half a walnut: full round bow and stern, sides leaning inwards above the waterline, almost flat bottom, side 1.6 m above water amidships",
+     "Broad planks 25 cm wide with overlapping edges; every seam covered by a thin lath held with rows of small iron clamps 5 cm apart, a visible stitched pattern",
+     "Ice belt (kotsa) along the waterline, a second skin of short planks 1 m high from stem to stern, scraped pale by ice",
+     "Flush plank deck with low rail, two square hatches, bow windlass with hemp cable, three four-armed iron grapnels",
+     "One pine mast 13 m, a little forward of the middle, three hemp shrouds a side on wooden toggles, stay to the stem",
+     "One yard 8.5 m with one square sail of narrow sewn canvas strips, two of them patched with reindeer hide, a row of reef ties",
+     "Aft a low plank cabin for the leader, 2.5 x 2 m, gently pitched roof, small mica window on each side, clay hearth box and water casks before it",
+     "Sternpost with a wide outside rudder on iron hooks and a 2 m tiller",
+     "Two light rowing boats (karbas), 5 m, keel up on the deck, eight long oars lashed along the rail"
+    ],
+    "colours": [
+     "tarred hull #4a3829",
+     "scraped ice belt #8f7c62",
+     "deck and spars greyed pine #9a8a70",
+     "sail #c9bb9a, hide patches #a98a62",
+     "ropes #8b7552"
+    ],
+    "marks": [
+     "No flag; red cloth streamer #9c3a2c under a small carved wooden wind-vane at the masthead"
+    ],
+    "weapons": [
+     "No ship's guns; six matchlock muskets, bear spears and axes in a rack by the cabin"
+    ],
+    "condition": "Two months in the ice: gouges at the bow, frayed ropes, rime on the shrouds, floes alongside",
+    "crew": "Six to eight visible of about 13: Cossacks and fur hunters in sheepskin coats and reindeer parkas #8a7458, one at the tiller, one with an ice pole at the bow",
+    "base": ""
+   }
+  },
+  "FR": {
+   "name": "Shtandart",
+   "year": 1703,
+   "line": "First frigate of the Baltic Fleet. Peter the Great brought her to the new St Petersburg himself, listed on board as plain Captain Peter Mikhailov.",
+   "basis": "texts",
+   "known": "Built at the Olonets yard, launched 22 August 1703 (old style). 28 guns and about 120 men are recorded (one source: 24 guns until 1710); 27.5 x 7.3 x 2.7 m are the usual figures; the plans are lost. Look and colours follow the 1999 St Petersburg replica in the picture, itself made after Dutch frigates of 1700. Flags: tricolour at the stern, red jack at the bow, the yellow standard because the tsar is aboard. Ports and their dark wreaths are counted on the photograph, where the yellow standard flies at the fore; for the tsar it belongs at the main. Guessed: figurehead, carved work and how the guns were spread over the decks.",
+   "sources": [
+    "seen: replica of 1999 under sail (picture)",
+    "excerpt: launch 22 August 1703, 28 guns (one source: 24 until 1710), about 120 men",
+    "memory: 27.5 x 7.3 x 2.7 m, flags of 1703"
+   ],
+   "machine": {
+    "type": "Three-masted light frigate of 28 guns, Dutch manner",
+    "size_m": [
+     27.5,
+     7.3,
+     2.7
+    ],
+    "shape": [
+     "Long open beakhead with gilded crouching lion, curved rails and a net under the bowsprit",
+     "Steep bowsprit with spritsail yard and a small upright sprit-topmast carrying the red jack; about 34.5 m from its tip to the stern",
+     "Low hull with a strong upward sweep to the stern, two black wales with a yellow band between them",
+     "Eleven small gunports a side in the yellow band, each in a round carved wreath painted dark brown #3a2a20, lids yellow outside and red inside",
+     "Open waist with ship's boat on spare spars, belfry with bronze bell on the break of the forecastle",
+     "Foremast and mainmast with course, topsail and topgallant, round fighting tops; mizzen with lateen sail and square topsail; main truck about 30 m above water",
+     "Quarterdeck and small poop with green bulwarks, whipstaff house, swivel guns on the rail",
+     "Narrow flat stern: green panel with carved gilded double eagle, four windows, two large lanterns, rudder with red head"
+    ],
+    "colours": [
+     "gun band ochre yellow #c9a032",
+     "bulwarks and stern green #2f6b55",
+     "wales and tarred side #26231f",
+     "below water pale tallow #cfc6ad",
+     "gilding #c29a48",
+     "deck pine #b99f74",
+     "sails #ddd6c2"
+    ],
+    "marks": [
+     "Main truck: yellow standard #d8ae3a with black double eagle holding four white sea charts",
+     "Stern: white-blue-red horizontal flag",
+     "Sprit-topmast: red jack with blue diagonal cross edged white over a white upright cross",
+     "Red-white pennant at the fore truck"
+    ],
+    "weapons": [
+     "28 iron guns, 8-, 6- and 3-pounders, on red-brown truck carriages #7a3a2c: 22 behind the ports of the yellow band, 6 light ones on the quarterdeck; four swivels"
+    ],
+    "condition": "New ship on her first cruise: bright paint, clean canvas, tar still shining",
+    "crew": "120 in all; show ten sailors in grey canvas jackets and wide breeches, and a very tall officer in a dark green coat, seen from behind",
+    "base": ""
+   }
+  },
+  "PR": {
+   "name": "Cossack Chaika",
+   "year": 1637,
+   "line": "Sixty feet of planks kept afloat by bundles of reeds. Fleets of these boats slipped past the Sultan's galleys by night and burned the edge of Constantinople.",
+   "basis": "documented",
+   "known": "The French engineer Beauplan, who served in Ukraine from 1630, drew and described the boats: length 60 feet, width 10-12, willow or lime bottom of 45 feet, nailed overlapping planks, reeds thick as a barrel on both sides, a steering oar at each end, 10-15 oars a side, a poor sail, 4-6 falconets, 50-70 men with two guns each. It is the boat of the Zaporozhian Host (today's Ukraine); Don Cossacks went to sea in the same type. Moment: 1637, when both took Azov together. His depth of 12 feet is thought too large, we take 2.4 m. Guessed: colours, banner.",
+   "sources": [
+    "seen: Beauplan's drawing and part of his text, Amsterdam 1664 (picture)",
+    "memory: the rest of his description (Description d'Ukranie, 1660), Azov 1637"
+   ],
+   "machine": {
+    "type": "Zaporozhian raiding boat (chaika), rowed, one auxiliary sail",
+    "size_m": [
+     19.5,
+     3.7,
+     1.0
+    ],
+    "shape": [
+     "Both ends alike: pointed, rising 1 m, no figurehead, stem beam cut square",
+     "Bottom: one hollowed willow or lime trunk 14.5 m long, no keel",
+     "Sides 2.4 m high of short planks 3-4 m long and 30 cm wide, each row nailed over the one below, seams thick with pitch",
+     "Under the gunwale on each side a roll of dry reeds 45 cm thick from end to end, in five lengths, bound every 60 cm with ropes of lime and cherry bast: the mark of the type",
+     "No deck: ribs, seven cross benches, planks to walk on",
+     "Twelve oars a side, 5 m, narrow blades, in rope loops on wooden pins",
+     "A long steering oar at each end, so the boat need not turn to change course",
+     "Low mast of 7 m amidships with a short yard and one square sail of coarse canvas, half furled",
+     "Lashed amidships a great cask of rusk 3 m long and 1.2 m thick, small kegs of millet and water, copper kettle"
+    ],
+    "colours": [
+     "pitched planks #2f2a26",
+     "reeds straw gold #b49a62",
+     "oars and benches bare ash #a08a66",
+     "sail #cbbf9f",
+     "bast rope #8f7a55"
+    ],
+    "marks": [
+     "Plain crimson swallow-tailed banner #8f2a3a on the mast: the ataman's boat"
+    ],
+    "weapons": [
+     "Four small bronze falconets #8c7440, 1 m, on forked iron swivels: one at each end, one on each gunwale amidships"
+    ],
+    "condition": "Fourth night at sea: salt streaks on the pitch, reeds ragged at the bow",
+    "crew": "Fifteen to twenty visible: lean men in linen shirts #cfc3a8, wide drawers in blue #4a5d75, brown and faded red #8f3a30, old kaftans, caps with sheepskin; shaved heads with one long forelock and moustaches, three bearded Don Cossacks among them; matchlocks and sabres between the benches",
+    "base": ""
+   }
+  },
+  "M1": {
+   "name": "Opolchenie of Minin",
+   "year": 1612,
+   "line": "Kuzma Minin, meat trader of Nizhny Novgorod, asked every household for a fifth of its goods. The town paid, took up spears and freed Moscow.",
+   "basis": "extrapolated",
+   "known": "The chronicles tell of the levy of August 1612 but describe no clothes. Dress is taken from what poor servicemen and town levies wore about 1600: the quilted coat tegilyai with high collar, the quilted cap with nose bar, boar spear and axe, all known from inventories, foreign woodcuts and museum pieces. The 1836 painting in the picture is a romantic scene and no source. Icons and church banners of the campaign are left out on purpose.",
+   "sources": [
+    "seen: romantic painting of 1836 (picture), not followed",
+    "memory: New Chronicle on Minin's levy; quilted coats and caps in Herberstein's woodcuts and old inventories"
+   ],
+   "figures": [
+    {
+     "role": "townsman of the Nizhny Novgorod levy before Moscow, August",
+     "people": "Russian of the upper Volga, a butcher by trade",
+     "sex": "m",
+     "age": 38,
+     "build": "strong",
+     "skin": "#c78f6c",
+     "face": "round and blunt, sunburnt nose, thick neck",
+     "hair": "dark blond, cut round at the ear lobes",
+     "beard": "full bushy reddish beard #8a5530, 12 cm",
+     "head": "Quilted cap of dull red cloth #8f3f32, domed, 16 cm, stitched in vertical ribs, stuffed with tow, plain iron nose bar riveted in front",
+     "upper": [
+      "Hemp shirt #cdbf9e, red-stitched collar",
+      "Grey homespun coat (zipun) #857b6c, only its long sleeves and hem seen",
+      "Tegilyai: thick quilted coat of indigo-dyed hemp canvas #3f5266 to below the knee, vertical quilting ribs 4 cm apart, collar 14 cm high standing up behind the head and lined red #8f3a2e, sleeves only to the elbow, eight wooden toggles in front, two patches of raw canvas #b3a27f, white tow coming out of a slash on the chest",
+      "Hemp rope belt wound twice"
+     ],
+     "lower": [
+      "Undyed linen trousers #b5a889, knees green with grass"
+     ],
+     "feet": "Old black leather boots #2f2824, one patched, wrapped with cord at the ankle",
+     "gear": [
+      "Canvas bag with rye rusks #a8987a on a cord over the shoulder",
+      "Flat wooden flask bound with willow hoops #7a5e3f at the right hip",
+      "Butcher's knife in a wooden sheath at the belt"
+     ],
+     "weapon": "Boar spear (rogatina): laurel-leaf iron blade 38 cm long and 7.5 cm wide with a midrib, long socket, ash shaft 4.5 cm thick with a leather strip wound round it, 2.3 m in all, held low in both fists",
+     "other": [
+      "Broad-bladed carpenter's axe #6f6c66 stuck through the belt at the back"
+     ],
+     "fights": "Braces the spear under the arm and shoves; when it sticks he pulls the axe",
+     "moves": "spear",
+     "condition": "Five months from Nizhny Novgorod, four of them waiting at Yaroslavl: faded blue, dust, sweat rings under the arms"
+    }
+   ]
+  },
+  "LI": {
+   "name": "Preobrazhensky Guard",
+   "year": 1813,
+   "line": "Peter the Great's boyhood play-soldiers became the senior regiment of Russia. At Kulm the Guard, outnumbered two to one, held Vandamme's whole corps for a day.",
+   "basis": "documented",
+   "known": "Grenadier of the 1st battalion at Kulm, 29 August 1813, by the Guard orders in Viskovatov: concave shako of January 1812, brass double eagle, white cords, black plume 49 cm, red collar and cuffs, yellow lace loops (two on each side of the collar, three on the cuff flap), red shoulder straps, sword belt over the right shoulder under the pouch belt, greatcoat rolled over the left, knapsack and canteen straps not whitened (order of 1809). The picture shows the parade dress of 1914, a hundred years later. Guessed: plume worn in battle, red cuff flaps already then.",
+   "sources": [
+    "read: Viskovatov, Historical Description, vol. 14 (Guards infantry 1801-25), translated by Mark Conrad",
+    "memory: musket model 1808, battle of Kulm, width of belts"
+   ],
+   "figures": [
+    {
+     "role": "grenadier private, 1st battalion",
+     "people": "Russian, from the tallest recruits",
+     "sex": "m",
+     "age": 29,
+     "build": "strong",
+     "skin": "#cf9f80",
+     "face": "high cheekbones, straight nose, pale forehead above sunburn",
+     "hair": "fair brown, cropped short",
+     "beard": "thick dark blond moustache, chin shaved",
+     "head": "Black felt and leather shako (kiver) #1f1f21, 18 cm high, sides curving in, crown dished and flared to 27 cm; brass double-headed eagle with wreath and thunderbolts #b8923f; brass scale chin straps; white plaited cords front and back with two tassels on the right; round red wool pompon; black horsehair plume 49 cm high, 10 cm wide at the top and 4.5 cm at the foot",
+     "upper": [
+      "Dark green double-breasted coatee #2b3b2f, two rows of six flat brass buttons, waist-short in front, short tails with red turnbacks",
+      "Closed red collar #a8322c with two yellow worsted lace loops #c9a23c on each side; red cuffs with red flaps, three yellow loops and buttons each",
+      "Plain red shoulder straps #a8322c",
+      "Black neck stock, a thin white edge above it"
+     ],
+     "lower": [
+      "Close-cut white linen summer trousers #d9d4c4, cut below into spats that cover the shoe, small brass buttons outside"
+     ],
+     "feet": "Black round-toed leather shoes, only soles and toes visible",
+     "gear": [
+      "Two whitened deerskin crossbelts #dedacb, 7 cm: pouch belt over the left shoulder, sword belt over the right beneath it",
+      "Black polished pouch at the right hip behind, brass eight-pointed star of St Andrew on the lid",
+      "Black calfskin knapsack on two shoulder straps of natural, unwhitened deerskin #b89c6e, joined by a chest strap; tin canteen held on its back by a strap of the same leather",
+      "Grey greatcoat #85837c rolled 16 cm thick, worn as a ring from the left shoulder to the right hip"
+     ],
+     "weapon": "Infantry musket model 1808, 17.8 mm smoothbore, bright barrel 114 cm, overall 146 cm, three-edged bayonet to 187 cm; dark varnished birch stock #4b3223, brass bands and butt plate, red Russian-leather sling #8a3428",
+     "other": [
+      "Short sabre with brass hilt in a black brass-tipped scabbard at the left hip; sword knot with white strap and fringe, red band and red acorn (grenadiers of the 1st battalion)"
+     ],
+     "fights": "Volley by platoon, then level bayonet and advance in step",
+     "moves": "line",
+     "condition": "Second hour of Kulm: black powder on lips and right cheek, dust to the knee, one shako cord torn, belts still white"
+    }
+   ],
+   "picture": {
+    "file": "File:Preobrazhensky Life-Guard Regiment by Alexander Sauerweid - GIM.jpg on Wikimedia Commons",
+    "licence": "public domain",
+    "author": "Alexander Sauerweid, late 1820s",
+    "why": "Regiment painted in the 1820s, much nearer to 1813 than the postcard of 1914; catalogue text read, picture itself not opened, dress of the 1820s has changes"
+   }
+  },
+  "CU": {
+   "name": "Chevalier Guard",
+   "year": 1812,
+   "line": "The tsar's palace guard on horseback. Late in the day at Borodino, in brand-new black cuirasses, they rode into the French horse behind the fallen redoubt.",
+   "basis": "documented",
+   "known": "Officer at Borodino, 7 September 1812, after Viskovatov: white kolet, red facings with silver, two silver epaulettes (without fringe for company officers, order of 1807), black cuirass lined red issued early in 1812, leather helmet with the star and flat black horsehair crest (thick crests abolished in 1812), gauntlets, brass-hilted broadsword in steel scabbard, red shabrack with two silver laces and black velvet. The helmet with the standing double eagle came in 1845 and is not used here; at Austerlitz, the picture, they had no cuirass. Guessed: red cord on the cuirass, bay horse (fixed by order only in 1823), high boots rather than grey campaign trousers.",
+   "sources": [
+    "read: Viskovatov, Historical Description, vol. 15 (Guards cavalry 1801-25) and vol. 10b (officers' epaulettes 1807), translated by Mark Conrad",
+    "memory: charge at Borodino, cord edge of the cuirass, blade length of the 1810 broadsword"
+   ],
+   "figures": [
+    {
+     "role": "rider: cornet leading a platoon",
+     "people": "Russian nobleman",
+     "sex": "m",
+     "age": 22,
+     "build": "lean",
+     "skin": "#d6ab8c",
+     "face": "long, straight nose, flushed with heat",
+     "hair": "light brown, short, brushed forward to the temples",
+     "beard": "clean-shaven, narrow side-whiskers",
+     "head": "Helmet of black lacquered leather #1f1f21, high rounded skull, peaks in front and behind edged with gilt; gilt front plate with the silver eight-pointed star of St Andrew, blue enamel centre; low comb with a flat black horsehair brush 9 cm high from brow to nape; gilt chin scales",
+     "upper": [
+      "Short white cloth coat (kolet) #e6e0cf, hooked in front, tiny tails with red edging",
+      "Red standing collar #a9322c and red cuffs, edged with silver galloon #b9bcc0, two silver loops on each cuff; red piping in the shoulder seams",
+      "Flat silver epaulettes without fringe on both shoulders, red cloth edge #a9322c",
+      "Cuirass of black lacquered iron #1c1c1f, breast and back plates quite plain, red cloth lining #a9322c showing 1.5 cm all round and held by a red cord along the edge; black leather shoulder straps with gilt scales, black waist strap with brass buckle",
+      "White leather gauntlets #ddd8c8 with stiff cuffs"
+     ],
+     "lower": [
+      "White elk-skin breeches #dcd4bf"
+     ],
+     "feet": "Black stiff jackboots to above the knee, square toes, steel spurs",
+     "gear": [
+      "Belt of silver galloon with red edges from the left shoulder, small black cartridge pouch with a silver star on the back",
+      "Officer's silver sash with black and orange threads, knotted at the left under the cuirass edge"
+     ],
+     "weapon": "Heavy cavalry broadsword model 1810: straight blade 97 cm, brass three-bar hilt, steel scabbard on two slings, silver sword-knot",
+     "other": [
+      "Two pistols in the saddle holsters"
+     ],
+     "fights": "Charges knee to knee at the trot, point forward, then cuts down",
+     "moves": "rider",
+     "condition": "Afternoon at Borodino: yellow dust on white cloth, a bright bullet dent on the black breastplate, one epaulette bent",
+     "mount": {
+      "animal": "horse",
+      "colour": "dark bay #4a2e22 with black legs and mane, small white star, 163 cm at the withers",
+      "tack": [
+       "Black leather bridle with silvered bosses and long curb bit",
+       "Red shabrack #a9322c with square rear corners, two rows of silver galloon with black velvet between, large silver star of St Andrew in the corner",
+       "Red holster covers with the same lace and star",
+       "Grey greatcoat #85837c rolled and strapped behind the saddle",
+       "Black girth, breast strap, white-metal stirrups"
+      ],
+      "armour": "",
+      "tail": "black, trimmed to the hock, mane combed to the right"
+     }
+    }
+   ],
+   "picture": {
+    "file": "File:Chevaliers Gardes 1812.jpg on Wikimedia Commons",
+    "licence": "public domain",
+    "author": "unknown, 19th century lithograph",
+    "why": "Officer's uniform of the regiment under Alexander I according to the file page (picture itself not opened); the Austerlitz battle print shows only tiny riders"
+   }
+  },
+  "FC": {
+   "name": "Unicorn Gun",
+   "year": 1758,
+   "line": "Half cannon, half howitzer, named after the beast in Count Shuvalov's arms. Russia fired explosive shells over its own ranks with it for a century.",
+   "basis": "documented",
+   "known": "Half-pud unicorn of the first pattern, invented in 1757, here at Zorndorf, 25 August 1758. Known: conical chamber, 9-10 calibres long, lifting handles cast as unicorns, a unicorn's head instead of the ball at the breech, Shuvalov's arms, barrel nearly four times lighter than the old 12-pounder (about 480 kg), five horses. Artillery wore red with black collar, cuffs and turnbacks; bombardiers kept mitre caps until 1759. Some evidence makes the red rather orange. The picture is a French falconet of 1589 and wrong. Guessed: red carriage paint, relief details, cap plate.",
+   "sources": [
+    "read: Russian Wikipedia, Edinorog (howitzer): handles, breech, weight, horses",
+    "excerpt: Kronoskaf, Project Seven Years War, 1st Field Artillery Regiment (uniform)",
+    "memory: carriage and tools; barrel length worked out from the calibre"
+   ],
+   "picture": {
+    "file": "File:Единорог 1805 г.jpg on Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "author": "Museum of Domestic Military History, Padikovo",
+    "why": "A real quarter-pud Russian unicorn of the plainer model 1805 according to the file page (picture itself not opened); the present picture is a French falconet"
+   },
+   "machine": {
+    "type": "Half-pud field unicorn (gun-howitzer), first pattern of 1757",
+    "size_m": [
+     3.1,
+     2.0,
+     1.35
+    ],
+    "shape": [
+     "Short thick bronze barrel 1.72 m over all, bore 155 mm, ring mouldings at the muzzle, slight taper",
+     "Two lifting handles above the trunnions, each a leaping unicorn 28 cm long, horn and forelegs forward, cast mane",
+     "On the breech in relief the arms of Count Shuvalov with a rearing unicorn under a coronet, on the chase the crowned cipher of Empress Elizabeth",
+     "Cascabel cast as a unicorn's head with a short twisted horn pointing back",
+     "Shell-shaped pan with hinged lid over the touch-hole; raised date 1758 on the breech ring",
+     "Carriage of two long oak brackets joined by three transoms, iron elevating wedge with screw handle, trail with two iron towing rings and two pairs of handspike hooks",
+     "Two spoked wheels 1.27 m, twelve spokes, broad iron tyres, nailed",
+     "Small red ammunition box on each side of the axle",
+     "Sponge-rammer with sheepskin head, worm and two handspikes hung along the brackets, leather water bucket under the axle",
+     "On the ground: three black shells with wooden fuse plugs strapped on wooden shoes, two tin canister rounds"
+    ],
+    "colours": [
+     "bronze #a8834a, dark at the vent #6b5530",
+     "carriage and wheels red #8e2f26",
+     "ironwork black #262422",
+     "sheepskin #c9bfa6",
+     "shells #2f2e2d"
+    ],
+    "marks": [
+     "Only the cast arms, cipher and date"
+    ],
+    "weapons": [
+     "One 155 mm smooth bore for shell, shot and canister, shell weight about 8 kg"
+    ],
+    "condition": "Hot dusty day in action: smoke-black muzzle, paint chipped at the wheel rims, straw in the spokes",
+    "crew": "Two of eight shown",
+    "base": ""
+   },
+   "figures": [
+    {
+     "role": "bombardier with the linstock",
+     "people": "Russian",
+     "sex": "m",
+     "age": 35,
+     "build": "strong",
+     "skin": "#c18a67",
+     "face": "square jaw, deaf man's frown, powder burn on the chin",
+     "hair": "brown under white powder #d9d4c8, side curl, long queue in black ribbon",
+     "beard": "waxed black moustache",
+     "head": "Black leather mitre cap 27 cm high with a pointed brass front plate #b8923f: crowned cipher over a flaming bomb; short stiff neck flap, red cloth back",
+     "upper": [
+      "Red cloth coat #a8352b to the knee, black collar, black round cuffs with three copper buttons, skirts hooked back showing black lining #23211f, copper buttons to the waist",
+      "Red waistcoat #a8352b lined black, copper buttons",
+      "Black stock"
+     ],
+     "lower": [
+      "Red breeches #a8352b"
+     ],
+     "feet": "Black cloth gaiters #23211f to above the knee, copper buttons, square-toed shoes",
+     "gear": [
+      "Buff leather crossbelt #c2a878 with a brass match-case and a black pouch with vent pricker and quills"
+     ],
+     "weapon": "Linstock: 1.2 m red staff with two iron arms holding burning match, iron spike",
+     "other": [
+      "Short brass-hilted hanger at the left hip"
+     ],
+     "fights": "Touches the match to the vent, steps clear of the wheel",
+     "moves": "gun_crew",
+     "condition": "Sweat streaks through hair powder, dust on the gaiters"
+    },
+    {
+     "role": "cannoneer with the rammer",
+     "people": "Tatar from Kazan",
+     "sex": "m",
+     "age": 24,
+     "build": "lean",
+     "skin": "#bb8560",
+     "face": "high forehead, dark eyes, sunburnt neck",
+     "hair": "black, dusted with powder, queue",
+     "beard": "clean-shaven",
+     "head": "Black felt three-cornered hat #242322, black cockade, brass button, worn low over the left brow",
+     "upper": [
+      "Red waistcoat #a8352b with copper buttons, lower half open",
+      "White linen shirt sleeves #ddd6c4 rolled to the elbow, forearms black with powder"
+     ],
+     "lower": [
+      "Red breeches #a8352b with a leather knee patch"
+     ],
+     "feet": "Black gaiters #23211f, one unbuttoned at the top, square-toed shoes",
+     "gear": [
+      "Drag rope with leather breast sling #8a6b45 over the right shoulder"
+     ],
+     "weapon": "Sponge-rammer 2.1 m, ash staff #a08a66, sheepskin sponge at one end, copper-bound rammer head at the other",
+     "other": [
+      "His red coat with black cuffs lies folded on the ammunition box"
+     ],
+     "fights": "Sponges, rams, jumps back outside the wheel",
+     "moves": "gun_crew",
+     "condition": "Soaked shirt, black hands"
+    }
+   ]
+  },
+  "RA": {
+   "name": "Jäger of Bagration",
+   "year": 1805,
+   "line": "Bagration's old regiment. At Schöngrabern in 1805 some 7,000 Russians held back about three times their number until dark, so that Kutuzov's army could escape.",
+   "basis": "documented",
+   "known": "Rifleman of the 6th Jägers, 16 November 1805, by the orders of 1802-04 in Viskovatov: light green coat without shoulder straps, collar, cuffs and piping fire colour, light green trousers, round hat 19 cm high with black cord, brass button and three small wool tassels, black waist belt with brass buckle, pouch wrapped round the front, black knapsack strap, black sling; twelve men in a company had rifles. Short queues were worn until December 1806. The picture shows the shako and dark green of 1812, seven years later. Guessed: double-breasted cut with six buttons a row, as the musketeers had, and which marksman's rifle was issued.",
+   "sources": [
+    "read: Viskovatov, Historical Description, vol. 10b (Jager regiments, 6th Regiment), translated by Mark Conrad",
+    "memory: rearguard fight of Schöngrabern, sizes of the rifle, row of buttons after the musketeer coat"
+   ],
+   "figures": [
+    {
+     "role": "company marksman, one of twelve with a rifle",
+     "people": "Russian, from the northern forests",
+     "sex": "m",
+     "age": 27,
+     "build": "lean",
+     "skin": "#c89672",
+     "face": "narrow, pointed chin, tired grey eyes, cold red ears",
+     "hair": "light brown, unpowdered, thin 18 cm queue in black ribbon",
+     "beard": "three days of stubble, no moustache",
+     "head": "Round hat of black felt #222120, crown 19 cm in front and 20 behind, brim rolled up at both sides and tied to the crown with a black cord, longer in front and at the back; in front a flat brass button and a pompon of three small wool tassels, white with light green centre #7f9560; no plume",
+     "upper": [
+      "Light green double-breasted coat #6f8355 with short tails, two rows of six flat brass buttons, no shoulder straps",
+      "High standing collar and cuffs of fire-coloured cloth #c2502a, fire piping on cuff flaps and turnbacks",
+      "Black neck cloth with a white edge"
+     ],
+     "lower": [
+      "Light green cloth trousers #6a7d51, fire-coloured piping #c2502a down the seam, tucked into the boots"
+     ],
+     "feet": "Black round-toed boots #25211f to below the knee, wet clay to the ankle",
+     "gear": [
+      "Black polished waist belt with brass buckle; on it a long black cartridge pouch curving from the right hip round the belly; frog at the left hip",
+      "Black calfskin knapsack, cylinder form, on one black strap over the left shoulder, tin water flask tied on",
+      "Grey greatcoat #85837c rolled over the right shoulder, its fire-coloured collar #c2502a showing in the roll"
+     ],
+     "weapon": "Jäger rifle: short eight-sided browned barrel 66 cm, 16.5 mm, overall 104 cm, full walnut stock #5b3d27 with cheek piece and wooden sliding patch-box, brass mounts, folding leaf sight, black sling",
+     "other": [
+      "Sword-bayonet for the rifle: brass hilt, straight blade 56 cm, black leather scabbard in the frog"
+     ],
+     "fights": "Kneels behind a vine stake, takes aim, fires, falls back by pairs",
+     "moves": "hunter",
+     "condition": "Two weeks of retreat in November rain: mud to the knee, coat darkened by wet, one tassel gone"
+    }
+   ]
+  },
+  "IR": {
+   "name": "Petr Veliky",
+   "year": 1892,
+   "line": "Russia's first battleship without sails. Edward Reed, who had designed Britain's Devastation, warned that she was stronger than any British ironclad.",
+   "basis": "documented",
+   "known": "Appearance after the 1892 album plate used as picture, that is after new engines from Glasgow (1881-82): three light masts, one thick funnel, white turrets, light plating at bow and stern. The breastwork was widened to the ship's side on Edward Reed's advice in 1871, so it is not set in. Sizes from ship lists; builder's plans of the refit are in Greenwich. The plate is printed in brown, so hull and funnel, equally dark there, are taken as black. Heights of masts, funnel and deck are measured on the plate. Guessed: places of the light guns (listed for the 1890s) and of the boats. Reed's remark is quoted from memory.",
+   "sources": [
+    "seen: album plate of 1892 after Vasily Ignatius (picture)",
+    "read: Wikipedia, Russian ironclad Petr Veliky (sizes, breastwork extended to the sides, light guns)",
+    "excerpt: Navypedia data; plans 'Petr Veliki (1872)', Royal Museums Greenwich",
+    "memory: size of breastwork and turrets, remark of Edward Reed"
+   ],
+   "machine": {
+    "type": "Seagoing low-freeboard turret ironclad (breastwork monitor)",
+    "size_m": [
+     101.7,
+     19.2,
+     7.5
+    ],
+    "shape": [
+     "Straight stem with a ram under water; light raised plating at the bow, a shade paler than the hull, behind it a recess with two anchors on sloping beds",
+     "Long low hull: thin side plating carries the main deck out to the ship's side about 3.5 m above the water for two thirds of her length; the after end is lower, rounded, with a low deckhouse, open rails and the flagstaff",
+     "Armoured breastwork 49 m long amidships, its sides flush with the hull",
+     "At each end of it a round turret 11 m across with flat railed roof, sighting hoods and two short 12-inch guns through oval ports",
+     "Between the turrets a dark narrow base flaring out to a flying deck with open rails; on it, forward, a white chart-house with a row of windows and the low armoured conning tower",
+     "One thick round funnel, 4 m across, its top 18 m above water, with a rim and two steam pipes, just behind the chart-house",
+     "Three light pole masts, no sails: foremast (32 m) on the fore deck between bow plating and forward turret, with one yard and a derrick; mainmast, the tallest (38 m), close behind the funnel, with a small round top and two boat booms; mizzen (27 m) with a gaff on the after deckhouse",
+     "At least ten tall ventilator cowls, red inside; skylights; one white boat beside the mizzen, others on the flying deck under canvas",
+     "Light guns on the turret roofs and along the flying deck behind canvas screens"
+    ],
+    "colours": [
+     "hull and base of the flying deck black #26241f, rust tone at the waterline",
+     "raised bow plating tan-grey #8a7850",
+     "boot topping red-brown #6e3527",
+     "turrets, chart-house and front of the after deckhouse warm white #d9d3c3",
+     "funnel black-brown #2e2723",
+     "masts brown ochre #8a6238",
+     "decks scrubbed pine #b8a07a"
+    ],
+    "marks": [
+     "White flag with blue St Andrew's cross at the stern and a smaller one at the fore truck, as on the plate",
+     "Red jack at the bow only at anchor",
+     "Name ПЕТРЪ ВЕЛИКIЙ in gilded letters on the stern"
+    ],
+    "weapons": [
+     "Four 12-inch (305 mm) rifled guns, 20 calibres, in two twin turrets",
+     "Four 4-pounder (87 mm) guns, two on each turret roof; six 47 mm five-barrelled and four 37 mm Hotchkiss guns on the flying deck"
+    ],
+    "condition": "Spring practice in the Gulf of Finland: glossy black, coal smoke, sea washing over the fore deck",
+    "crew": "Twenty sailors in white blouses and white cap covers on the flying deck, three officers in dark frock coats on the bridge",
+    "base": ""
+   }
+  },
+  "M2": {
+   "name": "Opolchenie of 1812",
+   "year": 1812,
+   "line": "Serfs and coachmen with a brass cross on the cap: For Faith and Tsar. They kept their beards, their grey coats and, when muskets ran short, their axes.",
+   "basis": "documented",
+   "known": "Common man of the Moscow levy, foot Cossacks, after the regulation quoted by Viskovatov: grey Russian kaftan of peasant cloth to the knee, wide enough for a sheepskin under it, wide trousers of the same, greased boots over the trousers, shirt opening at the side, neckerchief, optional sash, cloth cap that ties down over ears and beard, brass cross with the words ЗА ВЕРУ И ЦАРЯ and the emperor's cipher, calfskin pack with rusk for three days. Moment: snow at Krasny, November 1812. Most men had pikes, many only axes. Guessed: cap pattern, colours of sash and kerchief.",
+   "sources": [
+    "read: Viskovatov, Historical Description, vol. 18 (Moscow Mass Levy 1812), translated by Mark Conrad",
+    "seen: A. Ukhtomsky, engraving 1812 (picture)",
+    "memory: size and form of the cross, use of axes"
+   ],
+   "figures": [
+    {
+     "role": "militiaman of a Moscow foot Cossack regiment",
+     "people": "Russian peasant, coachman by trade",
+     "sex": "m",
+     "age": 47,
+     "build": "strong",
+     "skin": "#c18a68",
+     "face": "wide, wind-burnt, pale eyebrows, chapped cheeks",
+     "hair": "brown, cut round under the cap",
+     "beard": "broad brown beard with grey strands #6e5138, icicles in the moustache",
+     "head": "Soft cap of grey peasant cloth #8a8680, round flat crown, ear and neck flaps tied up over the top with tape; in front a brass cross 8 cm with flared arms #c09a45 and below it the crowned cipher A I in brass",
+     "upper": [
+      "White linen shirt opening at the left side, red stitching",
+      "Madder-red kerchief #8a2f2c knotted at the throat",
+      "Short sheepskin coat, wool inside, cream fleece #cfbf9d showing at collar, cuffs and under the hem",
+      "Kaftan of coarse grey cloth #8a8680 to the knee, wrapped deep and hooked at his left side, low standing collar, full skirt",
+      "Woven sash in red and blue stripes #8f3029 / #3f5266, knotted at the left",
+      "Mittens of grey felt on a cord"
+     ],
+     "lower": [
+      "Wide trousers of the same grey cloth #827e77"
+     ],
+     "feet": "Greased black boots #2a2420 to the knee, roomy, straw showing at the top",
+     "gear": [
+      "Calfskin pack, hair outside, red-brown and white #7a4a30 / #d2c5ad, two plain leather straps",
+      "Wooden mug and a small iron kettle tied to it"
+     ],
+     "weapon": "Felling axe held across the body in both hands: bearded head 1.6 kg with bright edge #9a9a96, birch helve 85 cm #a58a62",
+     "other": [
+      "Captured French infantry sabre with brass hilt on a white strap over the shoulder",
+      "Knife in the right boot"
+     ],
+     "fights": "Runs in low, chops at musket and man, uses the poll to shove",
+     "moves": "axe",
+     "condition": "Snow on shoulders and cap, kaftan hem frozen stiff, soot from camp fires"
+    }
+   ]
+  },
+  "IN": {
+   "name": "Red Army Rifleman",
+   "year": 1943,
+   "line": "Stalingrad, January 1943: quilted jacket, felt boots, drum-fed PPSh and a sharpened spade. House by house, and after that the war went west.",
+   "basis": "documented",
+   "known": "Submachine-gunner of a storm group, 13th Guards Rifle Division, on 26 January 1943 when the two Soviet fronts met in the city. Clothing issue of the winter 1942-43 is well known from photographs and museum pieces; new shoulder boards had been ordered but not yet reached the front, so none. The picture shows the same jacket and cap, though the man fires an anti-tank rifle. Guessed: badge worn on the jacket, choice of small kit.",
+   "sources": [
+    "seen: Boris Ignatovich, photograph 1942 (picture)",
+    "memory: Red Army winter clothing and small arms of 1942-43, storm groups at Stalingrad"
+   ],
+   "figures": [
+    {
+     "role": "submachine-gunner of a storm group",
+     "people": "Siberian Russian",
+     "sex": "m",
+     "age": 24,
+     "build": "strong",
+     "skin": "#c6937a",
+     "face": "broad cheekbones, soot round the eyes, cracked lips",
+     "hair": "dark blond stubble",
+     "beard": "two days of stubble",
+     "head": "Cap with ear flaps (ushanka) model 1940, crown khaki cloth #6f6a4b, grey artificial fur #7b786f, flaps tied up on top, plain red enamel star 34 mm #b3261e",
+     "upper": [
+      "Wadded jacket (telogreika) khaki cotton #75704c to the hip, quilted in vertical ribs 6 cm apart, standing collar, four cloth-loop buttons, no pockets but one patch pocket low on the left; white wadding out of a tear at the left shoulder",
+      "Collar of the khaki field shirt #8d845b with two plain khaki tabs (wartime pattern) seen at the open neck",
+      "Guards badge on the right breast: white enamel with red star #b3261e, red banner, gilt wreath #c9a23c"
+     ],
+     "lower": [
+      "Wadded trousers of the same cloth #6b6646, vertical ribs, square knee patches"
+     ],
+     "feet": "Grey felt boots (valenki) #8b877d to under the knee, leather-soled, brick dust on the toes",
+     "gear": [
+      "Brown leather belt #5c4028 with single-prong buckle",
+      "Round canvas pouch for a spare drum #7a7350 at the right, two green stick grenades RGD-33 with diamond-cut sleeves and one F-1 at the left",
+      "Small spade hung from the belt behind the left hip, ash handle down, blade bare with the edge ground bright",
+      "Khaki shoulder bag with bread and loose cartridges, aluminium bottle in a cloth cover",
+      "Mittens with a separate trigger finger, on a tape round the neck"
+     ],
+     "weapon": "PPSh-41 submachine gun, 84 cm, 71-round drum, slotted barrel jacket with slanted end, birch stock #7a5232 rubbed pale, blueing worn to steel, canvas sling",
+     "other": [
+      "Finnish-type knife NR-40 with black handle in the belt"
+     ],
+     "fights": "Grenade first, then short bursts through the door; the sharpened spade when it comes to hands",
+     "moves": "rifle",
+     "condition": "Four months in the ruins: brick dust, oil, scorched hem, frost on the fur"
+    }
+   ]
+  },
+  "AT": {
+   "name": "PTRS Team",
+   "year": 1943,
+   "line": "Two men, twenty-one kilos, five shots. At Kursk they lay in the steppe grass and waited until the panzers showed them their thin sides.",
+   "basis": "documented",
+   "known": "Infantry anti-tank rifle crew near Ponyri, 7 July 1943. Simonov's PTRS-41: 14.5 mm, five-round clip, 2.11 m, 20.9 kg. Beware: the picture (Smolensk museum) shows the sister weapon, Degtyaryov's single-shot PTRD, a plain tube without magazine; only the canvas cartridge bag beside it may be copied. Summer dress with standing collar and shoulder boards introduced January 1943. Guessed: faces and personal kit.",
+   "sources": [
+    "seen: PTRD, cartridge and bag in the Smolensk museum (picture)",
+    "memory: PTRS-41 sizes and form, field dress of 1943, fighting at Ponyri"
+   ],
+   "figures": [
+    {
+     "role": "gunner",
+     "people": "Russian from the Volga",
+     "sex": "m",
+     "age": 34,
+     "build": "heavy",
+     "skin": "#b97f58",
+     "face": "burnt dark, white squint lines, broken nose",
+     "hair": "brown stubble",
+     "beard": "brown moustache clipped short",
+     "head": "Steel helmet model 1940, dull olive #59603f, chipped rim, chin strap loose, dry grass under a cord",
+     "upper": [
+      "Cotton field shirt model 1943, bleached khaki #a1976b, standing collar with two buttons, hidden front opening with three, no breast pockets, white salt rings on the back",
+      "Khaki field shoulder boards with raspberry piping #8e2c40",
+      "Medal For Courage on the left breast: silver disc on a grey five-sided ribbon with thin blue edges"
+     ],
+     "lower": [
+      "Khaki cotton breeches #958b60 with diamond knee patches, green with grass"
+     ],
+     "feet": "Brown ankle boots #4e3a28 with khaki puttees #7b7450 to the knee",
+     "gear": [
+      "Brown belt #5c4028, canvas clip bag for two five-round clips at the right hip, small spade behind",
+      "Folded padded rag #75704c on the right shoulder under the rifle"
+     ],
+     "weapon": "PTRS-41 self-loading anti-tank rifle: overall 2.11 m, thin 1.22 m barrel with box muzzle brake, folding bipod in the middle, carrying handle, straight-topped steel receiver with clip magazine below, birch butt #7a5232 with leather cushion and pistol grip",
+     "other": [
+      "RPG-43 anti-tank grenade on the belt"
+     ],
+     "fights": "Kneels or lies behind the bipod, aims at vision slits and tracks, shoulder thrown back by each shot",
+     "moves": "mgun",
+     "condition": "Dust-caked, sleeves rolled, forearms scratched by stubble"
+    },
+    {
+     "role": "loader",
+     "people": "Kazakh",
+     "sex": "m",
+     "age": 21,
+     "build": "lean",
+     "skin": "#b17a52",
+     "face": "broad cheekbones, dark almond-shaped eyes, watchful smile",
+     "hair": "black stubble",
+     "beard": "clean",
+     "head": "Khaki side cap (pilotka) #8d845b tilted to the right, plain red star",
+     "upper": [
+      "Same shirt #a1976b, collar open",
+      "Khaki shoulder boards with raspberry piping #8e2c40",
+      "Greatcoat rolled as a ring #8b8270 from the left shoulder to the right hip, ends tied and stuck in a mess tin"
+     ],
+     "lower": [
+      "Khaki breeches #958b60"
+     ],
+     "feet": "Black boots of coated canvas (kirza) #2b2926",
+     "gear": [
+      "Two canvas bags with twenty 14.5 mm cartridges each #7a7350, one on each side, straps crossed over the chest",
+      "Binoculars in the left hand, aluminium bottle"
+     ],
+     "weapon": "Mosin carbine model 1938, 102 cm, slung across the back, birch stock #7a5232",
+     "other": [
+      "Five long brass cartridges #b08d45 in a clip ready in the right hand"
+     ],
+     "fights": "Kneels at the left, spots, pushes in the clip, helps to carry the barrel end when they run",
+     "moves": "gun_crew",
+     "condition": "Dusty, one bootleg slipped down"
+    }
+   ]
+  },
+  "TK": {
+   "name": "T-34",
+   "year": 1945,
+   "line": "Sloped armour, wide tracks, more than 80,000 built. It fought from the Volga to Berlin, and what broke down was often mended in the field overnight.",
+   "basis": "documented",
+   "known": "T-34-85 built by Factory 183 at Nizhny Tagil early in 1945, in Berlin at the end of April 1945 with the white recognition band round the turret and the white cross on its roof ordered for that battle, as in the picture (a re-enactment tank with number 213). Guessed: the number stands for no traced vehicle, we keep 213 without the small letter before it; no red star, for band, cross and number were the signs of that battle; stowage as on many photographs.",
+   "sources": [
+    "seen: T-34-85 number 213 at a re-enactment, 2008 (picture)",
+    "memory: T-34-85 data and details, recognition bands of Berlin"
+   ],
+   "machine": {
+    "type": "Medium tank T-34-85, model 1945",
+    "size_m": [
+     8.1,
+     3.0,
+     2.72
+    ],
+    "shape": [
+     "Hull 6.10 m; plain front plate laid back 60 degrees, driver's hatch with two periscope lids at the left, ball mount for a machine gun at the right, five spare track links along the lower edge, tow hooks",
+     "Large cast turret, rounded, rough casting skin, flat sides, seam running round the middle, three grab rails for riders",
+     "85 mm gun 4.6 m with plain tube and rounded mantlet, reaching 2 m over the bow",
+     "Commander's cupola with vision slits and one-piece hatch at the left rear, loader's hatch at the right, two mushroom ventilators at the back of the roof",
+     "Five big cast road wheels a side with thin ribs between hub and rim (the \"spider\" wheels common on tanks of this factory) and rubber tyres, wider gap between second and third, idler in front, driving wheel with rollers at the back, no top rollers",
+     "Tracks 50 cm wide, waffle pattern, sagging on the wheels",
+     "Sloping hull sides; on them three drum tanks with straps (two at the right rear, one at the left rear), at the left also a long box, a two-man saw, tow cable, a rolled tarpaulin and a log",
+     "Engine deck with raised louvres, mesh over the radiator, sloping tail plate with round cover and two short exhausts, two smoke canisters"
+    ],
+    "colours": [
+     "protective green 4BO #4a5235, dusty #6a694c on upper edges",
+     "tracks brown steel #4a4038",
+     "rubber #26262a",
+     "white paint #dcdad0, brushed and scuffed",
+     "tarpaulin #7a7350",
+     "exhaust rust #6e4a34"
+    ],
+    "marks": [
+     "White band 20 cm wide right round the turret, broken on each side for the white number 213, figures 35 cm high",
+     "White cross on the turret roof"
+    ],
+    "weapons": [
+     "85 mm ZIS-S-53 gun",
+     "7.62 mm DT machine guns beside the gun and in the bow"
+    ],
+    "condition": "Drove from the Vistula: brick dust, scraped mudguards, bullet splashes in the paint of a turret cheek",
+    "crew": "Commander standing in the cupola to the chest",
+    "base": "T-34-85"
+   },
+   "figures": [
+    {
+     "role": "tank commander in the cupola",
+     "people": "Ukrainian",
+     "sex": "m",
+     "age": 25,
+     "build": "average",
+     "skin": "#c08a68",
+     "face": "oil-smeared, clear rings where the goggles sat",
+     "hair": "dark blond stubble",
+     "beard": "fair moustache",
+     "head": "Padded tank helmet of black canvas #232326, three ribs from brow to nape and one across, ear pieces with telephones, round goggles pushed up, throat microphone",
+     "upper": [
+      "Blue-grey cotton overall #4b5668, breast pocket, collar open",
+      "Khaki standing collar #8d845b with a white cotton strip",
+      "Khaki field shoulder boards of a lieutenant: red piping, one dark red centre stripe, two small silver stars #b9bcc0, folded out over the overall"
+     ],
+     "lower": [
+      "Overall, seen only from outside the hatch #4b5668"
+     ],
+     "feet": "Black boots #2b2926, inside the tank",
+     "gear": [
+      "Leather officer's belt #5c4028 with shoulder strap, map case"
+     ],
+     "weapon": "TT-33 pistol in a brown holster; the right hand lies on the hatch rim",
+     "other": [
+      "Folded town plan of Berlin #cfc8b2 in the left hand"
+     ],
+     "fights": "Drops into the turret, closes the hatch",
+     "moves": "pistol",
+     "condition": "Unslept, dust in every crease"
+    }
+   ]
+  },
+  "AR": {
+   "name": "ML-20 Howitzer",
+   "year": 1945,
+   "line": "Seven tonnes of gun-howitzer throwing a 43-kilo shell seventeen kilometres. In April 1945 rows of them opened the last battle on the Oder.",
+   "basis": "documented",
+   "known": "152 mm gun-howitzer model 1937 of a Guards gun-artillery brigade before the Seelow heights, 16 April 1945. The piece in the picture (Smolensk) shows the gun well. Guessed: the slogan on the barrel, of a kind seen on many wartime guns, and that the gun commander pulls the lanyard himself (by drill the breech number did it).",
+   "sources": [
+    "seen: ML-20 in Smolensk (picture)",
+    "memory: data, crew drill, Oder front in April 1945"
+   ],
+   "machine": {
+    "type": "152 mm gun-howitzer model 1937 (ML-20)",
+    "size_m": [
+     7.2,
+     2.35,
+     2.27
+    ],
+    "shape": [
+     "Muzzle brake like a slotted drum, 60 cm long, two rows of narrow slits on each side",
+     "Barrel 4.93 m with the brake, stepped, thick jacket over the rear half",
+     "Cradle trough with recoil cylinders under the barrel, reaching half its length",
+     "Two upright spring balancers in tubes left and right of the barrel, in front of the shield and rising above it",
+     "Small sloping shield in several plates with a notch for the barrel, folding upper flaps, panoramic sight at the left",
+     "Interrupted-screw breech opening to the right, bright steel where hands touch it, loading tray",
+     "Twin pressed-steel wheels on each side, 1.2 m, thick rubber tyres filled with sponge rubber, sprung axle",
+     "Two riveted box trails 3.8 m, spread wide, large folding spades driven into the earth, handspikes",
+     "Beside it a row of six shells and six short brass cases on a tarpaulin, open green ammunition crate"
+    ],
+    "colours": [
+     "protective green 4BO #4a5235",
+     "bare steel #8a8c8c",
+     "tyres #26262a with grey clay #8a8068",
+     "shells dark olive-grey #4c4e46 with copper bands #a5663f",
+     "cases brass #b08d45"
+    ],
+    "marks": [
+     "Along the barrel in white brush letters 18 cm high: НА БЕРЛИН!"
+    ],
+    "weapons": [
+     "152 mm L/29 gun-howitzer, elevation to 65 degrees, range 17.2 km"
+    ],
+    "condition": "Three years of war: paint burnt brown behind the muzzle brake, clay on the trails",
+    "crew": "Gun commander and loader of nine",
+    "base": "ML-20 152 mm gun-howitzer M1937"
+   },
+   "figures": [
+    {
+     "role": "gun commander (sergeant), arm raised to fire",
+     "people": "Georgian",
+     "sex": "m",
+     "age": 36,
+     "build": "average",
+     "skin": "#b57c56",
+     "face": "strong nose, heavy eyebrows, mouth open for the shot",
+     "hair": "black, grey at the temples",
+     "beard": "black trimmed moustache",
+     "head": "Grey cap with ear flaps #7b786f, flaps tied back, plain red star #b3261e",
+     "upper": [
+      "Olive rain cape (plashch-palatka) #6d6a48 tied at the neck, thrown back over the shoulders like a cloak, wooden toggle",
+      "Khaki field shirt #8d845b, standing collar, shoulder boards khaki with red piping and three dark red bars",
+      "Two medals on five-sided ribbons on the left breast, Guards badge on the right"
+     ],
+     "lower": [
+      "Khaki breeches #7d7650"
+     ],
+     "feet": "Black canvas-topped boots (kirza) #2b2926, clay to the calf",
+     "gear": [
+      "Brown belt #5c4028, field telephone bag in brown leather at the left"
+     ],
+     "weapon": "Right arm raised, open hand; in the left the firing lanyard, 2 m of cord #b8a98a with a wooden toggle",
+     "other": [
+      "PPS-43 submachine gun slung on the back"
+     ],
+     "fights": "Drops the arm and jerks the lanyard, half turned away",
+     "moves": "gun_crew",
+     "condition": "Hoarse, wet hem, powder-grey face"
+    },
+    {
+     "role": "loader with a shell",
+     "people": "Russian from the Urals",
+     "sex": "m",
+     "age": 22,
+     "build": "heavy",
+     "skin": "#cc9a7c",
+     "face": "round, sweating in the cold",
+     "hair": "straw stubble",
+     "beard": "clean",
+     "head": "Khaki side cap #8d845b pushed back",
+     "upper": [
+      "Khaki wadded sleeveless waistcoat #75704c, quilted in vertical ribs",
+      "White undershirt sleeves #d9d4c6 rolled above the elbow",
+      "Canvas apron strap"
+     ],
+     "lower": [
+      "Wadded trousers #6b6646"
+     ],
+     "feet": "Black boots #2b2926 with turned-down tops",
+     "gear": [
+      "Leather belt #5c4028, work gloves of canvas"
+     ],
+     "weapon": "A 152 mm high-explosive shell 70 cm long, olive-grey #4c4e46 with copper band, carried in both arms against the chest",
+     "other": [],
+     "fights": "Lays the shell on the tray, rams it home, grabs the next",
+     "moves": "gun_crew",
+     "condition": "Steam from the shoulders, grease on the forearms"
+    }
+   ]
+  },
+  "BB": {
+   "name": "Gangut",
+   "year": 1915,
+   "line": "One of Russia's first dreadnoughts, twelve 12-inch guns on a deck as flat as an iron. In October 1915 her crew rose up over a supper of gruel.",
+   "basis": "documented",
+   "known": "First year of service, as in the picture: at anchor with the jack at the bow, tall foremast, two pole masts, four triple turrets at one level. Sizes from ship lists. The photograph shows a paler wedge on the bow side, perhaps a camouflage trial; it is left out. Guessed: tint of the grey, taken as the greenish grey of the Baltic Fleet in wartime.",
+   "sources": [
+    "seen: photograph of Gangut, 1915 (picture)",
+    "memory: sizes, guns, masts, events of October 1915"
+   ],
+   "machine": {
+    "type": "Dreadnought battleship, Gangut (Sevastopol) class",
+    "size_m": [
+     181.2,
+     26.9,
+     9.0
+    ],
+    "shape": [
+     "Icebreaker bow: straight above water, cut back below it; one unbroken flat deck from bow to stern, no forecastle step; three anchors, hawse pipes",
+     "Turret I on the fore deck, low, flat-roofed, slab-sided, three long 12-inch guns with 1.5 m between barrels",
+     "Small armoured conning tower of two storeys with open bridge wings; through it the tall pole foremast 55 m with lookout top, two yards and wireless spreaders",
+     "First funnel close behind the foremast, tall, round, with a cap band and steam pipes",
+     "Turret II on the centre line between the two funnels, guns stowed fore and aft",
+     "Second funnel amidships, same height; two boat cranes beside it, steam launches and pulling boats on deck",
+     "Turret III on the centre line behind the second funnel; then the small after conning tower with the shorter pole mainmast 38 m",
+     "Turret IV on the quarterdeck, guns aft; plain stern with a walkway",
+     "Eight casemates in groups of two along each side of the hull with 120 mm guns, just under deck level; lower row of portholes",
+     "Searchlight platforms on both masts, two small anti-aircraft guns on the roofs of turrets I and IV"
+    ],
+    "colours": [
+     "hull, turrets and masts greenish grey #747c76",
+     "tops of funnels and masts soot black #2a2a29",
+     "deck pine planks #ab946e",
+     "black boot topping #232425",
+     "below water red-brown #6b322a",
+     "boats white #d5d1c5"
+    ],
+    "marks": [
+     "White flag with blue St Andrew's cross at the stern",
+     "Red jack with crossed blue-white and white crosses on the bow staff (at anchor only)",
+     "ГАНГУТЪ in raised gilt letters across the stern"
+    ],
+    "weapons": [
+     "Twelve 305 mm / 52-calibre guns in four triple turrets",
+     "Sixteen 120 mm / 50 guns in casemates",
+     "Four 450 mm underwater torpedo tubes"
+    ],
+    "condition": "New ship, evenly painted, rust streaks under the hawse pipes and casemates, salt line at the waterline",
+    "crew": "About thirty sailors in dark blue jumpers and white-topped caps drawn up along the rail, of 1,149",
+    "base": ""
+   }
+  },
+  "SU": {
+   "name": "Shchuka",
+   "year": 1940,
+   "line": "The Pikes were the workhorses of the Soviet submarine fleet. Shch-311 hunted along the ice edge in the winter of 1939-40 and came home to a Red Banner.",
+   "basis": "documented",
+   "known": "Shch-311 'Kumzha', series V-bis-2, Baltic Fleet, after the harbour photograph of 1940. Sizes from ship lists. The five small dark letters at the bow on the photograph read most like КУМЖА (sea trout), her name; no number is seen on bow or tower. Guns by ship lists, the photograph does not show them clearly. Guessed: that reading, grey tint and colour below water; on the naval flag the small second emblem is left out by house rule.",
+   "sources": [
+    "seen: photograph of Shch-311, 1940 (picture)",
+    "memory: series V-bis-2, 58.75 x 6.2 x 4.3 m, award of 1940"
+   ],
+   "machine": {
+    "type": "Medium submarine, Shch class, series V-bis-2",
+    "size_m": [
+     58.8,
+     6.2,
+     4.3
+    ],
+    "shape": [
+     "Blunt high nose, stem sharply raked and cut square above, towing eye, two torpedo doors a side, one above the other, bow planes folded against the hull",
+     "Flat narrow casing with rows of drain slots, wooden slats, a large square opening low in the side near the bow",
+     "Full saddle tanks like a second belly along the middle two thirds, breaking the water line",
+     "First 45 mm gun on a half-round platform with rails at the front of the tower, about 1.3 m above the casing and overhanging it",
+     "Oval conning tower with upright front and sloping rear edge, high canvas-topped rail, two thick periscope standards, no number on the side",
+     "Second 45 mm gun on a low platform behind the tower",
+     "Two net-cutting and aerial wires from bow to tower and tower to stern with egg insulators",
+     "Low tapering stern, two three-bladed propellers, two stern tube doors, large rudder"
+    ],
+    "colours": [
+     "ball-grey #7f8a90 above water",
+     "casing slats dark tar brown #3b342d",
+     "black boot topping #242527",
+     "below water dull red-brown #67352b",
+     "brass of the periscopes #a88d4e"
+    ],
+    "marks": [
+     "КУМЖА in small black letters 25 cm high on both bows, just under the edge of the casing",
+     "Soviet naval flag at the tower: white field, light blue stripe along the lower edge, plain red star"
+    ],
+    "weapons": [
+     "Six 533 mm torpedo tubes, four in the bow and two in the stern",
+     "Two 45 mm 21-K guns",
+     "Two machine guns stowed in the tower"
+    ],
+    "condition": "Back from patrol: rust along the slots, scraped paint at the bow from ice, salt",
+    "crew": "Four sailors in black pea jackets and peakless caps on the fore casing, two officers in leather coats on the tower",
+    "base": ""
+   }
+  },
+  "BI": {
+   "name": "Polikarpov I-15",
+   "year": 1937,
+   "line": "Its upper wing flows into the body like a gull's. In a stripped I-15 Vladimir Kokkinaki climbed to 14,575 metres in 1935, in an open cockpit.",
+   "basis": "documented",
+   "known": "I-15 with the M-25 engine as built from late 1936, in the finish shown by other Soviet fighters then: olive green above, pale grey-blue below, black engine cowling, red stars. The picture shows the later I-15bis, whose upper wing is straight on struts: do not copy that. Photographs of Soviet I-15s are rare and poor. Guessed: number 5, red upper third of the rudder as a squadron mark.",
+   "sources": [
+    "read: Massimo Tessitori, Sovietwarplanes: colours before 1937 (green, grey-blue, black cowling on other fighters)",
+    "excerpt: same site, photographs of Soviet I-15s extremely rare",
+    "memory: sizes, arms, Kokkinaki's record"
+   ],
+   "machine": {
+    "type": "Single-seat biplane fighter Polikarpov I-15 (TsKB-3), M-25 engine",
+    "size_m": [
+     6.1,
+     9.75,
+     2.2
+    ],
+    "shape": [
+     "Short barrel-round fuselage; nine-cylinder radial engine of 700 hp in a narrow smooth ring cowling, short exhaust stubs round it",
+     "Two-bladed metal propeller 2.8 m with a small starter dog in the hub, no spinner",
+     "Upper wing cranked down at the middle like a gull's and joined straight to the fuselage in front of the cockpit, so the pilot looks over and under it; rounded tips",
+     "Lower wing much shorter (7.5 m), straight, rounded tips",
+     "One wide I-shaped strut on each side, crossed streamlined wires",
+     "Four muzzles of machine guns in troughs on the nose sides",
+     "Open cockpit with a small curved windscreen, padded rim, telescopic sight tube through it, fairing behind the head",
+     "Two single undercarriage legs with teardrop wheel spats, tail skid",
+     "Rounded fin and tailplane with a strut below, fabric ribs visible on wings and rear body"
+    ],
+    "colours": [
+     "upper sides olive green #58603c",
+     "lower sides pale grey-blue #93a5ae",
+     "cowling black #232426",
+     "propeller polished aluminium, backs black #232426",
+     "stars #b3261e with thin black edge",
+     "leather cockpit rim #5c4028"
+    ],
+    "marks": [
+     "Red stars on fuselage sides, on top of the upper wing and under the lower wing",
+     "White number 5, 45 cm high, on the rudder",
+     "Upper third of the rudder red #b3261e"
+    ],
+    "weapons": [
+     "Four 7.62 mm PV-1 machine guns",
+     "Two small bombs of 20 kg under the lower wing"
+    ],
+    "condition": "Well-kept airfield machine, oil film behind the engine, grass stains on the spats",
+    "crew": "Pilot in brown leather helmet #5a3c28, goggles, dark blue overall, white silk scarf",
+    "base": "Polikarpov I-15"
+   }
+  },
+  "M3": {
+   "name": "Partisan",
+   "year": 1943,
+   "line": "By day a schoolteacher, by night a hand on the railway line. Whole districts of the Bryansk forests answered to the partisans, not to the occupiers.",
+   "basis": "documented",
+   "known": "Scout and demolition woman of a brigade in the southern Bryansk forests, February 1943. About one partisan in ten was a woman. Short sheepskin coat, round fur cap with the slanting red ribbon, felt boots, captured German submachine gun and home-made charges are all seen in wartime photographs. The picture shows two men in summer. Guessed: her combination of pieces and colours.",
+   "sources": [
+    "seen: photograph of Soviet partisans, 1943, coloured (picture)",
+    "memory: winter dress, captured arms and railway charges in wartime photographs"
+   ],
+   "figures": [
+    {
+     "role": "partisan scout and rail demolition woman",
+     "people": "Russian, village schoolteacher",
+     "sex": "f",
+     "age": 23,
+     "build": "woman",
+     "skin": "#d3a185",
+     "face": "freckled, cheeks red with frost, steady grey eyes, no make-up",
+     "hair": "fair, one thick plait hanging forward over the left shoulder",
+     "beard": "",
+     "head": "Flat round cap (kubanka) of black lambskin #2a2624, 10 cm high, dark blue cloth top, a red ribbon #b3261e 2 cm wide sewn slantwise across the front",
+     "upper": [
+      "Short sheepskin coat (polushubok), hide side white-cream #d3c7a8 smoked yellow at the back, wool inside, wide collar and cuffs of brown fleece #6f5d4b, five leather buttons, to mid-thigh",
+      "Grey hand-knitted shawl #8b8780 crossed under the coat",
+      "Dark red pullover #7d2f2c at the neck"
+     ],
+     "lower": [
+      "Khaki wadded trousers #6b6646, vertical ribs, patched at the right knee"
+     ],
+     "feet": "Grey felt boots #7d786e in cut-down rubber overshoes",
+     "gear": [
+      "Captured German belt #3b2f26, buckle plate filed blank, one triple magazine pouch of grey-green canvas #69705a",
+      "Nagant revolver in a brown holster at the right, one F-1 grenade hooked beside it",
+      "Bread bag of sacking at the left hip",
+      "Mittens of grey wool with trigger finger"
+     ],
+     "weapon": "Captured MP 40 submachine gun, 83 cm with the frame stock unfolded, straight 32-round magazine, dark brown grip panels #3a2c24, slung round the neck by a rope, both hands on it",
+     "other": [
+      "On the back a railway charge: wooden box 30 x 20 x 15 cm in sacking #8f7f60 with rope straps and a coil of white fuse cord"
+     ],
+     "fights": "Short bursts from behind a tree, throws the grenade, is gone",
+     "moves": "rifle",
+     "condition": "Camp-fire smoke in the hide, pine needles and snow on the shoulders"
+    }
+   ]
+  },
+  "MG": {
+   "name": "Maxim Crew",
+   "year": 1943,
+   "line": "Black Sea marines on the strip called Little Land: 225 days under fire. In Soviet memory the Germans had a name for the black jackets: the Black Death.",
+   "basis": "documented",
+   "known": "Sailors fighting ashore at the Malaya Zemlya beachhead near Novorossiysk, spring 1943, with the Maxim model 1910/30 with fluted jacket and wide snow filler, as in the picture. By then most marines wore khaki, but kept cap, striped shirt and often the black jacket for the attack. Guessed: the two men's mix of navy and army dress.",
+   "sources": [
+    "seen: Maxim M1910/30 on its mount (picture)",
+    "memory: naval dress ashore, Malaya Zemlya 1943, weights and sizes"
+   ],
+   "figures": [
+    {
+     "role": "gunner",
+     "people": "Russian, stoker of a sunken cruiser",
+     "sex": "m",
+     "age": 27,
+     "build": "strong",
+     "skin": "#bd825c",
+     "face": "wind-tanned, chipped front tooth, clenched jaw",
+     "hair": "dark stubble with a short forelock",
+     "beard": "black stubble",
+     "head": "Black peakless sailor cap #1f2024 with plain red star, black ribbon with gold letters ЧЕРНОМОРСКИЙ ФЛОТ #c9a23c, the two ribbon ends hanging down at the nape",
+     "upper": [
+      "Black wool pea jacket #23252b, open, two rows of five brass anchor buttons, turned-down collar, salt-white at the seams",
+      "Under it the striped shirt (telnyashka), white #e3e1d8 with dark blue #2b3a5c stripes 1 cm wide",
+      "One canvas machine-gun belt #a8987a with brass cartridges #b08d45 hung over the left shoulder, the next one to go in"
+     ],
+     "lower": [
+      "Black bell-bottom trousers #23252b pushed into the boots"
+     ],
+     "feet": "Black leather boots #211f1f, scuffed grey by pebbles",
+     "gear": [
+      "Black navy belt with brass buckle bearing a plain anchor",
+      "Two F-1 grenades hooked on the belt, Finnish-type knife with black handle"
+     ],
+     "weapon": "Maxim machine gun model 1910/30: gun 1.11 m, fluted green water jacket #4a5235 with wide hinged filler, wooden twin grips, brass feed block; Sokolov mount with two spoked iron wheels, turntable, U-shaped steel shield 50 x 40 cm with sight slot and a long drawbar trail; 64 kg in all, steam curling from the jacket",
+     "other": [
+      "Water can and an old kettle for the jacket beside the wheel"
+     ],
+     "fights": "Sits behind the shield, legs along the trail, thumbs on the trigger bar, sweeps slowly",
+     "moves": "mgun",
+     "condition": "Third counter-attack since dawn: chalk dust, blood on one knuckle"
+    },
+    {
+     "role": "belt feeder",
+     "people": "Ukrainian from Odessa",
+     "sex": "m",
+     "age": 20,
+     "build": "lean",
+     "skin": "#c89070",
+     "face": "thin, big ears, wide awake",
+     "hair": "fair stubble",
+     "beard": "clean",
+     "head": "Steel helmet model 1940 #59603f with a hand-painted small red star, the sailor cap stuck in his jacket",
+     "upper": [
+      "Khaki field shirt #8d845b, open to the third button",
+      "Striped shirt under it, white #e3e1d8 and dark blue #2b3a5c",
+      "Rolled rain cape #6d6a48 across the chest"
+     ],
+     "lower": [
+      "Black navy trousers #23252b with a khaki patch"
+     ],
+     "feet": "Black boots of coated canvas #2b2926",
+     "gear": [
+      "Black navy belt, small spade in its cover behind, gas-mask bag full of loose cartridges at the left"
+     ],
+     "weapon": "Both hands feed a 250-round canvas belt #a8987a out of a green steel box into the right side of the gun",
+     "other": [
+      "Mosin carbine 1938 lying within reach, three more belt boxes #4a5235"
+     ],
+     "fights": "Kneels at the right, keeps the belt level, drags the gun by the trail when they shift",
+     "moves": "gun_crew",
+     "condition": "White with pebble dust, sleeves soaked by sea water"
+    }
+   ]
+  },
+  "SO": {
+   "name": "Spetsnaz",
+   "year": 1987,
+   "line": "Kandahar, 1987: hunters of caravans far from their own lines, in running shoes, a throw-away mesh suit and the airborne striped shirt.",
+   "basis": "documented",
+   "known": "Scout of the 173rd separate special-purpose detachment, Afghanistan. The loose mesh over-suit KZS, chest rig of Chinese make, running shoes, rubber tourniquet round the butt and the striped shirt are standard in photographs and memoirs. Evstafiev's picture (Kabul 1988) shows plain sand-coloured field dress and rucksacks. Guessed: number of pouches filled, face.",
+   "sources": [
+    "seen: Mikhail Evstafiev, photograph 1988 (picture)",
+    "memory: KZS suit, chest rig, footwear and arms in photographs of the war in Afghanistan"
+   ],
+   "figures": [
+    {
+     "role": "scout, senior soldier",
+     "people": "Tatar from the Volga",
+     "sex": "m",
+     "age": 20,
+     "build": "wiry",
+     "skin": "#b07a52",
+     "face": "burnt dark, peeling nose, hazel eyes screwed up, white lips",
+     "hair": "dark brown, 2 cm, bleached by sun",
+     "beard": "four days of stubble",
+     "head": "Sun hat (panama) of bleached khaki cotton #a69a72, wide stitched brim turned down in front, two eyelets a side, darker spot where the star was taken off",
+     "upper": [
+      "Striped sleeveless shirt, white #e3e1d8 with airborne light blue stripes #6f9fc4, seen in the open neck",
+      "KZS jacket: thin open-weave cotton mesh, yellow-green #8a8a4e with pale birch-leaf blotches #b9b27a, very loose, hood hanging at the back, sleeves rolled to the elbow, draw-string at the waist"
+     ],
+     "lower": [
+      "KZS trousers of the same mesh, wide, drawn in at the ankle with string, torn at the left knee over sand-coloured cotton trousers #a48f6a"
+     ],
+     "feet": "Worn canvas and suede running shoes, dark blue #33425e with white rubber soles and white side stripes, thick grey socks",
+     "gear": [
+      "Chest rig (lifchik) of faded green canvas #6f7350: three long magazine pockets, four small grenade pockets with toggles, crossed straps",
+      "Small rucksack RD-54 #7d7650 high on the back, rolled blanket-coat under it, two plastic water bottles in cloth",
+      "RPG-18 rocket tube, 70 cm, dark green #4a5235, tied across the top of the pack",
+      "Two red-capped signal rockets in the rig"
+     ],
+     "weapon": "AKS-74, 5.45 mm, 94 cm with the triangular stock open, orange-brown laminated handguard #8a4a2a, rust-red plastic 30-round magazine #7a3a22 with a second taped to it, GP-25 grenade launcher under the barrel, grey rubber tourniquet wound round the stock",
+     "other": [
+      "Scout knife NR-2 on the belt, wristwatch, silenced PB pistol in a canvas holster behind the hip"
+     ],
+     "fights": "Fires twice from one stone, runs bent to the next, launcher from the knee",
+     "moves": "sniper",
+     "condition": "Second night of an ambush: grey dust in every fold, salt edges on the shirt, thorn scratches"
+    }
+   ]
+  },
+  "HE": {
+   "name": "Mi-4",
+   "year": 1967,
+   "line": "Stalin gave Mikhail Mil one year to build it. Twice as heavy as its American look-alike, it swallowed a jeep through the clamshell doors in its tail.",
+   "basis": "documented",
+   "known": "Mi-4A assault transport of the Soviet air force on the great autumn exercise of 1967, in the plain green and blue-grey finish of the service. The picture shows a Czechoslovak machine with locally painted camouflage and number 0538: right for the shape, not for the paint and the rocket pods. Guessed: the number 27 stands for no traced aircraft.",
+   "sources": [
+    "seen: Czechoslovak Mi-4 number 0538 (picture)",
+    "memory: Mi-4 data, Soviet finish, exercise Dnepr 1967"
+   ],
+   "machine": {
+    "type": "Transport helicopter Mil Mi-4A, piston engine",
+    "size_m": [
+     16.8,
+     21.0,
+     4.4
+    ],
+    "shape": [
+     "Blunt round nose made of two big engine doors with rows of cooling slots on top, one thick exhaust pipe low on the left side behind the front wheel",
+     "Cockpit perched high above and behind the engine: two large front panes, bulged side windows, two steps up the side",
+     "Hump for gearbox and fan, then the mast with a four-bladed rotor, 21 m, narrow straight blades drooping at rest",
+     "Box-shaped cabin with three round windows a side and a door at the left front",
+     "Gunner's gondola under the front of the cabin with one heavy machine gun pointing forward",
+     "Rear of the cabin closed by two bulging clamshell doors; shown open sideways, with two short ramps",
+     "Slender tail boom starting high above the doors, turned up at the end, small tailplane, three-bladed wooden tail rotor on the right",
+     "Four wheels: two small castoring ones under the nose, two larger on long tripod struts, tail bumper"
+    ],
+    "colours": [
+     "top and sides matt green #56633f",
+     "underside blue-grey #9db3bd, line soft and wavy",
+     "blades dark grey #3a3d3e with yellow tips #c9a23c",
+     "exhaust stain #3b3530",
+     "tyres #26262a"
+    ],
+    "marks": [
+     "Red star with white and thin red edge behind the cabin on both sides and under the belly",
+     "White number 27, 60 cm high, behind the cockpit"
+    ],
+    "weapons": [
+     "One 12.7 mm A-12.7 machine gun in the gondola",
+     "No rocket pods: they came with the rearmed Mi-4AV of about 1966-68"
+    ],
+    "condition": "Oil streaks behind the nose doors, straw blown against the wheels",
+    "crew": "Two pilots in leather helmets and headsets; two airborne soldiers in khaki jump overalls #7d7650 with AKMS rifles, stocks folded, leave by the tail doors",
+    "base": "Mi-4"
+   }
+  },
+  "DD": {
+   "name": "Skoryy-class",
+   "year": 1968,
+   "line": "Seventy built in five years, the largest destroyer class of the Soviet fleet: lean, wet, fast, and all guns and torpedoes in an age of missiles.",
+   "basis": "documented",
+   "known": "Unidentified ship of Project 30bis with side number 369, exactly as in the U.S. Navy photograph of 1968. Sizes from ship lists. Guessed: deck and underwater colours, usual for the fleet at that time; the small second emblem of the naval flag is left out by house rule.",
+   "sources": [
+    "seen: U.S. Navy photograph 1968 (picture)",
+    "memory: Project 30bis data and colours"
+   ],
+   "machine": {
+    "type": "Gun and torpedo destroyer, Project 30bis (NATO: Skoryy class)",
+    "size_m": [
+     120.5,
+     12.0,
+     3.9
+    ],
+    "shape": [
+     "Sharp raked bow with strong flare, breakwater, forecastle deck running back to the first funnel, then one step down",
+     "Twin 130 mm turret on the forecastle, big, box-shaped with sloping face",
+     "Block bridge of three storeys with open top, gun director like a drum on its roof",
+     "Tall tripod foremast full of radar aerials and yards",
+     "First funnel, raked, flat-sided oval with a black slanted cap; single 37 mm guns in tubs beside it",
+     "Bank of five torpedo tubes on the centre line, swung a little outboard",
+     "Second funnel like the first, light tripod mainmast before it with a radar",
+     "Second bank of five torpedo tubes",
+     "After deckhouse with a twin 85 mm anti-aircraft turret and three more 37 mm guns",
+     "Second twin 130 mm turret on the low quarterdeck; depth-charge racks and mine rails to the rounded stern"
+    ],
+    "colours": [
+     "hull and upperworks light ball-grey #939ea2",
+     "steel decks red-brown #7a4033",
+     "funnel caps and mast tops black #242527",
+     "black boot topping #242527 with a thin white line",
+     "below water dull red #6b322a",
+     "canvas covers #8d8a72"
+    ],
+    "marks": [
+     "Side number 369 in white with black shadow on both bows, 1.6 m high",
+     "Soviet naval flag on the mainmast gaff: white, light blue lower stripe, plain red star"
+    ],
+    "weapons": [
+     "Two twin 130 mm B-2LM turrets",
+     "One twin 85 mm mount, seven 37 mm guns",
+     "Ten 533 mm torpedo tubes in two banks",
+     "Depth charges, up to 50 mines"
+    ],
+    "condition": "Weeks in the Atlantic: rust weeping from scuppers and anchor, bow wave high",
+    "crew": "A dozen sailors in dark blue work dress, two signalmen on the bridge wing",
+    "base": "Project 30bis (Skoryy class)"
+   }
+  },
+  "CR": {
+   "name": "Kiev",
+   "year": 1986,
+   "line": "Missiles in front, jump jets behind: the first Soviet ship to send fixed-wing fighters to sea. Today she is a floating theme park in Tianjin.",
+   "basis": "documented",
+   "known": "Heavy aircraft-carrying cruiser Kiev, Northern Fleet, 1986, with number 051 and the name in raised letters, as in the picture. Sizes from ship lists (49.2 m is the widest point of the flight deck). Order of weapons on the fore deck after a photograph of the sister ship Minsk, and it fits our picture. Guessed: places of three pairs of 30 mm guns, deck tints, as remembered from colour photographs of the class; the small second emblem of the flag is left out by house rule.",
+   "sources": [
+    "seen: photograph of Kiev, 1986 (picture)",
+    "excerpt: Haze Gray, caption to a photograph of Minsk (order of weapons on the fore deck)",
+    "memory: Project 1143 data, deck colours, fate of the ship"
+   ],
+   "machine": {
+    "type": "Aircraft-carrying cruiser, Project 1143",
+    "size_m": [
+     273.1,
+     49.2,
+     9.0
+    ],
+    "shape": [
+     "Cruiser bow, long and strongly flared, two anchors; fore deck without aircraft: at the very front two round 12-barrel rocket launchers side by side, a pair of 30 mm guns between them",
+     "Eight thick missile tubes 12 m long in four pairs, inclined forward, two pairs a side one behind the other; between the front pairs a twin-arm anti-submarine missile launcher, between the rear pairs a twin 76 mm turret",
+     "Twin-rail air-defence missile launcher on a raised step before the island",
+     "Island on the starboard side, 60 m long, a stepped pyramid with bridges and rows of windows, big dish radars front and back",
+     "Heavy mast block in its middle with a huge slanted lattice radar and a white ball radome on top; broad funnel with grilles let into the after half",
+     "Behind the island second air-defence launcher and second 76 mm turret, cranes",
+     "Angled flight deck 189 x 21 m on the port side from abreast the bridge to the stern, turned 4.5 degrees outward",
+     "Overhanging port gallery with safety nets, ship's boats in niches; three more pairs of six-barrelled 30 mm guns on side platforms: port side abreast the island, starboard side abaft it, port quarter",
+     "Square stern with a large door for the towed sonar",
+     "On deck six Yak-38 jump jets with folded wings and three Ka-27 helicopters with folded twin rotors"
+    ],
+    "colours": [
+     "hull and island ball-grey #8b979c",
+     "fore deck red-brown #7a4033",
+     "flight deck dark grey-green #55625a, heat plates #45484a",
+     "deck lines white #dcdad0 and yellow #c9a23c",
+     "below water red-brown #6b322a, black boot topping #242527",
+     "Yak-38 dark blue-grey #3f5668 above, dull green #5c6b4f below",
+     "Ka-27 pale grey-blue #a3b0b6"
+    ],
+    "marks": [
+     "051 in plain white, about 5 m high, on both hull sides below the missile tubes, just ahead of the island",
+     "КИЕВ in raised steel letters, painted like the hull, on both bows ahead of the number",
+     "Seven landing circles with numbers 1-7",
+     "Soviet naval flag: white, light blue lower stripe, plain red star"
+    ],
+    "weapons": [
+     "Eight P-500 Bazalt anti-ship missiles",
+     "Two Shtorm air-defence launchers",
+     "Two twin 76 mm, eight 30 mm AK-630, two RBU-6000"
+    ],
+    "condition": "On deployment: rust under the hawse pipes, scorched landing spots",
+    "crew": "Deck crew in blue overalls with coloured caps #c9a23c beside one jet, sailors in black along the island",
+    "base": "Kiev class (Project 1143)"
+   }
+  },
+  "FI": {
+   "name": "Yak-3",
+   "year": 1944,
+   "line": "The lightest great fighter of the war. This red-nosed one was a present: sailors of the Amur Flotilla paid for it and gave it to Lieutenant Rogovoi.",
+   "basis": "documented",
+   "known": "Yak-3 of Lieutenant Semyon Rogovoi, 64th Guards Fighter Regiment, 4th Guards Fighter Division, from October 1944: red spinner (sign of the division), his name on both sides, two slanting white stripes on the tail, grey-grey camouflage of 1943. The picture is the other famous gift aircraft, bought by the farmer Ferapont Golovaty for Boris Yeremin, repainted and with a grey nose. One author reports a second line naming the sailors, its words are not known to us and it is left out. Guessed: size, place and white colour of the lettering, no side number, how tail star and stripes overlap; the stripes may have been yellow.",
+   "sources": [
+    "read: Massimo Tessitori, Sovietwarplanes: Yak-3 of S.I. Rogovoi (camouflage, spinner, name, stripes)",
+    "excerpt: modeller's article on Rogovoi's aircraft, modellair.blogspot.com (dedication, stripes white or yellow)",
+    "seen: gift aircraft of Boris Yeremin (picture)",
+    "memory: sizes, engine, guns"
+   ],
+   "machine": {
+    "type": "Single-seat fighter Yakovlev Yak-3",
+    "size_m": [
+     8.5,
+     9.2,
+     2.42
+    ],
+    "shape": [
+     "Long pointed red spinner with a gun muzzle in its tip, three broad metal blades 3.0 m",
+     "Slim smooth nose without chin intake, six flame-dampened exhaust stubs a side, two gun troughs on top",
+     "Small oval air inlets in the wing roots, shallow radiator bath under the belly behind the wing",
+     "Very small tapering wings with rounded tips, gun-free",
+     "Drop-shaped canopy of three parts, armoured glass behind the head, aerial wire without mast, cut-down rear fuselage",
+     "Tapered triangular fin with rounded top, tailplane set low on the body",
+     "Inward-folding undercarriage with narrow doors, single wheels, folding tail wheel",
+     "Polished wooden skin on wings and rear body, metal panels with quick fasteners on the nose"
+    ],
+    "colours": [
+     "top blue-grey AMT-11 #7c8a91 with wide bands of dark grey AMT-12 #545a5e",
+     "underside light blue AMT-7 #9cc0d2",
+     "spinner red #b3261e",
+     "blades black #232426 with yellow tips #c9a23c",
+     "exhaust soot #3b3530",
+     "wheel wells grey #8f9698"
+    ],
+    "marks": [
+     "Red stars with a thin silver-grey outline #c9ccce on fuselage sides, fin and under the wings",
+     "СЕМЕНУ РОГОВОМУ in white block letters 20 cm high on both sides under and behind the cockpit",
+     "Two slanting white stripes across fin and rudder, sign of the fighter corps, the tail star laid over them"
+    ],
+    "weapons": [
+     "One 20 mm ShVAK cannon through the spinner",
+     "Two 12.7 mm UBS machine guns above the engine"
+    ],
+    "condition": "Winter airfield behind the Baltic front: soot along the side, paint worn through to pale grey primer on the wooden wing root",
+    "crew": "Pilot in brown leather helmet #5a3c28 and goggles, blue-grey overall",
+    "base": "Yak-3"
+   }
+  },
+  "BM": {
+   "name": "Ilyushin Il-4",
+   "year": 1943,
+   "line": "Under the midnight sun, with a parachute torpedo slung beneath the belly, the Northern Fleet's Guards hunted convoys along the coast of Norway.",
+   "basis": "documented",
+   "known": "Il-4T white 3 of the 9th Guards Mine and Torpedo Regiment, photographed about the time the regiment became Guards (31 May 1943): green nose, green and black above, light blue below, stars on the tail painted over, torpedo with parachute pod. The picture shows the machine in Moscow's Victory Park with yellow spinners and pale engine rings, not known for this aircraft. Guessed: place of the number, run of the black bands on the wings after the factory pattern of 1941-43.",
+   "sources": [
+    "read: Massimo Tessitori, Sovietwarplanes: Il-4 white 3 with torpedo; Il-4 camouflage 1941-43",
+    "seen: Il-4 in Victory Park, Moscow (picture)",
+    "memory: sizes, engines, type of torpedo"
+   ],
+   "machine": {
+    "type": "Twin-engined long-range bomber Ilyushin Il-4T, torpedo carrier",
+    "size_m": [
+     14.8,
+     21.4,
+     4.1
+    ],
+    "shape": [
+     "Long glazed nose like a lantern with some thirty flat panes in metal frames, ball mount with one machine gun at the tip",
+     "Cockpit for one pilot high on the centre line, narrow sliding hood, stepped up behind the glazed nose",
+     "Two radial engines in short round cowlings with cooling flaps, small bullet spinners, three-bladed propellers 3.4 m, long exhaust pipe on each nacelle",
+     "Low wings, thick at the root, straight centre part, outer parts tapering with rounded tips",
+     "Back turret, glazed dome, with one heavy machine gun; small hatch under the belly with another",
+     "Oval all-metal fuselage growing slender to the tail, tall rounded fin, broad tailplane",
+     "Main wheels folding back into the engine nacelles, fixed tail wheel",
+     "Torpedo 5.5 m long, 45 cm thick, hung outside under the belly, wooden tail pod with parachute"
+    ],
+    "colours": [
+     "green #4b5a3a on nose, tail and as main colour",
+     "black #2b2c2a in broad bands across wing roots, outer wings and rear body",
+     "underside light blue #8fb3c6, oil-stained",
+     "torpedo dark steel #4a4d50, head red-brown #6e3527, pod grey canvas #8d8a7c",
+     "propellers black #232426"
+    ],
+    "marks": [
+     "Red stars #b3261e with thin black edge on the fuselage sides and under the wings; none on the tail",
+     "White figure 3, 70 cm high, on the fin"
+    ],
+    "weapons": [
+     "One 45-36 aerial torpedo, high-level type with parachute",
+     "12.7 mm UBT gun in the back turret, two 7.62 mm ShKAS in nose and belly"
+    ],
+    "condition": "Fairly glossy paint, exhaust soot over the wings, salt film, patched holes on the tailplane",
+    "crew": "Four men; the navigator's fur-collared overall #4a3a2c and leather helmet seen in the nose",
+    "base": "Ilyushin Il-4"
+   }
+  }
+ }
+}

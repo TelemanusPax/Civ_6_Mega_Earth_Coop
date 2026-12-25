@@ -1,0 +1,1937 @@
+{
+ "civ": "AUSTRIA_HUNGARY",
+ "style": {
+  "colours": [
+   "pearl grey of the imperial foot in the 17th century #b5b1a6",
+   "undyed white of the line coats, pipe-clayed #e4dfd0",
+   "poppy red (Ponceaurot) #b8332a",
+   "border cloak red, madder on thick fulled wool #a52a22",
+   "dark green of Trenck's Pandurs, after Morier's painting #1f3f37",
+   "Hungarian sky blue of the tight trousers #6f93b3",
+   "gunners' roe brown #7d5a3c",
+   "ochre yellow of gun carriages #c08f3c with black ironwork #25221f",
+   "pike grey (Hechtgrau) of 1908 #8497a5",
+   "field grey of 1915 #777a68",
+   "Jäger grass green #3f7a3c",
+   "fleet olive green, nicknamed after Admiral Montecuccoli, to 1913 #555a45",
+   "fleet pale blue-grey, nicknamed after Admiral Haus, from December 1913 #b6c8cc",
+   "imperial black #1f1d1b and yellow #d9a52c"
+  ],
+  "emblems": [
+   "Black double-headed eagle with imperial crown on yellow, breast shield red-white-red",
+   "Naval and war ensign from 1786: three equal stripes red-white-red, in the white stripe towards the hoist a small red-white-red shield with gold border and royal crown",
+   "Black and yellow together: cockades, pompons, sword knots, cords, arm bands, sentry boxes",
+   "Crowned ciphers: MT 1740-1780, F I 1804-1835, FJ I 1848-1916",
+   "Small arms of Hungary (red and white bars, white double cross on green hills) under the crown of St Stephen; red eagle of Tyrol; red-white chequers of Croatia",
+   "Hungarian aircraft: nested wedge red-white-green pointing forward 1938-1942, white cross on black square from March 1942",
+   "Republic of Austria, aircraft: white triangle standing on its point inside a red disc"
+  ],
+  "faces": "An empire of a dozen peoples, so no single type. Austrians and Tyroleans fair to ruddy #d2a07c, brown or dark blond; Hungarians #c48f6b, dark hair; Croats and Serbs of the Military Frontier weather-tanned #b27a55, black or brown hair; Bosnians #b98562. Hungarians and border men are never without a big moustache. 1605: shaved sides and a long tuft on the crown. 1683: hair to the shoulders. 1757: powdered side rolls and a queue. From 1805: cropped, no queue. 1914-1918: cropped hair, trimmed moustaches; full white beards only on the old Standschützen.",
+  "ground": {
+   "default": "grass",
+   "MM": "stone",
+   "PS": "dry",
+   "BO": "mud",
+   "CA": "river",
+   "FR": "sea",
+   "PR": "sea",
+   "CU": "mud",
+   "FC": "dry",
+   "IR": "sea",
+   "M2": "stone",
+   "IN": "snow",
+   "AT": "mud",
+   "AR": "mud",
+   "BB": "sea",
+   "SU": "sea",
+   "BI": "air",
+   "M3": "stone",
+   "MG": "stone",
+   "HE": "air",
+   "DD": "sea",
+   "CR": "sea",
+   "FI": "air",
+   "BM": "air"
+  },
+  "patterns": "Fulled wool, frieze, loden and homespun rather than silk. Hungarian cord work: knots on the thighs, loops on the chest, always wool or metal braid laid on the cloth, black-yellow for the army. Lika and Slavonia: black silk embroidery on red caps, striped woven bags and sashes, silvered chest plates. Tyrol: split peacock quills stitched in white on broad black belts, green silk ribbons, stag-horn buttons. Ship names in raised gilt Latin capitals. Numbers on guns, aircraft and vehicles plain and upright.",
+  "avoid": "Prussian spiked helmets, monocles and operetta gold. Edelweiss on the collar of a Kaiserjäger (that is the Landesschützen; the Kaiserjäger may have one on the cap). Red fezzes at the front (they were pike grey). White coats for the Grenzer of 1809 (dark brown). A funnel on the Novara of 1857. A blue-grey U-5 (her hull was black, her tower nearly white). The Austrian aircraft mark turned round (it is a white triangle on red). Reed bundles on the Danube boat (those belong to Cossack boats). The civil ensign of 1869 on warships. No portrait of Hofer, Trenck, Trapp or the emperors, no saints or church silver as ornament, no party symbols on Hungarian aircraft. The blue dress of the left-hand man in Morier's painting for Trenck's Pandur (that man is a Banalist). Climbing rope and ice axe on the Kaiserjäger: they were regular infantry, not mountain guides."
+ },
+ "units": {
+  "SC": {
+   "name": "Seressaner",
+   "year": 1848,
+   "line": "Unpaid but free of all taxes, the red-cloaked scouts of the Croatian frontier hunted bandits at home and frightened all Vienna in 1848.",
+   "basis": "documented",
+   "known": "Cut and arms follow the engraving 'Seressaner im Lager' of the camp before Vienna, October 1848: soft tasselled cap, hooded cloak, plated waistcoat, sash, breeches to the calf, opanci, long gun. The engraving has no colour: red for cap and cloak rests on their Viennese nickname 'Rotmäntler' (red cloaks), remembered from the literature. Guessed: the shades of waistcoat, jacket and sash, taken from the folk dress of the Lika. They wore folk dress and their own arms, so no two men looked the same.",
+   "sources": [
+    "Reference picture: engraving 'Seressaner im Lager' in M. Bach, Geschichte der Wiener Revolution im Jahre 1848 (Vienna 1898), p. 255",
+    "Checked online: https://en.wikipedia.org/wiki/Seressaner (duties, no pay, no taxes, folk dress)",
+    "Search extract only: lithograph 'Seressaner u. Croaten', October 1848, Wien Museum, https://sammlung.wienmuseum.at/en/object/3535-seressaner-u-croaten-aus-einer-serie-von-truppendarstellungen-aus-dem-oktober-1848",
+    "From memory, not opened: O. Teuber and R. v. Ottenfeld, Die österreichische Armee von 1700 bis 1867 (Vienna 1895)"
+   ],
+   "figures": [
+    {
+     "role": "scout and border policeman of the Otočac district, with Jelačić's corps before Vienna, October 1848",
+     "people": "Croat from the Lika",
+     "sex": "m",
+     "age": 34,
+     "build": "lean",
+     "skin": "#b27a55",
+     "face": "Long hollow-cheeked face, high-bridged nose, eyes narrowed from years in the wind, old sabre scar through the left eyebrow",
+     "hair": "Black, straight, greased, to the ear lobes",
+     "beard": "Heavy black moustache hanging over the corners of the mouth, three days of stubble",
+     "head": "Soft cap of red felt #a9261f, 20 cm high but folded over to the left, 3 cm band embroidered in black silk #1d1a1a, black silk tassel 20 cm long resting on the left collar bone",
+     "upper": [
+      "White linen shirt #ddd3bd, narrow neck band without collar, full sleeves, open at the throat",
+      "Sleeveless waistcoat (ječerma) of dark red cloth #7d231f, wrapped across the chest to the right side, edged with black cord; on each breast a column of eight hollow pewter ball buttons and between them two rows of round silvered plates (toke) #b9b4a6, 4 to 5 cm wide",
+      "Short jacket of dark brown homespun #4a3526, ending at the waist, no collar, straight sleeves, seams and edges piped with red cord, worn open",
+      "Cloak (kabanica) of thick fulled red wool #a52a22, to the middle of the calf, cut almost as a half circle, pointed hood 40 cm long lying on the back, edges bound in black braid 2 cm; tied at the throat with two black cords and thrown back over the right shoulder so that the gun arm is free",
+      "Woollen sash 20 cm wide, red with narrow yellow and green stripes, wound three times round the waist, fringed ends at the left hip"
+     ],
+     "lower": [
+      "Breeches of dark blue cloth #2f3f58, loose at the seat, tight from the knee down, ending on the calf, red cord along the outer seam, short slit with three hooks below"
+     ],
+     "feet": "Thick white wool socks #d8cdb4 with a red and black knitted border turned over the breeches, opanci of brown ox-hide #7d5b3a with upturned toe, vamp of plaited thongs, thong wound three times round the ankle",
+     "gear": [
+      "Weapon belt (pašnjača) of red-brown leather #6e3b22 over the sash, 18 cm high, with four folds that hold the arms in front of the belly",
+      "Two Balkan flintlock pistols, 45 cm, round butts sheathed in brass #b08a3e, side by side in the belt",
+      "Small brass grease box and pistol rammer hanging from the belt on a chain at the right",
+      "Cartridge box of black leather with brass star on the right hip at the back",
+      "Woven shoulder bag (torba) with bands of red, dark blue and white, 35 x 35 cm, fringed, on the left hip"
+     ],
+     "weapon": "Balkan long gun with miquelet flintlock, 150 cm over all, round barrel 115 cm held by six brass bands, slim dark walnut stock #54351f dotted with bone and mother-of-pearl, narrow curved butt, plain leather sling",
+     "other": [
+      "Yatagan, 70 cm, forward-curved blade, eared grip of white bone #d9cfb8, black leather scabbard with brass mouth and tip, stuck slantwise through the belt between the pistols",
+      "Clay-bowled pipe with 30 cm cherry stem pushed into the belt behind",
+      "Seen from afar: one red shape, black tassel, very long thin gun"
+     ],
+     "fights": "Fires from cover, empties both pistols, closes in with the yatagan",
+     "moves": "hunter",
+     "condition": "Three weeks' march from the Velebit: cloak bleached to brick red on the shoulders and stiff with grey mud at the hem, leather dark with grease, weapons bright and cared for"
+    }
+   ]
+  },
+  "MM": {
+   "name": "Imperial Musketeer",
+   "year": 1683,
+   "line": "Some eleven thousand regulars held Vienna for sixty days in 1683 against an army of a hundred thousand, with match, grenade and musket butt.",
+   "basis": "documented",
+   "known": "Pearl-grey cloth for the emperor's German foot, the collarless knee-length coat and matchlocks with bandolier are remembered from the literature and the siege prints; online only weak pages were found, which agree that colonels chose their own facings. The red for Starhemberg's regiment follows a plate of a musketeer of the regiment 'Alt-Starhemberg' dated 1704 (see 'picture'), 21 years later; for 1683 it is not proved. The powder pouch was already replacing the bandolier; the older bandolier is shown. The reference picture is wrong: it is a Chinese soldier of 1793, please ignore it.",
+   "sources": [
+    "Picture seen: File:1704 austrian musquetier.jpg, Wikimedia Commons (sheet stamped Vinkhuijzen Collection, written title 'Musketier v. R. Alt-Starhemberg 1704')",
+    "From memory, not opened: prints of the siege by Romeyn de Hooghe and others, 1683",
+    "From memory, not opened: V. Brnardic, Imperial Armies of the Thirty Years' War (1), and S. Millar, Vienna 1683 (both Osprey)",
+    "From memory, not opened: matchlocks and grenades of the old civic armoury (Wien Museum) and the Heeresgeschichtliches Museum, Vienna"
+   ],
+   "figures": [
+    {
+     "role": "musketeer of the foot regiment Ernst Rüdiger von Starhemberg on the Löbl bastion, August 1683",
+     "people": "Austrian from the Danube valley",
+     "sex": "m",
+     "age": 29,
+     "build": "lean",
+     "skin": "#c99272",
+     "face": "Sunken cheeks and red eyes after weeks of flux and short sleep, right cheek black with powder",
+     "hair": "Dark blond, to the shoulders, tied loosely at the nape with a strip of linen",
+     "beard": "Thin moustache and a week's stubble",
+     "head": "Broad black felt hat #25211e, round crown 11 cm, brim 10 cm, left side turned up and pinned with a bow of red ribbon #9b3a30, a sprig of oak leaves #5f7a3a as field sign",
+     "upper": [
+      "Linen shirt #d8cfb8, cuffs showing 4 cm, long neckcloth of the same linen wound twice, knotted, ends hanging a hand's length",
+      "Sleeved waistcoat of buff-coloured wool #a98553, to the middle of the thigh, 14 small pewter buttons",
+      "Coat (justaucorps) of pearl-grey wool #b5b1a6, no collar, straight and roomy, to the knee, 22 pewter buttons #9b9a93 from neck to hem, only the upper eight done up; low horizontal pocket flaps with three buttons a hand above the hem; madder red serge lining #9b3a30 seen where the skirts swing; cuffs turned back 18 cm in the same red with three buttons; bunch of red and white ribbon ends on the right shoulder"
+     ],
+     "lower": [
+      "Buckskin breeches #a5804f, full in the thigh, tied under the knee with tape, right knee torn"
+     ],
+     "feet": "Grey knitted stockings #77736a pulled over the knee, black square-toed shoes with high tongue, 3 cm heel and small iron buckle",
+     "gear": [
+      "Bandolier of buff leather #b48c55, 6 cm wide, from the left shoulder to the right hip, twelve turned wooden chargers painted grey-blue on double cords, leather bullet bag and small priming flask at the lowest point",
+      "Second buff belt, 8 cm, from the right shoulder, with the sword at the left hip",
+      "Linen satchel at the left side with two cast-iron hand grenades, 8 cm, wooden fuse plugs showing",
+      "Coil of hemp match #8c7a57 hanging from the bandolier"
+     ],
+     "weapon": "Matchlock musket of the Suhl and Steyr type, 155 cm over all, barrel 113 cm, eight-sided at the breech and then round, bore 18.5 mm, plain beech stock #7a5433 with deep straight butt, iron lock plate with serpentine, trigger with guard, wooden ramrod; no fork rest any more; the match glows at both ends in the left hand",
+     "other": [
+      "Infantry sword, straight blade 85 cm, brass wire grip and iron shell guard, brown leather scabbard",
+      "Seen from afar: pale grey coat with broad red cuffs, wide black hat, glowing match and its thread of smoke"
+     ],
+     "fights": "Blows on the match, fires over the broken parapet, reloads, clubs with the butt",
+     "moves": "musket",
+     "condition": "Forty days of siege: coat white with brick and lime dust, scorched at the right cuff, two buttons gone, linen grey, shoes split"
+    }
+   ],
+   "picture": {
+    "file": "File:1704 austrian musquetier.jpg on Wikimedia Commons",
+    "licence": "Public domain (the Commons page names no source; the sheet is stamped Vinkhuijzen Collection, New York Public Library)",
+    "author": "unknown",
+    "why": "A real Austrian musketeer, of the regiment Alt-Starhemberg, in place of a Chinese soldier of 1793. He is of 1704: three-cornered hat, belly pouch and white coat are too late for 1683, build the hat, bandolier, matchlock and grey coat of this sheet"
+   }
+  },
+  "PS": {
+   "name": "Hungarian Hajduk",
+   "year": 1605,
+   "line": "Cattle drovers turned soldiers of fortune: in 1604 they beat the emperor's generals for Stephen Bocskai, who made 9,254 of them noblemen.",
+   "basis": "documented",
+   "known": "Dress and arms are remembered from the prints in Dilich's Hungarian chronicle (1600-1606), costume books of about 1580 and the hajduks on the Stockholm Roll of 1605, whose corporals carry the short broad-bladed dárda. The reference picture (Weigel 1703) shows the same type a century later: plumed fur cap, short dolman, tight hose, laced ankle boots, belt axe, slung gun, cloak. Guessed: which colour went with which man; cheap blue, red and grey cloth was the usual pay.",
+   "sources": [
+    "Reference picture: C. Weigel, 'Ein Heyduck', Welt-Galleria (Nuremberg 1703)",
+    "Checked online: https://en.wikipedia.org/wiki/Stephen_Bocskai (hajduks ennobled and settled, December 1605)",
+    "From memory, not opened: W. Dilich, Ungarische Chronica (Kassel 1600 and 1606); Stockholm Roll, 1605, Royal Castle Warsaw",
+    "From memory, not opened: Hungarian and Transylvanian arms in the Hungarian National Museum, Budapest"
+   ],
+   "figures": [
+    {
+     "role": "corporal (tizedes), leader of ten, with the dárda",
+     "people": "Hungarian from the Tisza marshes",
+     "sex": "m",
+     "age": 38,
+     "build": "strong",
+     "skin": "#b87f5a",
+     "face": "Broad cheekbones, broken nose, deep tan, crow's feet",
+     "hair": "Dark brown, shaved all round to a hand above the ears, a long tuft combed back from the crown",
+     "beard": "Thick moustache with twisted, upturned ends, chin shaved",
+     "head": "Tall cap of madder red felt #8e2c25, 22 cm, brim of grey wolf fur #6e675c turned up 8 cm, on the left a brass socket with two upright crane feathers #d8d5cc, 30 cm",
+     "upper": [
+      "Coarse linen shirt #d6cbb2 with narrow stand collar",
+      "Dolman of madder red cloth #8f2d27, tight to the waist, skirts to the middle of the thigh with the left front crossing the right, stand collar 5 cm, 18 pewter ball buttons each with a loop of yellow wool cord #c79a3a across the chest, sleeves hooked tight, pointed cuff over the back of the hand; front corners tucked into the sash for marching",
+      "Short coat (mente) of dark brown broadcloth #4b3526 lined and edged with white lambskin #d9cfba, hung on the left shoulder by a cord, sleeves empty",
+      "Sash of twisted green wool cords #4e6b42, wound four times"
+     ],
+     "lower": [
+      "Tight Hungarian hose of blue cloth #3d5878, cut like stockings down to the ankle, yellow cord on the outer seam, brown patch on the right knee"
+     ],
+     "feet": "Ankle boots of yellow-brown leather #8b5e34, slit in front and laced, small iron heel plates",
+     "gear": [
+      "Narrow belt with knife, fire steel and a flat leather pouch (tarsoly) 22 cm high on two slings in front of the right thigh, flap tooled with a tulip",
+      "Short-handled hatchet pushed through the sash behind"
+     ],
+     "weapon": "Dárda, half-pike of a corporal, 230 cm, ash shaft painted in a red and white spiral, broad leaf-shaped blade 35 cm with two small side lugs, below it a swallow-tailed pennon red over white, 40 cm",
+     "other": [
+      "Hungarian sabre, 90 cm, strongly curved, widened point, long straight quillons, black leather scabbard with two brass bands, on the left",
+      "Seen from afar: red man, two tall feathers, spiral shaft with pennon"
+     ],
+     "fights": "Levels the half-pike with both hands, thrusts, then draws the sabre",
+     "moves": "pike",
+     "condition": "Summer campaign on the plain: dust to the knee, dolman faded on the shoulders, blade edge nicked"
+    },
+    {
+     "role": "marksman with matchlock and axe",
+     "people": "Hungarian, former cattle drover",
+     "sex": "m",
+     "age": 24,
+     "build": "wiry",
+     "skin": "#c08d68",
+     "face": "Narrow, sunburnt, one front tooth missing",
+     "hair": "Black, sides shaved, long tuft plaited and hanging behind the right ear",
+     "beard": "Thin black moustache",
+     "head": "Cap of black lambskin #2b2723, 15 cm, bag of green cloth #4e6b42 falling to the right, one short black cock's feather",
+     "upper": [
+      "Linen shirt #d6cbb2, open",
+      "Dolman of blue cloth #3f5f86 to the upper thigh, 16 pewter buttons with loops of white wool cord, sleeves rolled to the elbow",
+      "Cloak of grey-brown frieze #7a6a55 to the knee with a short shoulder cape, tied at the neck with two cords, pushed behind the shoulders",
+      "Sash of red wool #8e2c25"
+     ],
+     "lower": [
+      "Tight hose of undyed wool #c9bfa6 wrinkling at the knee, blue cord on the seam"
+     ],
+     "feet": "Laced ankle boots of black-brown leather #4a3526, left toe mended with a riveted patch",
+     "gear": [
+      "Powder flask of forked stag antler #cbb88f, engraved with circles, on a green cord at the right hip",
+      "Bullet bag and small priming horn at the belt, coil of match round the left wrist",
+      "Linen bread bag on the back"
+     ],
+     "weapon": "Light matchlock gun, 130 cm, eight-sided barrel 95 cm, bore 15 mm, pear-wood stock #7b4f2e with thin bone inlay and slender downward-curving butt, long sear lever",
+     "other": [
+      "Long-handled axe (balta), 75 cm, bearded blade 16 cm, hanging head up at the right side of the sash",
+      "Plain sabre in black scabbard at the left",
+      "Seen from afar: blue man with green cap bag, gun and axe"
+     ],
+     "fights": "Fires over a rest or a wall, then drops the gun and goes in with the axe",
+     "moves": "musket",
+     "condition": "Threadbare elbows, powder grains burnt into the right hand, cloak hem frayed"
+    }
+   ]
+  },
+  "BO": {
+   "name": "Pumhart von Steyr",
+   "year": 1426,
+   "line": "The widest forged gun that survives: iron staves and hoops, eight tonnes, a stone ball of 80 centimetres and nearly 700 kilos.",
+   "basis": "documented",
+   "known": "The gun exists (Heeresgeschichtliches Museum, Vienna) and its measures are known: 2.59 m long, bore 76 to 88 cm, about 8 t, ball 80 cm and 690 kg, range about 600 m with 15 kg of powder at 10 degrees. No battle use is proved; the setting, Duke Albrecht V's siege works at Lundenburg in Moravia in autumn 1426, is imagined. Bed, backstop, tools and crew follow gunners' books and pictures of the 15th century.",
+   "sources": [
+    "Reference picture: the gun in the artillery hall of the Heeresgeschichtliches Museum, Vienna",
+    "Checked online: https://en.wikipedia.org/wiki/Pumhart_von_Steyr (ball, weight, range)",
+    "From memory, not opened: Feuerwerkbuch manuscripts, about 1420, and Austrian panel paintings of 1430-1470 for dress and gun beds"
+   ],
+   "machine": {
+    "type": "Wrought-iron stone-throwing bombard, early 15th century, Styria",
+    "size_m": [
+     4.2,
+     1.9,
+     1.7
+    ],
+    "shape": [
+     "Seen from afar: a black iron bell lying on its side with a huge open mouth. The gun alone is 2.59 m long and about 1.15 m across the muzzle; the size above is with its timber bed",
+     "Mouth: clear opening 88 cm, the bore narrows like a funnel to 76 cm; the ends of the long staves are hammered outwards over the first ring and make a crown of about forty thumb-thick iron tongues round the lip",
+     "Barrel for the ball, 1.44 m: long iron staves inside, thirteen broad hoops 8 to 10 cm wide outside, driven on edge to edge, hammer marks and weld laps showing; in the middle one heavy double ring stands out 4 cm",
+     "Shoulder: three smaller rings step down sharply",
+     "Powder chamber, 1.0 m long, only about half as thick as the barrel (50 cm), six hoops, flat rear face, touch-hole 2 cm wide on top a hand from the end",
+     "Seven iron staples with lifting rings, thick as a thumb, along the top and both sides; some rings are worn open into hooks",
+     "Bed: two oak runners 4.2 m long, 30 x 30 cm, joined by four cross-beams, trough hewn for the barrel, muzzle end raised by oak wedges to 10 degrees, gun tied down with two ropes 5 cm thick",
+     "Backstop behind the chamber: five oak posts rammed into the ground, cross-beams and a bank of earth and brushwood",
+     "Beside it two stone balls of 80 cm with chisel marks, a wooden lever, a powder cask with copper hoops, a small iron fire basket with glowing charcoal"
+    ],
+    "colours": [
+     "forged iron black-brown #3a3430, polished grey #6d6a66 at the edges of the hoops, rust in the hollows #6b4029",
+     "oak bed freshly hewn #a17d4f, muddy below #5d4c38",
+     "stone balls light grey #a39c8e",
+     "hemp ropes #b39a6c",
+     "charcoal glow #d9622b"
+    ],
+    "marks": [
+     "No inscription on the gun",
+     "On the backstop a small wooden shield red-white-red #a2322a / #ddd5c2 for the Duke of Austria"
+    ],
+    "weapons": [
+     "One stone ball of 80 cm, 690 kg, 15 kg of powder behind a wooden plug sealed with clay and straw; a handful of shots a day"
+    ],
+    "condition": "Smoke-black round the mouth, clay smeared on the lip, soot fan on the ground in front, ruts of rollers and sledge in the mud",
+    "crew": "Master gunner with the firing iron and one labourer with a lever",
+    "base": ""
+   },
+   "figures": [
+    {
+     "role": "master gunner (Büchsenmeister) of the Duke of Austria",
+     "people": "Styrian",
+     "sex": "m",
+     "age": 46,
+     "build": "heavy",
+     "skin": "#c08a6a",
+     "face": "Broad, singed eyebrows, small blue powder scars on the left cheek",
+     "hair": "Grey-brown, cut straight round below the ears",
+     "beard": "Short full grey beard",
+     "head": "Hood of dark green wool #3f4f3a worn as a hat: face opening on the brow, dagged shoulder cape falling to the right like a cockscomb, 60 cm tail wound once round the neck",
+     "upper": [
+      "Linen shirt #d9cfb9, only the neck band showing",
+      "Quilted doublet of undyed fustian #b7a27c, high collar, laced in front with nine pairs of points",
+      "Knee-length coat parted down the middle, right half red #9b2f28, left half white #d9d0bb, wide sleeves ending at the elbow, eight cloth buttons, narrow brown belt low on the hips",
+      "Long leather apron #6a4a2e scorched at the edge"
+     ],
+     "lower": [
+      "Two separate hose of grey-blue wool #5c6a74, tied to the doublet with points"
+     ],
+     "feet": "Ankle shoes of brown leather with side lacing and short point, wooden pattens under them because of the mud",
+     "gear": [
+      "Leather purse and knife at the belt",
+      "Cow-horn powder flask on a cord",
+      "Wooden mallet for the chamber plug stuck in the belt"
+     ],
+     "weapon": "Firing iron: iron rod 130 cm with wooden grip and bent tip, the last 8 cm glowing orange #d9622b from the fire basket",
+     "other": [
+      "Seen from afar: red and white coat beside the black gun"
+     ],
+     "fights": "Stands to the side with face turned away and lowers the hot iron onto the touch-hole",
+     "moves": "gun_crew",
+     "condition": "Hands and apron black, coat hem muddy, a burn hole in the white half"
+    },
+    {
+     "role": "labourer with lever",
+     "people": "Austrian peasant from the Weinviertel",
+     "sex": "m",
+     "age": 21,
+     "build": "strong",
+     "skin": "#cf9d7a",
+     "face": "Round, flushed with effort, freckles",
+     "hair": "Straw blond, bowl cut",
+     "beard": "None",
+     "head": "Iron kettle hat #75736e with sloping brim 7 cm, over a white linen coif #d8d0bd",
+     "upper": [
+      "Linen shirt with sleeves rolled up #cfc5ad",
+      "Short grey-brown wool tunic #7a6a52 to the hip, front slit laced, dark sweat patch on the back"
+     ],
+     "lower": [
+      "Hose of rust brown wool #7c4a30 rolled down to the knee, linen breeches showing"
+     ],
+     "feet": "Bare calves, low turned shoes #4d3826 caked with clay",
+     "gear": [
+      "Rope belt with a small knife"
+     ],
+     "weapon": "Oak lever 190 cm, one end shod with iron",
+     "other": [
+      "Straw pad on the right shoulder"
+     ],
+     "fights": "Heaves the ball and wedges with the lever, then covers his ears",
+     "moves": "gun_crew",
+     "condition": "Clay to the knees, scraped forearms"
+    }
+   ]
+  },
+  "CA": {
+   "name": "Danube Nasad",
+   "year": 1595,
+   "line": "Oak, moss and iron staples: the boatmen-soldiers of Komárom held the Danube against the Turkish fleet with oars, hooks and one gun in the bow.",
+   "basis": "extrapolated",
+   "known": "Known from texts, small prints and museum models: oared war boats of the royal flotilla at Komárom, ten pairs of oars in one recorded size, guns, two lateen sails, crews who built their own boats. Moss caulking under laths with iron staples is the old building method of the Danube. Length, breadth, bulwark and painted pattern are extrapolated from river barges and the later Tschaiken. The reference picture is a Cossack boat of the Dnieper: the same family, but its reed bundles and round bottom do not belong here.",
+   "sources": [
+    "Search extract only: I. Boross on shipbuilding at Komárom, Közlekedéstudományi Szemle 2023, https://ojs3.mtak.hu/index.php/ktsz/article/download/20355/16789",
+    "Search extract only: model of a Danube sajka of the 16th-17th century, 1:50, https://ke.hu.museum-digital.org/pdf/object/596138.pdf",
+    "Checked online: https://en.wikipedia.org/wiki/%C5%A0ajka%C5%A1i",
+    "From memory, not opened: J. Szentkláray, A dunai hajóhadak története (Budapest 1885)"
+   ],
+   "machine": {
+    "type": "Naszád, oared river warship of the royal flotilla of Komárom, ten pairs of oars, at the siege of Esztergom, August 1595",
+    "size_m": [
+     19.5,
+     3.4,
+     0.7
+    ],
+    "shape": [
+     "Seen from afar: long, low and narrow with raised pointed ends, red and white side, twenty oars, two thin masts. Side 1.1 m above the water amidships, stem 2.2 m, masts 7.5 and 5.5 m; the last figure of the size is the draught",
+     "Stem: straight oak post raking forward, iron band on its front, plain carved scroll on top",
+     "Bow platform 3 m long with a bronze 3-pounder, barrel 1.9 m, on a low sliding bed; it fires through a notch in a breastwork of thick planks",
+     "Hull: flat bottom of 8 cm oak planks, four broad side strakes that meet the bottom at a hard edge; every seam is caulked with moss, covered by a split lath and held by a row of small iron staples, one every 6 cm; tarred",
+     "Ten rowing benches, twenty oars of 5 m, single thole pins with rope loops",
+     "On the gunwale a plank bulwark 55 cm high with ten square loopholes a side; on it, two a side, iron hook guns (szakállas) 1.4 m long on forked swivels",
+     "Two pole masts leaning slightly forward, each with a long lateen yard; sails rolled up and tied, because she fights under oars",
+     "Stern platform 60 cm higher, with a round tent 2.4 m long on hazel hoops for the captain; behind it the helmsman stands at a steering sweep 6 m long in a forked post",
+     "Lying about: boarding hooks 4 m long, two four-armed grapnels, water casks, rolled cloaks, a kettle drum by the tent"
+    ],
+    "colours": [
+     "hull tarred oak, nearly black #35291f",
+     "bulwark iron-oxide red #93372b with a row of white triangles, wolf's teeth #d9d1bd",
+     "inside worn oak #8b6b46",
+     "oars ash wood #b89a6c with red blades",
+     "sails unbleached linen #cfc3a6",
+     "tent of faded red felt #8e2c25",
+     "bronze gun #a07a45"
+    ],
+    "marks": [
+     "Stern staff: swallow-tailed banner of yellow silk #d9a52c, 1.6 m, black double-headed eagle",
+     "Foremast: long pennon with eight red and white stripes, the old arms of Hungary"
+    ],
+    "weapons": [
+     "One bronze 3-pounder in the bow",
+     "Four hook guns on swivels",
+     "Matchlocks, sabres, axes and boarding hooks of the crew"
+    ],
+    "condition": "Hard-worked river boat: tar runs, two lighter new planks, green weed at the waterline, bulwark scarred by arrows and small shot",
+    "crew": "Twenty oarsmen in linen shirts #d6cbb2 and black felt caps, eight hajduks in blue dolmans #3f5f86 with matchlocks behind the bulwark, two gunners, helmsman, captain (vajda) in a red dolman #8f2d27 with a mace",
+    "base": ""
+   }
+  },
+  "FR": {
+   "name": "SMS Novara",
+   "year": 1857,
+   "line": "On 30 April 1857 she left Trieste with seven scholars on board and came home after 51,686 sea miles round the world.",
+   "basis": "documented",
+   "known": "Ship, crew, route and scenes on board are recorded in the expedition report and by the ship's artist Joseph Selleny. In 1857 she was a pure sailing ship: engine and funnel came only with the rebuilding of 1861-1862, so later photographs mislead. The ship lists give 76.8 m only for the rebuilt steamer; about 62 m from figurehead to stern (53 m on the waterline) is estimated from her 2,107 tons under sail and from other frigates of 44 guns. Also guessed: figurehead, stern carving, guns left on board for the voyage (about 30 of 42).",
+   "sources": [
+    "Reference picture: cover of K. v. Scherzer, Reise der Oesterreichischen Fregatte Novara um die Erde (Vienna 1861-1862), woodcuts after J. Selleny",
+    "Checked online: https://en.wikipedia.org/wiki/SMS_Novara_(1850) (42 guns, tonnage before and after the rebuilding)",
+    "From memory, not opened: naval hall of the Heeresgeschichtliches Museum, Vienna"
+   ],
+   "machine": {
+    "type": "Sailing frigate of 42 guns, built at Venice, launched 1850",
+    "size_m": [
+     62.0,
+     14.3,
+     5.8
+    ],
+    "shape": [
+     "Seen from afar: black hull, one broad white band with black square ports, three tall square-rigged masts under full sail. Side about 6 m above the water, main truck about 52 m",
+     "Bow: full and round, curved white and gilt head rails, white and gold figurehead (guess: crowned shield with the double eagle among scrolls), bowsprit and jib-boom with four triangular headsails",
+     "Side: white band 2.1 m high along the gun deck with fifteen square ports, lids black outside and red inside; above it the black bulwark of the open upper deck with a few smaller ports; wide black channels, deadeyes and tarred shrouds",
+     "Masts: fore and main with course, topsail, topgallant and royal; mizzen with topsail, topgallant, royal and a big gaff spanker; round tops with black rims",
+     "Rail topped along its whole length with rolled hammocks under white canvas",
+     "Boats: one cutter on each quarter in iron davits, captain's gig across the stern, longboat with a smaller boat inside it on the spare spars between fore and main mast",
+     "Deck: double steering wheel in front of the mizzen, brass binnacle, glazed skylight, hen coops, pen with two sheep, glazed plant boxes and a wooden tub of sea water for the naturalists",
+     "Stern: flat, leaning slightly outwards, five sash windows, a closed gallery with three windows on each quarter, gilt garland, double eagle and the name"
+    ],
+    "colours": [
+     "hull black #1f1f22",
+     "band, mast doublings and hammock cloths white #e7e2d4",
+     "copper below the waterline #8a5a3c, green at the water's edge #5f7f6b",
+     "lower masts and bowsprit buff #c99f5e, yards black",
+     "sails #e5dcc3 with visible seams every 60 cm",
+     "deck scrubbed pine #c8aa7a",
+     "gilding #c79a3a"
+    ],
+    "marks": [
+     "Naval ensign of 1786, 4.5 m long, at the gaff: red-white-red with the crowned shield",
+     "Commodore's swallow-tailed pennant red-white-red at the main truck",
+     "NOVARA in raised gilt capitals on the stern"
+    ],
+    "weapons": [
+     "About thirty guns on this voyage: 30-pounder smooth-bores and four 60-pounder shell guns in the battery, 42 when fully armed"
+    ],
+    "condition": "Fresh from the dockyard: bright copper, white canvas, first salt streaks under the scuppers",
+    "crew": "Some 350 men: sailors on the yards and at the rail in white shirts, dark blue trousers #26344a and black tarred hats, officers in dark blue frock coats, one scholar in a straw hat and pale linen coat with a telescope",
+    "base": ""
+   }
+  },
+  "PR": {
+   "name": "Uskok Raider",
+   "year": 1597,
+   "line": "Twelve oars, no light, no sail: the Uskoks of Senj pulled the plug and sank their own red boats to hide them, then raised them again.",
+   "basis": "documented",
+   "known": "The boat was reconstructed by M. Kozličić from Minucci's account and prints of 1571-1617: 10 m long, 1.45 m wide, side 0.80 m, draught 0.30-0.40 m, six benches, twelve oars of 3.15 m, painted red and sometimes black, tarred below, with a plug for sinking and a lookout in the bow who held the Austrian flag. Larger ones had 13-14 m and twenty oars. Dress follows Vecellio and a nameless contemporary. Guessed: shape of the flag, the captain's clothes, the loot.",
+   "sources": [
+    "Checked online: M. Kozličić, Senjske uskočke brodice, Senjski zbornik 19 (1992), 57-68, https://hrcak.srce.hr/file/109923",
+    "Reference picture: G. Rosaccio, Viaggio da Venetia a Costantinopoli (Venice 1605), view of the channel of Senj",
+    "From memory, not opened: M. Minucci, Historia degli Uscocchi (Venice, early 17th century); C. Vecellio, Habiti antichi et moderni (Venice 1598)",
+    "From memory, not opened: C. W. Bracewell, The Uskoks of Senj (Ithaca 1992)"
+   ],
+   "machine": {
+    "type": "Small fast war boat of Senj (ormanica, Venetian barca), twelve oars",
+    "size_m": [
+     10.0,
+     1.45,
+     0.35
+    ],
+    "shape": [
+     "Seen from afar: a red splinter of a boat packed with men in red caps, flag at the bow. The side is 0.80 m high, about half of it above the water; with the oars out she is 7 m wide; the last figure of the size is the draught",
+     "Stem: post raking forward, 30 cm higher than the gunwale, iron band in front; behind it a deck of 1.2 m where the lookout stands",
+     "Hull: smooth planks on light frames, bottom almost flat so that she can be dragged across an island, strong hardwood keel, at 45 cm height a narrow rounded rubbing strake along the whole side",
+     "Six rowing benches 85 cm apart; each oar 3.15 m long, blade 20 cm wide, on one thole pin with a leather loop",
+     "Bottom boards laid crosswise so that men can run from end to end; between the third and fourth bench the sinking hole with a wooden plug wrapped in hemp",
+     "Seventh bench aft for the captain, then a stern deck of 1 m; the helmsman stands there and steers with a long oar; stern post slightly curved, lower than the stem",
+     "No gun, no ram, no awning and no mast: a sail would give them away",
+     "Between the benches: guns wrapped in oiled cloth, boarding axes, two grapnels with rope, water cask, rolled brown cloaks, two bales with a merchant's mark, a small iron-bound chest"
+    ],
+    "colours": [
+     "above the water red ochre in oil #9e2f25, rubbed to bare wood on the strake",
+     "below pitch black #231f1c",
+     "inside pine and oak #8a6f4e",
+     "oars ash #b99a6b",
+     "flag red #b02a26 and white #e0d9c8"
+    ],
+    "marks": [
+     "Austrian banner red-white-red, 90 x 70 cm, on a 2 m staff in the lookout's hand"
+    ],
+    "weapons": [
+     "No fixed gun; wheel-lock and matchlock arquebuses of 110 cm, boarding axes and long knives for fifteen men"
+    ],
+    "condition": "Scraped keel and side from being pulled over rocks, salt crust, tar drips, patched plank at the bow",
+    "crew": "Fifteen: twelve rowers in shirts and short sleeveless dolmans of brown #5f4a35, blue #3b506b or undyed wool, small red felt caps #a9261f, tight hose and opanci; helmsman the same; lookout with arquebus and flag; captain (harambaša) in a red cloak #8f2d27 with silver buttons, heron feather in his cap, axe in the belt",
+    "base": ""
+   }
+  },
+  "M1": {
+   "name": "Tyrolean Schütze",
+   "year": 1809,
+   "line": "Farmers with target rifles: on 13 August 1809 the men of the valleys beat a French and Bavarian army at the Bergisel hill above Innsbruck.",
+   "basis": "documented",
+   "known": "Valley dress of the Passeier as shown by Kretschmer (the picture filed here under the Standschütze of 1915 is in truth the best source for this man) and by Defregger, who painted in 1876 and tidied his heroes up; belts, hats and rifles survive in the Innsbruck museums. The slot is the militia of the first era, the man is of 1809. He is a younger man without a full beard, not a portrait of Andreas Hofer.",
+   "sources": [
+    "Reference picture: F. v. Defregger, Heimkehrender Tiroler Landsturm (1876)",
+    "Picture of slot M3: A. Kretschmer, Deutsche Volkstrachten, plate 82 'Tyrol, Passeyer'",
+    "From memory, not opened: belts, hats and rifles in the Tiroler Landesmuseen and the Kaiserjägermuseum at Bergisel, Innsbruck"
+   ],
+   "figures": [
+    {
+     "role": "rifleman of a Passeier company, Bergisel, 13 August 1809",
+     "people": "Tyrolean",
+     "sex": "m",
+     "age": 31,
+     "build": "strong",
+     "skin": "#cc9673",
+     "face": "Broad, red-cheeked, pale brow under the hat, calm grey eyes of a target shooter",
+     "hair": "Chestnut, cut below the ears",
+     "beard": "Long side whiskers, chin and lip shaved two days ago",
+     "head": "Black felt hat #26231f, low round crown 12 cm, very broad brim 11 cm turned up on the left side, grass-green silk ribbon 4 cm #3f7a3c, three curved black tail feathers of the blackcock and a sprig of fir",
+     "upper": [
+      "Linen shirt #e2d9c4 with wide sleeves and small turned-down collar, narrow black silk neck ribbon",
+      "Red loden waistcoat (Leibl) #a8332a without collar or sleeves, closed with hooks",
+      "Over it grass-green braces 6 cm wide #3f7a3c with a cross strap on the breast, edged with a darker green zigzag",
+      "Short jacket (Joppe) of brown loden #5a4230, to the hip, no collar, edges and cuffs faced red, worn open",
+      "Black leather belt 14 cm wide, embroidered with white split peacock quills #e8e3d2: initials, the year 1802, tulips and scrolls"
+     ],
+     "lower": [
+      "Knee breeches of black buckskin #2f2a26, shiny with wear, laced at the side of the knee with green thongs"
+     ],
+     "feet": "White ribbed knitted stockings #d9d2c0 ending below the bare knee, low black shoes with brass buckle and heavy nails",
+     "gear": [
+      "Flattened cow-horn powder flask #b79b6a, engraved with a chamois, on a green cord at the right hip",
+      "Leather bullet bag with greased patches and a small wooden ball starter",
+      "Linen sack with cord straps on the back, a loaf and a piece of bacon in it",
+      "Knife with stag-horn grip in the thigh pocket of the breeches"
+     ],
+     "weapon": "Tyrolean flintlock target rifle (Stutzen), 115 cm over all, heavy eight-sided barrel 75 cm with seven grooves, bore 14 mm, walnut stock #6b4424 with cheek piece, sliding wooden patch-box lid, finger-rest trigger guard and hair trigger, leather sling; no bayonet",
+     "other": [
+      "Seen from afar: huge black hat, green braces on red, white calves"
+     ],
+     "fights": "Kneels behind a rock, aims long, hits; in the rush he clubs with the butt",
+     "moves": "hunter",
+     "condition": "Sweat-dark shirt, grass and earth on the knees, powder on the right thumb and cheek"
+    }
+   ]
+  },
+  "LI": {
+   "name": "White Coat Infantry",
+   "year": 1809,
+   "line": "At Aspern in May 1809 the white coats stormed the same churchyard again and again and gave Napoleon his first great defeat.",
+   "basis": "documented",
+   "known": "White coat with regimental facings, sky-blue tight trousers with black-yellow cords, ankle boots and shako belong to the Hungarian regiments; the German ones had white breeches and gaiters. Regiment No. 39 Duka: poppy red with white buttons. The reference picture shows generals and wounded grenadiers rather than a fusilier. The shako was still being issued in 1809. Guessed: the state of his clothes. The greatcoat sits on the pack as in a modern painting guide; it was also slung rolled across the chest.",
+   "sources": [
+    "Checked online: facing tables 1809, https://www.wtj.com/games/republique/uniforms/infoto_at_line-inf.htm",
+    "Checked online: Baccus painting guide, https://www.baccus6mm.com/_paintingguides/NAP_Austria.pdf (Hungarian trousers and boots, brown cowhide pack with the greatcoat strapped on top)",
+    "Reference picture: J. P. Krafft, Archduke Charles at Aspern (1820)",
+    "From memory, not opened: O. Teuber and R. v. Ottenfeld, Die österreichische Armee von 1700 bis 1867 (Vienna 1895); P. Haythornthwaite, Austrian Army of the Napoleonic Wars (1): Infantry (Osprey)"
+   ],
+   "figures": [
+    {
+     "role": "fusilier of the Hungarian Infantry Regiment No. 39 Duka, Aspern, 21 May 1809",
+     "people": "Hungarian from Debrecen",
+     "sex": "m",
+     "age": 23,
+     "build": "average",
+     "skin": "#c8946f",
+     "face": "Square young face, thirsty, lips black from biting cartridges",
+     "hair": "Black, cropped, short side locks",
+     "beard": "Small black moustache waxed to points",
+     "head": "Black felt shako #22201e, 23 cm high, a little wider at the top, leather top and bands, square-cut leather peaks in front and behind, round black and yellow cockade with brass loop and button, oval woollen pompon yellow with black centre #d9a52c, sprig of oak leaves behind it",
+     "upper": [
+      "White linen shirt, black stock with a thin white edge",
+      "Hungarian coat of undyed white wool #e4dfd0, single-breasted, ten flat pewter buttons, waist length in front, short tails to the back of the thigh; stand collar, pointed cuffs and turnbacks poppy red #b8332a; on each cuff the white woollen bear's-paw lace with one small button; white shoulder straps piped red"
+     ],
+     "lower": [
+      "Tight sky-blue cloth trousers #6f93b3, black-yellow Hungarian knot on each thigh, black-yellow braid down the outer seam"
+     ],
+     "feet": "Black laced ankle boots with a small notch in front, trousers inside them",
+     "gear": [
+      "White buff belt 7 cm from the left shoulder with plain black cartridge pouch 24 x 18 cm on the right hip, bayonet scabbard on the same belt",
+      "Pack of brown and white calf skin with the hair outside #7a5a3e on two white shoulder straps and one breast strap; the grey-brown greatcoat #9a9282 rolled and strapped on top of it",
+      "Linen bread bag and wooden water flask on a cord at the left hip"
+     ],
+     "weapon": "Infantry musket M1798, 150 cm, bore 17.6 mm, stained beech stock #5e3b22, three brass bands and brass butt plate, red-brown leather sling, triangular bayonet fixed",
+     "other": [
+      "No sabre: fusiliers had lost it by 1809",
+      "Seen from afar: white above, sky blue below, red collar and cuffs, tall black shako"
+     ],
+     "fights": "Fires in line, bites and rams the next cartridge, goes in with the bayonet",
+     "moves": "line",
+     "condition": "White coat grey with powder and brick dust, right cuff burnt, boots pale with Danube dust, one knee torn"
+    }
+   ]
+  },
+  "CU": {
+   "name": "Austrian Cuirassier",
+   "year": 1813,
+   "line": "Iron on the chest and none on the back, as if to say that a cuirassier never turns: the Sommariva regiment broke Berckheim's lancers at Leipzig in 1813.",
+   "basis": "documented",
+   "known": "Regiment No. 5 Sommariva: light blue with white buttons; white coat, blackened front plate only, helmet with woollen crest, sheepskin black in the later years, and the fight at Leipzig are documented. Crest black over yellow, white leather waist strap: painting guide; the same guide gives troopers white sheepskins and only officers black, another page black for the later years. The thin red edge of a trooper's cuirass is from memory. White breeches and knee boots are chosen for the battle picture; on the march grey overalls were usual. The reference picture (Ottenfeld) shows 1859, with a lower metal helmet and blue-grey trousers; its red saddle cloth, cuirass straps and way of sitting serve here too.",
+   "sources": [
+    "Checked online: facings, white collar with coloured patch, blackened front plate, black sheepskin in later years: https://blundersonthedanube.blogspot.com/2020/02/austrian-cuirassiers.html",
+    "Checked online: Sommariva against Berckheim's lancers at Leipzig, short hair, moustaches, boots below the knee: https://napolun.com/mirror/web2.airmail.net/napoleon/Austrian_cavalry.htm",
+    "Checked online: Baccus painting guide, https://www.baccus6mm.com/_paintingguides/NAP_Austria.pdf (crest black over yellow, waist strap, red saddle cloth edged yellow)",
+    "Reference picture: R. v. Ottenfeld, 'Kürassier 1859', New York Public Library",
+    "From memory, not opened: cuirasses, helmets and swords in the Heeresgeschichtliches Museum, Vienna"
+   ],
+   "figures": [
+    {
+     "role": "trooper of Cuirassier Regiment No. 5 Marquis Sommariva, Leipzig, 16 October 1813",
+     "people": "Styrian",
+     "sex": "m",
+     "age": 36,
+     "build": "strong",
+     "skin": "#c98f6d",
+     "face": "Heavy jaw, wind-red cheeks, old scar on the chin",
+     "hair": "Light brown, cropped",
+     "beard": "Thick reddish moustache, unshaven cheeks",
+     "head": "Black lacquered leather helmet #1e1c1b with peak in front and behind, both edged in iron, high leather comb; triangular brass plate #b88a3b with crowned F I in front, two brass bars up each side; on the comb a thick caterpillar of wool, upper half black, lower half yellow #d9a52c along both sides, curling 12 cm over the brow; black chin strap on brass bosses; sprig of fir on the left",
+     "upper": [
+      "White cloth coat (Kollett) #e6e1d3, single-breasted, short tails; white collar with a light-blue patch #86aac6 and small pewter button on each side; round light-blue cuffs; tails turned back with a broad light-blue border",
+      "Front cuirass of iron painted black #2a2a2c, ridge down the middle, round rivets along the edge, red cloth lining #b8332a showing as a thin edge of 1 cm; held by two leather straps that cross on the back and a white leather strap round the waist; back and arms are only white cloth",
+      "White leather belt 8 cm from the left shoulder with black cartridge box behind the right hip",
+      "White buff gauntlets with stiff cuffs 12 cm"
+     ],
+     "lower": [
+      "White wool breeches #dcd6c6, tight, splashed with mud on the inside"
+     ],
+     "feet": "Black boots #211f1d with stiff legs cut straight just below the knee, iron spurs on black straps",
+     "gear": [
+      "Two pistols in saddle holsters under the sheepskin",
+      "Grey-white cloak #cbc4b4 rolled and strapped in front of the saddle"
+     ],
+     "weapon": "Heavy cavalry sword (Pallasch), 100 cm, straight single-edged blade 85 cm and 3.8 cm wide, iron dish guard with pierced holes and knuckle bow, black leather grip, red-brown leather sword knot; steel scabbard at the left hip on two white slings",
+     "other": [
+      "Seen from afar: white rider with black chest, black-yellow crest, red saddle cloth, dark horse"
+     ],
+     "fights": "Rides knee to knee at the trot, breaks into the gallop, thrusts with a straight arm, then cuts",
+     "moves": "rider",
+     "condition": "Third wet October day: mud to the saddle, white coat grey at the cuffs, a bright lance scratch across the cuirass",
+     "mount": {
+      "animal": "horse",
+      "colour": "black-brown heavy Bohemian gelding #2e231d, 163 cm at the withers, small white star, thick neck",
+      "tack": [
+       "Black leather headstall with brass buckles, curb and snaffle, two pairs of reins",
+       "Saddle cloth of poppy red #b8332a, square corners behind, broad yellow-black-yellow border #d9a52c, in each rear corner the crowned cipher F I in yellow and black",
+       "Black lambskin #24211f over saddle and holsters, edged with scalloped red cloth",
+       "Round red valise with yellow-black ends behind the saddle, forage net with hay",
+       "Black breast strap and crupper, iron stirrups"
+      ],
+      "armour": "",
+      "tail": "Long and black, knotted up short against the mud; mane falls to the right"
+     }
+    }
+   ]
+  },
+  "FC": {
+   "name": "Liechtenstein Gun",
+   "year": 1757,
+   "line": "Prince Liechtenstein renewed the empire's guns, partly from his own purse; at Kolin in 1757 they helped to give Frederick the Great his first defeat.",
+   "basis": "documented",
+   "known": "Surviving 12-pounders of the system of 1752-1753 are 181.5 to 183.8 cm long and weigh about 770 kg; wheels 51 1/4 Vienna inches (135 cm), cheeks 27 calibres, elevation by a wedge resting on the centre transoms, not by an upright screw (that a small crank screw pushes the wedge is assumed), six trained gunners and helpers. Ochre yellow with black iron is the well-known Austrian finish; a gunner's drawings of the 1750s show new carriages also in plain oiled wood. Guessed: exact brown of the coats and the ornament on the barrel. The reference picture shows only a barrel without its carriage.",
+   "sources": [
+    "Checked online: https://crogges7ywarmies.blogspot.com/2021/02/austrian-syw-artillery.html (measures from regulations and surviving barrels)",
+    "Checked online: https://en.wikipedia.org/wiki/Joseph_Wenzel_I,_Prince_of_Liechtenstein (paid part of the reform himself)",
+    "From memory, not opened: A. Dolleczek, Geschichte der Österreichischen Artillerie (Vienna 1887); O. Teuber and R. v. Ottenfeld, Die österreichische Armee von 1700 bis 1867 (Vienna 1895)"
+   ],
+   "machine": {
+    "type": "12-pounder field gun, Liechtenstein system of 1753, Vienna foundry",
+    "size_m": [
+     3.8,
+     1.9,
+     1.4
+    ],
+    "shape": [
+     "Seen from afar: golden barrel on an ochre carriage striped with black iron, two tall wheels",
+     "Bronze barrel 182.5 cm long, bore 11.7 cm: slim muzzle swell, thin rings, two steps thicker towards the rear, two lifting handles in the form of dolphins above the trunnions, base ring, round button behind",
+     "On the barrel: crowned cipher MT in a laurel wreath over the trunnions, on the base ring in raised letters WIENN 1754; touch-hole under a small lead cover tied with cord",
+     "Carriage: two cheeks of elm plank 10 cm thick and 3.2 m long, highest at the trunnions, two gentle steps down to a rounded trail; four cross pieces; iron straps along the upper edge, iron plate under the trail, trunnion caps with wedge keys on little chains",
+     "Elevation: broad oak wedge under the breech, resting on the centre transoms; a short horizontal screw with a crank handle at the rear pushes it in and out; no upright screw",
+     "Two wheels of 135 cm, twelve spokes, six felloes, iron tyre in six pieces with large square nail heads, long turned hubs with iron bands, wooden axle bedded in iron",
+     "Hooks on the axle ends and trail for the drag ropes, two pairs of iron rings on the trail with a loose handspike 1.6 m through them",
+     "Lying ready: sponge and rammer 2.6 m with lambskin head, worm, wooden water bucket with iron hoops under the axle, open chest with 12-pound cartridges on wooden shoes, coil of drag rope"
+    ],
+    "colours": [
+     "bronze #a9793c, darker in the hollows #6e5230, worn golden at muzzle and handles",
+     "woodwork ochre yellow in linseed oil #c08f3c, scraped to bare wood at the trail",
+     "ironwork black #25221f",
+     "ropes and lambskin #b8a27a"
+    ],
+    "marks": [
+     "Cipher MT and foundry inscription on the barrel",
+     "Small black gun number on the left cheek"
+    ],
+    "weapons": [
+     "12-pounder smooth-bore: round shot to about 900 m, canister at close range"
+    ],
+    "condition": "Hot dry June day on the Kolin heights: pale dust on wheels and trail, muzzle smoke-black, barrel wiped with wet sponge",
+    "crew": "Gunner with the linstock and one helper at the sponge",
+    "base": ""
+   },
+   "figures": [
+    {
+     "role": "gunner (Büchsenmeister) of the field artillery corps, Kolin, 18 June 1757",
+     "people": "German-speaking Bohemian from Budweis",
+     "sex": "m",
+     "age": 33,
+     "build": "average",
+     "skin": "#cd9a78",
+     "face": "Sharp calm face, sweat lines through powder dust",
+     "hair": "Brown, powdered pale, one roll over each ear, queue to the shoulder blades in black ribbon",
+     "beard": "Shaved, stubble of two days",
+     "head": "Black felt three-cornered hat #23201e with narrow yellow woollen lace #d0a63f, brass button and black loop, sprig of oak leaves as field sign",
+     "upper": [
+      "White shirt, red neck stock",
+      "Waistcoat of roe-brown cloth #8a6747, 12 brass buttons",
+      "Coat of roe-brown cloth #7d5a3c to the knee, single-breasted, no lapels, 12 brass buttons in front, small brown turned-down collar, round cuffs 12 cm and hooked-back skirts poppy red #b0342b, yellow woollen shoulder strap on the left"
+     ],
+     "lower": [
+      "Roe-brown knee breeches"
+     ],
+     "feet": "Black cloth gaiters #24211f above the knee with 22 small brass buttons and black strap, black round-toed shoes",
+     "gear": [
+      "Buff waist belt under the coat",
+      "Horn priming flask with brass tip on a yellow and black cord from the left shoulder",
+      "Black leather belly box with priming wire and fuses"
+     ],
+     "weapon": "Linstock: ash staff 95 cm with iron fork, slow match wound round it, glowing end smoking",
+     "other": [
+      "Short curved infantry sword with brass hilt in a brown scabbard, left hip",
+      "Seen from afar: brown coat, red cuffs and turnbacks, yellow-edged hat"
+     ],
+     "fights": "Checks the wedge, steps outside the wheel, touches the match to the hole",
+     "moves": "gun_crew",
+     "condition": "Dust to the thigh, right sleeve scorched, powder-black fingers"
+    },
+    {
+     "role": "helper (Handlanger) with the sponge",
+     "people": "Czech from southern Bohemia",
+     "sex": "m",
+     "age": 22,
+     "build": "strong",
+     "skin": "#d2a07c",
+     "face": "Round, sunburnt neck, open mouth against the bang",
+     "hair": "Dark blond, short queue, unpowdered",
+     "beard": "None",
+     "head": "Linen forage cap #d8d0bd with red band; his hat hangs on the wheel hub",
+     "upper": [
+      "White linen shirt #ddd5c2, sleeves rolled up, neck open",
+      "Roe-brown sleeveless waistcoat #8a6747, half unbuttoned; coat off because of the heat"
+     ],
+     "lower": [
+      "Roe-brown knee breeches with wet patches"
+     ],
+     "feet": "Black gaiters rolled down to the ankle, bare shins, shoes white with dust",
+     "gear": [
+      "Broad leather drag strap (Avancierriemen) #a07a4a over the right shoulder with rope and iron hook"
+     ],
+     "weapon": "Sponge and rammer, 2.6 m ash pole, wet lambskin head at one end, wooden rammer head at the other",
+     "other": [
+      "Seen from afar: white sleeves and long pole"
+     ],
+     "fights": "Sponges, rams, jumps clear, pulls the gun forward with the strap",
+     "moves": "gun_crew",
+     "condition": "Soaked in sweat, black forearms"
+    }
+   ]
+  },
+  "RA": {
+   "name": "Trenck's Pandur",
+   "year": 1742,
+   "line": "Shaved heads with one long plait, red cloaks and four pistols each: Vienna stared at Trenck's Pandurs in 1741, and soon all Bavaria feared them.",
+   "basis": "documented",
+   "known": "Morier's painting of about 1748 shows Trenck's man on the RIGHT: tall black cap with a wing, dark green jacket with yellow cord, red waistcoat and red trousers with gilt hearts, red cloth over the shoulder, yellow and green sash, holster with four pistols, sabre, laced boots. The man in blue on the left is a Banalist of another corps: do not copy him. Shaved head with one lock, four pistols, Turkish cut and horse-tail come from accounts of 1741, 'Red Capuchins' from the red cloaks. They had no real uniform. Guessed: how both descriptions meet in one man of 1742, the wider cut of the trousers, the loot.",
+   "sources": [
+    "Reference picture: D. Morier, 'Bannalist and Pandour, Freikorps Trenck', about 1748, Royal Collection RCIN 403392 (the Pandur is the man on the right)",
+    "Checked online: https://en.wikipedia.org/wiki/Trenck%27s_Pandurs (which man is the Pandur; shaved head with a tail of hair, four pistols, two knives, horse-tail standard)",
+    "Checked online: https://www.miniatures.de/austrian-pandurs-1741-1748.html (red cloaks, 'Red Capuchins')",
+    "Checked online: https://warhistory.org/2017/02/26/habsburg-irregulars-the-pandours/ (heart-shaped ornaments, no money for a uniform)"
+   ],
+   "figures": [
+    {
+     "role": "Pandur of Trenck's free corps on the raid through the Bavarian Forest, September 1742",
+     "people": "Slavonian from the Požega hills",
+     "sex": "m",
+     "age": 30,
+     "build": "wiry",
+     "skin": "#ad7550",
+     "face": "Sunken cheeks, broken front tooth, blue powder burn beside the right eye, small brass ring in the left ear",
+     "hair": "Head shaved smooth but for one lock on the crown, plaited into a greasy black braid 35 cm long, tied with red wool, falling over the right shoulder",
+     "beard": "Long black moustache, ends twisted and turned up",
+     "head": "Bare-headed to show the lock; the tall cap of black-brown felt #2a2320, a stiff cylinder 27 cm high and a little wider at the top, with a pointed black cloth wing 45 cm long, hangs on his back by a cord",
+     "upper": [
+      "Linen shirt #ddd3bd, open to the breast bone, no neck cloth",
+      "Sleeveless waistcoat of red cloth #b03a2b, closed down the middle by a dense row of yellow cord loops with small gilt ball buttons #c79a3a",
+      "Short jacket of dark green cloth #1f3f37 to the hip, worn open, long tight sleeves; down each front edge a row of slanting yellow cord loops ending in gilt ball buttons, pointed yellow cuffs #c9a03c",
+      "Red cloak of fulled wool #a52a22 with pointed hood, down to the calf, thrown over the right shoulder and hanging behind the right hip, held across the chest by a cord; the right forearm comes out in front of it",
+      "Sash of yellow wool #c79a3a with short dark green bars #2f5a45, 22 cm wide"
+     ],
+     "lower": [
+      "Trousers of red cloth #b03a2b in Turkish cut: roomy at seat and thigh, tight from the knee to the ankle; from the gilt-edged waistband two yellow cords fall over the front of the thighs, each ending in a heart-shaped gilt ornament 5 cm long; darker patch on the right thigh"
+     ],
+     "feet": "Black-brown leather ankle boots #2c2320 with soft pointed toe, laced in front in a zigzag",
+     "gear": [
+      "Buff belt 8 cm #d9c68f with square brass buckle from the left shoulder to the right hip; on it a pleated holster of dark red-brown leather #55291d, 30 cm high, with four long flintlock pistols side by side, flared brass butts #c79a3a up, muzzles showing below",
+      "Narrow brown strap from the right shoulder to the left hip with a red-brown cartridge pouch #6e3322 behind the sabre",
+      "Loot: a Bavarian pewter tankard #9b9a93 and a rolled striped blanket tied to the belt behind"
+     ],
+     "weapon": "Long flintlock gun, 155 cm, slim barrel held by brass bands, brass trigger guard and butt plate, light walnut stock #7a4b28, red-brown leather sling, carried in the right hand; the bayonet seen in the painting is left off for the raid",
+     "other": [
+      "Fighting knife, 45 cm, black horn grip with white pommel, dark sheath, stuck upright through the sash in front of the right hip; a small working knife beside it",
+      "Curved sabre with plain steel hilt, black leather scabbard, at the left hip",
+      "Seen from afar: bare shaved head with plait, dark green sleeves, everything else red, yellow sash, a row of brass pistol butts"
+     ],
+     "fights": "Creeps, fires once, throws the gun on his back and rushes in with pistols and sabre",
+     "moves": "hunter",
+     "condition": "Living from the land since May: cloak torn at the hem and full of burrs, red faded at knees and seat, blades clean"
+    }
+   ],
+   "with": "Horse-tail standard (bunchuk), which they carried instead of a flag: red pole 2.6 m with a brass ball, below it a white horse tail and two red woollen tassels, planted in the ground"
+  },
+  "IR": {
+   "name": "Erzherzog Ferdinand Max",
+   "year": 1866,
+   "line": "Tegetthoff's flagship at Lissa, 20 July 1866: she steamed straight into the Re d'Italia, and the great Italian ironclad was gone within minutes.",
+   "basis": "documented",
+   "known": "Measures, armour, guns and the ramming are well recorded. Black hulls against the grey Italians are attested, and so is the painting of each Austrian ship in its own recognition colours; which colour her funnel had is not, so the pale funnel of the later photograph is used. That photograph (reference picture, after 1880) shows her with smaller rig; at Lissa she had the full lower rig with upper masts taken down. Guessed: colour below the waterline, stern ornament.",
+   "sources": [
+    "Checked online: https://en.wikipedia.org/wiki/SMS_Erzherzog_Ferdinand_Max_(1865) (measures, armour, guns)",
+    "Checked online: https://en.wikipedia.org/wiki/Battle_of_Lissa_(1866) (black hulls, funnels in different colours)",
+    "Reference picture: photograph of about 1880-1886",
+    "From memory, not opened: naval hall of the Heeresgeschichtliches Museum, Vienna"
+   ],
+   "machine": {
+    "type": "Armoured broadside frigate with ram, Erzherzog Ferdinand Max class, Trieste 1865-1866",
+    "size_m": [
+     83.8,
+     16.0,
+     7.1
+    ],
+    "shape": [
+     "Seen from afar: long black hull, three masts with the upper parts taken down, one tall pale funnel, big red-white-red flags on every mast. Side about 5 m above the water, masts about 38 m",
+     "Bow: the stem runs straight down and then forward into a solid iron ram whose blunt point lies 2.5 m under water; no figurehead, short bowsprit",
+     "Side: smooth iron plates 123 mm thick over oak along the whole waterline and battery, rows of flat bolt heads, two thin pale mouldings from bow to stern, side leaning slightly inwards",
+     "Battery: eight square gun ports a side, lids raised, black muzzles of the 48-pounders run out",
+     "Open upper deck: bulwark with hammocks under canvas, narrow iron bridge on posts between foremast and funnel, steering wheel in front of the mizzen",
+     "Rig: fore and main mast with lower and topsail yards, sails taken off or tightly furled, marksmen in the round tops; mizzen with gaff and boom",
+     "Funnel between fore and main mast: 2 m thick, 9 m above deck, plain with one collar; thin steam pipe in front of it",
+     "Four boats in davits, two iron-stocked anchors lashed at the bow",
+     "Stern: round overhanging counter with gilt scrolls and the name, rudder and one propeller below"
+    ],
+    "colours": [
+     "hull, masts and tops black #1c1c1e",
+     "mouldings and narrow waterline band off-white #d6d1c3",
+     "funnel pale grey-white #cfcabb with black rim",
+     "below the waterline dull red #7b3a2c",
+     "deck pine #bfa275",
+     "gilding #c79a3a"
+    ],
+    "marks": [
+     "Red-white-red war ensign with crowned shield at the gaff and at all three mastheads",
+     "Rear-admiral's flag at the mizzen",
+     "Hoist of four coloured signal flags at the main yard: ironclads ram the enemy and sink him"
+    ],
+    "weapons": [
+     "Sixteen 48-pounder smooth-bore muzzle-loaders in the battery",
+     "Four 8-pounders and two 3-pounders on deck",
+     "The ram"
+    ],
+    "condition": "Hurried out of the yard half fitted: two port lids and the boat davits still in raw red lead #9c4a35, powder smoke from the ports, splintered rail, bow plates scraped bright",
+    "crew": "Officers in dark blue frock coats #26344a on the open bridge, sailors in white trousers and blue shirts holding on or lying flat before the shock",
+    "base": ""
+   }
+  },
+  "M2": {
+   "name": "Grenzer",
+   "year": 1809,
+   "line": "The whole frontier lived under arms: the Grenzer ploughed his field, then took his musket and stood guard against raiders, plague and smugglers.",
+   "basis": "documented",
+   "known": "Rules of 1808: dark brown coat, white bear's-paw lace on pointed cuffs, black leatherwork, sky-blue Hungarian trousers, red cloak folded on the pack. Regiment No. 3 Ogulin: orange with yellow buttons. The tall cap without peak (klobuk) and the old white coat were still seen in 1809. Guessed: sheepskin jerkin, opanci, woven bag and axe of a man on cordon duty, and the signal pole, all from the folk life of the region. The reference picture is a frontiersman of 1742, two generations earlier.",
+   "sources": [
+    "Checked online: the 17 Grenz regiments and uniform notes: https://blundersonthedanube.blogspot.com/2011/02/grenz-infanterie.html",
+    "Search extract only: https://www.tota.world/article/3433 (brown coat and black leather still in 1849)",
+    "From memory, not opened: P. Haythornthwaite, Austrian Specialist Troops of the Napoleonic Wars (Osprey); O. Teuber and R. v. Ottenfeld, Die österreichische Armee von 1700 bis 1867 (Vienna 1895)"
+   ],
+   "figures": [
+    {
+     "role": "private of Grenz Infantry Regiment No. 3 Ogulin on watch above the Zrmanja river, April 1809",
+     "people": "Croat from the hills of Ogulin",
+     "sex": "m",
+     "age": 41,
+     "build": "lean",
+     "skin": "#b27a55",
+     "face": "Ploughman's face, deep furrows, pale squint lines, patient look",
+     "hair": "Dark brown with grey, to the collar",
+     "beard": "Heavy brown-grey moustache",
+     "head": "Klobuk: black felt cylinder #24211f, 22 cm high, no peak, black-yellow cockade with brass loop, yellow and black woollen pompon, chin cord",
+     "upper": [
+      "Homespun linen shirt #d3c8ae, black neck stock",
+      "Dark brown coat #4a3427, single-breasted, ten brass buttons, short tails; stand collar, pointed cuffs and turnbacks orange #cf7a2e; white woollen bear's-paw lace on each cuff",
+      "Sleeveless sheepskin jerkin (kožun), wool inside #d2c3a1, tanned side outside #a5834f with a border of red leather shapes, to the hip, worn open over the coat"
+     ],
+     "lower": [
+      "Tight sky-blue cloth trousers #6a8caa with black-yellow braid on the seam, brown patch inside the right thigh"
+     ],
+     "feet": "Grey knitted socks with an orange and black band to the middle of the calf, opanci of ox-hide #7d5b3a tied with thongs; the issue boots hang from the pack",
+     "gear": [
+      "Black leather belt 6 cm from the left shoulder with black cartridge pouch, second black belt with bayonet",
+      "Pack of dark goat skin with the hair outside, on it the bright red cloak #a8302a folded square and strapped down",
+      "Woven bag (torba) striped brown, white and red with maize bread on the left hip",
+      "Flat round wooden flask (čutura) #7a5433 on a cord",
+      "Long-handled axe through the belt behind"
+     ],
+     "weapon": "Flintlock infantry musket M1798, 150 cm, bore 17.6 mm, dark beech stock #54371f, brass bands, black leather sling, wooden plug in the muzzle",
+     "other": [
+      "Short pipe with clay bowl in the corner of the mouth",
+      "Seen from afar: tall black cylinder cap, brown and sheepskin, orange collar and cuffs"
+     ],
+     "fights": "Fires carefully from cover, falls back, fires again; the axe serves for both wood and men",
+     "moves": "musket",
+     "condition": "Elbows mended with lighter homespun, coat bleached at the shoulders, earth under the nails, musket oiled"
+    }
+   ],
+   "with": "Signal pole of the border cordon: stake 2.4 m with a bundle of tarred straw #b9964f at the top, planted in a heap of white limestone"
+  },
+  "IN": {
+   "name": "Kaiserjäger",
+   "year": 1916,
+   "line": "In the autumn of 1916 the Tyrolean Kaiserjäger held Monte Pasubio, two thousand metres up, against shells, snow and the Alpini.",
+   "basis": "documented",
+   "known": "Pike-grey blouse with six hidden buttons and four scalloped pockets, cap with black leather peak, grass-green collar patches, and the fighting on Pasubio are confirmed. The Kaiserjäger were regular infantry, not mountain troops: hence the long infantry rifle and no rope or ice axe. Edelweiss: on the collar it belongs to the Landesschützen, not to him; the small one on the left of the cap is the badge of the 'Edelweiss Corps' of 1916, remembered from the literature and not confirmed; it may be left off. Pike grey and field grey were then worn mixed. The reference picture is only a stand-in: a mountain infantryman of about 1907 with blackcock feathers; stick, rucksack and rolled coat serve here too. Guessed: the mix of his gear.",
+   "sources": [
+    "Checked online: uniform notes, https://www.austro-hungarian-army.co.uk/infunif.htm",
+    "Checked online: https://en.wikipedia.org/wiki/Kaiserj%C3%A4ger (regular infantry, not mountain troops)",
+    "From memory, not opened: Kaiserjägermuseum at Bergisel, Innsbruck, and Museo Storico Italiano della Guerra, Rovereto"
+   ],
+   "figures": [
+    {
+     "role": "private of the 1st Tyrolean Kaiserjäger Regiment on the summit of Monte Pasubio, October 1916",
+     "people": "Tyrolean from the Inn valley",
+     "sex": "m",
+     "age": 22,
+     "build": "wiry",
+     "skin": "#c98a6a",
+     "face": "Wind-burnt, cracked lips, pale rings round the eyes from snow goggles",
+     "hair": "Dark blond, cropped",
+     "beard": "Light moustache and a week's stubble with frost in it",
+     "head": "Soft field cap of pike-grey cloth #8497a5, 10 cm high, flaps folded up and closed in front with two small grey buttons, black leather peak, round brass cockade pierced FJ I; on the left side a stamped zinc edelweiss 3 cm #b9b8ae",
+     "upper": [
+      "Grey flannel shirt, knitted grey-green scarf #5f6b55",
+      "Field blouse of pike-grey wool #8497a5, bleached nearly blue-white on the shoulders, six hidden buttons, two breast and two skirt pockets with three-pointed flaps, turned-down collar with grass-green patches #3f7a3c, small cloth roll on the right shoulder that keeps the sling from slipping",
+      "Fingerless grey wool gloves"
+     ],
+     "lower": [
+      "Knee breeches of darker field-grey cloth #6c6f63 with reinforced seat, left knee torn on rock, thick grey-green stockings #6a705f with a turned-down cuff"
+     ],
+     "feet": "Greased brown mountain boots #5a3d27 with iron edge nails, eight-point iron crampons strapped on with hemp webbing",
+     "gear": [
+      "Brown leather belt #6b4527 with grey-painted iron plate (double eagle), two double cartridge pouches in front, at the left hip the bayonet and a short infantry spade in a leather cover",
+      "Canvas rucksack #8a7d62 with brown straps, on it a rolled grey blanket and square tent sheet, aluminium mess tin tied below",
+      "Grey tin box with the gas mask on the right hip, bread bag, enamel flask in a felt cover",
+      "Ash alpine stick #b0935f, 160 cm, iron point, strapped upright to the rucksack"
+     ],
+     "weapon": "Mannlicher infantry rifle M1895, 127 cm, 8 mm, straight-pull bolt, box magazine in front of the trigger for five-round clips, long walnut stock #5e3b22 with two bands, brown leather sling",
+     "other": [
+      "Knife bayonet M1895 in iron scabbard",
+      "Seen from afar: pale blue-grey man in the snow, green collar, big rucksack with blanket roll, tall stick and long rifle"
+     ],
+     "fights": "Works the straight-pull bolt fast from behind a rock, throws a stick grenade, climbs",
+     "moves": "rifle",
+     "condition": "Snow to the knee, frost on the scarf, cloth rubbed through at the elbows, rifle bolt wrapped in a rag on the march"
+    }
+   ]
+  },
+  "AT": {
+   "name": "Infanteriekanone 37",
+   "year": 1918,
+   "line": "Eighty-four kilos of gun for three men: built to smash machine-gun nests in the Alps, taken to France in 1918 where the tanks were.",
+   "basis": "documented",
+   "known": "Weights (barrel 35 kg, cradle 25 kg, tripod 24 kg), barrel length of 32 cm, tubular folding legs, wooden wheels, range and rate of fire are recorded; the shield is read from the reference photograph of a burst gun, the size over all is estimated. Austro-Hungarian troops did stand at Saint-Mihiel on 12 September 1918, where 419 Allied tanks attacked; that it was the 35th Division with Regiment No. 62 is from memory, that these guns fired at tanks is assumed.",
+   "sources": [
+    "Checked online: https://en.wikipedia.org/wiki/3.7_cm_Infanteriegesch%C3%BCtz_M.15",
+    "Checked online: https://en.wikipedia.org/wiki/Battle_of_Saint-Mihiel (tanks, Austro-Hungarian troops)",
+    "Search extract only: Australian War Memorial, https://www.awm.gov.au/collection/C240124 (tubular legs, two wooden spoked wheels)",
+    "Reference picture: k.u.k. Kriegspressequartier, photograph 1916"
+   ],
+   "machine": {
+    "type": "3.7 cm Infanteriegeschütz M.15, Škoda, in firing position",
+    "size_m": [
+     1.6,
+     0.95,
+     0.9
+    ],
+    "shape": [
+     "Seen from afar: a knee-high gun behind an upright grey plate, standing on three splayed tubes",
+     "Barrel: very short, only 32 cm long and 6.5 cm thick outside, of which about 15 cm stand out in front of the shield; under it a slightly longer recoil cylinder with screwed cap",
+     "Breech: small square block with sliding wedge and lever, on the left a bracket with a short telescope",
+     "Shield: flat upright steel plate about 80 cm high and 60 cm wide, 4 mm thick, corners cut off; tall slot in the middle for barrel, cylinder and sight, U-shaped notch in the upper edge and a wider one in the lower edge",
+     "Cradle on a pivot, toothed arc and small hand wheel for elevation, chain with locking pins",
+     "Legs of steel tube with clamp rings: two short ones splayed in front, one long trail behind with spade foot and carrying handle",
+     "Two light wooden spoked wheels of about 60 cm, taken off and laid beside the gun",
+     "Wooden ammunition box with rope handles, lid open, two rows of shells with brass cases"
+    ],
+    "colours": [
+     "grey-green field paint #6b7060, chipped to bare steel on the edges #8d8d88",
+     "wheels and box raw ash and pine #a58a5e",
+     "brass cases #b18a43"
+    ],
+    "marks": [
+     "White stencilled gun number on the inside of the shield"
+    ],
+    "weapons": [
+     "37 mm round of 0.65 kg, slow (175 m/s), range 2,200 m, twenty rounds a minute"
+    ],
+    "condition": "Clay on legs and shield, beech twigs tied to the upper edge, a bullet splash beside the slot",
+    "crew": "Gunner and loader; the third man is fetching shells",
+    "base": ""
+   },
+   "figures": [
+    {
+     "role": "gunner of the infantry gun platoon, k.u.k. Infantry Regiment No. 62, 35th Division, Saint-Mihiel, 12 September 1918",
+     "people": "Hungarian-speaking Székely from Transylvania",
+     "sex": "m",
+     "age": 27,
+     "build": "average",
+     "skin": "#c08d68",
+     "face": "Broad cheekbones, one eye screwed up at the sight",
+     "hair": "Black, cropped",
+     "beard": "Short black moustache",
+     "head": "Steel helmet M1917 painted dull ochre brown #7a6542, deep skirt over the ears, brown leather chin strap",
+     "upper": [
+      "Field-grey blouse #777a68, hidden buttons, four pockets, turned-down collar with narrow grass-green strip #3f7a3c and two white celluloid stars",
+      "Leather pads sewn on both elbows"
+     ],
+     "lower": [
+      "Field-grey trousers with leather knee patches #5f4a33, grey-green puttees #6f705f"
+     ],
+     "feet": "Brown hobnailed ankle boots #4d3725",
+     "gear": [
+      "Gas mask in a grey tin on a cord on the chest, ready",
+      "Belt with holster and Steyr pistol M1912, field dressing, water bottle behind"
+     ],
+     "weapon": "The gun: kneels on the right knee behind the shield, right hand on the breech lever, left hand on the elevation wheel",
+     "other": [
+      "Seen from afar: ochre-brown helmet above the grey plate"
+     ],
+     "fights": "Lays, fires, waits for the tank to show its side",
+     "moves": "gun_crew",
+     "condition": "White clay of Lorraine to the waist, hands black with oil"
+    },
+    {
+     "role": "loader",
+     "people": "Romanian from Transylvania",
+     "sex": "m",
+     "age": 20,
+     "build": "wiry",
+     "skin": "#bf8a64",
+     "face": "Thin, big dark eyes, thick brows",
+     "hair": "Dark brown, cropped",
+     "beard": "First down on the lip",
+     "head": "Same ochre-brown steel helmet #7a6542 with a strip of sacking and beech leaves #6d7a42 round it",
+     "upper": [
+      "Field-grey blouse of a greener batch #6d745c, sleeves rolled up, collar open over a grey shirt #a19c8c",
+      "Canvas shell vest #9b8a66: six pockets in front, each with one 37 mm round"
+     ],
+     "lower": [
+      "Field-grey trousers, one puttee unwound"
+     ],
+     "feet": "Brown ankle boots, laces of string",
+     "gear": [
+      "Gas mask tin at the hip",
+      "Two stick grenades in the belt",
+      "Short spade"
+     ],
+     "weapon": "Holds the next shell in both hands, brass case towards the breech",
+     "other": [
+      "Mannlicher M95 short rifle on the back"
+     ],
+     "fights": "Feeds the breech and throws the hot cases aside",
+     "moves": "gun_crew",
+     "condition": "Soaked by night rain, clay on knees and elbows"
+    }
+   ]
+  },
+  "TK": {
+   "name": "Burstyn Tank",
+   "year": 1913,
+   "line": "In 1911 Lieutenant Burstyn drew an armoured gun with turret, tracks and climbing arms. Vienna filed it away; five years later the first tanks went into battle.",
+   "basis": "extrapolated",
+   "known": "The 'Motorgeschütz' of 1911 existed only as drawings and a small model, no trial machine was ever built: hull 3.5 m long, 1.9 m wide, 1.9 m high, turning turret, roller arms in front and behind for crossing trenches. The full-size mock-up before the museum in Vienna (reference picture) is the guide for the shape. Invented: that one trial machine was built and shown in 1913, with its rivets, hatches, tools, paint, number and commander.",
+   "sources": [
+    "Checked online: https://en.wikipedia.org/wiki/Gunther_Burstyn (measures, no prototype)",
+    "Reference picture: full-size mock-up before the Heeresgeschichtliches Museum, Vienna"
+   ],
+   "machine": {
+    "type": "Burstyn Motorgeschütz, trial machine after the design of 1911",
+    "size_m": [
+     5.8,
+     1.9,
+     1.9
+    ],
+    "shape": [
+     "Seen from afar: a small grey-green box with a broad flat turret and four iron feelers with rollers. Hull 3.5 m long, 1.9 m high to the turret roof; the arms reach about 1.2 m further in front and 1.1 m behind",
+     "Front arms: two flat steel beams hinged low beside the tracks, each with an iron roller of 45 cm at its tip and a slanting strut up to the shoulder of the hull; pushed down by the engine they lift the nose over a trench; a shorter pair behind",
+     "Hull: riveted plates, low upright nose, above it a sloping plate up to the turret, smooth upright side walls, the back falling in one long slope from turret to tail",
+     "Turret: wide low drum 1.7 m across and 0.5 m high, flat roof with round hatch, oval eye slits with slides: one beside the gun, one on each side, one behind",
+     "Gun: quick-firer of 3.7 cm, barrel 1.4 m long with a muzzle ring, in a round steel collar in the turret front",
+     "Tracks: short and flat, 32 cm wide, plain steel plates, eight small wheels a side behind a guard plate with cut corners",
+     "Rear slope with engine louvres, exhaust pipe with silencer on the right, starting crank, two towing hooks",
+     "Strapped to the right side: spade, axe, crowbar and a coil of wire rope; brass lamp in front"
+    ],
+    "colours": [
+     "grey-green #74806c, darker in the corners #59634f",
+     "rollers and track plates worn steel #8b8b86 with rust brown #6b4a33",
+     "tool handles ash #b0935f",
+     "brass lamp #b08a3e",
+     "black #1f1d1b and yellow #d9a52c of the pennant"
+    ],
+    "marks": [
+     "White number 1 on both turret sides",
+     "Small black-yellow pennant on a rod behind the hatch",
+     "Brass maker's plate on the nose"
+    ],
+    "weapons": [
+     "One 3.7 cm quick-firing gun in the turning turret"
+    ],
+    "condition": "New machine on the exercise field: fresh paint, first scratches on the arms, turf and clay in the tracks, oil streak under the louvres",
+    "crew": "Commander standing in the turret hatch, driver not seen",
+    "base": ""
+   },
+   "figures": [
+    {
+     "role": "commander, first lieutenant of the k.u.k. Railway Regiment (not a portrait of Burstyn)",
+     "people": "Lower Austrian",
+     "sex": "m",
+     "age": 30,
+     "build": "lean",
+     "skin": "#cf9c7c",
+     "face": "Long, keen engineer's face, oil smear on the cheek",
+     "hair": "Dark brown, parted, short",
+     "beard": "Trimmed moustache",
+     "head": "Pike-grey field cap #8497a5 with black leather peak and gold cockade, motoring goggles with leather frame pushed up on it",
+     "upper": [
+      "Three-quarter coat of dark brown leather #4a3021, double-breasted with eight leather buttons, collar open",
+      "Under it the pike-grey officer's blouse with steel-green collar patches #3f5f58, two small stars and a winged wheel",
+      "White collar band, grey leather gauntlets #7d7a70"
+     ],
+     "lower": [
+      "Pike-grey breeches (hidden in the hatch)"
+     ],
+     "feet": "Brown laced boots with leather gaiters (hidden)",
+     "gear": [
+      "Field glasses on the chest",
+      "Map case with celluloid window"
+     ],
+     "weapon": "Steyr pistol M1912 in a brown holster",
+     "other": [
+      "Seen from afar: brown leather figure pointing forward with one arm"
+     ],
+     "fights": "Points out the target and ducks under the hatch",
+     "moves": "pistol",
+     "condition": "Clean for the generals, dust on the goggles"
+    }
+   ]
+  },
+  "AR": {
+   "name": "Skoda 30.5",
+   "year": 1914,
+   "line": "Soldiers called her Slim Emma: she threw 384 kilos nearly ten kilometres, and in August 1914 her shells broke the forts of Namur.",
+   "basis": "documented",
+   "known": "Barrel of ten calibres, shell of 384 kg, range 9.6 km, three loads behind Austro-Daimler motor tractors, and the loan of motor mortar batteries to the German army for the Belgian forts are documented. Form and details follow the photograph of 1917 (reference picture); the M.11 of 1914 looked the same except for the shorter bed. The crew wears the pike grey of 1914. Guessed: shade of the paint, chalk inscription, arrangement of the ammunition.",
+   "sources": [
+    "Checked online: https://en.wikipedia.org/wiki/Skoda_305_mm_Model_1911 (barrel, weight, range, elevation, Belgian forts)",
+    "Checked online: uniform notes, https://www.austro-hungarian-army.co.uk/infunif.htm",
+    "Reference picture: k.u.k. Kriegspressequartier, photograph 1917",
+    "From memory, not opened: surviving mortars in the military museums of Belgrade, Bucharest and Rovereto"
+   ],
+   "machine": {
+    "type": "30.5 cm siege mortar M.11, Škoda works, in firing position at 60 degrees",
+    "size_m": [
+     5.0,
+     2.6,
+     3.6
+    ],
+    "shape": [
+     "Seen from afar: a thick stub of a barrel pointing steeply up from a heavy steel frame, two drums side by side on its back",
+     "Barrel 3.05 m long, bore 30.5 cm: front half about 52 cm thick with plain muzzle, then a step to the rear jacket of about 70 cm, square breech ring with sliding wedge and big hand crank",
+     "On top of the barrel two recoil cylinders side by side, each 40 cm thick and 1.2 m long with a bolted cap in front",
+     "Two tall side walls of riveted steel plate, each with four large rounded openings; between them the trunnions; on the left a spoked hand wheel of 70 cm and a toothed arc for elevation, on the right a smaller wheel for turning",
+     "Round turntable with toothed ring, steel step plates with handrail for the gunners on both sides",
+     "Bed: flat steel box of girders about 3.4 x 2.4 m and 45 cm high, let into a pit so that only its edge shows, earth rammed round it, plank floor behind",
+     "Shell crane at the right rear: post with short arm, chain hoist and tongs; hinged loading tray at the breech; ladder of three rungs",
+     "Behind it: three shells as high as a man's chest standing on planks, a two-wheeled shell cart, brass cartridge cases in wicker, rammer 3 m long, cut pine branches against airmen"
+    ],
+    "colours": [
+     "dark grey-green field paint #5f6659",
+     "bright steel of breech and slides #9a9a94, greased",
+     "shells grey #7b7f7a with copper bands #a0603a",
+     "planks #a58a5e, trodden earth #6a5240",
+     "brass #b18a43"
+    ],
+    "marks": [
+     "Brass plate: SKODAWERKE A.G. PILSEN 1912",
+     "White stencilled battery and gun number on the left side wall",
+     "In chalk on the barrel: Schlanke Emma"
+    ],
+    "weapons": [
+     "30.5 cm shell of 384 kg to 9.6 km, about ten rounds an hour"
+    ],
+    "condition": "Second day of firing at the forts: soot at the muzzle, oil and dust, paint scorched near the breech, mud on the bed",
+    "crew": "Gun captain at the elevation wheel and one loader at the crane; a full crew had about fifteen men",
+    "base": ""
+   },
+   "figures": [
+    {
+     "role": "gun captain (Zugsführer) of a motor mortar battery, fortress artillery, Namur, 22 August 1914",
+     "people": "Viennese",
+     "sex": "m",
+     "age": 32,
+     "build": "strong",
+     "skin": "#cd9a78",
+     "face": "Square, cotton wool in the ears, soot in the wrinkles",
+     "hair": "Brown, cropped",
+     "beard": "Brushed-up brown moustache",
+     "head": "Pike-grey field cap #8497a5, folded flaps with two buttons, black leather peak, brass cockade FJ I",
+     "upper": [
+      "Pike-grey blouse #8497a5, stand collar with scarlet patches #b23a2e and three white stars, four pockets with scalloped flaps, sleeves pushed up",
+      "Red cord of the sharpshooter-gunner with two tufts across the chest"
+     ],
+     "lower": [
+      "Pike-grey trousers tucked into brown leather gaiters #6b4527"
+     ],
+     "feet": "Brown hobnailed ankle boots",
+     "gear": [
+      "Brown belt with brass eagle plate #b08a3e",
+      "Leather case with firing table and stop watch"
+     ],
+     "weapon": "Lanyard 4 m in the right hand, left hand raised for the signal",
+     "other": [
+      "Seen from afar: blue-grey man, arm raised"
+     ],
+     "fights": "Turns the crew away, covers one ear, pulls the lanyard",
+     "moves": "gun_crew",
+     "condition": "Dusty boots, dark sweat under the arms"
+    },
+    {
+     "role": "loader at the shell crane",
+     "people": "Czech smith from Pilsen",
+     "sex": "m",
+     "age": 26,
+     "build": "heavy",
+     "skin": "#d3a382",
+     "face": "Round, red, broken nose",
+     "hair": "Straw blond, cropped",
+     "beard": "None",
+     "head": "Bare-headed, a grey rag tied round the forehead",
+     "upper": [
+      "Unbleached linen working jacket #cfc6ae open over a collarless shirt #dcd4c0",
+      "Leather apron #5f4028 to the knee"
+     ],
+     "lower": [
+      "Linen fatigue trousers #c4bba2, grease stained"
+     ],
+     "feet": "Heavy black boots #26221f",
+     "gear": [
+      "Leather shoulder pad, thick leather mittens"
+     ],
+     "weapon": "Both hands on the chain of the hoist, the shell hanging in the tongs at chest height",
+     "other": [
+      "Seen from afar: pale working dress against the dark gun"
+     ],
+     "fights": "Swings the shell to the breech, throws his weight on the rammer",
+     "moves": "gun_crew",
+     "condition": "Grease to the elbows, wet back"
+    }
+   ]
+  },
+  "BB": {
+   "name": "Viribus Unitis",
+   "year": 1913,
+   "line": "The first battleship in service with three guns in every turret, flagship at Pola and named after the emperor's motto: with united forces.",
+   "basis": "documented",
+   "known": "Measures and guns as in the ship lists; the trial photograph of 1912 (reference picture) shows net booms, anchors, pole masts and dark hull. Until the order of 23 December 1913 the fleet wore the olive green nicknamed after Admiral Montecuccoli, afterwards the pale blue-grey nicknamed after Admiral Haus; the paint under water was called a 'venomous green'. A pink band at the waterline is given by a specialist web site. From memory, not confirmed: the admiral's gallery at the stern. Guessed: exact shade of the olive, simplified bow and stern ornament, deck details.",
+   "sources": [
+    "Checked online: https://viribusunitis.ca/viribus-unitis-class (measures, guns, paint samples)",
+    "Checked online: https://en.wikipedia.org/wiki/SMS_Viribus_Unitis",
+    "Search extract only: two studies of the fleet's paint that did not load: http://www.gwpda.org/naval/s1100000.htm and http://smmlonline.com/articles/austrohungarariancamo/ahcamo.html",
+    "Reference picture: trial photograph of 1912",
+    "From memory, not opened: builder's model 1:25, Heeresgeschichtliches Museum, Vienna"
+   ],
+   "machine": {
+    "type": "Dreadnought battleship, Tegetthoff class, Stabilimento Tecnico Triestino",
+    "size_m": [
+     152.2,
+     27.3,
+     8.9
+    ],
+    "shape": [
+     "Seen from afar: long low olive-green hull, two pairs of stepped triple turrets, two funnels close together, two tall thin pole masts. Bow about 6 m above the water, masts about 45 m",
+     "Bow: nearly upright stem, small gilt eagle and scroll at the top, jack staff, two big anchors hanging in the hawse pipes",
+     "Turret A on deck and turret B above it: angular armoured boxes with sloped fronts, three 30.5 cm barrels side by side in each, on the roofs small 7 cm guns",
+     "Forward superstructure: round armoured conning tower, two open bridges with canvas screens, range finder; close behind it the foremast with three yards and searchlight platform",
+     "Two equal upright funnels, oval, with black caps, four thin steam pipes against them, ventilator cowls and two crane posts beside them; about ten grey-white boats on chocks",
+     "Side battery: six single 15 cm guns a side in casemates in the upper hull, above them 7 cm guns behind small shields",
+     "Torpedo nets rolled on a shelf along the hull, about a dozen net booms a side folded slantwise against it",
+     "Second pole mast, small after bridge, turret X above turret Y, low quarterdeck",
+     "Stern: admiral's gallery with railing, gilt name and double eagle, ensign staff; below the water four propellers and two rudders"
+    ],
+    "colours": [
+     "hull, turrets, funnels and masts dark olive green #555a45",
+     "deck teak #b59a6e",
+     "band at the waterline dull pink #b9828f",
+     "below the waterline green #1f6b55",
+     "funnel caps and barrel mouths black #22221f",
+     "boats grey-white #cfcfc6",
+     "gilding #c79a3a"
+    ],
+    "marks": [
+     "Red-white-red naval ensign with crowned shield at the stern",
+     "Admiral's flag at the mainmast",
+     "VIRIBUS UNITIS in gilt capitals on both sides of the stern"
+    ],
+    "weapons": [
+     "Twelve 30.5 cm guns L/45 in four triple turrets",
+     "Twelve 15 cm guns L/50 in casemates",
+     "Eighteen 7 cm guns L/50",
+     "Four 53.3 cm torpedo tubes under water"
+    ],
+    "condition": "New flagship: clean paint, coal dust round the funnels, a few rust streaks under the hawse pipes",
+    "crew": "Sailors in white working dress along the rail, officers in dark blue on the bridge",
+    "base": ""
+   }
+  },
+  "SU": {
+   "name": "U-5 of Trapp",
+   "year": 1915,
+   "line": "Nineteen men in a boat of 240 tons: by moonlight in April 1915 Georg von Trapp sank the French cruiser Léon Gambetta of 12,000 tons.",
+   "basis": "documented",
+   "known": "Measures, crew of 19, guns and the attack are documented. Paint and tower follow a photograph of 1915 (see 'picture'), scaled from the length of the boat: black hull, tower and sides of the walking deck nearly white, wires to bow and stern. A modeller's study describes the k.u.k. boats in the same way, with a yellow-blue-green bottom. For the night of 26/27 April 1915 the small 3.7 cm gun is right; the photograph already shows the 4.7 cm gun of July. Guessed: colour of the bottom, flag staff, dress of the watch. The reference picture is the trial run of 1909. Do not make a portrait of Trapp.",
+   "sources": [
+    "Checked online: https://en.wikipedia.org/wiki/SM_U-5_(Austria-Hungary) (guns, attack, new tower only in 1917)",
+    "Checked online: https://en.wikipedia.org/wiki/U-5-class_submarine_(Austria-Hungary)",
+    "Picture seen: File:SMU-5 1915.jpg, Wikimedia Commons",
+    "Reference picture: trial photograph of 1909",
+    "From memory, not opened: G. v. Trapp, Bis zum letzten Flaggenschuss (Salzburg 1935)"
+   ],
+   "machine": {
+    "type": "Holland-type submarine, U-5 class, Whitehead yard, Fiume",
+    "size_m": [
+     32.1,
+     4.2,
+     3.9
+    ],
+    "shape": [
+     "Seen from afar: a low black spindle with a white stepped tower in the middle and one thin mast. The hull shows only 0.8 to 1.3 m above the water, the tower top stands about 4 m, the mast head 7 m above it",
+     "Bow: blunt round nose, in it the two torpedo tubes (45 cm) side by side behind one turning cap shaped like a clover leaf; above it a short upturned iron fitting, probably a net cutter",
+     "Hull: smooth spindle of riveted plates, thickest in front of the middle, running out behind to a long low point",
+     "Walking deck: raised box over the middle of the hull, 17.5 m long, 1.2 m wide and 0.6 m high, sides painted like the tower, slatted planks on top, four thin stanchions with wire, bollards",
+     "Tower in two steps, 2.9 m high above the deck: below a broad smooth cone, 5.3 m long at the foot and 1.6 m high; on it an almost upright bridge screen, 4.4 m long and 1.2 m high, one hand higher in front than behind; a dark band where the two meet",
+     "On the tower: pole mast 2.9 m high at the front edge, two periscopes, behind them a square frame of tubes 1.3 m high, hand wheel and compass; one wire from the tower down to the bow and one to the stern",
+     "3.7 cm gun on a slim pedestal 1.2 m high, 4.5 m in front of the tower, barrel raised to 30 degrees, ammunition box beside it",
+     "Behind the tower: engine hatch, coiled rope, short staff with the ensign",
+     "Stern: cross-shaped rudders, two propellers"
+    ],
+    "colours": [
+     "hull black #202224, streaked with salt and rust #7a4a33",
+     "tower, gun pedestal and sides of the walking deck nearly white grey #d3d5ce, rust runs under the rivets",
+     "walking deck planks tarred black #2a2b2c",
+     "below the waterline dull yellow-green #5f7a52 with weed",
+     "brass of periscope heads and compass #a88742",
+     "flag red #b02a26 and white #e0d9c8"
+    ],
+    "marks": [
+     "Red-white-red war ensign with crowned shield on the staff behind the tower (not in the photograph, set for recognition)",
+     "No number and no stripes on the bow: the photograph of 1915 shows none"
+    ],
+    "weapons": [
+     "Two bow tubes for 45 cm torpedoes, four torpedoes carried",
+     "One 3.7 cm quick-firing gun"
+    ],
+    "condition": "Six years old and just back from the open sea: rust at the rivets, paint worn off the walking deck, dents along the waterline",
+    "crew": "Commander in black leather coat #26231f with white scarf at the periscope, helmsman and lookout in grey oilskins #7c7f78, two sailors in dark blue jerseys at the gun",
+    "base": ""
+   },
+   "picture": {
+    "file": "File:SMU-5 1915.jpg on Wikimedia Commons",
+    "licence": "Public domain",
+    "author": "unknown",
+    "why": "The boat in her war state of 1915 with deck gun, nearly white stepped tower and black hull; the present picture is the trial run of 1909"
+   }
+  },
+  "BI": {
+   "name": "Aviatik D.I",
+   "year": 1918,
+   "line": "Fast, light and nervous: in a Berg fighter like this the ace Frank Linke-Crawford, the 'Falcon of Feltre', fell over the Piave front in July 1918.",
+   "basis": "documented",
+   "known": "A kit maker's note gives number 115.32 (built by Lohner) as Linke-Crawford's last machine, with thinner, lighter wing struts and a camouflage of Lohner's own; the black fuselage band of his squadron Flik 60J is known from sister machines. Red falcons on both sides and a scarlet flying helmet are recorded for his time with Flik 41J in 1917; that he kept them in 1918 is assumed. Printed hexagon fabric was used on this type. Guessed: shades and size of the hexagons, place of the number. The reference picture is the original in Seattle: copy its shape, tall radiator hump and mottled plywood, not its yellow wings.",
+   "sources": [
+    "Search extract only: https://imodeler.com/?p=438683 (notes on 115.32)",
+    "Checked online: https://wwiaviation.blogspot.com/2011/09/austria-1917-aviatik-berg-d-i-part-2.html (Flik 60J machines 115.20 and 115.38)",
+    "Checked online: https://en.wikipedia.org/wiki/Aviatik_(Berg)_D.I (measures)",
+    "Checked online: https://de.wikipedia.org/wiki/Frank_Linke-Crawford (red falcons, red helmet, 'Falcon of Feltre')",
+    "Reference picture: Museum of Flight, Seattle"
+   ],
+   "machine": {
+    "type": "Aviatik (Berg) D.I, series 115 built by Lohner, Austro-Daimler engine of 200 hp",
+    "size_m": [
+     6.86,
+     8.0,
+     2.48
+    ],
+    "shape": [
+     "Seen from afar: short deep fuselage, wedge-shaped nose with a tall narrow hump that rises to the upper wing, two thin straight wings with scalloped rear edge",
+     "Propeller of laminated light and dark wood, two blades, 2.7 m, small steel hub, no spinner",
+     "Nose: flat sheet-metal panels round the six-cylinder engine, louvres, short exhaust pipes on the right; radiator hump about 25 cm wide in front of the pilot with filler cap on top; one gun muzzle buried on each side of it",
+     "Fuselage: flat plywood sides, deepest below the pilot, running out to an upright knife edge at the tail; cockpit very high, so that the pilot looks just over the upper wing; small windscreen",
+     "Wings of one bay: upper 8.0 m, lower a little shorter, round tips, very thin section, rear edge of wire pulled into scallops between the ribs; one pair of slim struts on each side, crossed wires",
+     "Undercarriage: two V-shaped steel struts, straight axle, wheels of 76 cm with cloth-covered discs",
+     "Tail: small triangular fin with rounded rudder, broad triangular tailplane, ash skid"
+    ],
+    "colours": [
+     "fuselage varnished plywood honey brown #b0793a, dabbed with a sponge in olive brown #6b5a34",
+     "metal nose panels grey-green #8a9084",
+     "wings and tail above: printed hexagons about 15 cm across in sand #c4a46a, leaf brown #7a5533, moss green #5f6b41 and dark plum brown #4b3a37",
+     "wings below: plain varnished linen #d8bf8c",
+     "propeller #a8743c / #5f3c22"
+    ],
+    "marks": [
+     "Straight black crosses with white edges on the tips of the upper wing, under the lower wing and on the white rudder",
+     "Black band 40 cm wide round the fuselage behind the cockpit, thin white edges",
+     "115.32 in black figures 20 cm high behind the band, towards the tail",
+     "On each side between cockpit and band a red falcon #b3262a in flight, 45 cm, thin white outline (his mark of 1917, assumed for 1918)"
+    ],
+    "weapons": [
+     "Two synchronised 8 mm Schwarzlose machine guns M.07/12 beside the engine"
+    ],
+    "condition": "Flown daily from a grass field: oil fan behind the exhausts, muddy wheel discs, two square linen patches on the lower wing",
+    "crew": "One pilot, head and shoulders seen: scarlet flying helmet #b3262a, goggles, white scarf, brown leather coat; no portrait",
+    "base": ""
+   }
+  },
+  "M3": {
+   "name": "Standschütze",
+   "year": 1915,
+   "line": "In May 1915 Italy declared war while Tyrol's army lay far away in Galicia, so grandfathers and schoolboys of the rifle clubs went up to hold the Alps.",
+   "basis": "documented",
+   "known": "Called out on 18 May 1915; there were no uniforms yet, so they put on black-yellow arm bands; army uniform came later; the oldest were over seventy. Rifles: at first old single-shot Werndls or their own, soon Mannlichers for the units of South Tyrol. Guessed: the exact Mannlicher (M1888-90, an older type), the medal, tools and dress of this man, after valley dress and photographs. The reference picture shows Passeier peasants of about 1870 and suits the rifleman of 1809 better.",
+   "sources": [
+    "Checked online: https://de.wikipedia.org/wiki/K.k._Standsch%C3%BCtzen (arm band, rifles)",
+    "Search extract only: Tiroler Landesarchiv, Kinder im Krieg, https://tirol.gv.at/fileadmin/themen/kunst-kultur/landesarchiv/downloads/kinderimkrieg.PDF",
+    "Search extract only: https://gmic.co.uk/topic/34681-kaiserjaeger-kaiserschuetzen-standschuetzen",
+    "From memory, not opened: A. v. Mörl, Standschützen verteidigen Tirol 1915-1918 (Innsbruck 1958)"
+   ],
+   "figures": [
+    {
+     "role": "Standschütze of the Sexten company on the Kreuzberg pass, last days of May 1915",
+     "people": "Tyrolean mountain farmer",
+     "sex": "m",
+     "age": 68,
+     "build": "old",
+     "skin": "#b9805f",
+     "face": "Deeply furrowed, bushy white eyebrows, clear pale blue eyes, big ears",
+     "hair": "White, short",
+     "beard": "Full white beard #e0dcd2 down to the second button, yellowish round the mouth from the pipe",
+     "head": "Old loden hat, dark moss green #3f4a35, crown dented lengthwise, brim 6 cm, green cord, blackcock tail feathers in a half moon behind, three enamelled shooting badges on the band",
+     "upper": [
+      "White linen shirt #e2dac7 without tie",
+      "Waistcoat of dark red wool #7f2c27 with ten silver coin buttons",
+      "Hip-length loden jacket (Joppe), grey-brown #6b6049, green stand-and-fall collar and pocket edges #4a5c3c, five stag-horn buttons, open",
+      "On the left sleeve a cotton arm band 10 cm wide, upper half black #1f1d1b, lower half yellow #d9a52c",
+      "On the left breast a gun-bronze war medal on a yellow ribbon with black edges"
+     ],
+     "lower": [
+      "Knee breeches of grey loden #77776c, patched with leather at the seat"
+     ],
+     "feet": "Green knitted stockings #55603f with cable pattern, brown hobnailed mountain boots #4d3725 resoled many times",
+     "gear": [
+      "Old black army belt with two leather cartridge pouches",
+      "Bulging grey linen rucksack with a rolled loden cape, a tin pot and four-point crampons tied outside",
+      "Brass field telescope in a leather tube at the side, from his work as a mountain guide",
+      "Pipe with painted porcelain bowl and dangling tassel in the mouth"
+     ],
+     "weapon": "Mannlicher repeating rifle M1888-90, 128 cm, straight-pull bolt, box magazine in front of the trigger, straight walnut stock #6b4424 almost to the muzzle, two steel bands, leather sling",
+     "other": [
+      "Alpine stick 170 cm with iron point in the left hand",
+      "Seen from afar: white beard, feathered hat, black and yellow arm band, very long rifle"
+     ],
+     "fights": "Rests the rifle on a rock and hits what he aims at; does not hurry",
+     "moves": "rifle",
+     "condition": "Own clothes, clean but worn through at the cuffs, limestone dust on the boots, stiff in the right knee"
+    }
+   ]
+  },
+  "MG": {
+   "name": "Schwarzlose Crew",
+   "year": 1916,
+   "line": "On 7 June 1916 the grey fezzes of the Second Bosnians stormed Monte Meletta; behind them hammered the Schwarzlose, simple and hard to break.",
+   "basis": "documented",
+   "known": "Gun M.07/12: 8 mm, water jacket, very short barrel with flash cone, cloth belt of 250 rounds fed from the right, tripod of about 20 kg (reference picture from a manual of 1943). Field fez pike grey with grey wool tassel, breeches of eastern cut closed at the calf by a cloth band, alizarin red collar patches: documented. The taking of Monte Meletta by the 2nd Bosnian-Herzegovinian Regiment is recorded; this very crew is imagined. Steel helmets were not yet general issue.",
+   "sources": [
+    "Checked online: https://de.wikipedia.org/wiki/Bosnisch-hercegovinische_Infanterie (Monte Meletta, 7 June 1916)",
+    "Checked online: field fez and uniform: https://www.austro-hungarian-army.co.uk/infunif.htm",
+    "Reference picture: manual D 50/2 (1943), 8 mm s.MG 261(i)",
+    "From memory, not opened: C. Neumayer and E. Schmidl, Des Kaisers Bosniaken (Vienna 2008)"
+   ],
+   "machine": {
+    "type": "8 mm Schwarzlose machine gun M.07/12 on tripod",
+    "size_m": [
+     1.25,
+     0.7,
+     0.55
+    ],
+    "shape": [
+     "Seen from afar: a fat smooth cylinder with a little trumpet in front, square body, low tripod",
+     "Water jacket: plain cylinder 10 cm thick and 45 cm long, foresight on top at the muzzle, brass filler plug and drain cock, steel flash cone 12 cm long",
+     "Body: flat-sided box with rounded rear end, cocking crank on the right side, rear sight with round range drum on top",
+     "Two wooden spade grips that fold down, thumb trigger between them",
+     "Tripod: two short front legs with claw feet, one long rear leg with shovel-shaped foot, curved elevation arc with clamp, two thin cross rods",
+     "Beside it: wooden belt box with the linen belt running into the right side, water can with rubber hose, spare barrel in a leather tube, heap of brass cases on the left"
+    ],
+    "colours": [
+     "blued steel #33363a worn bright on the edges",
+     "jacket and tripod grey-green paint #6b7060",
+     "grips walnut #6b4424",
+     "belt linen #c9bd9c, cases brass #b18a43"
+    ],
+    "marks": [
+     "Number and STEYR 1914 engraved on the body"
+    ],
+    "weapons": [
+     "About 400 rounds a minute, 8 x 50 mm"
+    ],
+    "condition": "Steam from the jacket, limestone dust on the oiled steel",
+    "crew": "Gunner and belt feeder",
+    "base": ""
+   },
+   "figures": [
+    {
+     "role": "gunner, machine-gun detachment of Bosnian-Herzegovinian Infantry Regiment No. 2, Monte Meletta, June 1916",
+     "people": "Bosnian Muslim from the Banja Luka district",
+     "sex": "m",
+     "age": 27,
+     "build": "strong",
+     "skin": "#b98562",
+     "face": "Broad forehead, straight black brows, jaw set",
+     "hair": "Black, cropped",
+     "beard": "Full black moustache",
+     "head": "Field fez of pike-grey felt #7f8f9b, 16 cm high, slightly conical, grey lambs-wool tassel 18 cm long from a cloth rosette, falling behind",
+     "upper": [
+      "Pike-grey blouse #8497a5 with hidden buttons, four scalloped pockets, stand collar with alizarin red patches #8c3b3d and two white stars, sleeves rolled to the elbow",
+      "Grey flannel shirt"
+     ],
+     "lower": [
+      "Bosnian knee breeches of pike-grey cloth #7e8d97, very wide and pleated at the seat, drawn in below the knee and closed on the calf by a doubled cloth band with hooks"
+     ],
+     "feet": "Brown hobnailed ankle boots #4d3725",
+     "gear": [
+      "Brown belt with brass eagle plate #b08a3e, holster with Steyr pistol M1912",
+      "Leather carrying pad on the right shoulder"
+     ],
+     "weapon": "The Schwarzlose: sits behind the rear leg with knees drawn up, both hands on the grips",
+     "other": [
+      "Seen from afar: grey fez with swinging tassel behind the thick barrel"
+     ],
+     "fights": "Short bursts, taps the gun sideways, shouts for water",
+     "moves": "mgun",
+     "condition": "Climbed all night: sweat-dark back, white limestone dust on knees and boots"
+    },
+    {
+     "role": "belt feeder",
+     "people": "Bosnian Croat from Travnik",
+     "sex": "m",
+     "age": 20,
+     "build": "lean",
+     "skin": "#c4926c",
+     "face": "Long and freckled, squinting against the brass",
+     "hair": "Light brown, cropped",
+     "beard": "None",
+     "head": "The same pike-grey field fez, pushed to the back of the head, tassel over the left ear",
+     "upper": [
+      "Collarless shirt #cfc6ae with sleeves rolled up",
+      "Pike-grey blouse tied by its sleeves round the waist #8497a5",
+      "One spare linen cartridge belt #c9bd9c with brass rounds #b18a43 hung over the left shoulder, its tab ready to be fed in"
+     ],
+     "lower": [
+      "Same wide knee breeches #7e8d97"
+     ],
+     "feet": "Opanci of brown leather #7d5b3a over grey wool socks, quieter on rock than boots",
+     "gear": [
+      "Gas mask in a cloth bag",
+      "Water bottle in felt cover",
+      "Two stick grenades in the belt"
+     ],
+     "weapon": "Kneels on the right of the gun and guides the belt with both hands; Mannlicher M95 short rifle lies beside him",
+     "other": [
+      "Seen from afar: pale shirt, glinting cartridge belt over one shoulder, grey fez"
+     ],
+     "fights": "Feeds the belt, tops up the water jacket, drags the box forward",
+     "moves": "mgun",
+     "condition": "Scratched forearms, burnt finger wrapped in linen"
+    }
+   ]
+  },
+  "SO": {
+   "name": "Jagdkommando",
+   "year": 1970,
+   "line": "'Hunter commando': since the early 1960s a few volunteers of neutral Austria learn to jump, climb, swim and vanish in their own mountains.",
+   "basis": "documented",
+   "known": "Pea-spot suit M57, nicknamed 'Fleckerlteppich' (rag rug), brown-dominated and worn until about 1975, and the Austrian-built Sturmgewehr 58 are documented; Austrian officers trained with the US Rangers in 1961, courses of their own began in May 1963. Olive beret: the mark of the unit today; that it was already worn in 1970, the badge and the mix of gear are guessed. The reference picture shows 2016 with Multicam, helmets and Steyr AUG, too late for this era.",
+   "sources": [
+    "Checked online: https://spartanat.com/en/photo-file-eine-kurze-geschichte-der-oesterreichischen-tarnanzuege (pea-spot suit)",
+    "Checked online: https://en.wikipedia.org/wiki/Jagdkommando (beginnings, olive beret with crest)",
+    "Search extract only: https://karriere.bundesheer.at/fileadmin/pdf/Web_Folder_22_Jagdkommando.pdf"
+   ],
+   "figures": [
+    {
+     "role": "sergeant of the Jagdkommando on a raid exercise in the Hochschwab mountains, October 1970",
+     "people": "Austrian from Upper Styria",
+     "sex": "m",
+     "age": 28,
+     "build": "strong",
+     "skin": "#cf9d7c",
+     "face": "Lean, broken by slanting stripes of dark green #3c4a33 and earth brown #5a4330 camouflage cream, steady grey eyes",
+     "hair": "Brown, short, above the ears",
+     "beard": "None",
+     "head": "Beret of olive-green wool #565c3f pulled down to the right ear, black leather edge, small dull gilt badge over the left eye",
+     "upper": [
+      "Olive knitted sweater #5b5e45 showing at the neck",
+      "Field jacket M57 of cotton: dull khaki ground #9a8a63 thickly covered with clustered round spots and blots, 5 to 20 mm, in red-brown #6e4a31, dark brown #3f3228 and moss green #5f6b40; hip length, hidden buttons, four big patch pockets, collar open",
+      "Small cloth parachute wings on the right breast"
+     ],
+     "lower": [
+      "Trousers of the same spotted cloth, wide, with thigh pockets, gathered over the boots"
+     ],
+     "feet": "Black laced mountain boots #23211f to above the ankle, thick rubber cleats, mud and grass in the soles",
+     "gear": [
+      "Belt and braces of grey-green canvas #6e6d50 with four magazine pouches",
+      "Low rucksack #62634a on a metal frame, 30 m of climbing rope #a39a7c coiled over it",
+      "Hand-held radio 35 cm with whip aerial strapped to the left shoulder",
+      "Two carabiners and a rope sling at the belt, field dressing taped to the brace",
+      "Combat knife, handle down, on the left brace"
+     ],
+     "weapon": "Sturmgewehr 58 (FN FAL built at Steyr), 7.62 mm, 110 cm, twenty-round magazine, sheet-steel fore-end with folded bipod, long slotted flash hider, dark butt, strips of green and brown cloth wound round it",
+     "other": [
+      "Seen from afar: spotted brown-green suit, olive beret, long black rifle with bipod"
+     ],
+     "fights": "Waits lying behind the bipod, fires two aimed shots, moves off by the rope",
+     "moves": "rifle",
+     "condition": "Third night out: wet knees, leaves in the webbing, cream rubbed off on the bridge of the nose"
+    }
+   ]
+  },
+  "HE": {
+   "name": "Agusta-Bell 204",
+   "year": 1966,
+   "line": "From 1963 twenty-six of them flew 64,000 hours for the republic, often to people cut off by snow and floods; three were lost.",
+   "basis": "documented",
+   "known": "Austrian machines of this type are preserved and photographed: 4D-BZ in Vienna shows dull grey-olive paint, black code with the national mark between the letter pairs, and one window in the sliding door. The mark is by law a white triangle standing on its point in a red disc, not a red-white-red triangle. The reference picture is a longer Bell 205 of a Californian fire brigade: do not copy its doors or paint. Number of machines, hours and losses come from one helicopter register; the rescue work is from memory. Guessed: paint of the 1960s, hoist, orange vests, door gun, the flood of 1966.",
+   "sources": [
+    "Picture seen: File:Agusta Bell AB 204 vor dem HGM (16296166445).jpg, Wikimedia Commons",
+    "Search extract only: https://www.helis.com/database/cn/4628 (26 airframes, 64,000 hours, three lost)",
+    "Search extract only: https://www.bmlv.gv.at/abzeichen/pdf/hoheitszeichen.pdf (national mark)"
+   ],
+   "picture": {
+    "file": "File:Agusta Bell AB 204 vor dem HGM (16296166445).jpg on Wikimedia Commons",
+    "licence": "CC BY 2.0",
+    "author": "Doppeladler.com",
+    "why": "The real Austrian AB 204B 4D-BZ with its own code and mark; the present picture is a longer Bell 205 of a Californian fire brigade"
+   },
+   "machine": {
+    "type": "Agusta-Bell AB 204B (licence-built Bell 204B, the early short Huey)",
+    "size_m": [
+     12.3,
+     14.6,
+     3.8
+    ],
+    "shape": [
+     "Seen from afar: round glass nose, short cabin, hump with exhaust pipe, slim tail and two very long blades. Fuselage 12.3 m, rotor 14.6 m across",
+     "Nose: two large curved windscreens, green-tinted roof windows, two chin windows at the pilots' feet, wiper, thin probe in front",
+     "Doors: hinged front door with window; behind it one broad sliding door a side with a single window (the longer 205 has two)",
+     "Engine hump behind the mast, air intake with mesh, one round exhaust pipe pointing straight back",
+     "Rotor: two blades 53 cm wide, above the hub at right angles a stabiliser bar with weights at both ends",
+     "Tail boom: tapering, small horizontal fins half way along, swept-back fin with two-bladed tail rotor on its left side",
+     "Two tubular skids on bent cross tubes",
+     "Rescue hoist on a short arm above the right door, steel cable and orange sling; that door is slid open"
+    ],
+    "colours": [
+     "all over dull grey-olive #66664f, sun-bleached on the roof #7a7a63",
+     "rotor blades #35362f with yellow tips #d9a52c",
+     "black letters #1f1f1d",
+     "rescue sling and vests signal orange #d9582b",
+     "cabin inside pale grey #a3a59a"
+    ],
+    "marks": [
+     "4D - mark - BZ in black letters 40 cm high at the root of the tail boom on both sides; the mark is a red disc #c0282d with a white triangle on its point",
+     "The same disc on the underside of the cabin",
+     "Small white warning stencils at the exhaust and tail rotor"
+    ],
+    "weapons": [
+     "For the game: one 7.62 mm machine gun of MG 42 pattern on a swivel in the left door (guess); normally unarmed"
+    ],
+    "condition": "Working machine: soot on the tail boom behind the exhaust, mud on the skids, oil film round the rotor head",
+    "crew": "Two pilots in white helmets, winchman kneeling in the open right door in an orange vest",
+    "base": "UH-1B (Bell 204)"
+   }
+  },
+  "DD": {
+   "name": "Tátra-class",
+   "year": 1917,
+   "line": "Built by Ganz-Danubius on the Croatian coast: on 15 May 1917 Csepel and her sister Balaton tore up an Italian convoy off Valona.",
+   "basis": "documented",
+   "known": "Measures, guns and tubes from the ship lists. The photograph of Tátra in 1913 (reference picture) shows short high forecastle, bridge, two tall pole masts and four funnels, the two middle ones thick, the first and last thin; she was then still in dark paint. The pale blue-grey of the battle fleet is assumed for her in the war; no page on the paint of destroyers was found. Shown is SMS Csepel in the action of 15 May 1917, when the Italian destroyer Borea was sunk. Guessed: place of the small guns, stern name, traces of the fight.",
+   "sources": [
+    "Checked online: https://en.wikipedia.org/wiki/T%C3%A1tra-class_destroyer (measures, guns, tubes)",
+    "Checked online: https://en.wikipedia.org/wiki/Battle_of_the_Strait_of_Otranto_(1917) (Csepel, Balaton, Borea)",
+    "Reference picture: photograph NH 87665, SMS Tátra 1913"
+   ],
+   "machine": {
+    "type": "SMS Csepel, turbine destroyer of the Tátra class, Porto Ré 1912-1913",
+    "size_m": [
+     83.5,
+     7.8,
+     3.2
+    ],
+    "shape": [
+     "Seen from afar: long knife of a ship, short high bow, then very low, four funnels thin-thick-thick-thin, two needle masts, cream wake. Bow 4.5 m above the water, main deck 2 m, foremast about 22 m",
+     "Bow: straight upright stem, anchor in the hawse pipe, forecastle about one third of the length, ending in a concave step close behind the bridge, beside the first funnel",
+     "On the forecastle a 10 cm gun with small curved shield",
+     "Bridge: small round-fronted wheelhouse, open platform above it with canvas screen, searchlight on top; tall pole foremast with one yard right behind",
+     "Four upright round funnels: first and fourth 0.9 m thick, second and third 1.5 m, black caps, thin steam pipes",
+     "Between the funnels low deck houses, ventilator cowls, two boats in davits, two 66 mm guns a side",
+     "Two pairs of torpedo tubes on turntables on the centre line behind the funnels",
+     "After platform with searchlight and two 66 mm guns side by side that can point at the sky, short pole mainmast, second 10 cm gun, rounded stern with ensign staff"
+    ],
+    "colours": [
+     "hull and upperworks pale blue-grey #b6c8cc, dirty #9fb0b3 near the waterline",
+     "steel deck dark grey #4a4f50, bridge planks #a58a5e",
+     "funnel caps black #22221f",
+     "below the waterline green #1f6b55",
+     "canvas #c9c3ae"
+    ],
+    "marks": [
+     "Red-white-red naval ensign with crowned shield on the staff and a large battle flag at the foremast",
+     "CSEPEL in small brass capitals on both sides of the stern"
+    ],
+    "weapons": [
+     "Two 10 cm guns L/50",
+     "Six 66 mm guns L/45",
+     "Two twin 45 cm torpedo tubes"
+    ],
+    "condition": "At 30 knots before sunrise: soot over the after deck, blistered paint on the funnels, salt crust, a few splinter holes in the third funnel",
+    "crew": "Officers with field glasses behind the canvas of the bridge, gun crews in dark blue jerseys #26344a and cork vests",
+    "base": ""
+   }
+  },
+  "CR": {
+   "name": "Budapest",
+   "year": 1941,
+   "line": "What if the Monarchy had lived on? Danubius of Fiume finishes a battleship hull as a carrier, and Hungary's capital gives her its name.",
+   "basis": "what-if",
+   "known": "She never existed. Idea: one of the four battleships planned for 1914 (Ersatz Monarch class, 172 m on the waterline), whose keels were never laid, is built after all; one of them was to replace the coast battleship Budapest of 1896, whose name she takes over. She is finished as a carrier, as France really did with Béarn. Real models: Béarn for island, closed hangar and lifts; the Tegetthoff class for stem, casemates and ornament; the fleet's true paint. The ensign with two coats of arms was decreed in October 1915 and never hoisted. Aircraft: Hungarian-built MÁVAG Héja (Re.2000, a type Italy did launch from ships) and WM-21 Sólyom, in invented naval marks after the striped wings of 1914. The reference picture is the Italian Aquila in 1951.",
+   "sources": [
+    "Checked online: https://en.wikipedia.org/wiki/French_aircraft_carrier_B%C3%A9arn",
+    "Checked online: https://en.wikipedia.org/wiki/Ersatz_Monarch-class_battleship",
+    "Checked online: https://en.wikipedia.org/wiki/Flags_of_Austria-Hungary (ensign of 1915, never introduced)",
+    "Checked online: https://viribusunitis.ca/viribus-unitis-class (fleet paint)",
+    "Reference picture: the Italian carrier Aquila, 1951"
+   ],
+   "machine": {
+    "type": "S.M.S. Budapest, aircraft carrier of about 25,000 tons on a battleship hull of 1914",
+    "size_m": [
+     182.0,
+     30.0,
+     8.8
+    ],
+    "shape": [
+     "Seen from afar: battleship hull with upright stem under a long flat wooden deck, slim tower and one broad funnel on the right side, all pale blue-grey. Flight deck 14 m above the water, mast top 38 m",
+     "Bow: gilt double eagle and scrolls on the stem, two anchors in hawse pipes; the flight deck starts a little behind the stem, its front edge rounded down on open lattice girders",
+     "Hull side: step of the armour belt, four single 15 cm guns a side in round-cornered casemates left over from the battleship; above them the closed hangar wall with small round windows, galleries and boats in recesses",
+     "Flight deck 176 x 27 m of larch planks laid lengthwise; three lifts outlined in white, eight arrester wires, folding wind screen in front of the parked aircraft",
+     "Island on the right amidships: narrow tower of four storeys with rounded front, glazed bridge, range finder on top, tripod mast with aerials; behind it one broad oval funnel with sloping cap and a goose-neck crane",
+     "Ornament in the Secession taste of Vienna and Budapest: a thin band of gilt laurel leaves round the bridge front, the city arms 2 m high on the outer side of the tower",
+     "Side platforms with six 10 cm Škoda anti-aircraft guns and twelve 40 mm guns in pairs",
+     "Stern: flight deck rounded down; below it an open gallery with railing, gilt name, ensign staff",
+     "On deck: six low-wing Héja fighters in two rows at the stern, two Sólyom biplanes behind the island, a red fire cart, men with wheel chocks"
+    ],
+    "colours": [
+     "hull, tower and funnel pale blue-grey #b6c8cc",
+     "flight deck weathered larch #a38c6a, white lines #e0dcd0",
+     "band at the waterline dull pink #b9828f, below it green #1f6b55",
+     "funnel cap black #22221f",
+     "gilding #c79a3a",
+     "aircraft above olive green #5d6547, below pale blue-grey #b6c8cc"
+    ],
+    "marks": [
+     "Ensign after the decree of 1915: red-white-red, in the white stripe side by side the red-white-red shield under the Austrian crown and the small Hungarian arms under the crown of St Stephen",
+     "White letters BP, 6 m high, at both ends of the flight deck and three red-white-red bars across its front edge for airmen",
+     "City arms of Budapest: red shield, silver wavy bar (the Danube) between two golden castles",
+     "BUDAPEST in gilt capitals at the stern",
+     "Aircraft: red-white-red bands on wing tips and rudder, black number on the fuselage"
+    ],
+    "weapons": [
+     "Thirty aircraft",
+     "Eight 15 cm guns in casemates",
+     "Six 10 cm and twelve 40 mm anti-aircraft guns"
+    ],
+    "condition": "Well kept flagship of a small fleet: scrubbed planks, dark rubber marks at the arrester wires, a little rust at the hawse pipes",
+    "crew": "Deck crew in white working dress, officers in dark blue #26344a on the bridge, two pilots in brown leather beside a fighter",
+    "base": "Béarn (battleship hull finished as a carrier)"
+   }
+  },
+  "FI": {
+   "name": "Fiat CR.42 of Hungary",
+   "year": 1941,
+   "line": "Hungary still went to war in open biplanes: twelve Falcos of the 1/3 Fighter Squadron flew over the Ukraine in 1941 and held their own.",
+   "basis": "documented",
+   "known": "V.202 of the 1/3 Fighter Squadron with victory marks on the tail (a star and a tablet with place and date) is known from a photograph; twelve CR.42 of that squadron in the Ukraine, the red-white-green wedge, yellow cowling and band of 1941 are documented. Hungarian machines were painted in three colours above. Guessed: run of the patches, place of the code, and the playing card: the squadron was named 'Kör ász' (Ace of Hearts), but the emblem is not proved for this machine. The reference picture shows Italian CR.42s: right for the shape.",
+   "sources": [
+    "Checked online: https://en.wikipedia.org/wiki/Fiat_CR.42 (measures, squadron name)",
+    "Picture seen, best view of nose, legs and struts (Hungarian machine, 1943, CC BY-SA 3.0, Fortepan / Vargha Zsuzsa): File:A Magyar Királyi Honvéd Légierő Fiat Cr-42 típusú vadászgépe. Fortepan 52968.jpg, Wikimedia Commons",
+    "Checked online: Hungarian colours and marks: https://emmasplanes.com/paints/hungarian-paints-markings-and-camouflages/",
+    "Search extract only: caption of V.202 and yellow marks of 1941: https://home.mit.bme.hu/~tade/pages/hungavia.htm",
+    "Search extract only: decal notes on 1/3 and 1/4 Squadron: https://modelingmadness.com/scott/decals/aero/48/1/am48188.htm"
+   ],
+   "machine": {
+    "type": "Fiat CR.42 Falco, Royal Hungarian Air Force, V.202, 1/3 Fighter Squadron, Ukraine, August 1941",
+    "size_m": [
+     8.26,
+     9.7,
+     3.59
+    ],
+    "shape": [
+     "Seen from afar: stubby biplane with round yellow nose, struts like a row of Ws, fat wheels in fixed spats; the upper wing much longer than the lower",
+     "Nose: Fiat A.74 radial engine of 840 hp in a smooth round cowling with two raised rings round it and a wide open front, big pointed spinner, three metal blades of 2.8 m; below it a short bent exhaust pipe on each side and a round oil cooler in front of the lower wing root",
+     "Two heavy machine guns on top of the engine cover, muzzles in two grooves",
+     "Upper wing 9.70 m, lower wing 6.50 m, round tips; stiff slanting steel tubes between them and from the nose up to the upper wing, no crossed wires",
+     "Open cockpit just behind the upper wing, small framed windscreen, long tapering headrest fairing down the back",
+     "Fuselage: light metal panels in front, behind the pilot fabric over fine lengthwise ribs",
+     "Fixed legs: smooth round fairings with a collar, broad bell-shaped wheel covers with a seam down the middle that leave only the lowest part of the wheel free, a thin brace from each leg to the belly; small tail wheel",
+     "Rounded fin and rudder, tailplane with struts below"
+    ],
+    "colours": [
+     "above: sand ochre #b59a62 with soft patches of leaf green #5a6a3d and red-brown #6f4a33",
+     "below: pale grey #a7abaa",
+     "yellow #dba52b: engine cowling, band 45 cm wide round the rear fuselage, undersides of the lower wing tips",
+     "marks red #b02f2a, white #e6e2d6, green #3b6b3f"
+    ],
+    "marks": [
+     "Wedge pointing forward, red outside, white in the middle, green triangle at the base: above and below the outer wings",
+     "Rudder and tailplane striped red, white and green",
+     "V.202 in black on the fuselage side behind the cockpit",
+     "On the fin a small white tablet with a red star, place and date of a victory",
+     "Below the cockpit a white playing card, 35 x 25 cm, with one red heart (guess)"
+    ],
+    "weapons": [
+     "Two 12.7 mm machine guns",
+     "Two light bombs under the lower wing"
+    ],
+    "condition": "Field in the steppe: black-earth dust, oil film on the belly, chipped yellow on the cowling, wheel spats caked with mud",
+    "crew": "Pilot with brown leather helmet #5a3d27, goggles and white scarf in the open cockpit",
+    "base": "Fiat CR.42"
+   }
+  },
+  "BM": {
+   "name": "Caproni Ca.135",
+   "year": 1942,
+   "line": "Hungary's Capronis hit the great bridge at Nikolayev in August 1941 and flew on, patched and leaking oil, towards the Don in 1942.",
+   "basis": "documented",
+   "known": "Hungary bought the Ca.135bis with two Piaggio P.XI engines of 1,000 hp; measures and the raid on the bridge are recorded: six machines under First Lieutenant Szakonyi started on 11 August 1941, five reached it. Length 14.4 m: three encyclopedia pages agree, the 17.7 m of some lists is not to be used. The white cross on a black square came in March 1942 and replaced the wedge. The 4/1 Bomber Squadron took 17 of them to the Don in 1942 and flew them until late that year. The first machines delivered were numbered B.501 to B.532, so B.530 is possible, not proved. Guessed: number, run of the camouflage patches and the state of this machine in summer 1942. The reference picture shows the first Italian version of 1937: wing and twin tail are right, the later engines and nose are rounder.",
+   "sources": [
+    "Checked online: https://en.wikipedia.org/wiki/Caproni_Ca.135 (Hungarian service, bridge raid) and https://it.wikipedia.org/wiki/Caproni_Ca.135 (length 14.40 m)",
+    "Checked online: Hungarian colours and marks: https://emmasplanes.com/paints/hungarian-paints-markings-and-camouflages/",
+    "Search extract only: https://airpages.ru/eng/ot/ca135.shtml and https://warhistory.org/article/hungarian-airforce-wwii",
+    "Search extract only: https://www.ww2incolor.com/gallery/hungarian-forces/48838/the-caproni-bomber-of-the-hungarian-air-force (numbers of the first machines)",
+    "Reference picture: Caproni 135, first Italian version of 1937, seen from behind"
+   ],
+   "machine": {
+    "type": "Caproni Ca.135bis, medium bomber, 4/1 Bomber Squadron, 2nd Air Brigade, Royal Hungarian Air Force, Don front, summer 1942",
+    "size_m": [
+     14.4,
+     18.8,
+     3.4
+    ],
+    "shape": [
+     "Seen from afar: slim twin-engined bomber with big round engines, long glazed nose, wing at half height, two egg-shaped fins",
+     "Nose: rounded dome of framed glass with a 12.7 mm gun, flat bomb-aimer's window below, stepped cockpit above it for two pilots side by side",
+     "Engines: two radial engines in smooth round cowlings with bronze-coloured front rings, three metal blades each, nacelles reaching behind the wing",
+     "Wing 18.8 m, thick at the root, evenly tapered to round tips, slightly raised towards the ends",
+     "Fuselage: smooth light metal in front, flat-sided with fabric behind; three small windows a side; low glazed gun turret on the back behind the wing, gun hatch in the belly",
+     "Tail: tailplane on top of the fuselage, the two fins and rudders set just inside its ends",
+     "Main wheels single, half sunk in the nacelles in flight, small tail wheel"
+    ],
+    "colours": [
+     "above: sand ochre #b39a66, dark green #4c5a3c and red-brown #6a4a35 in large patches",
+     "below: pale blue-grey #9fb0b8",
+     "yellow #dba52b: band round the rear fuselage, undersides of the wing tips",
+     "cowling rings #6d5a44",
+     "marks black #1f1f1d, white #e6e2d6, red #b02f2a, green #3b6b3f"
+    ],
+    "marks": [
+     "White straight-armed cross on a black square: both sides of the fuselage, above and below each wing",
+     "Red, white and green stripes across tailplane and rudders",
+     "B.530 in black on the rear fuselage (number guessed)"
+    ],
+    "weapons": [
+     "Three 12.7 mm machine guns: nose, back, belly",
+     "Up to 1,600 kg of bombs inside"
+    ],
+    "condition": "Worn out in the steppe: oil streaks behind both engines, fabric patches in fresher green, dust on glass and wheels, exhaust soot across the wing",
+    "crew": "Crew of five; the two pilots and the nose gunner are seen in brown leather helmets #5a3d27",
+    "base": ""
+   }
+  }
+ }
+}

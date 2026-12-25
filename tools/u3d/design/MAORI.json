@@ -1,0 +1,1813 @@
+{
+ "civ": "MAORI",
+ "style": {
+  "colours": [
+   "dressed flax fibre (muka) cream #d8c9a0",
+   "dried flax leaf, straw #b89a5c",
+   "mud-dyed black (paru) #211d1a",
+   "tanekaha-bark tan #8a5630",
+   "red ochre in shark oil (kokowai) #8c3322",
+   "greenstone (pounamu) #3f6b50",
+   "whalebone #ddd0ad",
+   "paua shell #3f7f86",
+   "albatross white #ece9df",
+   "totara timber #7b4a2e",
+   "red trade wool #a3262a",
+   "New Zealand khaki 1914-45 #75694a",
+   "desert drill #b89b6c",
+   "jungle green #4b5a3a"
+  ],
+  "emblems": [
+   "carved double spirals and notched ridges on prows, sternposts and gun beds",
+   "white albatross plumes; the three-plume raukura only for the Parihaka ploughman",
+   "crossed taiaha and tewhatewha under a crown: badge of the Maori contingent and Pioneer Battalion, 1915-19",
+   "white fern leaf on a black square: 2nd New Zealand Division, 1940-45",
+   "blue ensign with four red, white-edged stars; New Zealand white ensign only from 1968",
+   "red kiwi in the air force roundel only from 1970"
+  ],
+  "faces": "Maori: skin #7f5136 to #a87550, broad cheekbones, dark brown eyes, black wavy hair. Before 1840 men wear long oiled hair in a knob on the crown, beards plucked; grown men of standing have the full carved moko (blue-black grooves #25323a), young men only part of it, women lips and chin. Men of the 1860s have hair cropped to the nape, many have beards, moko mostly on those over 40. From 1914 soldiers have short back and sides, are clean-shaven and wear no facial moko. A few Pakeha (British and Irish descent, skin #d3a284) serve in the mixed units after 1914.",
+  "ground": {
+   "default": "grass",
+   "SC": "jungle",
+   "MM": "beach",
+   "BO": "mud",
+   "CA": "sea",
+   "FR": "sea",
+   "PR": "sea",
+   "M1": "stone",
+   "LI": "mud",
+   "CV": "dry",
+   "CU": "grass",
+   "FC": "mud",
+   "RA": "mud",
+   "IR": "river",
+   "M2": "mud",
+   "IN": "sand",
+   "AT": "stone",
+   "TK": "grass",
+   "AR": "mud",
+   "BB": "sea",
+   "SU": "sea",
+   "BI": "air",
+   "M3": "grass",
+   "MG": "mud",
+   "SO": "jungle",
+   "HE": "air",
+   "DD": "sea",
+   "CR": "sea",
+   "FI": "air",
+   "BM": "air"
+  },
+  "patterns": "Cloaks of twined flax with black rolled tags (hukahuka); taniko borders with triangles, steps and lozenges in black, red-brown and white; carving with double spirals and rows of notches; painted koru scrolls in red, black and white. Lettering before 1980 in plain capitals without macrons: MAORI, OTAGO, KAWANA KEREI.",
+  "avoid": "No shields and no bows (Maori had neither). No Hawaiian or tiki-bar items, no palm leaves, no grass skirts from other islands. The patterned piupiu with rattling black-and-cream strands is a garment of the later 19th century; earlier men wear a plain or shaggy flax kilt (rapaki). A taiaha strikes with its flat blade, the carved tongue end points down on guard. Never copy the moko of a real man (Hongi Hika, Kereopa, Te Kooti): carve an invented pattern. No preserved heads, no niu poles, none of the prophets' own flags (Riki, Rura, Te Wepu), no ancestor figure used as a toy ornament, no tongue-out grimace. No fern-leaf or kiwi roundels before their time.",
+  "evidence": "Checked online for this file (mostly as captions, summaries and search extracts): Pioneer's dimensions and turrets, Kawiti's carronade, the guns of Meremere, the schooner Kawana Kerei, Petane 1866, Opepe 1869, Te Ra, Te Toki-a-Tapiri, the battalion's 2-pounders, Otago 1973, Bob Semple tank data, Corsair and Hudson roundels, the captions of the proposed pictures. All other details come from general knowledge. The books under 'sources' are where to verify them; they were not opened for this file."
+ },
+ "units": {
+  "SC": {
+   "name": "Tūtei",
+   "year": 1810,
+   "line": "High in a rimu he counts the enemy's fires; one long note on his shell trumpet and every fort in the valley is awake.",
+   "basis": "extrapolated",
+   "known": "Rain capes, flax sandals, shell trumpets, whalebone clubs and climbing loops of flax are museum objects; scouts (tutei, torotoro) are known from texts only. The reference picture shows two men drilling with taiaha, not a scout. The combination, the fern camouflage and the dog are our reconstruction for a Tuhoe man in the Urewera bush before muskets came.",
+   "sources": [
+    "Te Papa and Auckland Museum: pake, paraerae, putatara, patu paraoa",
+    "Elsdon Best, The Maori as He Was",
+    "Elsdon Best, Tuhoe: The Children of the Mist"
+   ],
+   "figures": [
+    {
+     "role": "scout",
+     "people": "Ngai Tuhoe (Maori)",
+     "sex": "m",
+     "age": 24,
+     "build": "lean",
+     "skin": "#8a5a3a",
+     "face": "long straight nose, high cheekbones, narrowed eyes; moko only begun: blue-black spirals #25323a on both sides of the nose and two curved lines from nostril to chin",
+     "hair": "black #17130f, long, oiled, drawn up and bound on the crown into a tight knob with a strip of green flax",
+     "beard": "none, plucked",
+     "head": "No hat: headband of twisted flax #a98d52 with four fresh crown-fern fronds #5f7d3c, 25 cm long, stuck upright and sideways to break the outline",
+     "upper": [
+      "Pake (rain cape) from the neck to mid-thigh, hung over the left shoulder so that the right arm is free: woven base completely hidden by overlapping rows of loose flax strips 20-30 cm long, weathered straw #b3995f, every third strip dyed black #25201b, like a small thatched roof",
+      "Bare oiled chest underneath; plaited neck cord #a98d52 tied on the right shoulder"
+     ],
+     "lower": [
+      "Short kilt (rapaki) of dressed flax strips #bfa467 to a hand above the knee, with a few black cords",
+      "Belt (tatua) 7 cm wide, plaited chequer of black #231e1a and cream #d6c69c, tied in front with hanging ends",
+      "Curved tattoo bands in blue-black #25323a down both thighs, visible below the kilt"
+     ],
+     "feet": "Sandals (paraerae) of doubled plaited flax #a58a4e, cords over instep and ankle; scratched bare calves",
+     "gear": [
+      "Shell trumpet (putatara) at the left hip on a plaited cord: triton shell 22 cm, cream and brown #c9ab7c, carved wooden mouthpiece bound on with flax, tuft of brown kiwi feathers at the binding",
+      "Coil of plaited flax climbing rope #b89a5c, 1.5 cm thick, with a foot loop, slung diagonally over the back",
+      "Small flax satchel (kete) with dried eel and fern-root cakes at the right hip"
+     ],
+     "weapon": "Patu paraoa: flat, spatula-shaped club of whalebone #ddd0ad, 38 cm long and 10 cm broad, sharp rounded edge, grooved butt, loop of white dogskin round the wrist",
+     "other": [
+      "Light spear (tao) of dark manuka wood #5a3c28, 1.9 m, hardened point, carried in the left hand as a walking staff"
+     ],
+     "fights": "Quick forward jabs with the rounded front edge of the patu at temple and ribs, never swung like a hammer",
+     "moves": "knife",
+     "condition": "Three days in wet bush: cape dark with rain at the ends, mud to the ankles, fern bits in the hair"
+    }
+   ],
+   "with": "A kuri, the old Maori dog: 40 cm at the shoulder, long body on short strong legs, fox head with pricked ears, bushy tail, long white coat #e4dcc8 with black patches; it sits still and does not bark (kuri only howled)"
+  },
+  "MM": {
+   "name": "Ngā Puhi Musketeer",
+   "year": 1821,
+   "line": "Hongi Hika's men went south in 1821 with about a thousand muskets, spare balls held between the fingers, and changed the wars of the islands for ever.",
+   "basis": "documented",
+   "known": "Cloak, plumes, ear pendants and hair follow the portraits of Ngapuhi chiefs drawn in 1814-28 (one is in the sheet); the musket is the common army and trade type. Balls held between the fingers are told of in accounts of the Musket Wars; the passage was not checked again. The cartridge belt copies surviving hamanu, which are mostly a little younger than 1821. Moko pattern invented on purpose.",
+   "sources": [
+    "S. Percy Smith, Maori Wars of the Nineteenth Century (1910)",
+    "Augustus Earle, Bay of Islands paintings 1827-28",
+    "Te Papa and Auckland Museum: hamanu, korowai",
+    "Angela Ballara, Taua (2003)"
+   ],
+   "figures": [
+    {
+     "role": "musketeer",
+     "people": "Ngapuhi (Maori)",
+     "sex": "m",
+     "age": 36,
+     "build": "strong",
+     "skin": "#8f5f3f",
+     "face": "stern, heavy brow; full moko carved in blue-black grooves #25323a: spirals on nose and cheeks, rays over the brows, bands from nose to chin",
+     "hair": "black #17130f, thick, drawn up into a knob on the crown, shorter curls at the temples",
+     "beard": "none, plucked",
+     "head": "Three upright white albatross plumes #ece9df, 30 cm, in the hair knob; a mako-shark tooth with a dab of red sealing wax #a3262a in the left ear, a straight greenstone drop #3f6b50, 9 cm, in the right",
+     "upper": [
+      "Korowai cloak from shoulders to knee: cream twined flax fibre #d8c9a0, hung all over with rolled black tags #211d1a, 18 cm long, 6 cm apart; tied on the right shoulder and thrown back so that the right side and both forearms are free",
+      "Bare chest and arms rubbed with red ochre and oil #8c4a32"
+     ],
+     "lower": [
+      "Kilt (rapaki) of soft flax strips to the knee, straw #bfa467 with black thrums",
+      "Plaited flax belt 8 cm wide, lozenges of black #211d1a and cream #d6c69c"
+     ],
+     "feet": "Barefoot, wet sand #b7a27c on feet and ankles",
+     "gear": [
+      "Hamanu round the waist: brown leather belt #5a3b26 with a curved wooden block 26 cm long, bored with 18 holes in two rows, a paper cartridge #d9cfb4 in each, leather flap folded back",
+      "Second hamanu over the left shoulder, block lying on the breast",
+      "Small tin of flints and a brass pricker on a cord"
+     ],
+     "weapon": "India Pattern musket (Brown Bess): 139 cm long, 99 cm barrel of worn bright iron #8d8f90, dark walnut stock #5b3a22, brass butt plate and ramrod pipes #a8843c, flintlock; a strip of red cloth and a tuft of white dog hair tied at the front sling swivel",
+     "other": [
+      "Mere pounamu (greenstone club) #3f6b50, 34 cm, thrust through the belt at the back",
+      "Three lead balls held between the fingers of the left hand"
+     ],
+     "fights": "Kneels, fires, drops in cartridge and undersized ball, thumps the butt on the ground instead of ramming, fires again; clubs with the butt",
+     "moves": "musket",
+     "condition": "Fresh from the canoe: salt on the calves, powder-black right cheek and thumb, cloak hem wet"
+    }
+   ]
+  },
+  "BO": {
+   "name": "Ship's Carronade",
+   "year": 1846,
+   "line": "Kawiti's old ship's gun stood behind log walls and flax curtains at Ruapekapeka; British shot broke it in January 1846, and it can still be seen on the hill.",
+   "basis": "documented",
+   "known": "Kawiti's 12-pounder carronade survives, damaged by British fire in January 1846; reports also name a smaller gun and differ in the details. Log palisades padded with flax bundles are told of the northern forts of 1845-46. The slide, the rope tackle, the marks on the barrel and the gunners' dress are our reconstruction; a blue sailor's jacket was a common trade piece in the Bay of Islands.",
+   "sources": [
+    "DOC, Ruapekapeka Pa heritage assessment",
+    "NZHistory, Battle of Ruapekapeka",
+    "Reports of Despard and Marlow, 1846",
+    "James Cowan, The New Zealand Wars, vol. 1"
+   ],
+   "machine": {
+    "type": "British iron 12-pounder carronade of about 1800, mounted in the embrasure of a Maori earth fort",
+    "size_m": [
+     2.2,
+     1.3,
+     1.1
+    ],
+    "shape": [
+     "short fat iron barrel, 81 cm long, bore 11.5 cm, flared cup at the muzzle, one raised ring in the middle, breech ring instead of a knob",
+     "no trunnions: a lug under the barrel is bolted to the wooden bed with an iron pin",
+     "iron elevating screw through a socket behind the breech",
+     "upper bed of old ship's oak, 110 x 35 cm, iron-strapped, one plank split and bound with flax cord",
+     "new lower slide, 2 m long, adzed from puriri wood by canoe builders, tool marks visible; front end pinned to a post so that the gun can swing",
+     "breeching of plaited flax rope, 4 cm thick, from the breech ring to two stout posts",
+     "in front the embrasure: five upright puriri logs 25-30 cm thick and 2.6 m high, tops roughly pointed, a gap 60 cm wide for the muzzle",
+     "outer face of the logs hung with upright bundles of green flax leaves tied with cord, some torn and frayed by shot",
+     "earth bank and shallow trench behind, two flax baskets with stones, bolts and chain links, six iron balls in a row"
+    ],
+    "colours": [
+     "iron barrel #3a3735 with brown rust #7a4a2e",
+     "old oak #6b5238",
+     "fresh puriri slide #8d6b45",
+     "palisade logs #6d5a45",
+     "flax bundles green #6f7f45 drying to #a99d62",
+     "clay soil #8f5a3a"
+    ],
+    "marks": [
+     "cast weight figures 5-3-0 and a founder's letter on the breech, almost rusted away; a trader's gun, so no royal cypher"
+    ],
+    "weapons": [
+     "one 12-pounder carronade; few real balls, otherwise stones, bolts and chain"
+    ],
+    "condition": "Forty years old and weather-pitted; a bright grey chip at the muzzle lip where a shot has struck, splinters in the logs",
+    "crew": "two men, see figures",
+    "base": "12-pounder carronade"
+   },
+   "figures": [
+    {
+     "role": "gunner",
+     "people": "Ngati Hine (Maori)",
+     "sex": "m",
+     "age": 48,
+     "build": "strong",
+     "skin": "#85563a",
+     "face": "broad, lined, full moko in weathered blue-black #2b373d",
+     "hair": "grizzled black, loose to the shoulders",
+     "beard": "none",
+     "head": "Bare; straight greenstone pendant #3f6b50 in the left ear",
+     "upper": [
+      "British sailor's short jacket of dark blue wool #2c3a55, two rows of six brass buttons, worn open, sleeves pushed to the elbow",
+      "Bare chest, black with powder"
+     ],
+     "lower": [
+      "Shaggy flax kilt #b89a5c to the knee with black strips, plaited belt"
+     ],
+     "feet": "Barefoot, clay #8f5a3a to the shins",
+     "gear": [
+      "Cow horn with priming powder on a flax cord",
+      "Whalebone patu #ddd0ad in the belt"
+     ],
+     "weapon": "Linstock: forked manuka stick 90 cm long with a smouldering slow match #6e6250",
+     "fights": "Sights over the barrel, steps aside, puts the match to the touch-hole",
+     "moves": "gun_crew",
+     "condition": "Eleven days under bombardment: red eyes, dust and powder on skin and jacket"
+    },
+    {
+     "role": "loader",
+     "people": "Ngati Hine (Maori)",
+     "sex": "m",
+     "age": 20,
+     "build": "average",
+     "skin": "#94613f",
+     "face": "young, open, no moko yet except a small spiral on each nostril #25323a",
+     "hair": "black, tied in a knot at the back of the crown",
+     "beard": "none",
+     "head": "Bare, one brown hawk feather #6a4a30 in the knot",
+     "upper": [
+      "Bare-chested, a strip of white calico #d8d2c2 tied round the left upper arm over a cut"
+     ],
+     "lower": [
+      "Cream English wool blanket #d9cfb8 with two indigo stripes #2f3f60 wrapped round the hips to the knee, held by a flax cord"
+     ],
+     "feet": "Barefoot, clay #8f5a3a on feet and shins",
+     "gear": [
+      "Flax basket #b89a5c with paper-wrapped charges"
+     ],
+     "weapon": "Rammer: manuka pole 1.6 m with a head of sheepskin #cfc6b2 at one end and a wooden block at the other",
+     "fights": "Swabs, rams, throws his weight on the flax rope to run the gun out",
+     "moves": "gun_crew",
+     "condition": "Sweaty, dusty, blanket torn at the hem"
+    }
+   ]
+  },
+  "CA": {
+   "name": "Waka Hourua",
+   "year": 1642,
+   "line": "Their ancestors crossed 3,000 kilometres of open ocean; in December 1642 double canoes of this kind met Abel Tasman with a blast of trumpets.",
+   "basis": "extrapolated",
+   "known": "Three hard facts: the 6 m hull piece from Anaweka (about 1400) with its inner ribs and carved turtle, the only old Maori sail Te Ra (British Museum, about 4.5 x 2 m, flax with feathers), and Tasman's journal with Gilsemans' drawing of double canoes. Size of the whole vessel, two masts and the shelter are guessed from them. The reference picture is the Hawaiian Hokulea: its red crab-claw sails and flags must not be copied.",
+   "sources": [
+    "Johns, Irwin and Sung, An early sophisticated East Polynesian voyaging canoe, PNAS 2014",
+    "British Museum, Te Ra (Oc,NZ.147)",
+    "Abel Tasman's journal and Isaac Gilsemans' drawing, December 1642"
+   ],
+   "machine": {
+    "type": "Ocean-going double canoe under two flax sails",
+    "size_m": [
+     20.0,
+     4.4,
+     8.5
+    ],
+    "shape": [
+     "two slim hulls side by side, 80 cm apart, each hollowed from three totara trunks joined end to end with lashed hook scarfs, 90 cm wide and 1.1 m deep",
+     "bows low solid wedges rising to 1.7 m, edges cut with rows of notches and chevrons in the old plain style, no spirals",
+     "washstrakes 25 cm high sewn on through drilled holes, a flax lashing every 20 cm, seams covered by thin black battens",
+     "eight round crossbeams of manuka lashed over both hulls, on them a plank platform 8 x 3 m with a low rail",
+     "foremast 7 m, slightly raked; the sail is a tall narrow triangle standing on its point between mast and sprit, 6 m high and 2.5 m wide at the top",
+     "sail plaited in vertical panels of flax, joined by open zigzag bands; feather fringe along the free edges",
+     "small round-roofed shelter of reed thatch amidships, 2.4 x 1.6 x 1.3 m; beside it a clay-lined fire box, gourds, bundles of fern root, a coil of rope and a stone anchor",
+     "second mast behind the shelter with the same sail, 7 m high",
+     "steering paddle 4.5 m long on the starboard quarter, held by one man, a second lashed ready",
+     "sterns rising to 2.4 m, blunt; on the outer port side near the stern a sea turtle 45 cm long carved in low relief"
+    ],
+    "colours": [
+     "oiled totara hulls #7b4a2e",
+     "washstrakes red ochre #8c3322",
+     "battens black #201c19",
+     "sails golden straw #c9a95f with darker joints #8f7440",
+     "ropes #a98d55",
+     "feather fringe white #ece9df, brown #6a4a30 and pigeon green #3c5c58"
+    ],
+    "marks": [
+     "no flag; from the top corner of each sail a tail pennant 2.5 m long of plaited flax edged with feathers"
+    ],
+    "weapons": [
+     "none fixed: long spears and wooden clubs lie ready on the platform, baskets of throwing stones"
+    ],
+    "condition": "Weeks at sea: salt-white streaks, sails patched in two places, green weed at the waterline",
+    "crew": "sixteen men and women: eight paddling, two at the sheets, one at the steering paddle, a trumpeter with a 1.8 m wooden pukaea at the bow; men with oiled hair tied up on the crown and one large white feather, flax capes or bare chests",
+    "base": ""
+   }
+  },
+  "FR": {
+   "name": "Trading Schooner",
+   "year": 1857,
+   "line": "In the 1850s Māori tribes fed Auckland from their own schooners: wheat, maize, pigs and peaches, paid for in cash and sailed by their own captains.",
+   "basis": "texts",
+   "known": "The Kawana Kerei (Governor Grey) of Pokau, a chief of Ngati Paoa, was built in Auckland for 400 pounds paid in cash; no picture of her is known, so hull and rig follow Auckland-built coasters of about 30 tons. The carved stemhead, the tribe's house flag and the two small guns are our additions. The reference picture is an American schooner of 1871: use only its general rig.",
+   "sources": [
+    "James Cowan, The Last Cruise of the Governor Grey, Auckland Star, 23 December 1939",
+    "Te Ara, Shipping: a maritime empire",
+    "Hazel Petrie, Chiefs of Industry (2006)"
+   ],
+   "machine": {
+    "type": "Two-masted topsail schooner of about 30 tons, Auckland-built",
+    "size_m": [
+     19.0,
+     4.4,
+     17.0
+    ],
+    "shape": [
+     "bowsprit with jib boom, 4.5 m, two headsails",
+     "stem with a small carved head in Maori style, 45 cm, red with paua-shell eyes, looking forward under the bowsprit",
+     "wooden hull 14.5 m on deck, bluff bow, low solid bulwarks, clear sheer, straight keel, square stern with two small windows",
+     "foremast with gaff foresail and one square topsail on a crossed yard",
+     "deck between the masts: cargo hatch with flax baskets of potatoes and maize cobs, bales of dressed flax, two pigs in a pen of manuka stakes",
+     "one short iron 4-pounder on a wooden truck carriage on each side amidships, muzzle through a port",
+     "mainmast, slightly taller and raked, gaff mainsail with a long boom over the stern, gaff topsail",
+     "low cabin top with skylight, tiller steering, a barrel of fresh water",
+     "a 4 m dugout canoe towed astern as the ship's boat"
+    ],
+    "colours": [
+     "hull black #26241f",
+     "band along the gun ports white #ddd8c8 with black ports",
+     "copper-red bottom #7d4030",
+     "inside of bulwarks buff #b99a63",
+     "deck kauri #b08a56",
+     "sails cream canvas #d9cfb0",
+     "carved head red ochre #8c3322"
+    ],
+    "marks": [
+     "British red ensign at the main gaff (registered at Auckland)",
+     "house flag at the main masthead: white with a red border and red capitals NGATI PAOA",
+     "on the stern in white capitals KAWANA KEREI and below AUCKLAND"
+    ],
+    "weapons": [
+     "two iron 4-pounder guns, one on each side",
+     "rack with ten muskets at the mainmast"
+    ],
+    "condition": "Hard-worked coaster: patched foresail, scuffed black paint, rust streaks at the chain plates",
+    "crew": "seven Maori sailors in checked shirts, blankets and flax kilts; the chief stands aft in a black top hat and a cream cloak with black tags; a woman with a clay pipe sits on the hatch",
+    "base": ""
+   }
+  },
+  "PR": {
+   "name": "Waka Taua",
+   "year": 1836,
+   "line": "Twenty-five metres of carved tōtara, a hundred paddles in one beat, feathers flying at prow and stern: the war canoe was the pride of a tribe afloat.",
+   "basis": "documented",
+   "known": "Built after Te Toki-a-Tapiri (about 1836, 25 m, up to 100 people, Auckland Museum) and Augustus Earle's war canoes of 1827-28 in the reference picture. Carving should be in that style, not a copy of this treasured canoe. Feather wands, seam tufts and long streamers follow 1769-1840 drawings. Number of visible paddlers reduced for the model.",
+   "sources": [
+    "Auckland Museum, Te Toki-a-Tapiri",
+    "Te Ara, Waka: canoes",
+    "Augustus Earle, The War Speech, 1838",
+    "Elsdon Best, The Maori Canoe (1925)"
+   ],
+   "machine": {
+    "type": "Maori war canoe with single hull (waka taua)",
+    "size_m": [
+     25.0,
+     2.0,
+     3.6
+    ],
+    "shape": [
+     "two thin rods curving forward 3.5 m from the prow, set with rings of white feather tufts",
+     "carved prow piece, 1.9 m long and 1.2 m high: a forward-leaning figure with swept-back arms, behind it a thin upright board with two large openwork spirals, at its end a cross board with a figure looking aft",
+     "hull adzed from a giant totara, three lengths joined by mortised and lashed joints, round bottom, 1.1 m deep; painted swirl pattern (puhoro) in black and white 3 m long at the bow",
+     "one carved top strake 40 cm high along each side for the whole length, repeating small figures between notched ridges",
+     "seam between hull and strake covered by a black batten; at every lashing, 35 cm apart, a tuft of white feathers",
+     "thwarts of manuka lashed across, slatted floor, two carved wooden bailers, stone anchor with flax rope at each end",
+     "two chanters stand amidships on the thwarts, paddles raised, beating time",
+     "sternpost 3.6 m above the water, 45 cm wide, openwork of spirals held by two long curved ribs, tilted slightly aft",
+     "from the sternpost two long streamers of dark and white feathers trailing to the water"
+    ],
+    "colours": [
+     "hull dark red-brown #6e3324",
+     "carved strakes, prow and sternpost red ochre #8c3322",
+     "battens and swirls black #1f1b18",
+     "feathers white #ece9df and pigeon blue-green #3c5c58",
+     "paua eyes #3f7f86",
+     "paddles bare wood #a57c4c with red blades #8c3322",
+     "flax floor and ropes #b89a5c"
+    ],
+    "marks": [
+     "no flag: the feathered prow and sternpost are the sign of the canoe"
+    ],
+    "weapons": [
+     "none fixed; muskets, taiaha and long-handled hatchets lie under the thwarts, the crew lands as a fighting force"
+    ],
+    "condition": "Freshly oiled and ochred for war, wet and dark along the waterline",
+    "crew": "44 paddlers in two rows (a hundred in reality), kneeling, bare brown backs and straw flax kilts, hair tied up with white feathers, blades 1.6 m long and leaf-shaped, all in the same beat; two steersmen with 3 m paddles; no women on board a war canoe",
+    "base": ""
+   }
+  },
+  "M1": {
+   "name": "Pā Defender",
+   "year": 1769,
+   "line": "When a war party came, everyone held the palisade: women thrust long spears through the gaps and hurled stones from the fighting stage.",
+   "basis": "texts",
+   "known": "Joseph Banks and James Cook described the forts of Mercury Bay in November 1769: fighting stages, very long spears, heaps of stones; also the short-cut hair of the women, red ochre and tufts of white down in the ears. Women fighting on the palisade is told in many tribal histories. This one woman is composed from these texts and from Sydney Parkinson's drawings; the reference picture is a men's war dance of 1845.",
+   "sources": [
+    "Joseph Banks, Endeavour journal, November 1769 and account of New Zealand",
+    "Sydney Parkinson, A Journal of a Voyage to the South Seas (1773)",
+    "Te Papa: huata, tu wharariki, early cloaks"
+   ],
+   "figures": [
+    {
+     "role": "defender on the palisade",
+     "people": "Ngati Hei (Maori)",
+     "sex": "f",
+     "age": 29,
+     "build": "woman",
+     "skin": "#96633f",
+     "face": "square jaw, resolute, mouth closed; lips tattooed blue-black #2a3940 and three curved lines on the chin; red ochre #9b3f2a rubbed over forehead and cheeks",
+     "hair": "black #17130f, cut level at the jaw, ochre in the parting",
+     "beard": "none",
+     "head": "Bare; a fist-sized tuft of white albatross down #ece9df in each ear lobe, visible from afar; narrow plaited headband #d6c69c",
+     "upper": [
+      "Shoulder cape of twined flax reddened with ochre and shark oil #9a4a30, tied on the left shoulder, covering breast and left arm to the hip, right arm and shoulder bare; hem with a 6 cm taniko border in black #211d1a, white #e2d9c0 and tan triangles"
+     ],
+     "lower": [
+      "Flax kilt to the knee, thick loose strips, straw #bfa467 stained red at the waist",
+      "Woman's belt of ten thin plaited cords in black, straw and red-brown #7d3a28, ends hanging at the left with a tuft of scented grass"
+     ],
+     "feet": "Barefoot, dusty; plaited anklet cord",
+     "gear": [
+      "Flax basket #b89a5c at the left hip with fist-sized river stones #7b7a74",
+      "Small greenstone chisel pendant #3f6b50 on a neck cord"
+     ],
+     "weapon": "Huata: thrusting spear of tawa wood #8a6a45, 3.6 m long and 3 cm thick (real ones up to 6 m), slender hardened point, round knob at the butt",
+     "other": [
+      "Short wooden club, 40 cm, dark #4a3022, in the belt at the back"
+     ],
+     "fights": "Low two-handed thrusts at full length, as if through a gap in the stakes; throws stones overhand",
+     "moves": "pike",
+     "condition": "Sweat streaks in the ochre, scraped knuckles, kilt frayed"
+    }
+   ]
+  },
+  "LI": {
+   "name": "Kīngitanga Rifleman",
+   "year": 1864,
+   "line": "At Ōrākau in 1864 three hundred men, women and children held out for three days, fired peach stones when the lead ran out, and refused to surrender.",
+   "basis": "documented",
+   "known": "The three-day defence is history; shirt or waistcoat over a shawl worn as a kilt, double guns and cartridge belts follow Cowan's history and other accounts from general knowledge. The reference picture shows survivors fifty years later in old cloaks and suits. Colours of cloth, the red head scarf and the exact gun are our choice from trade goods of the 1860s.",
+   "sources": [
+    "James Cowan, The New Zealand Wars, vol. 1 (Orakau, survivors' accounts)",
+    "Te Papa and Auckland Museum: hamanu, kotiate, tupara",
+    "Vincent O'Malley, The Great War for New Zealand (2016)"
+   ],
+   "figures": [
+    {
+     "role": "rifleman of the King movement",
+     "people": "Ngati Maniapoto (Maori)",
+     "sex": "m",
+     "age": 34,
+     "build": "wiry",
+     "skin": "#8c5b3b",
+     "face": "lean, dark rings under the eyes, no moko",
+     "hair": "black, wavy, cropped to the nape",
+     "beard": "short black full beard",
+     "head": "Red silk neckerchief #a3262a rolled and knotted round the brow, one blue-green pigeon wing feather #3c5c58 stuck in at the left",
+     "upper": [
+      "Cotton shirt, white #d8d2c2 with thin blue stripes #3b5a86, narrow band collar open, sleeves rolled to the elbow",
+      "Black wool waistcoat #26231f to the waist, six horn buttons, worn open"
+     ],
+     "lower": [
+      "Woollen shawl in a large check of red #8e2b2b, dark green #2f4536 and black, folded double and wrapped as a kilt from waist to knee, short fringe at the hem",
+      "Brown leather belt #5a3b26, 5 cm wide, with an iron buckle over it"
+     ],
+     "feet": "Barefoot, clay #a07a4c between the toes",
+     "gear": [
+      "Two hamanu crossed on the chest: brown leather belts #5a3b26, each with a curved wooden block bored for 18 paper cartridges #d9cfb4, half of the holes empty",
+      "Cow-horn powder flask at the right hip",
+      "Small flax bag #b89a5c with percussion caps, bullets and peach stones"
+     ],
+     "weapon": "Tupara: English double-barrelled percussion shotgun, 12 bore, 118 cm long, two brown twist barrels side by side 76 cm, two hammers, dark walnut stock #4f3421 chequered at the wrist, iron butt plate",
+     "other": [
+      "Kotiate: whalebone hand club #ddd0ad, 33 cm, shaped like a violin body with a notch on each side, hanging from the belt on a dogskin loop"
+     ],
+     "fights": "Fires both barrels over the parapet, drops down to reload, uses the butt in the ditch",
+     "moves": "line",
+     "condition": "Third day of the siege: thirsty, powder on lips and hands, shirt torn at the shoulder, dust from the earth wall"
+    }
+   ]
+  },
+  "CV": {
+   "name": "Te Kooti's Rider",
+   "year": 1869,
+   "line": "Te Kooti's horsemen lived off their enemy: at Ōpepe in June 1869 they took the cavalry's horses, carbines and sabres and vanished over the plains.",
+   "basis": "texts",
+   "known": "Checked: the surprise at Opepe on 7 June 1869, nine troopers killed, arms and horses taken, carbines among them. The make of carbine and sabre is assumed from the colonial cavalry's arms. No picture of a mounted follower is known to us; the reference is an engraved portrait of Te Kooti on foot and must not become this man's face. Shirt, hat and trousers are a guess from general accounts; the bare toe in the stirrup is a habit travellers told of Maori riders, not checked again.",
+   "sources": [
+    "James Cowan, The New Zealand Wars, vol. 2",
+    "NZHistory, Attack at Opepe",
+    "Judith Binney, Redemption Songs (1995)",
+    "Te Papa: Calisher and Terry carbine"
+   ],
+   "figures": [
+    {
+     "role": "rider",
+     "people": "Rongowhakaata (Maori), returned Chatham Islands exile",
+     "sex": "m",
+     "age": 31,
+     "build": "wiry",
+     "skin": "#885839",
+     "face": "hollow cheeks, straight fierce look, old scar through the left eyebrow, no moko",
+     "hair": "black, to the collar, wind-blown",
+     "beard": "short black beard and moustache",
+     "head": "Black felt wideawake hat #1f1d1c, low round crown, 8 cm brim turned up on the left, band of white calico #d8d2c2 with one brown hawk feather",
+     "upper": [
+      "Scarlet flannel shirt #a3262a, band collar, four white bone buttons, loose sleeves buttoned at the wrist",
+      "Two brown leather hamanu #5a3b26 crossed on the chest, wooden blocks full of paper cartridges #d9cfb4"
+     ],
+     "lower": [
+      "Cream moleskin trousers #cfc3a2, mud-stained, rolled to mid-calf",
+      "Black captured sword belt #222021 with brass snake clasp #a8843c"
+     ],
+     "feet": "Barefoot; only the big toe grips the small stirrup iron",
+     "gear": [
+      "Grey cavalry cloak #7a7d7c rolled and tied in front of the saddle",
+      "Flax bag #b89a5c with potatoes and dried meat behind the saddle"
+     ],
+     "weapon": "Calisher and Terry breech-loading percussion carbine, .54 inch, about 95 cm long, blued barrel #3a3c40, walnut stock #5b3a22, bolt lever folded along the wrist, held upright on the right thigh",
+     "other": [
+      "Captured light cavalry sabre, three-bar iron hilt, bright steel scabbard #8d8f90, hung from the saddle on the left"
+     ],
+     "fights": "Gallops up, fires from the saddle, wheels away, reloads at the breech; sabre for the pursuit",
+     "moves": "rider",
+     "condition": "Winter on the Taupo plain: horse and man splashed with grey pumice mud, shirt faded on the shoulders",
+     "mount": {
+      "animal": "horse",
+      "colour": "bay #6b4128 with black legs, mane and tail, white star, shaggy winter coat, 14.2 hands, ribs just visible, government brand on the near shoulder",
+      "tack": [
+       "Brown military saddle over a grey blanket #8a8780 with a red stripe",
+       "Captured bridle with bit, one rein replaced by plaited flax rope #b89a5c",
+       "Small round stirrup irons on short leathers"
+      ],
+      "armour": "none",
+      "tail": "long, black, muddy at the end"
+     }
+    }
+   ]
+  },
+  "CU": {
+   "name": "Pai Mārire Horse",
+   "year": 1866,
+   "line": "Twenty-five horsemen under Te Rangihiroa rode by night on Napier in October 1866, a tall flag before them and a new faith in their hearts.",
+   "basis": "extrapolated",
+   "known": "Te Rangihiroa's mounted party of about 25 Ngati Hineuru, stopped at Petane on 12 October 1866, is recorded; what they wore is not. Feathers in the hair, European shirts, feather capes, long-handled hatchets and many flags are known from other Pai Marire fights and museum objects. The pennon is our own plain design: the real flags of the faith were sacred and are not copied. The reference picture (Kereopa) shows only a face.",
+   "sources": [
+    "James Cowan, The New Zealand Wars, vol. 2, Omarunui and Petane",
+    "NZHistory, Petane NZ Wars memorial",
+    "Te Papa: kakauroa, kahu huruhuru",
+    "Paul Clark, Hauhau (1975)"
+   ],
+   "figures": [
+    {
+     "role": "rider",
+     "people": "Ngati Hineuru (Maori)",
+     "sex": "m",
+     "age": 39,
+     "build": "strong",
+     "skin": "#83533a",
+     "face": "broad, heavy jaw, calm; older style moko only on brow and nose, blue-black #2b373d",
+     "hair": "black, wavy, loose to the jaw, parted in the middle",
+     "beard": "full, short, some grey",
+     "head": "Band of plaited flax #b89a5c with an upright fan of nine feathers: brown hawk #6a4a30, white #ece9df and orange-red kaka #a4482a, 20 cm high",
+     "upper": [
+      "White cotton shirt #ded8c8 with full sleeves, open at the neck",
+      "Short feather cape from the shoulders to the elbows, broad vertical bands of blue-green #3c5c58 and white pigeon feathers, lower edge orange-red kaka #a4482a, tied at the throat with flax cords",
+      "Red wool sash #a3262a, 20 cm wide, wound twice round the waist, ends hanging at the left hip"
+     ],
+     "lower": [
+      "Tan moleskin trousers #a68a5e tucked into the boots"
+     ],
+     "feet": "Settler's black half-boots #2a2522, cracked, one iron spur on the right heel",
+     "gear": [
+      "Hamanu belt over the sash, brown leather, wooden cartridge block in front"
+     ],
+     "weapon": "Kakauroa: long-handled hatchet, trade-iron blade with a 15 cm edge and a small notch at the heel, haft of dark manuka #4a3022, 1.25 m, butt end carved with notched ridges; held in the right hand, blade up",
+     "other": [
+      "Pole of peeled manuka #9a7a50, 3.4 m, standing in a leather cup at the left stirrup, with a swallow-tailed pennon 1.5 x 0.6 m: red #a3262a with a broad white border, no letters and no sign"
+     ],
+     "fights": "Rides in at the trot, chops downward and backhand with the long hatchet, pole held upright by the bridle arm",
+     "moves": "rider",
+     "condition": "Dressed for the great day: clean shirt, oiled hair, only the horse's legs muddy from the ford",
+     "mount": {
+      "animal": "horse",
+      "colour": "dapple grey #a7a6a2 with dark grey legs and dark mane, 15 hands, well fed",
+      "tack": [
+       "English saddle covered by a natural sheepskin #d6ccb4",
+       "Brown bridle with a red wool tassel on the browband",
+       "Breast strap of plaited flax with five tufts of white dog hair",
+       "Reins of plaited flax #b89a5c"
+      ],
+      "armour": "none",
+      "tail": "long, whitish, bound with red cloth for a hand's breadth at the root"
+     }
+    }
+   ]
+  },
+  "FC": {
+   "name": "Rangiriri Gun",
+   "year": 1863,
+   "line": "The King's men hauled old ship's guns over the hills from the west coast and fired shop weights at the armoured gunboats of the Waikato.",
+   "basis": "extrapolated",
+   "known": "Three old ship's guns, one a 24-pounder, stood at Meremere in October 1863; a 7-pound steelyard weight from it pierced the gunboat Pioneer. For Rangiriri three weeks later only the great earthwork is certain, a gun there is our assumption. Calibre and the home-made two-wheeled carriage are guesses, chosen to look different from the carronade of Ruapekapeka. The reference picture is an American carronade: do not copy it.",
+   "sources": [
+    "James Cowan, The New Zealand Wars, vol. 1, Meremere and Rangiriri",
+    "James Cowan, NZ Railways Magazine, June 1928",
+    "DOC Science and Technical Publication 261, Waikato (Nigel Prickett)"
+   ],
+   "machine": {
+    "type": "Old iron 6-pounder ship's gun on a home-made field carriage",
+    "size_m": [
+     3.2,
+     1.6,
+     1.35
+    ],
+    "shape": [
+     "long slim iron barrel 1.83 m, bore 9.3 cm, five raised rings, round knob at the breech, trunnions at the side",
+     "two cheeks of adzed totara 9 cm thick, edges cut with a row of small notches by the canoe carver",
+     "two cart wheels from a bullock dray, 1.2 m high, twelve spokes, iron tyres, one new spoke of pale manuka",
+     "iron axle of the dray, lashed to the cheeks with flax rope soaked and shrunk tight",
+     "trail of one manuka log 1.7 m long, flattened under, with a rope loop at the end",
+     "wooden wedge under the breech for elevation",
+     "low parapet of yellow-brown earth in front, faced with bundles of fern and manuka sticks, a trench with a step on both sides",
+     "on a mat beside the wheel: iron steelyard weights with rings, short chain, scrap iron, a keg of powder under a flax mat"
+    ],
+    "colours": [
+     "iron #35332f with rust #7a4a2e",
+     "totara cheeks #8a5a38",
+     "dray wheels faded blue #5b6f7d, wood showing through",
+     "iron tyres #4a4643",
+     "flax rope #b89a5c",
+     "earth #a07a4c",
+     "fern bundles #7a6a3f"
+    ],
+    "marks": [
+     "broad arrow and old weight numbers 17-0-0 cut into the breech"
+    ],
+    "weapons": [
+     "one 6-pounder smoothbore; shop weights, chain and scrap as shot"
+    ],
+    "condition": "Dragged across swamp and hills: mud on the wheels, fresh rope, touch-hole burnt wide",
+    "crew": "two men, see figures",
+    "base": "6-pounder iron ship's gun"
+   },
+   "figures": [
+    {
+     "role": "gunner",
+     "people": "Waikato (Maori)",
+     "sex": "m",
+     "age": 42,
+     "build": "average",
+     "skin": "#8a5a3c",
+     "face": "alert, one eye half closed from aiming, moko on nose and cheeks #2b373d",
+     "hair": "black, cropped to the nape",
+     "beard": "black chin beard",
+     "head": "Red knitted seaman's cap #9a2a26, rolled edge",
+     "upper": [
+      "Coarse white cotton shirt #d5ccb6, open to the breastbone, sleeves rolled",
+      "Black neckerchief #26231f"
+     ],
+     "lower": [
+      "Brown and cream checked shawl #7b5a3c / #cdbf9c as a kilt to the knee, leather belt"
+     ],
+     "feet": "Barefoot, yellow clay #a07a4c",
+     "gear": [
+      "Powder horn on a flax cord",
+      "Iron priming wire on the belt"
+     ],
+     "weapon": "Linstock: manuka stick 1 m long with a glowing slow match wound round the forked end",
+     "fights": "Bends over the breech, lines up the barrel by eye, touches off from the side",
+     "moves": "gun_crew",
+     "condition": "Days in the trenches: clay on knees and elbows, black right hand"
+    },
+    {
+     "role": "loader",
+     "people": "Waikato (Maori)",
+     "sex": "m",
+     "age": 23,
+     "build": "strong",
+     "skin": "#96633f",
+     "face": "young, broad, concentrated, no moko",
+     "hair": "black, thick, wavy",
+     "beard": "thin moustache",
+     "head": "Bare",
+     "upper": [
+      "Indigo blue cotton smock shirt #34496b, sleeves cut off at the elbow"
+     ],
+     "lower": [
+      "Flax kilt with loose black cords #211d1a over straw #b89a5c, to the knee"
+     ],
+     "feet": "Barefoot, clay #a07a4c",
+     "gear": [
+      "Flax basket on the back with bags of powder sewn from calico #d8d2c2"
+     ],
+     "weapon": "Iron steelyard weight of 7 pounds #4a4643 in the right hand, wooden rammer 1.9 m in the left",
+     "fights": "Loads bag, wad of fern and weight, rams, puts his shoulder to the wheel",
+     "moves": "gun_crew",
+     "condition": "Sweat-dark shirt, scratched forearms"
+    }
+   ]
+  },
+  "RA": {
+   "name": "Toa of Gate Pā",
+   "year": 1864,
+   "line": "At Gate Pā in April 1864 some 230 defenders sat out the heaviest bombardment of the wars under the earth, then threw back the stormers within minutes.",
+   "basis": "documented",
+   "known": "The fight of 29 April 1864 and the covered trenches are thoroughly recorded; Horatio Robley of the 68th drew Ngai Te Rangi men and their tattoos in 1864. Hatchets, double guns and cartridge belts are known museum objects of the period. The bare chest follows the project's idea and general accounts of men stripping for battle; the clay is our touch. The reference picture shows a bush fight of 1868 with Titokowaru's men. Moko pattern invented.",
+   "sources": [
+    "Horatio Robley, sketches Tauranga 1864; Moko (1896)",
+    "James Cowan, The New Zealand Wars, vol. 1, Gate Pa",
+    "James Belich, The New Zealand Wars (1986)",
+    "Te Papa: patiti, hamanu"
+   ],
+   "figures": [
+    {
+     "role": "trench fighter",
+     "people": "Ngai Te Rangi (Maori)",
+     "sex": "m",
+     "age": 33,
+     "build": "strong",
+     "skin": "#875638",
+     "face": "wide, intense, lips pressed together; full moko in blue-black grooves #25323a over brow, nose, cheeks and chin",
+     "hair": "black, cut to the nape, combed back wet",
+     "beard": "none",
+     "head": "Bare, one white albatross feather #ece9df, 15 cm, upright behind the right ear",
+     "upper": [
+      "Bare chest, back and arms, smeared with yellow-grey trench clay #b19a6b from hands to elbows"
+     ],
+     "lower": [
+      "Flax kilt dyed tan-brown with bark #7d4a2c, covered with thin rolled black cords #1f1b18, waist to a hand above the knee",
+      "Large tattooed spiral on the buttock showing at the hip and curved bands down the thighs #25323a"
+     ],
+     "feet": "Barefoot, clay to the calves",
+     "gear": [
+      "One hamanu round the waist, dark leather #4a3022, wooden block with 18 cartridges #d9cfb4 in front",
+      "Tin cap box and a cow-horn flask on a cord over the shoulder"
+     ],
+     "weapon": "Tupara: double-barrelled percussion shotgun shortened to 100 cm, barrels 60 cm #4b3a30, two hammers, walnut stock mended with a strip of tin and a row of brass tacks #a8843c",
+     "other": [
+      "Patiti: hatchet with trade-iron blade, 10 cm edge #7f8283, on a whalebone handle #ddd0ad 38 cm long with notched edges, pushed through the belt at the back, ready for the right hand"
+     ],
+     "fights": "Fires both barrels from below at knee height, drops the gun, jumps up with the hatchet",
+     "moves": "hunter",
+     "condition": "Out of the covered trench after a whole day of shelling: clay, rain and powder all over the body, red eyes"
+    }
+   ]
+  },
+  "IR": {
+   "name": "Pioneer of Waikato",
+   "year": 1863,
+   "line": "Two iron turrets, a stern wheel and less than a metre of draught: in October 1863 the Pioneer carried the war past the rifle pits of Meremere.",
+   "basis": "documented",
+   "known": "Built at Sydney in 1863 for the colonial government; dimensions, turrets, wheel and the change from three to two masts at Onehunga are recorded, one turret still stands at Mercer and one was brought to Ngaruawahia. She fought against Waikato, never for them, so she carries no Maori ornament. Paint colours and the ensign (crew from HMS Curacoa) are assumed. The sketch in the sheet shows the earlier three-masted sea rig: build the river rig of October 1863.",
+   "sources": [
+    "Heritage New Zealand List No. 7647, Pioneer gun turret",
+    "James Cowan, The New Zealand Wars, vol. 1, The River War Fleet",
+    "NZHistory, Gunboat Pioneer at anchor off Meremere"
+   ],
+   "machine": {
+    "type": "Shallow-draught iron stern-wheel gunboat with two revolving turrets",
+    "size_m": [
+     43.0,
+     7.0,
+     0.9
+    ],
+    "shape": [
+     "long, low, flat-bottomed iron hull with straight stem, almost vertical sides only 1.5 m above the water, riveted plates, flush deck without bulwarks, chain rail on thin stanchions",
+     "small windlass and anchor davit at the bow",
+     "forward turret: iron cylinder 3.6 m across and 2.4 m high, 9 mm plates riveted to iron bands, almost flat roof, four square hinged gun ports, fifteen narrow vertical rifle slits all round",
+     "light pole mast with one gaff and signal halyards, no sails set",
+     "open steering platform between the turrets, wheel and compass behind a breast-high iron screen",
+     "one tall thin black funnel, 6 m, with stays, a steam pipe beside it; skylight and engine hatch",
+     "second turret, the same, abaft the funnel",
+     "second light pole mast, awning rolled along a ridge rope, two ship's boats alongside or towed",
+     "stern wheel 4 m across and over 2 m wide with twelve wooden paddle boards in an iron frame between two arms behind the hull; two rudders in front of it"
+    ],
+    "colours": [
+     "hull black #26262a",
+     "turrets and steering screen lead grey #7d8182",
+     "deck scrubbed pine #a89472",
+     "funnel black #1f1f20",
+     "paddle boards red lead #8c3a28 with wet moss at the tips",
+     "boats white #d6d3c8"
+    ],
+    "marks": [
+     "British white ensign on a short staff above the wheel frame",
+     "PIONEER in small white letters on both bows"
+    ],
+    "weapons": [
+     "one 12-pounder Armstrong breech-loading gun in each turret (24-pounders before October 1863)",
+     "rifles through the slits",
+     "hose from the boiler to throw hot water at boarders"
+    ],
+    "condition": "New but working hard: bullet scars and grey lead splashes on the turrets, brown river mud along the waterline, soot behind the funnel",
+    "crew": "sailors in blue frocks and straw hats, only four or five visible; an officer on the steering platform",
+    "base": ""
+   }
+  },
+  "M2": {
+   "name": "Parihaka Ploughman",
+   "year": 1879,
+   "line": "When the Crown took Taranaki's land, Te Whiti and Tohu sent ploughs instead of guns; hundreds went to prison without striking a blow.",
+   "basis": "texts",
+   "known": "The ploughing campaign began in May 1879; the men were ordered to carry no weapons and to offer no resistance. European working clothes and the white feather follow general accounts of Parihaka, the exact garments are our choice; the reference picture is a portrait of the leader Tohu Kakahi and must not become this man's face. For the game he holds an old Maori digging stick as a staff: he blocks, he does not kill. The white feather is still the living sign of Parihaka: keep it small and true.",
+   "sources": [
+    "Dick Scott, Ask That Mountain (1975)",
+    "NZHistory, The occupation of the pacifist settlement at Parihaka",
+    "Te Ara, Parihaka photographs around 1880",
+    "Te Papa: ko (digging stick)"
+   ],
+   "figures": [
+    {
+     "role": "ploughman",
+     "people": "Taranaki iwi (Maori)",
+     "sex": "m",
+     "age": 47,
+     "build": "strong",
+     "skin": "#8e5d3e",
+     "face": "calm, deep-set eyes, furrowed forehead, no moko",
+     "hair": "black with grey, short, wavy",
+     "beard": "full, trimmed, greying #5a5550",
+     "head": "Three white albatross feathers #ece9df, 16 cm, standing close together at the back of the hair",
+     "upper": [
+      "Cream flannel shirt #d9cfb5 without collar, sleeves rolled above the elbow",
+      "Black wool waistcoat #2a2725, five buttons, closed, brass watch chain #a8843c"
+     ],
+     "lower": [
+      "Grey-brown cord trousers #7a6a52 rolled to mid-calf, brown leather belt",
+      "Grey blanket #8d8a84 with a red border stripe, folded and tied round the waist like an apron"
+     ],
+     "feet": "Barefoot, dark volcanic soil #3f3128 to the ankles",
+     "gear": [
+      "Flax bag #b89a5c with bread and a bottle of water across the back"
+     ],
+     "weapon": "Ko: Maori digging stick of dark maire wood #5e3f2a, 2.3 m long, flattened blade, wooden foot rest lashed on 40 cm above the point, upper end carved as a crescent; a farm tool, held across the body with both hands",
+     "fights": "Stands his ground, blocks and pushes with the staff held level, pulls survey pegs out of the soil",
+     "moves": "staff",
+     "condition": "Working day: soil on hands and shins, sweat at the collar, clean feathers"
+    }
+   ],
+   "with": "A single-furrow iron swing plough standing in its own furrow beside him: two curved handles of ash wood #9a7a50, 1.1 m high, iron beam with flaked blue paint #4f6a80, bright worn ploughshare #a5a8a8, total length 2.2 m, drag chain on the ground; a strip of turned dark soil"
+  },
+  "IN": {
+   "name": "28th Māori Battalion",
+   "year": 1942,
+   "line": "On the night of 27 June 1942 at Minqar Qaim the Māori Battalion and its brigade broke out of a German ring with the bayonet.",
+   "basis": "documented",
+   "known": "Shirts and shorts of the battalion are seen in the proposed picture of July 1941; the sheet shows the men on board ship in 1940 in work dress. That New Zealand titles, badges and felt hats were taken off for the secret move from Syria in June 1942, and that New Zealand boots were brown, is general knowledge of the division's history and was not checked again. The greenstone drop is a personal touch of ours.",
+   "sources": [
+    "J. F. Cody, 28 (Maori) Battalion (1956)",
+    "J. L. Scoullar, Battle for Egypt (1955)",
+    "28maoribattalion.org.nz, diary June-July 1942"
+   ],
+   "figures": [
+    {
+     "role": "rifleman, C Company",
+     "people": "Ngati Porou (Maori)",
+     "sex": "m",
+     "age": 24,
+     "build": "strong",
+     "skin": "#8a5a3c",
+     "face": "round strong face, broad nose, teeth set, dust in the brows, no moko",
+     "hair": "black, short back and sides",
+     "beard": "clean-shaven, two days of stubble",
+     "head": "Steel helmet Mk II painted sand #b9a273 with grit in the paint, dents and rust at the rim, khaki web chin strap",
+     "upper": [
+      "Khaki drill shirt #b89b6c, two pleated pockets, collar open, sleeves rolled above the elbow, dark sweat patches, plain shoulder straps without titles"
+     ],
+     "lower": [
+      "Khaki drill shorts #ac9161, wide, ending 6 cm above the knee, bare scratched knees"
+     ],
+     "feet": "Khaki wool hose tops #8c7f62 turned down below the knee, short web anklets #a99a74, brown New Zealand ankle boots #6b4429 with hobnails, white with dust",
+     "gear": [
+      "1937-pattern webbing bleached to cream #c9bd9a: belt, cross braces, two large pouches on the chest, water bottle at the right hip, bayonet scabbard at the left",
+      "Small pack on the back with a rolled khaki pullover #7d6b48 under the flap",
+      "Cotton bandolier with 50 rounds across the chest",
+      "Two No. 36 grenades #2f3230 clipped to the braces"
+     ],
+     "weapon": "Short Magazine Lee-Enfield No. 1 Mk III*, 113 cm long, oiled walnut stock #6a4428, flat nose cap, web sling; 1907-pattern sword bayonet fixed, blade 43 cm, bright #b9bdbf",
+     "other": [
+      "Straight greenstone drop #3f6b50, 6 cm, on a black cord in the open collar"
+     ],
+     "fights": "Runs, long two-handed thrust, twist, butt stroke; fires from the hip on the move",
+     "moves": "rifle",
+     "condition": "Night breakout in midsummer: pale dust on everything, sweat lines on face and arms"
+    }
+   ],
+   "picture": {
+    "file": "File:E 003261 E Maoris in North Africa July 1941.jpg on Wikimedia Commons",
+    "licence": "public domain",
+    "author": "New Zealand official photographer, restored by Adam Cuerden",
+    "why": "Men of the 28th Battalion in shirts and shorts performing a haka at Helwan, Egypt, 25 July 1941"
+   }
+  },
+  "AT": {
+   "name": "Māori Battalion 2-pounder",
+   "year": 1942,
+   "line": "A small gun, a low shield and iron nerves: in the Alamein line of July 1942 the Battalion's own gunners had to let the tanks come very close.",
+   "basis": "documented",
+   "known": "Checked in the battalion's diary: 2-pounders sent out with the Bren carriers and anti-tank portee lorries in July 1942, an anti-tank platoon in October. We show the gun on the ground with wheels off, as in the reference picture, which was taken in Britain with a British crew in battledress: copy the gun, not the men. Stone wall, net, towel and side cap are our additions.",
+   "sources": [
+    "28maoribattalion.org.nz, diaries July and October 1942",
+    "J. F. Cody, 28 (Maori) Battalion (1956)",
+    "Handbook of the Ordnance QF 2-pr Mk IX and X on Carriage Mk II"
+   ],
+   "machine": {
+    "type": "Ordnance QF 2-pounder Mk IX (40 mm) on Carriage Mk II, dug in",
+    "size_m": [
+     3.5,
+     2.4,
+     1.25
+    ],
+    "shape": [
+     "slim plain barrel, 2.08 m, no muzzle brake, axis only 85 cm above the ground",
+     "tall narrow shield of three riveted plates folded back at the sides, 1.25 m high, sight opening on the left",
+     "flat steel ammunition box for 14 rounds on the back of the shield, lid open",
+     "round pedestal that turns all the way round on a platform with three spread legs, each with a round foot and a spike in the ground",
+     "layer's seat on the left with two hand wheels and a short telescope",
+     "both rubber-tyred disc wheels taken off and lying flat beside the gun",
+     "towing eye at the end of one leg",
+     "low semicircle of stacked limestone blocks in front, 45 cm high",
+     "camouflage net with torn hessian strips half pulled back over two poles; two open ammunition boxes"
+    ],
+    "colours": [
+     "light stone paint #c4ac78, worn to old green #4a5238 at the edges",
+     "bare steel at the breech #7d8082",
+     "tyres #3a3835 with dust",
+     "stones #b7a98a",
+     "ammunition boxes #4b5236",
+     "brass cases #b08d4a",
+     "net #8a7a52 with strips #5d5a3c"
+    ],
+    "marks": [
+     "none: division signs had been painted over for secrecy"
+    ],
+    "weapons": [
+     "40 mm anti-tank gun, solid shot, about 20 rounds a minute"
+    ],
+    "condition": "Sand-blasted, paint polished off the hand wheels, dust on all oiled parts",
+    "crew": "two men, see figures",
+    "base": "Ordnance QF 2-pounder"
+   },
+   "figures": [
+    {
+     "role": "gunner (layer)",
+     "people": "Te Arawa (Maori)",
+     "sex": "m",
+     "age": 27,
+     "build": "average",
+     "skin": "#94623f",
+     "face": "narrow, one eye pressed to the telescope, cracked lips, no moko",
+     "hair": "black, short",
+     "beard": "short moustache",
+     "head": "Steel helmet Mk II, sand #b9a273, dust goggles pushed up on the front",
+     "upper": [
+      "Khaki drill shirt #b89b6c with sleeves rolled, blue and white striped towel #4b6a8c / #ddd8cc round the neck as a sweat cloth"
+     ],
+     "lower": [
+      "Khaki drill shorts #ac9161, web belt #c9bd9a"
+     ],
+     "feet": "Grey socks rolled down over brown ankle boots #6b4429",
+     "gear": [
+      "Field dressing in the shorts pocket",
+      "Binocular case on the belt"
+     ],
+     "weapon": "Lays and fires the 2-pounder: left hand on the elevating wheel, right hand on the traverse, foot on the firing pedal",
+     "fights": "Sits low behind the shield, follows the tank through the telescope, fires",
+     "moves": "gun_crew",
+     "condition": "Burnt by the sun, knees white with dust"
+    },
+    {
+     "role": "loader",
+     "people": "Nga Puhi (Maori)",
+     "sex": "m",
+     "age": 21,
+     "build": "strong",
+     "skin": "#7f5136",
+     "face": "young, round, jaw tight, eyes on the gunner's hand, no moko",
+     "hair": "black, curly, short",
+     "beard": "none",
+     "head": "Khaki side cap #75694a worn far over the right ear, two small brass buttons",
+     "upper": [
+      "Bare-chested, identity discs green #4d6a4a and red #8e3a30 on a cord round the neck"
+     ],
+     "lower": [
+      "Khaki drill shorts #ac9161 held by a wide web belt with one pouch #c9bd9a"
+     ],
+     "feet": "Bare calves, brown boots #6b4429 without anklets, laces dusty",
+     "gear": [
+      "Lee-Enfield rifle leaning on the stone wall within reach"
+     ],
+     "weapon": "40 mm round, 38 cm long: brass case #b08d4a with a black-painted steel shot, held in both hands",
+     "fights": "Kneels on the right, pushes the round into the breech with the fist, reaches back for the next",
+     "moves": "gun_crew",
+     "condition": "Sweat-shiny skin with dust streaks, black hands"
+    }
+   ]
+  },
+  "TK": {
+   "name": "Bob Semple Tank",
+   "year": 1941,
+   "line": "A bulldozer in corrugated armour with six Bren guns and a mattress for one of the gunners: New Zealand's home-made answer to an invasion that never came.",
+   "basis": "documented",
+   "known": "Three hulls were made in 1940-41 at Temuka and Addington on Caterpillar D8 tractors; measurements, gun positions and the mattress over the engine are recorded, the shape is taken from the good photograph in the sheet. All photographs are black and white, so the green and brown of the camouflage are a reasoned guess. Shown at the parade of 10 March 1941.",
+   "sources": [
+    "Wikipedia, Bob Semple tank (with army serials)",
+    "Photograph J. Pratt collection, Alexander Turnbull Library",
+    "Jeffrey Plowman, Armoured Fighting Vehicles of New Zealand 1939-59 (1985)"
+   ],
+   "machine": {
+    "type": "Bob Semple tank: armoured box on a Caterpillar D8 crawler tractor",
+    "size_m": [
+     4.2,
+     3.3,
+     3.65
+    ],
+    "shape": [
+     "tractor tracks of bare steel with high grouser bars, open track frames with small rollers, big drive sprocket behind; the tracks look small under the tall hull",
+     "nose: vertical lower plate with a towing shackle, above it a sloping front of four horizontal corrugated steel ridges",
+     "left front: two Bren guns side by side in thick drum-shaped mountings, pushed out over the nose",
+     "right front: the driver's tall opening with a big plate folded forward and down as a visor",
+     "high slab-sided box hull of flat bolted plates, slightly wider than the tracks, corrugated skirt pieces at the front corners",
+     "each side: one Bren in a round mounting at chest height and small square vision flaps near the roof",
+     "flat roof about 3 m above the ground",
+     "low round turret, off centre to the front, flat top with a round hatch, one Bren in a drum mounting",
+     "rear plate with a door and the sixth Bren; exhaust pipe on the right"
+    ],
+    "colours": [
+     "dark bronze green #3c4634",
+     "large wavy patches of khaki brown #7d6b4b on nose, turret and upper sides",
+     "bare worn steel tracks #6f6d68 with earth",
+     "Bren barrels #2b2d2f",
+     "inside of the driver's flap primer red-brown #6b4032"
+    ],
+    "marks": [
+     "small white army serial NZ 3494 on the nose plate, nothing else"
+    ],
+    "weapons": [
+     "six .303 Bren light machine guns: two in front, one each side, one in the turret, one behind"
+    ],
+    "condition": "Freshly painted for the parade, hammer marks and uneven bolts visible, dust on the tracks",
+    "crew": "eight men in all, only the commander is seen in the turret hatch",
+    "base": ""
+   },
+   "figures": [
+    {
+     "role": "commander in the turret hatch",
+     "people": "Maori, New Zealand Army",
+     "sex": "m",
+     "age": 30,
+     "build": "strong",
+     "skin": "#8f5e3e",
+     "face": "proud, chin up, no moko",
+     "hair": "black, short",
+     "beard": "clean-shaven",
+     "head": "Lemon-squeezer hat: khaki felt #75694a, crown pushed up to a point with four dents, flat 7 cm brim, khaki band with a red middle fold #9a2f28, small brass badge in front",
+     "upper": [
+      "1937 battledress blouse of rough khaki serge #6c6045, collar closed, sergeant's white chevrons #d9d2bd on both sleeves"
+     ],
+     "lower": [
+      "Matching serge trousers, visible only to the waist, web belt #a99a74"
+     ],
+     "feet": "Not seen (brown boots #6b4429)",
+     "gear": [
+      "Whistle on a white lanyard at the left shoulder"
+     ],
+     "weapon": "Bren gun of the turret in front of him, right hand on the hatch rim",
+     "fights": "Points out the target, ducks down, the turret Bren fires",
+     "moves": "mgun",
+     "condition": "Pressed for the parade, a smear of grease on one sleeve"
+    }
+   ]
+  },
+  "AR": {
+   "name": "NZ 25-pounder",
+   "year": 1943,
+   "line": "New Zealand gunners in Italy, winter 1943: mud to the axles, a net overhead, and five shells a minute whenever the infantry called.",
+   "basis": "documented",
+   "known": "Set after the official photograph in the sheet: 6th Field Regiment loading in Italy, 1943. Gun, pit, net, helmets and shirts are seen there. Assumed: the place (Sangro front), the mud and blue-black paint (Middle East scheme brought from Egypt), jerkin, knitted cap and gumboots. The regiment was not a Maori unit, so one Maori and one Pakeha gunner are shown.",
+   "sources": [
+    "Photograph George Kaye, Alexander Turnbull Library DA series, 1943",
+    "W. E. Murphy, 2nd New Zealand Divisional Artillery (1966)",
+    "British GHQ Middle East camouflage order 1650, 1943"
+   ],
+   "machine": {
+    "type": "Ordnance QF 25-pounder Mk II on Carriage Mk I",
+    "size_m": [
+     4.6,
+     2.13,
+     1.65
+    ],
+    "shape": [
+     "tapered barrel of 2.35 m without muzzle brake, raised steeply, long recoil cradle under it",
+     "flat shield 1.5 m wide with cut corners, hinged top flap, sight opening on the left",
+     "two large rubber-tyred wheels, chevron tread, caked with mud",
+     "humped box trail of riveted plates with big round holes, spade and towing eye at the end",
+     "round steel firing platform like a flat wheel under the tyres",
+     "dial sight and range cone on the left of the breech, breech block open downwards",
+     "gun pit cut into the slope, 60 cm deep, wall of sandbags and clods, planks on the floor",
+     "camouflage net on poles overhead, 2.6 m high, hung with strips of dyed hessian",
+     "open steel ammunition boxes, a row of shells, brass cartridge cases, a tarpaulin thrown over the trail"
+    ],
+    "colours": [
+     "light mud paint #a2987a with large rounded blue-black patches #2c3238",
+     "shells olive yellow #7a7340 with a thin red ring #9a2f28",
+     "brass cases #b08d4a",
+     "net strips #5d6142 and #7a6a48",
+     "tarpaulin #6f6a4e",
+     "mud #5f4b38"
+    ],
+    "marks": [
+     "white fern leaf on a black square, 15 cm, on the left of the shield",
+     "gun letter B in white chalk"
+    ],
+    "weapons": [
+     "87.6 mm gun-howitzer, range 12.2 km, five rounds a minute"
+    ],
+    "condition": "Weeks in the same pit: mud splashes to the top of the shield, paint burnt grey at the muzzle",
+    "crew": "two men, see figures",
+    "base": "Ordnance QF 25-pounder"
+   },
+   "figures": [
+    {
+     "role": "sergeant (No. 1) with shell",
+     "people": "Maori, 6th Field Regiment",
+     "sex": "m",
+     "age": 32,
+     "build": "strong",
+     "skin": "#8a5a3c",
+     "face": "square, tired, attentive, no moko",
+     "hair": "black, short",
+     "beard": "clean-shaven",
+     "head": "Steel helmet Mk II, dull brown-green #5c5a42, no net, web chin strap",
+     "upper": [
+      "Khaki wool shirt #8a7a58, sleeves down, three white chevrons #d9d2bd on the right sleeve",
+      "Sleeveless brown leather jerkin #5d3f28, four brown buttons, open"
+     ],
+     "lower": [
+      "Khaki serge battledress trousers #6c6045 tucked into web anklets"
+     ],
+     "feet": "Brown ankle boots #6b4429 and web anklets, thick mud #5f4b38",
+     "gear": [
+      "Web belt #a99a74, whistle cord, firing notebook in the shirt pocket"
+     ],
+     "weapon": "25-pounder shell, 11.3 kg, olive yellow with red ring, carried in both hands at the hip",
+     "fights": "Checks the sight, passes the shell, raises the arm and drops it: fire",
+     "moves": "gun_crew",
+     "condition": "Mud on knees and sleeves, wet jerkin"
+    },
+    {
+     "role": "loader",
+     "people": "Pakeha New Zealander",
+     "sex": "m",
+     "age": 23,
+     "build": "lean",
+     "skin": "#d3a284",
+     "face": "long freckled face, reddened by the cold",
+     "hair": "light brown, short",
+     "beard": "none",
+     "head": "Knitted khaki cap comforter #6f6546 pulled over the ears",
+     "upper": [
+      "Dark khaki ribbed pullover #665a3c with rolled sleeves over a collarless shirt #b7ab8a"
+     ],
+     "lower": [
+      "Khaki serge trousers #6c6045 with braces, tied below the knee with string"
+     ],
+     "feet": "Black rubber gumboots #2a2a29 to the calf, muddy",
+     "gear": [
+      "Hessian rag in the belt for wiping shells"
+     ],
+     "weapon": "Wooden rammer 1.2 m with a bell-shaped end in the right hand, brass case in the left",
+     "fights": "Rams the shell, sets the case, slams the breech lever up, steps back",
+     "moves": "gun_crew",
+     "condition": "Soaked to the thighs, hands black with oil"
+    }
+   ]
+  },
+  "BB": {
+   "name": "HMS New Zealand",
+   "year": 1916,
+   "line": "New Zealand paid for her; her captain took a Māori flax kilt and a greenstone tiki with him into Jutland in 1916, and she came home almost unhurt.",
+   "basis": "documented",
+   "known": "Checked: Captain John Green had the piupiu and tiki given in 1913 with him at Jutland, 31 May 1916; one German shell struck near X turret, nobody was hurt; a white ensign flown that day was kept in a museum. His predecessor Halsey is said to have worn the piupiu over his uniform in earlier battles; whether Green wore it or kept it at hand is not certain. Number and places of the flags are assumed. The reference picture is of 1919 with later additions such as the larger foretop: leave these off.",
+   "sources": [
+    "Te Ara and NZHistory, HMS New Zealand and the piupiu",
+    "Torpedo Bay Navy Museum",
+    "John Roberts, Battlecruisers (1997)"
+   ],
+   "machine": {
+    "type": "Battlecruiser of the Indefatigable class",
+    "size_m": [
+     179.9,
+     24.4,
+     9.1
+    ],
+    "shape": [
+     "straight stem, high forecastle with two bower anchors to starboard and one to port",
+     "A turret: twin 12-inch guns on the forecastle",
+     "armoured conning tower and layered open bridge, behind it the tripod foremast with a round spotting top and tall topmast with wireless yards",
+     "first funnel close behind the foremast, tall and narrow",
+     "P turret on the port side, a little ahead of Q turret on the starboard side, both able to fire across the deck",
+     "second funnel, thicker, between the two wing turrets; third funnel abaft Q turret",
+     "boats and derrick between funnels and mainmast; rows of 4-inch guns in the superstructures",
+     "lighter mainmast, small after bridge with searchlights",
+     "X turret on the lower quarterdeck, a dent and scorched paint on its barbette after the hit",
+     "long clean quarterdeck, ensign staff"
+    ],
+    "colours": [
+     "hull and upperworks medium grey #7c8286",
+     "decks scrubbed teak #b59a6e, dark grey corticene on the bridge #55534f",
+     "boot topping black #26272a",
+     "below water red-brown #7a2f28",
+     "funnel tops black #222325"
+    ],
+    "marks": [
+     "white ensigns at mainmast, gaff and stern (at least one is certain)",
+     "New Zealand blue ensign with four red stars at the foremast",
+     "NEW ZEALAND in brass letters at the stern"
+    ],
+    "weapons": [
+     "eight 12-inch Mk X guns in four twin turrets",
+     "4-inch guns in the superstructures (sixteen as built)",
+     "one 3-inch anti-aircraft gun",
+     "two submerged 18-inch torpedo tubes"
+    ],
+    "condition": "In action: guns trained to starboard, coal smoke, paint blistered at the muzzles, spray-wet forecastle",
+    "crew": "a few men in dark blue jumpers or white canvas working suits (anti-flash hoods came only after Jutland); on the bridge the captain, dark blue uniform with a black and straw-coloured flax piupiu round the waist and a green tiki at the neck",
+    "base": "Indefatigable-class battlecruiser"
+   }
+  },
+  "SU": {
+   "name": "Taniwha",
+   "year": 1945,
+   "line": "What if Aotearoa had its own submarine? She bears the name of the guardian monsters that live in deep water and swim beside canoes.",
+   "basis": "what-if",
+   "known": "New Zealand never had submarines. Type: British T class, third group, like HMS Totem in the picture; all her sisters had names with T, so Taniwha fits. The painted taniwha is a free design, not the guardian of any particular tribe or river. The dark green paint for Pacific waters is assumed.",
+   "sources": [
+    "Paul Kemp, The T-Class Submarine (1990)",
+    "Te Ara, Taniwha",
+    "British Pacific submarine flotillas 1944-45, photographs"
+   ],
+   "machine": {
+    "type": "British T-class submarine, Group III, as HMNZS Taniwha",
+    "size_m": [
+     84.3,
+     7.8,
+     4.5
+    ],
+    "shape": [
+     "blunt raised bow with the round doors of two external torpedo tubes in the casing, six more tubes below water in two rows of three",
+     "bow hydroplanes folded up against the casing",
+     "narrow slatted deck casing with rows of drain slots along the sides",
+     "4-inch gun with a low open-backed shield on a raised step in front of the tower",
+     "long low tower with a curved bridge screen, two tall periscope standards, small radar mast and a loop aerial",
+     "round platform behind the bridge with a 20 mm Oerlikon gun",
+     "bulges of two external torpedo tubes firing aft at the foot of the tower",
+     "wide saddle tanks along the middle of the hull, just awash",
+     "jumping wire from bow over the tower to the stern with glass insulators",
+     "low tapering after casing with one more tube under a hump, rudder and stern planes just breaking the surface"
+    ],
+    "colours": [
+     "hull and tower dark sea green #34433c",
+     "deck black #1f2222",
+     "worn edges dull steel #6d716e",
+     "below water black-green #20291f",
+     "painted taniwha in red ochre #8c3322, white #e2ddcf and black"
+    ],
+    "marks": [
+     "on both sides of the tower a taniwha 2.4 m long: coiled body of one big koru spiral, lizard feet, open eye of silver-blue like paua shell",
+     "white ensign on a staff behind the bridge",
+     "patrol flag at the periscope: black with two crossed white patu and five white bars, in place of the skull and bones British boats flew",
+     "small oval of carved wood with the ship's name inside the bridge screen"
+    ],
+    "weapons": [
+     "eight bow and three stern-firing 21-inch torpedo tubes",
+     "one 4-inch gun",
+     "one 20 mm Oerlikon"
+    ],
+    "condition": "Back from five weeks in the Java Sea: rust at the slots, salt crust, paint thin on the saddle tanks",
+    "crew": "four lookouts and an officer on the bridge in khaki shorts and white caps, three men at the gun, brown and white backs side by side",
+    "base": "British T-class submarine"
+   }
+  },
+  "BI": {
+   "name": "Vildebeest of the RNZAF",
+   "year": 1936,
+   "line": "A dozen big silver biplanes came by sea in 1935, with a torpedo under the belly, to watch over thousands of miles of empty coast.",
+   "basis": "documented",
+   "known": "Checked: twelve ordered in 1933-34, serials NZ101 to NZ112, for Hobsonville and Wigram, first ones shipped in 1935; NZ102 survives at the Air Force Museum. The reference picture is the British K4164 of the same type. Aluminium finish with black serials follows the British rule of the time and was not confirmed by a picture of a New Zealand machine. The torpedo is shown for the look; patrols flew without one.",
+   "sources": [
+    "Air Force Museum of New Zealand, Vickers Vildebeest Type 277 Mk III and NZ102 history",
+    "C. F. Andrews, Vickers Aircraft since 1908",
+    "adf-serials, RNZAF Vildebeest"
+   ],
+   "machine": {
+    "type": "Vickers Vildebeest Mk III (Type 277), three-seat torpedo bomber and coastal patrol biplane",
+    "size_m": [
+     11.2,
+     14.9,
+     4.5
+    ],
+    "shape": [
+     "large two-bladed wooden propeller, small hub",
+     "nine-cylinder Pegasus radial engine in a smooth polished ring cowling, exhaust pipe low on the right side",
+     "pilot's open cockpit high in front of the upper wing with a small windscreen, clear drop of the nose for torpedo aiming",
+     "deep slab-sided fuselage, metal panels in front, fabric over frames behind",
+     "two equal straight wings, one exactly above the other, square-cut with rounded tips; on each side one pair of struts near the tip and one at the fuselage, crossed wires; six white walkway lines on both halves of the upper wing",
+     "wide split undercarriage with two big wheels, shown with the streamlined covers of the reference picture (often taken off in service), no axle, so that the torpedo hangs free",
+     "18-inch torpedo, 4.9 m long, on crutches under the belly, nose just behind the propeller",
+     "long rear cockpit with a ring-mounted Lewis gun and room for observer and gunner",
+     "tall rounded single fin and rudder, tailplane on struts, small tail wheel"
+    ],
+    "colours": [
+     "fabric aluminium dope #c7c9c6",
+     "front metal panels brighter #b8bcbd",
+     "engine ring polished with oil streaks #a9a59c",
+     "torpedo steel grey #6f767a with copper-red warhead #8c4a32",
+     "wooden propeller #6b4528",
+     "tyres #2b2b2b"
+    ],
+    "marks": [
+     "red-white-blue roundels, bright shades #a8322c / #ece9e0 / #2f4b8c, on wings and fuselage",
+     "serial NZ105 in black on the rear fuselage and rudder, very large under the lower wing"
+    ],
+    "weapons": [
+     "one 18-inch torpedo or 500 kg of bombs",
+     "one fixed .303 Vickers gun firing forward",
+     "one .303 Lewis gun on the rear ring"
+    ],
+    "condition": "Beautifully kept, salt haze on the wing edges, oil film behind the engine",
+    "crew": "pilot, observer and gunner in brown leather helmets, goggles and tan flying suits",
+    "base": "Vickers Vildebeest / Vincent"
+   }
+  },
+  "M3": {
+   "name": "Home Guard of Te Arawa",
+   "year": 1942,
+   "line": "Too old for the Battalion, too proud to sit at home: Te Arawa veterans of the last war guarded the lake country with their own hunting rifles.",
+   "basis": "texts",
+   "known": "Newspapers of 1941 tell of the lack of rifles, the government's appeal for privately owned .303s and the issue of old Territorial uniforms; Maori guard units existed around Rotorua. No picture of this very unit was found; the sheet shows men of the 28th Battalion on a ship, the proposed picture a guardsman on the west coast. The mix of old tunic, farm trousers, gumboots, own rifle and pig dog is composed from these reports; the lettering of the armlet is assumed.",
+   "sources": [
+    "Papers Past, January-April 1941: Home Guard uniform and rifle appeals",
+    "Auckland Star, 15 February 1943: Maori Home Guard units",
+    "Te Ara, Home Guard; Maori and overseas wars"
+   ],
+   "figures": [
+    {
+     "role": "home guardsman",
+     "people": "Te Arawa (Maori)",
+     "sex": "m",
+     "age": 53,
+     "build": "heavy",
+     "skin": "#835539",
+     "face": "broad, deeply lined, calm humorous eyes, no moko",
+     "hair": "short, grey at the temples",
+     "beard": "thick grey moustache #8b8780",
+     "head": "Brown farm hat of felt #5e4a38, soft dented crown, 8 cm brim pulled down in front, sweat stain round the band, a small fern sprig #5f7d3c in it",
+     "upper": [
+      "Old Territorial tunic of khaki wool #6e6244: stand-and-fall collar, five brass buttons #a8843c, two pleated breast and two large side pockets, tight over the belly, two medal ribbons of 1914-19 on the left breast",
+      "Khaki cloth armlet #8d7d57 on the left upper arm, black capitals HOME GUARD",
+      "Collarless grey flannel shirt #8b8d8c showing at the neck"
+     ],
+     "lower": [
+      "Dark blue dungaree farm trousers #34425a, patched on the right knee"
+     ],
+     "feet": "Black rubber gumboots #262626 to below the knee, tops turned down with pale lining #b7ab8f",
+     "gear": [
+      "Brown leather bandolier of the old Mounted Rifles #5d3f28 over the left shoulder, five pouches in front",
+      "Canvas haversack #8f8262 at the right hip with a thermos and bread",
+      "Sheath knife with bone handle on the belt"
+     ],
+     "weapon": "His own BSA sporting Lee-Enfield, .303 inch: slim barrel 61 cm, half-length walnut stock #6a4428 with pistol grip, short five-round magazine, leather sling, 112 cm long",
+     "fights": "Rests the rifle on a fence post, one careful shot, works the bolt without taking the cheek off the stock",
+     "moves": "hunter",
+     "condition": "Straight from milking: mud on the boots, hay on the sleeve, rifle spotless"
+    }
+   ],
+   "with": "His pig dog: 55 cm at the shoulder, lean and deep-chested, short brindle coat #6b4f35 with black stripes, white chest, one torn ear, broad leather collar; sits at his left heel",
+   "picture": {
+    "file": "File:Home Guard - Punakaiki - Pascoe.webp on Wikimedia Commons",
+    "licence": "public domain",
+    "author": "John Dobree Pascoe, about 1942",
+    "why": "A real New Zealand Home Guardsman in uniform with his rifle"
+   }
+  },
+  "MG": {
+   "name": "Pioneer Battalion Gunner",
+   "year": 1918,
+   "line": "They dug the New Zealand Division's trenches from the Somme to the last advance, Lewis guns beside the shovels, and sailed home as one battalion.",
+   "basis": "documented",
+   "known": "Set in the camp of the New Zealand (Maori) Pioneer Battalion at Bayencourt, 28 July 1918, where the official photographer took its anti-aircraft guard with a Lewis gun (see picture; the sheet shows the battalion three days earlier in steel helmets). Only the caption of the proposed picture could be read, so compare hats and gun mounting with it. The badge is documented; the hat instead of the helmet follows the project's idea and fits a camp behind the line. The middle fold of the hat band and the cloth battalion patch are not confirmed: leave the patch off.",
+   "sources": [
+    "Alexander Turnbull Library 1/2-013417-G, anti-aircraft guard, Bayencourt, 28 July 1918",
+    "Christopher Pugsley, Te Hokowhitu a Tu (1995)",
+    "James Cowan, The Maoris in the Great War (1926)",
+    "NZHistory, Badges of Maori units in the First World War"
+   ],
+   "figures": [
+    {
+     "role": "Lewis gunner",
+     "people": "Ngati Kahungunu (Maori)",
+     "sex": "m",
+     "age": 26,
+     "build": "strong",
+     "skin": "#8a5a3c",
+     "face": "strong jaw, eyes on the sights, no moko",
+     "hair": "black, very short at the sides",
+     "beard": "clean-shaven",
+     "head": "Lemon-squeezer hat of khaki felt #7a6e4e, crown pushed up to a point with four dents, stiff flat 7.5 cm brim, khaki band of three folds with a dull red middle fold #8e3a30, brass badge in front: crown over crossed taiaha and tewhatewha, scroll TE HOKOWHITU A TU",
+     "upper": [
+      "New Zealand service tunic of greenish khaki wool #706747: stand-and-fall collar with small brass badges, five brass buttons, four pockets, sleeves pushed up a little",
+      "Small blackened brass title N.Z. #4a4030 on each shoulder strap"
+     ],
+     "lower": [
+      "Khaki wool trousers #706747, khaki puttees #7d7252 wound from ankle to knee"
+     ],
+     "feet": "Brown ankle boots #6b4429, chalk-white #cfc8b4 at the soles and welts",
+     "gear": [
+      "Web belt #a99f7c with holster and Webley revolver on a lanyard",
+      "Small leather wallet with spare parts at the left hip"
+     ],
+     "weapon": "Lewis gun Mk I, .303 inch, 128 cm long: fat grey aluminium cooling jacket 10 cm across #6d7073, flat round 47-round pan on top, wooden butt #6a4428, light folding bipod under the muzzle",
+     "fights": "Lies or kneels behind the bipod, short bursts of five, taps the pan, moves on",
+     "moves": "mgun",
+     "condition": "Chalk dust on elbows, knees and chest, sleeves darned",
+     "other": [
+      "In camp the same gun stood on a swivel on a wooden post 1.3 m high, muzzle raised to the sky: a possible second pose"
+     ]
+    },
+    {
+     "role": "loader with spade",
+     "people": "Te Aupouri (Maori)",
+     "sex": "m",
+     "age": 21,
+     "build": "wiry",
+     "skin": "#7f5136",
+     "face": "young, thin, quick eyes, no moko",
+     "hair": "black, curly, short",
+     "beard": "none",
+     "head": "The same khaki lemon-squeezer #7a6e4e, pushed back, chin strap behind the head",
+     "upper": [
+      "No tunic: grey-blue flannel shirt #7f878c without collar, sleeves rolled above the elbow, tan canvas braces #a5865a"
+     ],
+     "lower": [
+      "Khaki wool trousers #706747, puttees #7d7252, right knee patched"
+     ],
+     "feet": "Brown boots #6b4429 covered with chalk #cfc8b4",
+     "gear": [
+      "Two round canvas buckets #9a8c68 with Lewis pans on straps over the shoulders",
+      "Steel helmet #5c5a42 hung on the pack",
+      "Long-handled pioneer's shovel, bright blade #9da0a0, strapped upright on the back, handle above the shoulder",
+      "Lee-Enfield rifle slung"
+     ],
+     "weapon": "Full 47-round Lewis pan #55585a in both hands, held out to the gunner",
+     "fights": "Kneels at the left, changes pans, points out targets, digs in at every halt",
+     "moves": "mgun",
+     "condition": "Sweat and white chalk up to the elbows"
+    }
+   ],
+   "picture": {
+    "file": "File:Soldiers on the anti-aircraft guard of the New Zealand Pioneer Maori Battalion camp, Bayencourt, France.jpg on Wikimedia Commons",
+    "licence": "public domain",
+    "author": "Henry Armytage Sanders, 28 July 1918",
+    "why": "Shows this very battalion with its Lewis gun; the present picture shows it without a gun"
+   }
+  },
+  "SO": {
+   "name": "NZSAS",
+   "year": 1956,
+   "line": "In the first New Zealand SAS squadron about one man in three was Māori; its patrols vanished into the Malayan jungle for up to three months.",
+   "basis": "documented",
+   "known": "Checked: squadron formed in 1955, Fort Brooke area on the Perak-Kelantan border from April 1956, almost one third Maori, maroon beret at that time (kept in camp here). Clothing, webbing and boots are the general kit of Commonwealth troops in Malaya; the squadron's own photographs could not be opened. The Owen gun is a guess among the weapons of SAS patrols there (also shotgun, carbine, FN rifle), chosen for its outline; the yellow hat band too. The reference picture shows the Long Range Desert Group: not this unit.",
+   "sources": [
+    "Te Ara, SAS troopers in Malaya 1957; SAS jungle training 1955",
+    "NZHistory, Jungle patrol by SAS squadron 1956 (film)",
+    "Christopher Pugsley, From Emergency to Confrontation (2003)"
+   ],
+   "figures": [
+    {
+     "role": "lead scout and tracker",
+     "people": "Maori (Ngati Tuwharetoa)",
+     "sex": "m",
+     "age": 27,
+     "build": "wiry",
+     "skin": "#8a5b3d",
+     "face": "sunken cheeks, very alert eyes, streaks of burnt cork #2b2823 over nose and cheekbones, no moko",
+     "hair": "black, grown over the ears",
+     "beard": "three weeks of black beard",
+     "head": "Jungle hat of soft green cotton #55623f, narrow 5 cm stitched brim bent down all round, a yellow recognition band #c9a23a round the crown",
+     "upper": [
+      "Jungle-green cotton bush shirt #4b5a3a, sleeves half rolled, two breast pockets, black with sweat, torn at the shoulder",
+      "Strip of green net #5f6b48 as a scarf"
+     ],
+     "lower": [
+      "Jungle-green trousers #46543a, large thigh pockets, tied at the ankle against leeches"
+     ],
+     "feet": "High canvas and rubber jungle boots #4a4f38, black soles, laced to mid-calf, muddy",
+     "gear": [
+      "1944-pattern webbing, dark green #4a5236: belt, two pouches, two aluminium water bottles in covers",
+      "Large steel-framed rucksack #59603f on the back with rolled poncho and coil of rope, higher than the shoulders",
+      "Malay parang with wooden handle in a wooden sheath #7a5a3a at the left hip",
+      "Map and compass on a cord in the shirt pocket"
+     ],
+     "weapon": "Owen sub-machine gun, 9 mm, 81 cm long: magazine standing straight up on top, skeleton wire butt, two wooden pistol grips, painted in faded green #5a6642 and yellow-brown patches #8c7a45",
+     "other": [
+      "M36 grenade on the belt"
+     ],
+     "fights": "Stops, raises a hand, slides to one knee, short bursts at ten paces",
+     "moves": "rifle",
+     "condition": "Fourth week of a patrol: thin, soaked, scratched forearms, leech bites, weapon clean"
+    }
+   ]
+  },
+  "HE": {
+   "name": "UH-1 of the RNZAF",
+   "year": 1980,
+   "line": "For 49 years the Iroquois carried New Zealand's soldiers, lost trampers and flood victims, from Te Urewera to the hills of Timor.",
+   "basis": "documented",
+   "known": "Checked: five UH-1D in 1966 (later raised to UH-1H), nine UH-1H in 1970, No. 3 Squadron; NZ3807 is a real machine, seen in the proposed picture; white disappeared from roundels on camouflaged aircraft from 1982, so 1980 shows the full-colour kiwi (in use since about 1970). The two camouflage tones, the lettering and the door guns of 1980 come from general knowledge, no dated picture was found: compare the proposed picture of 2015. An orange NZ3808 flew in Antarctica in 1985: a true alternative paint for snow.",
+   "sources": [
+    "adf-serials, RNZAF Iroquois",
+    "Air Force Museum of New Zealand, UH-1H NZ3801",
+    "Wikimedia Commons, NZ3807 in flight 2015"
+   ],
+   "machine": {
+    "type": "Bell UH-1H Iroquois",
+    "size_m": [
+     17.6,
+     14.6,
+     4.4
+    ],
+    "shape": [
+     "rounded nose with two chin windows, landing light, two pitot tubes and whip aerial on the roof (fuselage 12.8 m, the first figure includes the rotor)",
+     "large two-piece windscreen, two hinged crew doors with sliding panes",
+     "long cabin with both big sliding doors pushed back, grey canvas benches for eleven soldiers inside",
+     "7.62 mm machine gun on a post in each door, ammunition box, gunner sitting behind it",
+     "engine hump on the roof with round intakes and a stub exhaust pointing back",
+     "tall mast with two-bladed rotor 14.6 m across and, crossed to it, the short stabiliser bar with weights",
+     "two tubular landing skids on arched cross tubes, step rail",
+     "slim tail boom with one small wing on each side",
+     "swept-up fin with the two-bladed tail rotor on its left side, curved tail guard"
+    ],
+    "colours": [
+     "dark green #38432f in large soft patches",
+     "field brown #6a573c",
+     "belly dark green #38432f without brown patches",
+     "rotor blades dull black #2a2b2a with yellow tips #c9a23a",
+     "cabin inside grey-green #7b8470",
+     "exhaust burnt steel #5a4e46"
+    ],
+    "marks": [
+     "roundel 45 cm on the rear cabin side: dark blue ring #24406e, white disc, red kiwi #b0302a walking towards the nose",
+     "small fin flash red-white-blue",
+     "serial NZ3807 in black on the tail boom, 07 in white on the nose",
+     "black capitals ROYAL NEW ZEALAND AIR FORCE along the boom"
+    ],
+    "weapons": [
+     "two door-mounted 7.62 mm machine guns"
+    ],
+    "condition": "Working aircraft: dust film, scuffed skids, exhaust soot along the boom",
+    "crew": "two pilots in olive helmets with dark visors, two gunners in green flying suits and light vests",
+    "base": "UH-1H (UH-1D/H family)"
+   },
+   "picture": {
+    "file": "File:RNZAF UH-1H Iroquois in flight with open doors.jpg on Wikimedia Commons",
+    "licence": "public domain",
+    "author": "Pseudopanax (own work, 17 January 2015)",
+    "why": "Shows a real New Zealand Iroquois (NZ3807) with door guns instead of the American stand-in"
+   }
+  },
+  "DD": {
+   "name": "HMNZS Otago",
+   "year": 1973,
+   "line": "In 1973 the government sent her to the edge of a French bomb test at Mururoa, a cabinet minister aboard and three battle ensigns flying.",
+   "basis": "documented",
+   "known": "Checked: off Mururoa in July 1973 (first test on the 21st, seen from about 21 miles), three battle ensigns; dimensions, guns, Seacat launcher, Limbo mortars, no hangar and no flight deck. The picture of 1968 confirms the outline. Often drawn wrongly with the helicopter hangar of the rebuilt British sisters. Shade of grey, deck colour and black pennant numbers are assumed.",
+   "sources": [
+    "Wikipedia, HMNZS Otago (F111)",
+    "Veterans' Affairs New Zealand, Mururoa deployments 1973",
+    "Torpedo Bay Navy Museum, French nuclear testing at Mururoa",
+    "Photograph USS Bennington and HMNZS Otago, US Navy 1968"
+   ],
+   "machine": {
+    "type": "Type 12 frigate, Rothesay class, without helicopter deck",
+    "size_m": [
+     112.8,
+     12.5,
+     4.1
+    ],
+    "shape": [
+     "sharp raked bow, raised forecastle with a clear step down before the gun, two anchors in deep recesses",
+     "twin 4.5-inch gun in a big angular turret forward",
+     "enclosed bridge in two steps, on its roof the boxy gun director with a round radar dish",
+     "short stump mast with a height-finding radar dish, right behind it the tall lattice foremast with a wide flat radar aerial and many whip aerials",
+     "one streamlined funnel leaning back, domed top",
+     "two boats in davits, motor cutter to starboard, whaler to port",
+     "short pole mainmast, after deckhouse with the four-armed Seacat missile launcher on top and its small director",
+     "deep square well behind it with two three-barrelled Limbo mortars",
+     "low open quarterdeck, ensign staff, broad square stern; no hangar, no flight deck"
+    ],
+    "colours": [
+     "hull and upperworks light grey #a9b0b3",
+     "decks dark grey-green #4f5753",
+     "boot topping black #26282a",
+     "below water red-brown #7a3028",
+     "funnel top black #232425",
+     "white canvas dodgers on the bridge wings #dcdcd4"
+    ],
+    "marks": [
+     "F111 in black on both bows and across the stern, OTAGO in small letters on the quarter",
+     "three very large New Zealand white ensigns (white, Union canton, four red stars): foremast, mainmast and stern"
+    ],
+    "weapons": [
+     "twin 4.5-inch Mk 6 gun",
+     "quadruple Seacat launcher with four missiles fitted",
+     "two Limbo Mk 10 anti-submarine mortars",
+     "six 12.75-inch torpedo tubes"
+    ],
+    "condition": "Six weeks in the Pacific: rust streaks at the anchors, faded paint, everything on deck lashed down",
+    "crew": "a few men in blue shirts and white caps on the bridge wings, one signalman at the flag halyards",
+    "base": "Type 12 frigate (Rothesay class)"
+   }
+  },
+  "CR": {
+   "name": "Aotearoa",
+   "year": 1971,
+   "line": "What if the land of the long white cloud had built a cloud of steel? A light carrier with kiwi Skyhawks and a canoe's swirl on her bow.",
+   "basis": "what-if",
+   "known": "New Zealand never had a carrier. Type: Majestic class, the same as HMAS Melbourne in the picture. The Skyhawk A-4K of 1970 was close kin to Melbourne's own A-4G, so the air group would really have worked. The painted bow swirl is the puhoro, the pattern Maori painted on the bows of war canoes for speed. Name, badge, deck letters and pennant number are ours.",
+   "sources": [
+    "Royal Australian Navy, HMAS Melbourne (II) ship history",
+    "Air Force Museum of New Zealand, A-4K Skyhawk",
+    "Te Ara, Waka: painted bow patterns",
+    "Augustus Hamilton, Maori Art (1901)"
+   ],
+   "machine": {
+    "type": "Majestic-class light fleet carrier, modernised with angled deck, as HMNZS Aotearoa",
+    "size_m": [
+     214.0,
+     35.0,
+     7.6
+    ],
+    "shape": [
+     "high flared bow closed up to the flight deck, one steam catapult on the port side of the bow with a short horn overhanging the edge",
+     "flat flight deck 210 m long, angled part pushed out over the port side, white centre and edge lines, five arrester wires aft",
+     "island on the starboard side amidships: stepped bridge, broad raked funnel in one block with it, lattice mast with a large round air-search radar and a small one",
+     "mirror landing sight on a platform at the port edge",
+     "two centre-line lifts, the forward one half lowered with an aircraft on it",
+     "twin 40 mm guns on small platforms along the deck edge",
+     "eight Skyhawks: one on the catapult, two behind it, five parked slanting aft of the island; two Wasp helicopters with folded rotors",
+     "mobile crane and yellow tractors behind the island",
+     "rounded deck end above an open mooring deck, ship's boats in recesses along the hull"
+    ],
+    "colours": [
+     "hull and island light grey #a4abae",
+     "flight deck dark grey #4a4d4e, tyre-black in the landing zone",
+     "boot topping black #242628",
+     "below water red-brown #7a3028",
+     "bow pattern black #232323 and white #e2e0d8",
+     "Skyhawks dark green #38432f, mid green #5b6a43 and tan #9a8662 above, pale grey #c3c5c0 below"
+    ],
+    "marks": [
+     "puhoro pattern 24 m long on each bow above the waterline: black flowing curves with white between them",
+     "badge 2 m high on the island front: carved wooden shield frame in red ochre #8c3322, a white cloud over a canoe prow",
+     "deck letters AO in white at the stern end, pennant number R 71 in black on the island",
+     "New Zealand white ensign at the stern, New Zealand flag as jack in harbour",
+     "Skyhawks: blue-white roundel with red kiwi, serials NZ6201 to NZ6208"
+    ],
+    "weapons": [
+     "eight A-4K Skyhawks with bombs and rockets",
+     "two Wasp helicopters with torpedoes",
+     "twelve 40 mm Bofors guns"
+    ],
+    "condition": "At sea on exercise: clean grey, rust weeping from the scuppers, oil stains on deck",
+    "crew": "deck crew in coloured jerkins (yellow directors, blue handlers, green catapult men, red weapons men), about twenty small figures",
+    "base": "Majestic-class light fleet carrier; A-4 Skyhawk"
+   }
+  },
+  "FI": {
+   "name": "Corsair of the RNZAF",
+   "year": 1944,
+   "line": "Thirteen New Zealand squadrons flew the bent-winged Corsair from coral strips in the Solomons, with white bars beside a roundel without red.",
+   "basis": "documented",
+   "known": "Three-tone American paint, white cowling numbers repeating the last figures of the serial, and roundels made by painting over the American star (blue, white ring, blue centre, white side bars) are recorded for the forward area in 1944. The reference picture is a post-war US Marine aircraft in glossy dark blue with stars: only the airframe is right. NZ5251 is taken as a number within the delivered range, no particular pilot is meant.",
+   "sources": [
+    "pacificwrecks.com, RNZAF F4U pages (cowling numbers)",
+    "Flags of the World, RNZAF roundels 1942-45",
+    "J. M. S. Ross, Royal New Zealand Air Force (1955)"
+   ],
+   "machine": {
+    "type": "Vought F4U-1A Corsair",
+    "size_m": [
+     10.2,
+     12.5,
+     4.9
+    ],
+    "shape": [
+     "three-bladed propeller, 4 m across, bare hub",
+     "big round 18-cylinder engine in a smooth cowling, open cooling flaps, exhausts below",
+     "very long nose before the cockpit, dark tape strips over the fuel tank seams",
+     "gull wing: bent down from the fuselage and up again, air intakes in the wing roots",
+     "main wheels at the lowest point of the bend, legs folding back",
+     "raised bubble canopy with two frame bars, pilot's armour plate behind",
+     "slim round fuselage behind the cockpit without rear windows",
+     "square-tipped outer wings with three gun openings each, folding joint line, landing light",
+     "fin set a little ahead of the tailplane, rounded rudder, retractable tail wheel",
+     "one 1,000-lb bomb under the belly"
+    ],
+    "colours": [
+     "top surfaces dull sea blue #2b3d50, sun-bleached to #4c6072",
+     "sides intermediate blue #6d8497",
+     "undersides matt white #dcdcd4",
+     "coral dust #cfc3a6 on wheels and flaps",
+     "bomb olive #4b5236 with yellow nose ring",
+     "propeller black #26282a with yellow tips #c9a13a"
+    ],
+    "marks": [
+     "roundel on fuselage and wings: dark blue disc #22344f, white ring, small dark blue centre, white bars on both sides edged in blue; no red anywhere",
+     "white number 51 on both sides of the cowling, 40 cm high",
+     "serial NZ5251 in small white figures on the fin"
+    ],
+    "weapons": [
+     "six .50 Browning machine guns in the wings",
+     "one 1,000-lb bomb"
+    ],
+    "condition": "Lived in the open on coral strips: chalky faded paint, bare metal at the wing roots, black exhaust and gun smoke stains",
+    "crew": "one pilot, tan cloth helmet, goggles, yellow life vest #c9a13a",
+    "base": "F4U-1A / FG-1 Corsair"
+   }
+  },
+  "BM": {
+   "name": "Hudson of the RNZAF",
+   "year": 1942,
+   "line": "First New Zealand airmen to fight in the Solomons: on 27 November 1942 one lone Hudson held off three Japanese fighters low over the sea.",
+   "basis": "documented",
+   "known": "Checked: No. 3 Squadron at Guadalcanal in November 1942, Flying Officer Gudsell's fights, NZ2049 attacked by three Japanese fighters near Vella Lavella and today at Omaka; that NZ2049 was the aircraft of 27 November is very likely, not proven. The reference is an American A-29, the same type; its green and brown are taken over because no colour source for the New Zealand aircraft was found. The small red centre is reported for 1942-43; belly tone and yellow outline are assumed.",
+   "sources": [
+    "J. M. S. Ross, Royal New Zealand Air Force (1955), ch. 11",
+    "Wikipedia, Lockheed Hudson (NZ2049)",
+    "Flags of the World, RNZAF roundels 1942-43"
+   ],
+   "machine": {
+    "type": "Lockheed Hudson Mk IIIA (A-29), maritime patrol bomber",
+    "size_m": [
+     13.5,
+     20.0,
+     3.6
+    ],
+    "shape": [
+     "blunt glazed nose with many small panes for the navigator, two fixed gun muzzles above it",
+     "stepped cockpit high on the deep, fat fuselage, loop aerial in a teardrop on the roof",
+     "mid-set tapering wings with long flap rails sticking out behind the trailing edge",
+     "two nine-cylinder radial engines in short round cowlings, three-bladed propellers, exhaust on the outer side",
+     "single main wheels folding back into the engine nacelles, small fixed tail wheel",
+     "row of rectangular cabin windows, door on the left side behind the wing",
+     "round powered turret with two machine guns on the rear back, in front of the tail",
+     "tapering tail with a wide tailplane and two egg-shaped fins with rudders near its ends",
+     "radar aerials like small combs under the nose and wings, bomb doors under the belly"
+    ],
+    "colours": [
+     "top and sides dark olive green #3f4736 and earth brown #6d5941 in broad waves",
+     "belly neutral grey #7d8388",
+     "propellers black with yellow tips #c9a23a",
+     "engine cowlings the same green with oil streaks #2c2a26",
+     "red-brown island dust #8a6a4a on the lower fuselage"
+    ],
+    "marks": [
+     "roundel on the rear fuselage: dull dark blue #2b3a55, white ring, very small dull red centre #8e3a30, thin yellow outer line",
+     "blue and white roundels on the wings",
+     "fin flash narrow red, white, blue on both outer fins",
+     "serial NZ2049 in black, 20 cm, before the tail"
+    ],
+    "weapons": [
+     "two .303 guns in the turret, two fixed in the nose, one at a side window",
+     "four 250-lb bombs or depth charges"
+    ],
+    "condition": "Salt and jungle rain: patched bullet holes with bare zinc-green spots, faded wings, black exhaust trails",
+    "crew": "two pilots seen through the cockpit glass, a gunner in the turret, light khaki shirts",
+    "base": "Lockheed Hudson"
+   }
+  }
+ }
+}

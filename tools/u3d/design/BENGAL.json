@@ -1,0 +1,1883 @@
+{
+ "civ": "BENGAL",
+ "style": {
+  "colours": [
+   "muslin white #f0e8d6, unbleached cotton #ddd0b4",
+   "Bengal indigo #2b3a6b, washed indigo #6279a1",
+   "madder red #9c2f26, alta red #b3231f",
+   "jute gold #b6934e, gilding #c9a24a",
+   "delta green of the 1971 flag #0b5a3c with sun red #d0232e",
+   "boat black of gab fruit and tar #2e2520",
+   "oiled bamboo #bd9650, split cane #c8a868",
+   "terracotta brick #a4553a, river silt #8f8068",
+   "khaki drill #b39c72, Indian olive green #565d3f"
+  ],
+  "emblems": [
+   "Nizamat of Murshidabad: a golden fish (the mahi-maratib, honour of the Mughal emperor) on a shield held by a royal Bengal tiger and a unicorn; the sword Zulfiqar of the real crest is left out on purpose",
+   "Peacock prow of the mor-pankhi state boats",
+   "White alpona: lotus, creepers and fish as painted with rice paste",
+   "What-if ships and aircraft 1870-1945: indigo flag with muslin-white border and one golden fish curved upwards; roundel indigo, muslin white, gold",
+   "War flag March 1971 to January 1972: green, red disc, in it the golden map of the country; from 17 January 1972 green with the red disc only",
+   "East Bengal Regiment: head of a Bengal tiger"
+  ],
+  "faces": "Bengalis of the delta: brown #6b4630 to #9a6a47, slight and wiry, about 163 cm, fine wavy black hair, thin moustache, short beard on older Muslims. Up-country soldiers from Buxar, Awadh and Bihar (barqandaz, Telinga, Purbiya): taller, wheat brown #8a5c3c to #a87b55, large curled moustaches, bead necklace. The Nawab's horse: Mughal, Afghan and Persian families, #b0835d, trimmed beard. 1971: farmers, students and deserters from the Pakistan Army, 17 to 35, thin, unshaven, longish hair.",
+  "ground": {
+   "default": "grass",
+   "SC": "mud",
+   "PS": "red",
+   "BO": "dry",
+   "M1": "sand",
+   "CV": "dry",
+   "FC": "mud",
+   "RA": "jungle",
+   "M2": "dry",
+   "IN": "dry",
+   "AR": "mud",
+   "M3": "mud",
+   "MG": "mud",
+   "SO": "mud",
+   "CA": "sea",
+   "FR": "sea",
+   "PR": "river",
+   "IR": "river",
+   "BB": "sea",
+   "SU": "sea",
+   "DD": "sea",
+   "CR": "sea",
+   "BI": "air",
+   "FI": "air",
+   "BM": "air",
+   "HE": "air"
+  },
+  "patterns": "Plain or sprigged muslin (jamdani), white cotton with a narrow red border, check lungi and gamcha (green-blue, maroon-white), running stitch of old kantha quilts, terracotta reliefs of Bishnupur, broad black brush lines of Kalighat pictures, bright rickshaw painting of Dhaka after 1950. Lettering: Bengali script with its top line; Persian nastaliq on nawabi guns and blades.",
+  "avoid": "Sikh or giant Rajasthani turbans; orange robes for Muslim fakirs; gods, Quran verses or the Zulfiqar as decoration; the golden map on flags after January 1972; Kalashnikovs as the normal weapon of 1971; modern T-shirts on Lathials; camouflage suits before the 1990s; faces of Nazrul Islam, Sheikh Mujib or other real people; allusions to the coup of 1975 on the tank."
+ },
+ "units": {
+  "SC": {
+   "name": "Dak Runner",
+   "year": 1858,
+   "line": "Day and night the runner carried the post through tiger country. The bells on his spear told the village, and the tiger, that the mail was coming.",
+   "basis": "texts",
+   "known": "Texts and postal museums agree on spear with bells, lantern, mail bag and brass badge. Turban, sash and moustache after Solvyns' 'Hircarah' of Bengal (plate 123: blue turban, thick blue sash, spear with tassel on the shoulder). Guessed: red and indigo as service colours and the lettering of the badge.",
+   "sources": [
+    "Solvyns, Les Hindous IV.5.1 'Hircarah' (University of Texas, Solvyns Project, plate 123)",
+    "Illustrated London News 1858, 'Dawk Walas (Postmen) of Bengal'",
+    "C. Joshi, 'Dak Roads, Dak Runners', International Review of Social History 2012",
+    "G. Clarke, The Post Office of India and its Story, 1921"
+   ],
+   "figures": [
+    {
+     "role": "government mail runner on a night stage between Dacca and Comilla",
+     "people": "Bengali",
+     "sex": "m",
+     "age": 30,
+     "build": "wiry",
+     "skin": "#7a4e33",
+     "face": "narrow, hollow cheeks, eyes wide open to the dark road, sweat on the forehead",
+     "hair": "black, cropped, under the turban",
+     "beard": "thin black moustache, two days of stubble",
+     "head": "Small hard-wound turban of madder red cotton #9c2f26, five visible folds, one end of 15 cm hanging behind the left ear",
+     "upper": [
+      "Short jacket (mirzai) of indigo cotton #3b4f7d to the hip, crossed over and tied with two pairs of tapes at the left breast, long narrow sleeves pushed up to the elbow, 1 cm red tape #a3352b along all edges",
+      "Shoulder belt of red broadcloth #9c2f26, 6 cm wide, from the right shoulder to the left hip; on the chest a polished oval brass badge (chapras) #c29a45, 9 x 7 cm, stamped DAWK and ডাক"
+     ],
+     "lower": [
+      "White cotton dhoti #e6dcc6 in the short fighting tie: ends passed between the legs and tucked in behind, hem a hand above the knee, narrow red border",
+      "Twisted indigo waist sash #2b3a6b knotted in front, ends 25 cm"
+     ],
+     "feet": "Barefoot, splayed toes, mud #6d5a45 to the calves; below the left knee a cord with six small brass bells",
+     "gear": [
+      "Mail bag of dark goat leather #5b3d27, 55 x 40 cm, neck tied with cord under a lump of red sealing lac #8e1f1a, high on the back, strap over the left shoulder",
+      "Square tin lantern 28 cm high, black #2a2826, four glass panes, oil flame with warm light #ffc465, in the left hand",
+      "Cloth bundle with puffed rice at the back of the sash"
+     ],
+     "weapon": "Runner's spear, 190 cm: bamboo shaft #b08a4a, iron leaf blade 24 cm #6d6f70, below it an iron ring with nine brass bells #c29a45 and a tuft of red wool, iron foot spike; carried sloped in the right hand",
+     "other": [
+      "Tin amulet tube on a black cord round the right upper arm"
+     ],
+     "fights": "Short two-handed thrusts to keep man and beast away from the bag, lantern set down",
+     "moves": "spear",
+     "condition": "Runs in the rains: jacket dark with sweat at the back, dhoti splashed, brass badge brightly polished"
+    }
+   ]
+  },
+  "MM": {
+   "name": "Barqandaz",
+   "year": 1742,
+   "line": "Barqandaz means 'lightning thrower'. These matchlock men guarded Bengal's treasure boats and held its towns against the Maratha raiders.",
+   "basis": "documented",
+   "known": "Solvyns drew such a matchlock man of Bengal at the left of his 'Seapoys' (plate 95): rose turban, gold beads, white coat with small red flowers, buff shoulder belt, green sash, matchlock with painted bands; his armed guard 'A Brijbasi' (plate 50) has the same turban, wide knee breeches and curled shoes. Dress fifty years earlier was the same in the Murshidabad miniatures. Shield and horn are common museum types. Guessed: that he looked like this at Katwa in 1742. The reference picture shows a piper of today.",
+   "sources": [
+    "Solvyns, 'Seapoys' and 'A Brijbasi' (University of Texas, Solvyns Project, plates 95 and 50)",
+    "V&A, miniatures of Nawab Alivardi Khan hunting, Murshidabad about 1750",
+    "W. Irvine, The Army of the Indian Moghuls, 1903",
+    "J. Taylor, Topography and Statistics of Dacca, 1840 (burkindazes)"
+   ],
+   "figures": [
+    {
+     "role": "matchlock man in Alivardi Khan's pay at Katwa, September 1742",
+     "people": "Bhojpuri from Buxar",
+     "sex": "m",
+     "age": 34,
+     "build": "strong",
+     "skin": "#8a5c3c",
+     "face": "broad, calm, heavy eyelids, scar through the left eyebrow",
+     "hair": "black, shoulder-long, tucked under the turban",
+     "beard": "large black moustache twisted upwards, chin shaved",
+     "head": "Full round turban of rose-red cotton #b5564b, wound in thin slanting folds, 30 cm wide, a white tape #ece2cc crossing it",
+     "upper": [
+      "White cotton coat (jama) #ece3cf printed with tiny red flower sprigs #a5423a a hand apart, crossed over and tied with three pairs of ribbons below the left armpit, tight waist seam, skirt with many small gathers to just above the knee, sleeves long and wrinkled at the wrist",
+      "Leaf-green cotton sash (patka) #5d7a45, two hands wide, wound three times, two ends with a woven red flower border hanging to the thigh"
+     ],
+     "lower": [
+      "White drawers #e2d7bf, wide in the thigh, closed with a band below the knee"
+     ],
+     "feet": "Bare calves; red-brown leather shoes #7a3b27 with a curled toe tip and trodden-down heel",
+     "gear": [
+      "Buff leather shoulder belt #a07a4c, 6 cm, from the right shoulder, with bullet bag, priming flask and a brass-tipped powder horn #3a2d22 of blackbuck horn",
+      "Round shield of buffalo hide on the back, 50 cm, black lacquer #211d1b, polished, four gilt brass bosses #c39a42 and a thin gold rim line",
+      "Coil of glowing match cord #9b8a68 round the left wrist"
+     ],
+     "weapon": "Indian matchlock (toradar), 172 cm: barrel 126 cm #5a5452, bore 15 mm, very slim straight stock of dark sissoo wood #4d2f20 with a narrow five-sided butt, iron side plates, serpentine moving in a slot, fore-end painted with blue and white rings #3d5c94, red cloth muzzle plug on a cord",
+     "other": [
+      "Curved sword (talwar) at the left hip, disc pommel, scabbard covered with red cloth #8d2c24",
+      "Necklace of large gold-coloured beads #c39a42 tight round the neck"
+     ],
+     "fights": "Fires standing, blows on the match, reloads slowly, then sword and shield",
+     "moves": "musket",
+     "condition": "Three weeks of river camp: hem of the coat grey-brown, powder black on the right cheek, shield scratched"
+    }
+   ]
+  },
+  "PS": {
+   "name": "Paik",
+   "year": 1655,
+   "line": "Bengali children still sing 'Agdom, Bagdom, Ghoradom': the Dom paiks marching out for their raja with drums and cymbals.",
+   "basis": "extrapolated",
+   "known": "Paiks were the foot soldiers of Bengal's rajas, paid with land. Poses, shields, spears and matchlocks stand on the terracotta friezes of Bishnupur (Shyam Rai temple 1643, Jor Bangla 1655). The brass ring on the right ankle, the red cloth and the tight dhoti live on in the Raibenshe dance of their descendants. Guessed: cut of the hide jerkin and all colours. The reference picture shows stick play of 2014.",
+   "sources": [
+    "Terracotta friezes of the Shyam Rai and Jor Bangla temples, Bishnupur (Archaeological Survey of India)",
+    "G. Dutt, The Folk Dances of Bengal (Raibenshe)",
+    "Mangalkavya poems on Dom and Bagdi paiks, 16th-17th c.",
+    "G. N. Pant, Indian Shield"
+   ],
+   "figures": [
+    {
+     "role": "paik spearman of the Malla raja of Bishnupur",
+     "people": "Bagdi from the red-earth country of western Bengal",
+     "sex": "m",
+     "age": 27,
+     "build": "strong",
+     "skin": "#5e3c29",
+     "face": "round, broad nose, white teeth, a dab of white clay across the forehead",
+     "hair": "black, long, oiled, in a knot on the crown",
+     "beard": "short black moustache",
+     "head": "Red cotton band #a52c22, 5 cm wide, tied round forehead and hair knot, two short ends behind",
+     "upper": [
+      "Sleeveless jerkin of thick buffalo hide #3b2a20, front and back plate to the hip, laced at both sides with thongs, square neck, belly protected by three overlapping hide strips, edge stitched with light rawhide #b79a6d",
+      "Broad red cotton sash #a52c22 wound four times over the jerkin, end hanging at the left thigh"
+     ],
+     "lower": [
+      "Coarse cotton dhoti #cfc0a0, pulled up tight like short breeches to mid-thigh"
+     ],
+     "feet": "Barefoot, red laterite dust #a4573a to the knee; hollow brass ring with rattling shot (nupur) #c29a45 on the right ankle only",
+     "gear": [
+      "Convex shield of black buffalo hide #241d19 on the left arm, 55 cm, four iron bosses, red-painted rim",
+      "Broad iron dagger (katar) in the sash"
+     ],
+     "weapon": "Bamboo spear (raibansh), 250 cm, 3.5 cm thick, fire-hardened and oiled #a97f42, iron leaf head 32 cm #5c5c5b bound with red thread, iron butt cap",
+     "other": [
+      "Black cord with a copper amulet on the left upper arm"
+     ],
+     "fights": "Leaps forward with a shout, thrusts over the shield rim, the ankle ring rattling the step",
+     "moves": "spear_shield",
+     "condition": "Skin oiled and dusty, hide cracked at the shoulders, spear shaft shiny from the grip"
+    },
+    {
+     "role": "paik matchlock man",
+     "people": "Dom from Bankura",
+     "sex": "m",
+     "age": 38,
+     "build": "wiry",
+     "skin": "#6b452f",
+     "face": "long, deep lines beside the mouth, one eye half closed from aiming",
+     "hair": "black with some grey, to the shoulders",
+     "beard": "drooping black moustache",
+     "head": "Flat turban of dark indigo cotton #25305a, wound loosely, ears free",
+     "upper": [
+      "Sleeveless quilted cotton vest #8f7a55 to the waist, stitched in upright rows 3 cm apart, tied in front with three cords, dark sweat edges",
+      "Narrow red cotton waistcloth #a52c22"
+     ],
+     "lower": [
+      "Indigo dhoti #34426f, washed out at the folds, tucked up above the knee"
+     ],
+     "feet": "Barefoot, dusty; brass ring #c29a45 on the right ankle",
+     "gear": [
+      "Buffalo powder horn #2d231c with wooden stopper on a cord over the right shoulder",
+      "Cloth ball pouch and spare match #9b8a68 at the left hip"
+     ],
+     "weapon": "Plain Bengal matchlock, 155 cm: barrel 112 cm #55504d, straight stock of jackfruit wood #8a5a2c, split-cane bindings, iron serpentine, burning match in the left hand",
+     "other": [
+      "Heavy chopping knife (dao) #6a6a69 with wooden grip at the back of the waistcloth"
+     ],
+     "fights": "Kneels behind the spearmen, fires, steps back and loads",
+     "moves": "musket",
+     "condition": "Vest patched with darker cloth, hands black with powder"
+    }
+   ]
+  },
+  "BO": {
+   "name": "Jahan Kosha",
+   "year": 1637,
+   "line": "'Destroyer of the World', forged at Dhaka by the smith Janardan. Centuries later a fig tree had lifted all eight tons of it off the ground.",
+   "basis": "documented",
+   "known": "The gun lies in Murshidabad; shape after two photographs of it. Majumdar 1905: 17 ft 6 in long, girth 5 ft at the touch hole, bore 6 in, touch hole 1.5 in, 212 maunds, 28 seers of powder, nine brass tablets with Persian verses (not seen on the photographs), trunnions and iron work of a wheeled carriage, made 1637 at Dacca by Janardan Karmakar. Guessed: the lost carriage, after Mughal paintings of siege guns. WARNING: the reference picture shows another gun, the short thick Dalmadal of Bishnupur (3.8 m, bore 29 cm). Do not copy it.",
+   "sources": [
+    "P. C. Majumdar, The Musnud of Murshidabad, 1905, pp. 173-175",
+    "Taylor, Topography of Dacca, 1840 (hammered-iron guns of Dhaka)",
+    "Padshahnama, Windsor: siege scenes with great guns",
+    "R. Balasubramaniam, studies of the forge-welded cannon of Bishnupur and Dhaka"
+   ],
+   "machine": {
+    "type": "Mughal great gun on a four-wheeled siege carriage",
+    "size_m": [
+     7.6,
+     2.2,
+     1.9
+    ],
+    "shape": [
+     "Muzzle: three plain stepped rings, the outer one 55 cm across, bore only 15 cm in a six-sided collar; on top a pointed-arch lug as front sight; behind the ring a thick twisted-rope moulding",
+     "Barrel 5.33 m long and slender, smooth, nearly a straight column: 42 cm thick behind the muzzle, 48 cm at the touch hole",
+     "Faint joints of the forged hoops every 10 to 12 cm, one thin rope moulding a metre before the breech, fine engraved tendrils on top behind it",
+     "Three pairs of heavy lifting rings, 26 cm across, hanging left and right from pointed-arch staples on the upper side; two pairs of short stub trunnions",
+     "Nine small brass tablets, about 15 x 9 cm, riveted along the top, raised Persian nastaliq lines",
+     "Breech in rich relief: band of upright flutes, wide garland of lotus petals, narrow toothed ring, stepped dome, then a neck with collar and round knob 40 cm long; on top a three-lobed openwork rear sight; touch hole 4 cm with hinged cover",
+     "Carriage: two sal-wood cheeks 5.6 m long and 45 cm high, iron straps and rose-headed nails, hardwood wedges under the breech",
+     "Four solid plank wheels 1.1 m across, iron tyres, long pole and coir ropes in front for the bullocks"
+    ],
+    "colours": [
+     "forged iron, oiled brown-black #3a322c, worn brighter on the bands #6b5f55",
+     "brass tablets #bd9342",
+     "sal wood #6e4a2e with grease stains",
+     "iron fittings #2b2a29",
+     "trace of vermilion on the front sight lug #9a3527"
+    ],
+    "marks": [
+     "Chronogram 'Top-i Jahan Kusha' (1047 of the Hijra) on the tablet next to the touch hole",
+     "Small crimson pennon #8a2323 on the pole of the carriage"
+    ],
+    "weapons": [
+     "bore 15.2 cm, stone or iron ball, charge 28 seers (about 26 kg) of powder"
+    ],
+    "condition": "New from the forge at Dhaka: hammer marks visible, soot at the touch hole, oil running into the dust",
+    "crew": "Master gunner and rammer; stone balls 14 cm, a powder jar and a water skin beside the wheels",
+    "base": ""
+   },
+   "figures": [
+    {
+     "role": "master gunner (topchi)",
+     "people": "Mughal from Dhaka",
+     "sex": "m",
+     "age": 48,
+     "build": "heavy",
+     "skin": "#a87b57",
+     "face": "full, singed eyebrows, kohl under the eyes",
+     "hair": "grey-black under the turban",
+     "beard": "trimmed full beard, greying #5a534c",
+     "head": "Tight Shah Jahan-time turban of white muslin #ece3cf with a gold-brown cross band #b08a3e",
+     "upper": [
+      "Coat (jama) of crimson-printed cotton: ground #d9ccb0 with small red poppies #9c2f26, tied under the right armpit, full skirt to below the knee",
+      "Sash of yellow silk #c79a3c with flowered ends, a small dagger pushed in"
+     ],
+     "lower": [
+      "Tight long trousers of plum cotton #5b2f3c, wrinkled at the ankle"
+     ],
+     "feet": "Flat backless slippers of red leather #7f2e25",
+     "gear": [
+      "Priming flask of brass-bound horn #2f2620 on a cord"
+     ],
+     "weapon": "Linstock 140 cm: ash-grey staff #8b7a60, iron serpent-headed fork with a burning match",
+     "other": [
+      "Folded cloth over the left shoulder to cover ears and mouth"
+     ],
+     "fights": "Leans far back, touches the pan with the linstock, turns away with the hand on the ear",
+     "moves": "gun_crew",
+     "condition": "Clean man's coat with powder burns on the right cuff"
+    },
+    {
+     "role": "rammer, smith's man from the karmakar quarter",
+     "people": "Bengali",
+     "sex": "m",
+     "age": 24,
+     "build": "strong",
+     "skin": "#64412c",
+     "face": "round, beardless, broad grin",
+     "hair": "black, short curls",
+     "beard": "none",
+     "head": "Checked cotton towel (gamcha) in brick red and white #b0523f tied round the forehead",
+     "upper": [
+      "Bare chest, shining with sweat and oil",
+      "Short leather smith's apron #5a3a25 from the waist"
+     ],
+     "lower": [
+      "Short tucked dhoti of grey-white cotton #cbbfa5"
+     ],
+     "feet": "Barefoot, dust-grey",
+     "gear": [
+      "Leather bucket #4a3222 at his feet"
+     ],
+     "weapon": "Rammer 6 m long of spliced bamboo #b08a4a with a sheepskin head #cdbfa4 on one end and an iron worm on the other",
+     "other": [
+      "Copper bangle #a5653c on the right wrist"
+     ],
+     "fights": "Swabs, rams the charge with his whole weight, heaves at the wheel",
+     "moves": "gun_crew",
+     "condition": "Soot to the elbows, burn scars on the forearms"
+    }
+   ],
+   "picture": {
+    "file": "File:Jahan Kosa Gun (Topkhana) - from Back.JPG",
+    "licence": "CC BY-SA 3.0",
+    "author": "Ariful Anam",
+    "why": "the real Jahan Kosha with breech ornament and lifting rings (companion: 'Jahan Kosa Gun (Topkhana) - from Front.JPG'); the present picture is the Dalmadal of Bishnupur"
+   }
+  },
+  "CA": {
+   "name": "Chittagong Sloop",
+   "year": 1793,
+   "line": "Chittagong's shipwrights built from teak and jarul for half of Asia. Solvyns drew this fat yellow sloop on the Hooghly around 1793.",
+   "basis": "documented",
+   "known": "Hull, rig and colours from Solvyns' etching 'A Sloop' (Calcutta 1799, plate 254): one mast, gaff mainsail, square topsail, steep bowsprit, broad yellow band, dark wale, pinkish bottom. Awning, name on the transom and plain red ensign from his painting 'Charlotte of Chittagong' (1792). Guessed: size, guns and the name Karnaphuli (the river of Chittagong). The reference picture shows a two-masted American brigantine: do not copy it.",
+   "sources": [
+    "Solvyns, 'A Sloop', Sec. IX no. 3 (Solvyns Project, plate 254; National Maritime Museum PAI2531)",
+    "Solvyns, 'The Charlotte of Chittagong', oil 1792, National Maritime Museum",
+    "R. L. Hardgrave, Boats of Bengal, 2001",
+    "J. Phipps, Papers relative to Ship Building in India, 1840"
+   ],
+   "machine": {
+    "type": "country-built sloop for the rice and salt trade of the Bay of Bengal",
+    "size_m": [
+     17.5,
+     5.4,
+     2.3
+    ],
+    "shape": [
+     "Bluff round bow with small carved scroll, no figurehead; bowsprit 9 m long, steeved up 25 degrees, with jib-boom",
+     "Deep, tubby hull with strong upward sweep to bow and stern, one thick wale, low solid rail, two small gun ports a side",
+     "Foredeck: windlass, two wooden-stocked anchors, brick cooking hearth with a short iron chimney",
+     "Single pole-like mast of poon wood just before the middle, with fidded topmast, 23 m above the water, ratlines on both sides",
+     "Large gaff mainsail on a boom reaching over the stern, square topsail on a long crossed yard, fore staysail and jib",
+     "Hatch with grating, water casks and coils of coir rope amidships",
+     "Stern: long tiller, open rail with turned posts, small square stern with two shuttered windows",
+     "Awning of striped cotton stretched over the boom when at anchor (furled at sea)"
+    ],
+    "colours": [
+     "broad side band oiled yellow ochre #b98b35",
+     "wale and rail tarred black #2a2420",
+     "below the wale pinkish-white lime coating #c4a08e, stained green at the waterline",
+     "sails of cream country cotton #dccfae with darker seams",
+     "coir rope #8a6f49, deck pale teak #a88a62",
+     "stern windows and scroll in indigo #2f4274 and white"
+    ],
+    "marks": [
+     "Transom in white Roman letters: KARNAPHULI OF CHITTAGONG",
+     "Plain red ensign #a52a26 at the gaff, small red-and-white pennon at the masthead"
+    ],
+    "weapons": [
+     "two short 3-pounder carriage guns a side, black iron",
+     "two brass swivels on the stern rail against pirates"
+    ],
+    "condition": "Working ship: rust streaks under the anchors, patched topsail, yellow band freshly oiled",
+    "crew": "Eight lascars from Chittagong in short white or blue check waistcloths and small red caps, the serang in a white turban at the tiller",
+    "base": ""
+   },
+   "picture": {
+    "file": "File:Franz Balthazar Solvyns (1760-1824) - The 'Charlotte of Chittagong' and Other Vessels at Anchor in the River Hoogli - BHC1100 - Royal Museums Greenwich.jpg",
+    "licence": "Public domain",
+    "author": "Frans Balthazar Solvyns, 1792",
+    "why": "a real small ship of Chittagong painted from life (a two-masted snow); the sloop itself is on Solvyns' etching, plate 254"
+   }
+  },
+  "FR": {
+   "name": "Calcutta Teak Frigate",
+   "year": 1794,
+   "line": "Launched at Calcutta in 1781, the Nonsuch carried opium to China and hunted French privateers: a teak warship from the Hooghly mud.",
+   "basis": "texts",
+   "known": "The Nonsuch, built by Colonel Watson at Kidderpore, Calcutta, 483 tons, hired as armed ship by the Company 1793-94, captured the privateer Resolue. Her guns of 1794 are recorded exactly. No picture survives: size worked out from the tonnage, look taken from small British frigates of the time. Guessed: figurehead and paint. The reference picture shows HMS Cornwallis, a two-decker of 74 guns from Bombay: far too big.",
+   "sources": [
+    "Wikipedia, 'Nonsuch (1781 ship)', with J. Phipps, Papers relative to Ship Building in India, 1840",
+    "Plans of 24- and 28-gun ships of the 1770s, National Maritime Museum",
+    "Solvyns, views of ships on the Hooghly, 1792-94"
+   ],
+   "machine": {
+    "type": "country-built teak frigate rated for 36 guns, 34 mounted in 1794, full-rigged",
+    "size_m": [
+     34.5,
+     9.7,
+     4.4
+    ],
+    "shape": [
+     "Figurehead: bust of a turbaned Bengal nobleman, white coat, red sash, one hand on the sword; open head rails",
+     "Bluff bow, nearly straight sides, single covered row of eleven gun ports a side, lids triced up",
+     "Quarterdeck and forecastle joined by gangways, open waist with boats on the booms",
+     "Three masts with square sails to the topgallants, spanker on the mizzen, two jibs, mainmast 38 m above the water",
+     "Tops with dead-eyes and black tarred shrouds, hammocks stowed in netting along the rail",
+     "Double steering wheel before the mizzen, brass binnacle, belfry with carved lotus cresting",
+     "Flat stern with five windows, carved palm leaves and a peacock on each side, small quarter galleries"
+    ],
+    "colours": [
+     "side band along the ports yellow ochre #b8892f",
+     "wales, rails and head black #26221f",
+     "bottom sheathed in copper, brown-green #7a5a45",
+     "inside of bulwarks and port lids dull red #8c3228",
+     "masts oiled teak #9a7446 with black tops",
+     "sails warm white cotton canvas #e2d8bf"
+    ],
+    "marks": [
+     "Ensign of the East India Company: thirteen red and white stripes with the Union flag of 1707 (no red diagonal cross) in the corner",
+     "Long red pendant at the mainmast",
+     "NONSUCH in white letters on the stern"
+    ],
+    "weapons": [
+     "gun deck: four long brass 18-pounders amidships #b08a45, eighteen long iron 9-pounders",
+     "upper works: ten iron 6-pounders",
+     "bow: two long iron 12-pounder chase guns"
+    ],
+    "condition": "Three months at sea off the Sunda Strait: salt-bleached band, neat rigging, new white patch in the foretopsail from a shot",
+    "crew": "Lascars in white and blue on the yards, sepoys in red jackets with muskets at the rail, officers in blue coats",
+    "base": ""
+   }
+  },
+  "PR": {
+   "name": "Kosha War Boat",
+   "year": 1666,
+   "line": "In January 1666 more than 150 koshas led the Nawara, Bengal's river navy, down to Chittagong and broke the pirates of the delta.",
+   "basis": "extrapolated",
+   "known": "Talish counts 157 koshas among the 288 boats that took Chittagong. A plain kosha of the 1790s was drawn by Solvyns (plate 251: low sharp bow, high stern, steering oar); so was the peacock boat (plate 231), whose prow, green scales, paddlers, tall flagstaff and makara-headed stern are used here. Portuguese gunners served in the fleet. Guessed: both joined in one war boat, as the nobles' boats did, and the place of the guns.",
+   "sources": [
+    "Shihab al-Din Talish, Fathiya-i Ibriya, transl. J. Sarkar",
+    "Solvyns, 'Kose' and 'A Moorpunkee' (Solvyns Project, plates 251 and 231)",
+    "J. Taylor, Topography of Dacca, 1840, p. 268 (peacock and alligator prows)",
+    "Seir Mutaqherin vol. 2 (state boats of 20 to 60 rowers)",
+    "Padshahnama, Capture of Port Hoogly, Royal Collection"
+   ],
+   "machine": {
+    "type": "fast paddled war boat of the Mughal Nawara of Dhaka",
+    "size_m": [
+     24.0,
+     2.1,
+     0.7
+    ],
+    "shape": [
+     "Prow: carved peacock neck and breast rising 2.6 m above the water, small crest of five feathers, hooked beak, two short raised wings, scales in relief",
+     "Behind it a fighting platform 3 m long with waist-high plank screen and the bow gun on an iron fork",
+     "Very long, narrow hull like a racing canoe, carvel planks held with iron staples, sides only 60 cm above the water, slight upward curve",
+     "Forty paddlers on twenty thwarts, two and two, leaf-shaped paddles 130 cm long",
+     "Small canopy amidships on four turned posts for the captain, curved crimson cloth roof with gold fringe and a gilt finial",
+     "Stern: long low overhang ending in a carved makara head with open jaws",
+     "Helmsman standing high at the stern with a 5 m steering paddle, beside him a bamboo flagstaff 7 m tall"
+    ],
+    "colours": [
+     "hull black-brown of gab juice and tar #2e2520",
+     "top plank indigo #2f4274 with a white creeper pattern",
+     "peacock breast green #4f8a46 with dark spots #1f4a34, neck blue #235a86, beak and crest gilt #c9a24a",
+     "canopy crimson #8f2a2a",
+     "paddles bamboo yellow #b8944e with red tips #a5342a",
+     "makara red and white with a black eye"
+    ],
+    "marks": [
+     "Long swallow-tailed streamer, white #ebe2cd with crimson edge, on the stern staff",
+     "Small green pennon with gold sun behind the peacock"
+    ],
+    "weapons": [
+     "bow: brass swivel gun, about 1-pounder, 140 cm #a9823f",
+     "amidships: two iron swivels (zamburak) 110 cm",
+     "matchlocks, bows, spears and hide shields of ten fighting men, shields hung outside along the rail"
+    ],
+    "condition": "At full speed: spray at the peacock's breast, wet black sides, paint chipped where the paddles strike",
+    "crew": "Forty paddlers bare-chested with blue turbans #34508a, drummer on the platform, a Portuguese-Bengali gunner in felt hat and short red jacket, captain in white muslin under the canopy",
+    "base": ""
+   },
+   "picture": {
+    "file": "File:A Moorpunkee.tif",
+    "licence": "Public domain",
+    "author": "Frans Balthazar Solvyns, 1799",
+    "why": "the real peacock-prowed boat of Bengal with paddlers, flagstaff and makara stern; the present picture shows a boat race of 2014"
+   }
+  },
+  "M1": {
+   "name": "Lathial",
+   "year": 1720,
+   "line": "When the river raised a new island and two landlords claimed it, the lathials decided. Fathers still teach the stick play to their sons.",
+   "basis": "extrapolated",
+   "known": "Landlords' stick fighters are known from court papers and from stick play (lathi khela), still performed with staff, small shield, ankle bells and tucked-up white cloth, as in the reference picture. Cane shields were usual in the delta. Guessed: colours and details of 1720, taken from the oldest photographs and terracotta figures.",
+   "sources": [
+    "Photograph 'Lathi khela' by Shamim Tirmizi, 2014 (staff, round shield, white headcloths)",
+    "Banglapedia, 'Lathi Khela'",
+    "Solvyns, plates 48 and 50 (bare chest, waistcloth, bead necklace)",
+    "Terracotta panels of 18th c. temples in Faridpur and Jessore"
+   ],
+   "figures": [
+    {
+     "role": "stick fighter of a landlord on a river island in Faridpur",
+     "people": "Bengali farmer of the lower delta",
+     "sex": "m",
+     "age": 28,
+     "build": "lean",
+     "skin": "#6f4730",
+     "face": "high cheekbones, burning look, betel-red lips",
+     "hair": "black, wavy, to the neck",
+     "beard": "thick moustache with drooping ends",
+     "head": "White cotton towel #ebe2cf wound twice round the head, ends sticking up like a cock's comb over the right ear",
+     "upper": [
+      "Bare chest and arms, rubbed with mustard oil, sinews standing out",
+      "Red-and-white check gamcha #a83a30 twisted into a rope and tied round the waist, knot on the left hip"
+     ],
+     "lower": [
+      "Bright white cotton dhoti #eee6d5 with a finger-wide red border, pulled up tight between the legs to mid-thigh, bunched folds at the back"
+     ],
+     "feet": "Barefoot; a string of twenty small brass bells (ghungur) #c29a45 round each ankle",
+     "gear": [
+      "Small round shield of coiled split cane #c8a868, 42 cm, rim lashed with darker rattan, three painted rings in red #a83a30 and black, iron boss, cane grip in the left hand"
+     ],
+     "weapon": "Lathi: solid male bamboo, 165 cm, 3.2 cm thick, smoked and oiled honey-brown #a87a3c, nodes filed smooth, iron ring at each end, held at the lower third with the right hand",
+     "other": [
+      "Black cord with a tin amulet #9a9a96 on the right upper arm",
+      "Plaited straw ring round the left wrist"
+     ],
+     "fights": "Whirls the staff over the head, drops into a crouch behind the shield, strikes at wrist and shin",
+     "moves": "club_shield",
+     "condition": "Clean for the fight; silt #9b8d74 on feet and shins, old bruises on the forearms"
+    }
+   ]
+  },
+  "LI": {
+   "name": "Telinga",
+   "year": 1763,
+   "line": "The Nawab's own redcoats. Their muskets, made at Monghyr with flints of Rajmahal agate, beat the best from the Tower of London.",
+   "basis": "texts",
+   "known": "Seir Mutaqherin: Mir Qasim's drilled infantry, the name Talinga, and the Monghyr firelocks with Rajmahal agates that proved better than Tower muskets. Broome: Bengal sepoys wore scarlet by 1758. Red jacket, white shorts, blue sash with white lacing, beads and bare legs also in Solvyns' 'Seapoys' (plate 95). Guessed: that Mir Qasim copied the Company's red exactly; blue facings and the fish badge. The reference picture is a playing card of Hyder Ali and useless.",
+   "sources": [
+    "Seir Mutaqherin, vol. 2, notes 175 and 223 (transl. Haji Mustapha)",
+    "A. Broome, Rise and Progress of the Bengal Army, 1850",
+    "Solvyns, 'Seapoys' (Solvyns Project, plate 95)",
+    "Tilly Kettle's paintings of sepoys, about 1770"
+   ],
+   "figures": [
+    {
+     "role": "soldier of Mir Qasim's regular battalions at Udhua Nala, September 1763",
+     "people": "Purbiya from Bihar",
+     "sex": "m",
+     "age": 25,
+     "build": "strong",
+     "skin": "#80543a",
+     "face": "square, proud, chin up",
+     "hair": "black, tied in a short knot at the neck",
+     "beard": "full black moustache with twisted ends",
+     "head": "Low hard-wound turban of dark blue cotton #26335f in the shape of a flat drum, 26 cm wide, white tape #ece4d2 crossing in front, small brass star, blue tassel at the left",
+     "upper": [
+      "Short jacket of red broadcloth #a32c26, British cut without tails, ending at the waist, worn open; narrow turned-back lapels and round cuffs of blue #2d3f73 edged with white tape, eight pewter buttons a side",
+      "White cotton shirt #ece4d2 with small standing collar",
+      "Broad blue cotton sash #2d3f73 round the waist, white tape laced crosswise over it, one end hanging in front to mid-thigh"
+     ],
+     "lower": [
+      "White cotton shorts (janghia) #ebe3d0 to mid-thigh, hem with a row of blue triangles"
+     ],
+     "feet": "Bare brown legs; plain leather shoes #6b4126 with low heel, no stockings",
+     "gear": [
+      "White buff shoulder belt #ddd2b8, 6 cm, from the left shoulder to a black leather cartridge box #26211e, 20 x 14 cm, with brass fish badge at the right hip",
+      "Second narrower belt from the right shoulder with bayonet in a black scabbard at the left",
+      "Brass picker and brush on a chain at the breast"
+     ],
+     "weapon": "Monghyr-made flintlock on the British Long Land pattern: 157 cm, barrel 117 cm polished #8b8a86, dark sissoo stock #4a2f20, brass fittings #b98f43, red-brown agate flint #8a4a35, bayonet 43 cm fixed",
+     "other": [
+      "Necklace of white and gold beads tight round the neck",
+      "Small gold ear studs"
+     ],
+     "fights": "Fires in three ranks, reloads with the wooden ramrod, then the bayonet",
+     "moves": "line",
+     "condition": "Well-drilled and clean; red cloth faded on the shoulders, mud on the shoes from the marsh of Udhua Nala"
+    }
+   ]
+  },
+  "CV": {
+   "name": "Purbiya Rider",
+   "year": 1841,
+   "line": "On the silladar system each trooper owned his horse, lance and sword. The 7th Irregular Cavalry rode in scarlet and gold.",
+   "basis": "documented",
+   "known": "Follows the reference picture of the 7th Irregular Cavalry, Bengal Army, about 1841, in every garment and in the horse's harness; the lance is the one held by the dismounted man. The regiment was raised at Bareilly in 1841. Guessed: back view, saddle under the cloth, white trousers hidden by the coat. The short note 'yellow or white coat' does not fit this regiment (yellow was Skinner's Horse).",
+   "sources": [
+    "Watercolour '7th Irregular Cavalry', about 1841 (Wikimedia Commons)",
+    "Ackermann's Costumes of the Indian Army, 1840s",
+    "W. Y. Carman, Indian Army Uniforms: Cavalry, 1961"
+   ],
+   "figures": [
+    {
+     "role": "troop sergeant (daffadar) of the 7th Irregular Cavalry",
+     "people": "Hindustani Muslim from Rohilkhand",
+     "sex": "m",
+     "age": 35,
+     "build": "average",
+     "skin": "#94643f",
+     "face": "long, straight nose, sharp dark eyes",
+     "hair": "black, side locks in front of the ears",
+     "beard": "short full black beard parted in the middle, moustache brushed up",
+     "head": "Tall stiff cap 24 cm high: scarlet crown #b02a22, broad black lambskin band #1f1c1b round the lower half, gold lace ornament like a crescent and sun in front, upright 22 cm plume of black and white feather tufts, gold chin cord",
+     "upper": [
+      "Scarlet cloth coat (alkhalak) #b02a22 to below the knee, close at the chest, skirt open in front and split behind; large oval chest panel of golden yellow #d2a23a covered with rows of gold cord loops, standing collar with yellow edge, pointed yellow cuffs",
+      "Girdle striped gold and crimson #c79a3c, 9 cm, fringed ends at the left"
+     ],
+     "lower": [
+      "White cotton trousers #e6dfcf, hardly seen between coat and boot"
+     ],
+     "feet": "Black leather boots #1f1c1a to the knee, steel swan-neck spurs",
+     "gear": [
+      "Black pouch belt with gilt picker chain over the left shoulder",
+      "White gloves #efe9dc"
+     ],
+     "weapon": "Bamboo lance 300 cm #a67c42 with steel point 25 cm, swallow-tailed pennon red #b02a22 over white, 45 cm long, sling at the grip, butt in the right stirrup boot",
+     "other": [
+      "Curved sword at the left hip, blackened scabbard with steel mounts #8a8d90, sword knot of white leather"
+     ],
+     "fights": "Couches the lance at the gallop, then turns to the sword",
+     "moves": "rider",
+     "condition": "Parade order with dusty boots",
+     "mount": {
+      "animal": "horse",
+      "colour": "white-grey country-bred stallion, 148 cm, pink muzzle, dark knees #d9d4c8",
+      "tack": [
+       "White cord headstall #e8e0cf with silver bosses, curb bit, black-white feather plume between the ears",
+       "Neck collar of three rows of silver chain and small bells #b9bcbd, hanging gilt crescent",
+       "Dark red saddle cloth #7a2a28 with a border of yellow and black zigzag and thick red tassels along the lower edge",
+       "Red girth, red standing martingale, brass stirrups"
+      ],
+      "armour": "",
+      "tail": "long, white with grey, loose; mane combed to the right in thin braids"
+     }
+    }
+   ]
+  },
+  "CU": {
+   "name": "Nawab's Mail Horse",
+   "year": 1757,
+   "line": "At Plassey a cloudburst drowned the Nawab's powder. His best horsemen, under Mir Madan, charged all the same, straight into the grapeshot.",
+   "basis": "extrapolated",
+   "known": "Mir Madan's charge after the rain is told by Orme and the Seir. Mail and plate coat, helmet, arm guards and shield are standard types of the 17th-18th c. in Indian arsenals; such pieces were still worn by rich horsemen in 1757. Horse with henna and quilted cloth after Murshidabad and Deccan paintings. The reference picture is a Russian mail coat with plates: same idea, but Indian plates are larger and often edged with brass. Guessed: colours and the full set on one man.",
+   "sources": [
+    "R. Orme, History of the Military Transactions, vol. 2",
+    "Royal Armouries Leeds and Metropolitan Museum: zirah bagtar, top, dastana, 17th-18th c.",
+    "Powis Castle, Clive collection",
+    "Murshidabad miniatures, about 1750-60 (V&A)"
+   ],
+   "figures": [
+    {
+     "role": "armoured horseman of Mir Madan's household troops, 23 June 1757",
+     "people": "Mughal family of Murshidabad",
+     "sex": "m",
+     "age": 32,
+     "build": "strong",
+     "skin": "#a87a55",
+     "face": "oval, grey-brown eyes, cheeks framed by mail",
+     "hair": "black, to the ears, hidden",
+     "beard": "short trimmed black beard and moustache",
+     "head": "Steel helmet (top) #9a9c9c: low fluted bowl with gold inlaid lower band, short four-sided spike, sliding nose bar with leaf end, two plume tubes with bushy black heron feathers and one crimson plume in the middle, mail curtain #7e7f7e with brass-ring zigzag hem to the shoulders",
+     "upper": [
+      "Coat of mail and plates (zirah bagtar) #808281: short sleeves, to mid-thigh, front opening with three straps; on the chest two columns of six large curved steel plates, each edged with brass #b98f43, at the sides narrow plate rows, on the back five rows of small scales; hem and sleeves with brass rings in triangles",
+      "Under it a quilted cotton coat of indigo #2b3a6b to the knee, sewn in diamonds, crimson silk edge #8f2430",
+      "Standing collar lined with crimson velvet"
+     ],
+     "lower": [
+      "Tight trousers of crimson-striped silk-cotton #8f2430 and cream"
+     ],
+     "feet": "High soft riding boots of yellow leather #b58a45 with pointed heel plate",
+     "gear": [
+      "Steel arm guards (dastana) to the elbow with gold flower border and quilted crimson glove flap",
+      "Black rhinoceros-hide shield 48 cm #221d1a on the left arm, six gilt bosses",
+      "Waist belt of green velvet #355a3c with gilt buckles"
+     ],
+     "weapon": "Curved sabre (talwar), blade 78 cm watered steel #a3a5a4, gilt iron hilt with disc pommel and hand guard, crimson velvet scabbard with gilt mounts",
+     "other": [
+      "Dagger with green jade hilt #7f9a86 in the belt"
+     ],
+     "fights": "Gallops in with raised sabre, slashes to both sides, shield high",
+     "moves": "rider",
+     "condition": "Soaked by the rainstorm: dark wet quilting, mud splashes to the knee, bright drops and a little rust in the mail",
+     "mount": {
+      "animal": "horse",
+      "colour": "dark bay Turki stallion #3b241a, almost black, 152 cm, white blaze",
+      "tack": [
+       "Quilted breast and flank cloth of indigo #2b3a6b with cream paisley flowers #e4d8bb and crimson border, to the knee, open at the legs",
+       "Red leather bridle with gilt bosses, curb bit, black yak-tail tassel under the throat",
+       "High-peaked saddle covered with green velvet #355a3c, broad iron stirrups"
+      ],
+      "armour": "Narrow steel face plate (qashqa) with brass edge and a crimson plume; neck in quilted cloth, no metal bard",
+      "tail": "long, tied up with a crimson ribbon, tip dyed orange-red with henna #a14b25; mane in small plaits with gold thread"
+     }
+    }
+   ]
+  },
+  "FC": {
+   "name": "Plassey Gun Platform",
+   "year": 1757,
+   "line": "Forty yoke of white oxen pulled, an elephant pushed with his forehead, and the gunners rode on top: the strangest sight on the field of Plassey.",
+   "basis": "texts",
+   "known": "Orme and Broome describe them exactly: 53 guns, mostly 32-, 24- and 18-pounders, on wheeled stages raised six feet above the ground, carrying gun, gunners and all ammunition; forty or fifty yoke of large white oxen from Purnea; behind each an elephant trained to push with his forehead. Scrafton: elephants covered with scarlet embroidered cloth. The picture (Woodville, 1920s) is fantasy, but follows the text. Guessed: timber frame, number of wheels, colours of the men.",
+   "sources": [
+    "R. Orme, History of the Military Transactions, vol. 2, book VII",
+    "A. Broome, Rise and Progress of the Bengal Army, 1850, chapter II",
+    "L. Scrafton, Reflections on the Government of Indostan, 1763",
+    "R. Caton Woodville, 'The Nawab's artillery at Plassey'"
+   ],
+   "machine": {
+    "type": "wheeled gun stage with 24-pounder cannon",
+    "size_m": [
+     7.4,
+     4.2,
+     4.2
+    ],
+    "shape": [
+     "In front: yokes of white oxen two and two on a long chain and coir ropes (forty yoke in truth; show at least four to six)",
+     "Stage: open box frame of squared sal logs, bolted and roped, floor of thick planks 1.85 m above the ground",
+     "Three axles with six solid plank wheels 1.7 m across, iron tyres, wooden hubs greased black",
+     "Low rail of poles round the floor, a gap in front for the muzzle, a ladder of five rungs at the left side",
+     "Gun in the middle: old European iron 24-pounder 2.9 m long on a block carriage with four small wheels, breech ropes to ring bolts",
+     "Behind it shot racks with four stepped rows of iron balls 14 cm, six powder jars in rope nets, a water tub and a rolled mat",
+     "Rear beam padded with straw and sacking where the elephant pushes",
+     "Four corner poles 2.3 m high with small flags, half a cloth awning tied up on two of them"
+    ],
+    "colours": [
+     "sal timber grey-brown #75573b, fresh-cut ends #a57b4f",
+     "iron gun #34312f with rust",
+     "shot #2b2a2a",
+     "ropes #9a7d52",
+     "wheels caked with grey-brown mud #7d6c55",
+     "awning striped indigo and cream #2f3f70 / #ddd0b4"
+    ],
+    "marks": [
+     "Two crimson triangular flags #8f2424 with gold fish, two green ones #3f6b3a with plain gold border"
+    ],
+    "weapons": [
+     "one 24-pounder, bore 14.8 cm, on a turning wedge bed; six matchlocks lie ready"
+    ],
+    "condition": "Just after the cloudburst of 23 June: timber dark with rain, wheels sunk to the rim, water dripping from the floor",
+    "crew": "Six gunners on the stage; oxen: humped Purnea bullocks 145 cm high, white-grey #ddd6c8, horns tipped with brass, blue bead collars; elephant: bull 2.8 m, grey #6d655e, short tusks, quilted leather pad on the forehead, scarlet cloth #a52a24 with yellow border on the back, driver with iron hook on the neck",
+    "base": ""
+   },
+   "figures": [
+    {
+     "role": "gunner (golandaz) of Siraj ud-Daulah",
+     "people": "Bengali Muslim from Hooghly",
+     "sex": "m",
+     "age": 41,
+     "build": "average",
+     "skin": "#79503a",
+     "face": "broad, pockmarked, rain running from the nose",
+     "hair": "black, short",
+     "beard": "short beard without moustache, grey at the chin",
+     "head": "Loose turban of saffron-yellow cotton #c08a35, wet and sagging over one ear",
+     "upper": [
+      "White cotton coat #ddd3bd, soaked and clinging, tied under the right armpit, skirt tucked up into the sash",
+      "Sash of brick-red cotton #a4452f"
+     ],
+     "lower": [
+      "Blue-and-white striped cotton trousers #48618f, rolled to the knee"
+     ],
+     "feet": "Barefoot, muddy",
+     "gear": [
+      "Leather apron with pockets for vent pins and priming powder #5a3d28",
+      "Priming horn wrapped in oiled cloth #6b5d3c"
+     ],
+     "weapon": "Linstock 130 cm, bamboo with forged fork, match glowing under his cupped hand",
+     "other": [
+      "Copper ring on the thumb"
+     ],
+     "fights": "Shields the match from the rain, touches off, jumps aside from the recoil",
+     "moves": "gun_crew",
+     "condition": "Wet through, powder smears like ink on the coat"
+    },
+    {
+     "role": "ox driver (garowan) walking beside the first yoke",
+     "people": "Bengali from Purnea",
+     "sex": "m",
+     "age": 19,
+     "build": "wiry",
+     "skin": "#5a3a28",
+     "face": "thin, mouth open in a shout",
+     "hair": "black, wet strands",
+     "beard": "none",
+     "head": "Wide peaked rain hat (matal) of bamboo strips and palm leaf #b59a5d, 55 cm across",
+     "upper": [
+      "Bare chest, a faded blue cotton cloth #5c7299 over the shoulders"
+     ],
+     "lower": [
+      "Short dhoti #c4b594 with mud up to the hem"
+     ],
+     "feet": "Barefoot, mud #7d6c55 to the knee",
+     "gear": [
+      "Small knife and tobacco pouch at the waist"
+     ],
+     "weapon": "Ox goad: bamboo stick 160 cm #b08a4a with short iron point and a tuft of red threads",
+     "other": [
+      "Coil of coir rope #9a7d52 over the shoulder"
+     ],
+     "fights": "Drives and turns the oxen, takes cover under the stage",
+     "moves": "gun_crew",
+     "condition": "Mud everywhere, hat brim broken at one side"
+    }
+   ]
+  },
+  "RA": {
+   "name": "Shikari",
+   "year": 1804,
+   "line": "One shot from a bamboo seat at night, then his dog finds the tiger. In 1804 hunters brought 270 tiger skins to Dhaka for the reward.",
+   "basis": "texts",
+   "known": "Captain Williamson, twenty years in Bengal, describes the shikaris of Rajmahal: bamboo platform beside the kill, heavy matchlock with an iron fork a foot long on a pivot behind the muzzle, iron balls, and pariah dogs trained to follow the wounded tiger. Taylor gives the 270 skins and the hunters' name baghmara, tiger killer. Guessed: dress, taken from Solvyns' poor country people. The reference picture shows Viceroy Curzon, not a shikari.",
+   "sources": [
+    "T. Williamson, Oriental Field Sports, 1807 (chapter 'Shooting a tiger from a moychaun')",
+    "J. Taylor, Topography and Statistics of Dacca, 1840, p. 21",
+    "Solvyns, etchings of 1799 (plates 48, 81)",
+    "R. Egerton, Handbook of Indian Arms, 1880"
+   ],
+   "figures": [
+    {
+     "role": "professional tiger hunter (baghmara) from the Rajmahal hills",
+     "people": "Bengali from the foot of the Rajmahal hills",
+     "sex": "m",
+     "age": 45,
+     "build": "wiry",
+     "skin": "#5f3e2a",
+     "face": "leathery, deep crow's feet, three pale claw scars across the left cheek, very still eyes",
+     "hair": "grey-black, shaggy, to the neck",
+     "beard": "thin grey beard on the chin",
+     "head": "Rag of dark green cotton #45502f wound flat round the head, two fresh leaf twigs stuck in it",
+     "upper": [
+      "Bare chest under an old sleeveless quilted jacket #6e5a3c, open, stuffing coming out at the armholes",
+      "Coarse shawl of leaf-green and brown check #56603a over the left shoulder, folded lengthwise and tied at the hip"
+     ],
+     "lower": [
+      "Short dhoti dyed brown with bark #7a5a3a, to above the knee"
+     ],
+     "feet": "Barefoot, thick cracked soles, scratched shins, strips of cloth round the ankles against leeches",
+     "gear": [
+      "Large powder horn of buffalo #2a211b on a bark-fibre cord",
+      "Leather pouch with twelve iron balls and patches at the right hip",
+      "Coil of split-bamboo rope #a58a57 for tying the platform, across the chest",
+      "Hatchet with short curved handle at the back of the belt"
+     ],
+     "weapon": "Heavy matchlock (jinjal), 184 cm: thick octagonal barrel 138 cm #4c4845, bore 22 mm, dark straight stock #4a3020 mended with rawhide, iron fork rest 30 cm folded back under the barrel on its pivot, small brass foresight, match cord round the stock",
+     "other": [
+      "Tiger claw in a twist of brass wire #b98f43 on a black neck cord"
+     ],
+     "fights": "Sets the fork on a branch, waits, fires once; then hatchet",
+     "moves": "hunter",
+     "condition": "Smells of smoke and tiger fat; clothes the colour of the forest floor, knees black with earth"
+    }
+   ],
+   "with": "Pariah dog at his left knee: lean, short sandy coat #b48a58, white chest and paws, 50 cm at the shoulder, pricked ears, sickle tail, torn right ear, plaited grass collar"
+  },
+  "IR": {
+   "name": "Hooghly Ironclad",
+   "year": 1871,
+   "line": "What if the Nawab had met the gunboats with iron of his own? A low river monitor with the golden fish of Murshidabad on her funnel.",
+   "basis": "what-if",
+   "known": "Real hull: HMS Magdala of 1870, the Cerberus-class monitor that guarded Bombay (reference picture, with awnings and flags). Imagined: a sister ship ordered by the Nawab Nazim for the Hooghly and painted in the taste of Murshidabad's state barges. The golden fish is the mahi-maratib of his real coat of arms; the sword Zulfiqar of that crest is left out. Her name Mahi means fish.",
+   "sources": [
+    "HMS Magdala and HMS Cerberus, plans and photographs, 1870",
+    "P. C. Majumdar, The Musnud of Murshidabad, 1905 (coat of arms, river festival)",
+    "Solvyns, state boats of Bengal (plates 230, 231)"
+   ],
+   "machine": {
+    "type": "breastwork monitor with two turrets",
+    "size_m": [
+     68.6,
+     13.7,
+     4.7
+    ],
+    "shape": [
+     "Straight stem with blunt ram; low on it a gilded iron peacock breast with folded wings, the only figurehead",
+     "Raft-like hull, deck only 1.1 m above the water, flush teak foredeck with capstan and skylight",
+     "Oval armoured breastwork amidships, 34 m long, 2 m high, riveted plates, small round scuttles",
+     "Fore turret: smooth iron drum 8 m across, 2.6 m high, two short thick muzzles in oval ports",
+     "Narrow flying deck on iron posts between the turrets: small round conning tower, wheel, brass compass, two boats a side in davits",
+     "One pole mast with round fighting top, signal yard and gaff, close before the funnel",
+     "Tall oval funnel with steam pipe, six cowl ventilators",
+     "Aft turret like the first, firing over the stern",
+     "Long low afterdeck with skylight, awning posts and ensign staff; twin screws"
+    ],
+    "colours": [
+     "hull side muslin white #e8dfcb with a painted border of indigo waves and lotus 40 cm high along the deck edge",
+     "breastwork indigo #2b3a6b",
+     "turrets white #e8dfcb with a ring of brass lotus petals #b98f43 below the roof",
+     "funnel buff #c79f5e with black top #23211f",
+     "ram and boot line dull red #7e3229",
+     "deck teak #a88a62",
+     "awnings cream #dfd3b8 with scalloped crimson edge #8f2a2a"
+    ],
+    "marks": [
+     "Golden fish #c9a24a, curved upwards, 1.8 m, on both sides of the funnel",
+     "Name মাহী and the same in Persian letters on a brass plate at the stern",
+     "Ensign: indigo with muslin-white border and golden fish; signal flags from stem to stern on feast days"
+    ],
+    "weapons": [
+     "four 10-inch 18-ton rifled muzzle-loaders, two in each turret",
+     "four brass Gatling guns on the flying deck"
+    ],
+    "condition": "Lovingly polished river guard: bright brass, thin rust lines at the rivets, brown river silt along the waterline",
+    "crew": "Sailors in white cotton with indigo sashes and round red caps, an officer in a long white coat under the awning",
+    "base": "Cerberus-class breastwork monitor (HMS Magdala, HMS Abyssinia, HMVS Cerberus)"
+   }
+  },
+  "M2": {
+   "name": "Fakir Rebel",
+   "year": 1776,
+   "line": "After the famine of 1770 bands of fakirs and sannyasis fought the Company's tax collectors for thirty years, with swords and iron fire tongs.",
+   "basis": "extrapolated",
+   "known": "Majnu Shah's Madari fakirs raided from Mahasthan near Bogra. The Dabistan gives the Madaris black turbans, black flags, matted hair, ashes and chains; Company letters mention swords, spears, matchlocks and rockets. Face, hair, coarse belted shirt, wooden beads and netted shoulder bag come from the photograph of a fakir of Eastern Bengal, 1860s. Guessed: the patched cloak and that these belong together in 1776. He wears his own beads: keep them simple, no symbols.",
+   "sources": [
+    "Photograph 'Portrait of a Muslim ascetic in Eastern Bengal', 1860s (Wikimedia Commons)",
+    "J. M. Ghosh, Sannyasi and Fakir Raiders in Bengal, 1930",
+    "Dabistan-i Mazahib, on the Madaris, 17th c.",
+    "Banglapedia, 'Fakir-Sannyasi Resistance'"
+   ],
+   "figures": [
+    {
+     "role": "fighting fakir of Majnu Shah's band",
+     "people": "Bengali Muslim of the Madari order",
+     "sex": "m",
+     "age": 42,
+     "build": "lean",
+     "skin": "#7a5138",
+     "face": "gaunt, burning deep-set eyes, strong nose, light ash dust on forehead and cheeks",
+     "hair": "black-brown matted locks #2f2620 to the chest",
+     "beard": "full untrimmed beard, a little grey",
+     "head": "Turban of black cotton #232021 wound in thick careless folds, hair falling out on both sides",
+     "upper": [
+      "Long coarse cotton shirt #b8a27c, ochre-grey, wide sleeves turned back to the elbow, open at the neck, to mid-calf",
+      "Patched cloak (khirqa) over both shoulders, open in front: black #2a2726, brown #6d4a30 and dull ochre #b08a45 squares joined with large white running stitches, ragged hem at the knee",
+      "Rope girdle of black wool, three turns"
+     ],
+     "lower": [
+      "Dark brown loincloth #4b3626 under the shirt, bare legs grey with ash"
+     ],
+     "feet": "Wooden sandals with toe peg #7d5a36",
+     "gear": [
+      "Netted shoulder bag of white cord #d8ccb0 with tassels and small cowrie shells at the right side",
+      "Two strings of large plain wooden beads #7a5030 round the neck",
+      "Beggar's bowl of black polished coconut shell on a chain at the girdle"
+     ],
+     "weapon": "Sword (talwar), blade 74 cm nicked and dark #77787a, iron disc hilt, in the right hand; iron fire tongs (chimta) 78 cm, two flat arms with a ring at the head #4a4746, in the left hand",
+     "other": [
+      "Heavy iron ring on the left wrist"
+     ],
+     "fights": "Parries with the tongs, catches the bayonet between their arms, cuts with the sword",
+     "moves": "sword",
+     "condition": "Weeks on the road: dust, ash, thorns in the hem, no blood"
+    }
+   ]
+  },
+  "IN": {
+   "name": "49th Bengalee Regiment",
+   "year": 1918,
+   "line": "Students and clerks answered when Bengal was at last allowed a regiment. One of its sergeants, Nazrul Islam, became the rebel poet.",
+   "basis": "documented",
+   "known": "Raised at Karachi 26 June 1917, Baghdad September 1917, then Aziziya, Kut and Tanuma; mostly guard duty, sickness, Kurdistan 1919. Badge: original in the National Army Museum. Khaki drill, shorts, puttees and Lee-Enfield as for all Indian infantry in Mesopotamia. Guessed: shape of the turban, for no clear photograph of the battalion was found. The spectacles stand for the many students in the ranks. The reference picture is Nazrul Islam in 1926: no likeness of him, please.",
+   "sources": [
+    "M. L. Huq, 'Bangali Paltan', Banglapedia",
+    "Badge, 49th Bengal Infantry, National Army Museum (Commons, CC BY 4.0)",
+    "Ashok Nath, 'A Bengali Infantry Regiment in the Great War', 2012",
+    "Photographs of Indian infantry in Mesopotamia, 1917-18, Imperial War Museum"
+   ],
+   "picture": {
+    "file": "File:49th Bengal Infantry.jpg",
+    "licence": "CC BY 4.0",
+    "author": "National Army Museum",
+    "why": "the real badge of the regiment, better than the poet's portrait"
+   },
+   "figures": [
+    {
+     "role": "sepoy on guard at Kut-al-Amara, March 1918",
+     "people": "Bengali student from Calcutta",
+     "sex": "m",
+     "age": 20,
+     "build": "average",
+     "skin": "#9a6a47",
+     "face": "soft, earnest, round steel spectacles, sunburnt nose",
+     "hair": "black, neatly parted under the turban, short at the neck",
+     "beard": "first thin moustache",
+     "head": "Khaki cotton turban (pagri) #ab9468, low and broad, seven even folds rising to the right, tail of 25 cm on the neck; in front the metal badge #8d8468, 5 cm: crowned 49 over a scroll BENGAL INFANTRY",
+     "upper": [
+      "Khaki drill jacket #b39c72 to the upper thigh, standing collar hooked, five small brass buttons, two breast pockets with pointed flaps, shoulder straps with brass title 49 BENGALIS",
+      "Grey flannel shirt #8d8b84 showing at the neck"
+     ],
+     "lower": [
+      "Khaki drill shorts #b8a27a, wide, to the top of the knee, sharp crease lost",
+      "Bare brown knees"
+     ],
+     "feet": "Woollen puttees #7d6c4c from ankle to below the knee, tape ends at the outside; black ankle boots #2f2a26 with iron studs, white with dust",
+     "gear": [
+      "Brown leather belt and shoulder bandolier of 1903 pattern #6d4629 with five closed pockets",
+      "Water bottle in khaki felt on the right hip",
+      "Canvas haversack #a89670 on the left hip, a thin book and a pencil sticking out",
+      "Bayonet 1907 in leather scabbard at the left"
+     ],
+     "weapon": "Lee-Enfield No. 1 Mk III, 113 cm, walnut #6a452a, blued steel #33322f, brass butt plate, web sling",
+     "other": [
+      "Leather wrist strap with a watch"
+     ],
+     "fights": "Aimed fire kneeling, bayonet at the ready",
+     "moves": "rifle",
+     "condition": "Clean soldier in a dusty land: pale dust on boots and puttees, sweat line at the turban edge"
+    }
+   ]
+  },
+  "AT": {
+   "name": "East Bengal Recoilless Team",
+   "year": 1971,
+   "line": "December 1971, Akhaura: men who had deserted with nothing now had a gun that stops tanks. The back blast was as dangerous as the shell.",
+   "basis": "extrapolated",
+   "known": "Regular battalions of the East Bengal Regiment got 106 mm recoilless rifles, some captured, some Indian; 2nd East Bengal fought at Akhaura 30 November to 5 December 1971. Gun and tripod as in the reference picture (M40 on ground mount with one front wheel). Clothing was a mix of Indian olive green, old Pakistani khaki and village cloth, seen in photographs of 1971. Guessed: this team.",
+   "sources": [
+    "US manual FM 23-82, 106 mm Rifle M40A1",
+    "K. M. Safiullah, Bangladesh at War, 1989",
+    "Liberation War Museum Dhaka, photographs of regular battalions, 1971",
+    "Reference picture: M40 on its tripod"
+   ],
+   "with": "M40A1 106 mm recoilless rifle: length 340 cm, height 112 cm, weight 210 kg; long thin olive tube #4f5539, slotted breech ring with conical nozzle, .50 spotting rifle M8C on top, sight at the left, two handwheels; low tripod M79 with two spread legs and one small rubber wheel in front, two carrying bars",
+   "figures": [
+    {
+     "role": "gunner kneeling left of the breech",
+     "people": "Bengali corporal of 2nd East Bengal",
+     "sex": "m",
+     "age": 29,
+     "build": "average",
+     "skin": "#7a4f35",
+     "face": "square jaw, tired eyes narrowed at the sight",
+     "hair": "black, thick, over the ears",
+     "beard": "trimmed moustache, a week's beard",
+     "head": "British Mk II steel helmet #4d5238 under a string net with rice straw and two mango leaves",
+     "upper": [
+      "Indian olive green cotton shirt #5d6444, sleeves rolled above the elbow, two pleated pockets, faded shoulders, cloth flag 6 x 4 cm on the left sleeve: green, red disc, golden map"
+     ],
+     "lower": [
+      "Matching olive trousers #565d3f, tied at the ankle, wet to the knee"
+     ],
+     "feet": "Brown canvas and rubber sports shoes #6a4a32 without socks",
+     "gear": [
+      "Web belt #6b6a4a with water bottle and one ammunition pouch",
+      "Field dressing in the left breast pocket"
+     ],
+     "weapon": "Lays and fires the M40A1 with the red trigger knob of the handwheel; Sten Mk II sub-machine gun #3a3a38 slung on the back",
+     "other": [
+      "Wrist watch with steel band"
+     ],
+     "fights": "Spotting shot with tracer, then the main round; looks back first to see that nobody stands behind",
+     "moves": "gun_crew",
+     "condition": "Rice-field mud #75654d to the knees, hands oily"
+    },
+    {
+     "role": "loader with a shell in his arms",
+     "people": "Bengali volunteer, jute worker",
+     "sex": "m",
+     "age": 22,
+     "build": "strong",
+     "skin": "#5d3c2a",
+     "face": "round, wide nose, teeth clenched with the weight",
+     "hair": "black curls",
+     "beard": "none",
+     "head": "Bare head, green-and-white check gamcha #4f7a4c rolled and tied round the forehead, knot behind",
+     "upper": [
+      "Sleeveless white cotton vest #d8d1c0 gone grey, sweat-dark at the chest"
+     ],
+     "lower": [
+      "Old Pakistani khaki trousers #a08a60, one leg rolled to the knee, held by a jute cord"
+     ],
+     "feet": "Barefoot, mud to the calves",
+     "gear": [
+      "Cotton bandolier #a39670 with rifle clips over the right shoulder"
+     ],
+     "weapon": "106 mm hollow-charge shell, 100 cm long, perforated brass case #b08d4a, slim olive warhead #525a3a with yellow lettering, 17 kg, carried in both arms",
+     "other": [
+      "Two more shells in black fibre tubes on the grass behind him"
+     ],
+     "fights": "Slides the round in, closes the breech, taps the gunner's helmet and rolls aside",
+     "moves": "gun_crew",
+     "condition": "Sweating, scratched forearms, grass stains"
+    }
+   ]
+  },
+  "TK": {
+   "name": "T-54 of Dhaka",
+   "year": 1974,
+   "line": "Bangladesh sent tea to the Egyptian soldiers of 1973. Cairo said thank you with thirty T-54s, the first real tanks of the Bengal Lancers.",
+   "basis": "texts",
+   "known": "Gift of about 30 T-54 from Sadat in 1974 to the 1st Bengal Lancers: certain. Black overalls of the regiment: from memoirs of the 1970s. No clear colour picture of the first months was found. Guessed: desert paint of the Egyptian army still on the tanks, with fresh Bangladeshi flags, number and lance badge. Mind the differences from the T-55 in the reference picture: the T-54 has a mushroom ventilator on the turret roof and the anti-aircraft gun at the loader's hatch.",
+   "sources": [
+    "Wikipedia, '1st Bengal Lancers (Bangladesh)' and 'Bangladesh Army Armoured Corps'",
+    "S. Zaloga, T-54 and T-55 Main Battle Tanks",
+    "Photographs of Egyptian T-54s, 1967-73"
+   ],
+   "machine": {
+    "type": "T-54A medium tank, former Egyptian army",
+    "size_m": [
+     9.0,
+     3.27,
+     2.75
+    ],
+    "shape": [
+     "Low sloped bow plate with splash board, two headlights in a wire cage at the right, towing hooks, driver's hatch left",
+     "Five large spoked road wheels a side with a wide gap between first and second, idler in front, drive sprocket behind, sagging track without return rollers, 58 cm wide",
+     "Smooth cast turret like half an egg, handrails round it, mushroom ventilator in front of the right hatch",
+     "100 mm gun, 5.6 m long, with short bore evacuator directly at the muzzle",
+     "Commander's cupola left, loader's hatch right with 12.7 mm DShK anti-aircraft gun on a ring",
+     "Fenders: flat fuel tanks on the right, tool boxes and exhaust on the left",
+     "Rear: two round fuel drums on brackets, unditching log, spare track links, rolled tarpaulin"
+    ],
+    "colours": [
+     "Egyptian sand yellow #bfa673, bleached to #d0bb8c on the edges",
+     "older grey-green #6b6d50 showing where paint has flaked",
+     "track and wheel rubber #33302c",
+     "monsoon mud #6f5f49 on skirts and wheels",
+     "tarpaulin olive #595a40"
+    ],
+    "marks": [
+     "Flag of Bangladesh (green #0b5a3c, red disc #d0232e, no map), 45 x 27 cm, painted on both turret sides",
+     "White Bengali number ১২ behind it",
+     "Faint overpainted Arabic numerals under the flag",
+     "Small square with crossed white lances on the left fender"
+    ],
+    "weapons": [
+     "100 mm D-10T gun",
+     "12.7 mm DShK on the loader's hatch",
+     "two 7.62 mm machine guns, bow and coaxial"
+    ],
+    "condition": "Used in the desert, now in its first wet year: rust in the scratches, dried mud, fresh flag",
+    "crew": "Officer in the left hatch, loader's head just visible at the right",
+    "base": "T-54A"
+   },
+   "figures": [
+    {
+     "role": "troop leader in the commander's cupola, seen to the hips",
+     "people": "Bengali",
+     "sex": "m",
+     "age": 27,
+     "build": "average",
+     "skin": "#8c5f42",
+     "face": "clean, high forehead, calm look into the distance",
+     "hair": "black, short sides",
+     "beard": "thick black moustache",
+     "head": "Soviet padded tank helmet of black canvas #24231f with three ribs, ear flaps open, throat microphone cord hanging",
+     "upper": [
+      "One-piece black cotton overall #2a2927, zip to the neck, sleeves rolled to the forearm, two chest pockets, washed-out grey at the elbows",
+      "Small cloth flag on the left sleeve, green #0b5a3c with red disc #d0232e",
+      "White silk scarf #e8e2d2 tucked into the collar"
+     ],
+     "lower": [
+      "Overall continues; brown web belt #6b5535 with pistol holster"
+     ],
+     "feet": "Black boots, not seen",
+     "gear": [
+      "Field glasses on a leather strap #3a2a20"
+     ],
+     "weapon": "Pistol in the holster; right hand on the cupola rim",
+     "other": [
+      "Steel wrist watch"
+     ],
+     "fights": "Watches with the glasses, ducks and points out the target",
+     "moves": "pistol",
+     "condition": "Oil stains on the cuffs, dust line where the goggles sat"
+    }
+   ]
+  },
+  "AR": {
+   "name": "Mujib Battery",
+   "year": 1971,
+   "line": "Six old mountain howitzers from India and gunners who had slipped away from the Pakistan Army: the first artillery of Bangladesh, July 1971.",
+   "basis": "documented",
+   "known": "Raised 22 July 1971 at Konaban on the Tripura border with 3.7-inch howitzers; the surviving guns stand in the Bangladesh Military Museum (reference picture, painted shiny black there). Field colour Indian olive green. Guessed: name painted on the shield, dress of the crew after photographs of other regular units of 1971. Sizes over all are approximate.",
+   "sources": [
+    "Bangladesh Military Museum, Dhaka: 3.7-inch howitzers of the Mujib Battery (photograph by Nahid Sultan, 2014)",
+    "Handbook, Ordnance QF 3.7-inch Howitzer",
+    "Banglapedia, 'Bangladesh Army'"
+   ],
+   "machine": {
+    "type": "QF 3.7-inch (94 mm) mountain howitzer on pneumatic tyres",
+    "size_m": [
+     3.8,
+     1.7,
+     1.4
+    ],
+    "shape": [
+     "Very short thick barrel, 1.1 m, screwed together in the middle, under it a round recoil cylinder as long as the barrel",
+     "Tall narrow steel shield in three folding parts with a cut-out for barrel and sight, top edge bent back",
+     "Box cradle with toothed elevating arcs, handwheels left and right, dial sight at the left",
+     "Two pressed steel disc wheels with coarse-tread tyres 90 cm across",
+     "Split trail: two riveted box legs spread in a V, 2.4 m long, spade and carrying handle at each end",
+     "Breech with sliding handle, lanyard; between the legs a wooden platform of ammunition boards"
+    ],
+    "colours": [
+     "olive green #4b5438, chipped to grey steel #7a7a74 on handles and shield edges",
+     "tyres #2b2927",
+     "bare breech steel #8d8c86",
+     "red clay on spades and wheels #8a5638",
+     "camouflage of cut banana leaves #5f7a3a"
+    ],
+    "marks": [
+     "মুজিব ব্যাটারি in white brush letters on the left shield plate",
+     "small flag of 1971 (green, red disc, golden map) painted beside it",
+     "white gun number ৩"
+    ],
+    "weapons": [
+     "94 mm shell of 9.1 kg, range about 5,500 m"
+    ],
+    "condition": "Thirty years old and well greased; mud to the axle, leaves tied on with string",
+    "crew": "Two of five gunners shown; six shells with brass collars and wicker boxes on banana leaves",
+    "base": "QF 3.7-inch mountain howitzer"
+   },
+   "figures": [
+    {
+     "role": "gun layer at the dial sight",
+     "people": "Bengali, former gunner of the Pakistan artillery",
+     "sex": "m",
+     "age": 33,
+     "build": "average",
+     "skin": "#83583c",
+     "face": "lined, concentrated, one eye at the sight",
+     "hair": "black, short, damp",
+     "beard": "neat moustache, stubble",
+     "head": "Faded khaki side cap #9c875f without badge",
+     "upper": [
+      "Khaki drill shirt #a48e62, sleeves rolled, left shoulder torn and sewn with green thread"
+     ],
+     "lower": [
+      "Khaki trousers #97835a rolled to mid-calf"
+     ],
+     "feet": "Barefoot in red mud #8a5638",
+     "gear": [
+      "Web belt #6b6a4a with a clasp knife on a lanyard"
+     ],
+     "weapon": "Turns the elevating wheel of the 3.7-inch howitzer",
+     "other": [
+      "Pencil behind the ear, range table in oilcloth #3f3d33 at his knee"
+     ],
+     "fights": "Lays the gun, raises the arm, pulls the lanyard",
+     "moves": "gun_crew",
+     "condition": "Rain-soaked back, clay handprints on the trousers"
+    },
+    {
+     "role": "loader",
+     "people": "Bengali village volunteer",
+     "sex": "m",
+     "age": 18,
+     "build": "lean",
+     "skin": "#5f3e2b",
+     "face": "narrow, big eyes, proud",
+     "hair": "black, thick fringe",
+     "beard": "none",
+     "head": "Red-and-white check gamcha #a83a30 tied as a flat headcloth",
+     "upper": [
+      "Bare chest, string with a small key round the neck"
+     ],
+     "lower": [
+      "Lungi in blue and dark green check #37506b / #3f5a45, folded up and knotted above the knee"
+     ],
+     "feet": "Barefoot, mud to the shins",
+     "gear": [
+      "Asbestos glove #a79f8c on the right hand"
+     ],
+     "weapon": "94 mm shell, 32 cm long, olive #525a3a with red ring, held against the chest",
+     "other": [
+      "Copper bangle #a5653c"
+     ],
+     "fights": "Runs shells to the breech, rams with the fist, covers his ears",
+     "moves": "gun_crew",
+     "condition": "Rain drops and clay on the skin"
+    }
+   ]
+  },
+  "BB": {
+   "name": "Murshidabad",
+   "year": 1941,
+   "line": "What if Bengal's jute lords had paid for a battleship? Her four turrets carry the names of the great old guns of Bengal.",
+   "basis": "what-if",
+   "known": "Real type: Queen Elizabeth class as rebuilt 1937-41 (Valiant, Queen Elizabeth), the ship type of the reference picture; HMS Malaya of the same class really was a gift of the Malay States. Imagined: a sister paid by Bengal, with river-delta camouflage. The guns Jahan Kosha, Dalmadal, Bibi Mariam and Kale Khan really existed. The crest follows the Nawab's coat of arms without the sword Zulfiqar.",
+   "sources": [
+    "R. A. Burt, British Battleships 1919-1945 (Queen Elizabeth, Valiant)",
+    "IWM photograph A 9256",
+    "P. C. Majumdar, The Musnud of Murshidabad, 1905",
+    "J. Taylor, Topography of Dacca, 1840, p. 95 (the two great guns of Dhaka)"
+   ],
+   "machine": {
+    "type": "fast battleship, rebuilt Queen Elizabeth class",
+    "size_m": [
+     196.8,
+     31.7,
+     10.2
+    ],
+    "shape": [
+     "Straight, slightly raked bow with two anchors, long flush foredeck with breakwater and chains",
+     "Two twin 15-inch turrets one above the other, sloping roofs, long tapering barrels",
+     "Massive block bridge like an eight-storey house, director towers on top, short pole mast with radar",
+     "One wide upright funnel with flat cap and searchlight platforms close behind the bridge",
+     "Five low twin 4.5-inch turrets on each side along the superstructure",
+     "Aircraft hangar block, crosswise catapult with a seaplane, two tall cranes",
+     "Tripod mainmast, eight-barrelled anti-aircraft guns on platforms",
+     "Two more twin 15-inch turrets stepped down to the quarterdeck, open teak quarterdeck, ensign staff"
+    ],
+    "colours": [
+     "ground dark indigo grey #3a4760",
+     "river pattern: pale branching arms #c9c7b6 running from stern to bow like the delta seen from the air, edged in green-grey #6f8076",
+     "decks teak bleached #a3916d, steel decks #4a5054",
+     "boot line black #1f2021, below water dull red #6f2f28",
+     "gun muzzles with brass lotus plugs #b98f43 in harbour"
+    ],
+    "marks": [
+     "Crest on the bridge front, 2 m: shield with golden fish between a Bengal tiger and a unicorn",
+     "Brass name plates on the turrets, bow to stern: JAHAN KOSHA, DALMADAL, BIBI MARIAM, KALE KHAN",
+     "মুর্শিদাবাদ in raised brass letters on both quarters",
+     "Ensign: indigo with muslin-white border and golden fish"
+    ],
+    "weapons": [
+     "eight 15-inch guns in four twin turrets",
+     "twenty 4.5-inch guns in ten twin turrets",
+     "four eight-barrelled 2-pounder pom-poms, 20 mm guns"
+    ],
+    "condition": "Monsoon season: rust at anchors and scuppers, paint chalky, brass still polished",
+    "crew": "A gun crew in white shorts on the forecastle, a signaller with flags, all tiny",
+    "base": "Queen Elizabeth-class battleship, rebuilt (HMS Queen Elizabeth, HMS Valiant)"
+   }
+  },
+  "SU": {
+   "name": "Padma",
+   "year": 1939,
+   "line": "The great river Padma hides whole islands in its silt. So does this small boat, with Bengal's beloved silver hilsa on her tower.",
+   "basis": "what-if",
+   "known": "Real type: German coastal boat Type II A (U 1 in the reference picture); the same bureau built such boats for Finland, Estonia and others, so an order from Calcutta is thinkable. Small and shallow enough for the mouths of the Ganges. Imagined: colours of the silt-laden river, hilsa emblem in the brush style of the Kalighat painters, Bengali name.",
+   "sources": [
+    "E. Rössler, The U-Boat (Type II, Vesikko)",
+    "Submarine Vesikko, Suomenlinna, Helsinki",
+    "Kalighat paintings, V&A (fish and cats)"
+   ],
+   "machine": {
+    "type": "small coastal submarine, Type II A",
+    "size_m": [
+     40.9,
+     4.1,
+     3.8
+    ],
+    "shape": [
+     "Sharp upright bow with net cutter and two doors of the three bow tubes half under water",
+     "Narrow flat deck casing with a long row of drain slots, almost straight from bow to stern",
+     "Rounded smooth hull without outer saddle tanks",
+     "One round hatch and a capstan on the foredeck, bow planes with guards low under water",
+     "Small upright oval conning tower just before the middle, open bridge with wind deflector, two periscopes, magnetic compass bulge in front",
+     "Jumping wires from bow over the tower to the stern with insulators",
+     "Low tapering stern, two screws and the rudder under water, stern light"
+    ],
+    "colours": [
+     "upper hull river-silt grey-brown #857862 with soft wavy patches of water green #5d7466",
+     "deck planks tarred #38332c",
+     "tower a little lighter #978a72",
+     "below water dark red-brown #55302a",
+     "hilsa silver #c9cdca with blue-black back #2c3644 and rose sheen"
+    ],
+    "marks": [
+     "Leaping hilsa, 90 cm, over three white wave strokes on both sides of the tower",
+     "পদ্মা in white brush letters under it",
+     "Draught marks in white Bengali numerals at bow and stern",
+     "Small indigo flag with golden fish on the bridge"
+    ],
+    "weapons": [
+     "three 53 cm bow torpedo tubes, five torpedoes",
+     "one 2 cm anti-aircraft gun on the foredeck"
+    ],
+    "condition": "Silt dried in pale lines along the waterline, water running from the slots, green weed at the bow",
+    "crew": "Two men on the bridge: white shirt and officer's cap, blue sailor's vest with a check towel round the neck",
+    "base": "U-boat Type II A (also CV-707 Vesikko)"
+   }
+  },
+  "BI": {
+   "name": "Dum Dum Fighter",
+   "year": 1934,
+   "line": "What if Bengal had flown its own squadron from Dum Dum? It would have worn the kingfisher, who dives from the blue and seldom misses.",
+   "basis": "what-if",
+   "known": "Real type: Hawker Hart (India), the two-seater with large radiator that the RAF flew in India; as Hart Fighter it also served as interceptor. The reference picture is a Hart. Dum Dum was Calcutta's airfield. Imagined: a Bengal volunteer squadron with silver wings, alpona ornament and the white-throated kingfisher (machhranga) as crest, painted like a Kalighat picture.",
+   "sources": [
+    "F. K. Mason, Hawker Aircraft since 1920",
+    "RAF Museum: Hawker Hart J9941 and Hart Trainer",
+    "Kalighat paintings, V&A",
+    "Alpona patterns, Gurusaday Museum, Kolkata"
+   ],
+   "machine": {
+    "type": "two-seat fighter biplane, Hawker Hart Fighter with the large Indian radiator",
+    "size_m": [
+     8.94,
+     11.35,
+     3.17
+    ],
+    "shape": [
+     "Two-bladed wooden propeller with pointed spinner",
+     "Long needle nose in polished metal, six short exhaust stubs a side, two machine-gun troughs",
+     "Large box radiator under the belly between the undercarriage legs",
+     "Upper wing slightly swept back and wider than the straight lower wing, one pair of N-shaped struts a side, wire bracing",
+     "Two open cockpits close together: pilot under the cut-out of the wing, gunner with ring-mounted Lewis gun",
+     "Fabric-covered tapering fuselage with visible ribs, small rounded fin and rudder, strut-braced tailplane",
+     "Fixed cross-axle undercarriage with two wheels, tail skid"
+    ],
+    "colours": [
+     "wings and tail aluminium dope #b9bcbb",
+     "nose polished metal #c9cbca",
+     "top of the fuselage behind the cockpits indigo #2b3a6b",
+     "along each side a white creeper with lotus buds #efe8d8 on the edge of the indigo",
+     "struts black #26262a, propeller varnished walnut #6a4226",
+     "wheel discs indigo with white eight-petal lotus"
+    ],
+    "marks": [
+     "Roundels on wings and sides: indigo ring, muslin-white ring, gold centre #c9a24a",
+     "Diving kingfisher on the fin, 70 cm: turquoise back #2a8ba0, chestnut head #8a4a2a, white throat, red bill #bf3a2c, bold black outlines",
+     "Number ৭ in black on the fuselage, rudder with three upright stripes indigo, white, gold"
+    ],
+    "weapons": [
+     "two Vickers .303 in the nose, one Lewis .303 at the rear",
+     "racks for light bombs under the lower wing"
+    ],
+    "condition": "Show condition, oil film behind the exhausts, red laterite dust on the wheels",
+    "crew": "Pilot and gunner in brown leather helmets and goggles, each with a red-bordered white cotton towel as scarf",
+    "base": "Hawker Hart (India)"
+   }
+  },
+  "M3": {
+   "name": "Mukti Bahini",
+   "year": 1971,
+   "line": "A lungi, an old rifle, four weeks of training. Farmers, students and boys fought from the rice fields until Bangladesh was free.",
+   "basis": "documented",
+   "known": "Many photographs of 1971 show guerrillas of the Gono Bahini like this: tucked-up lungi, vest, gamcha, bare feet, .303 rifle from India. The reference picture, the memorial Aparajeyo Bangla in Dhaka, shows a man with rifle on the shoulder, a boy and a nurse. Guessed: only the colours of this one man. No likeness of the statue's models.",
+   "sources": [
+    "Liberation War Museum Dhaka, photographs of the Gono Bahini",
+    "Photographs by Raghu Rai, Kishor Parekh and Anwar Hossain, 1971",
+    "Sculpture Aparajeyo Bangla, Syed Abdullah Khalid, 1979"
+   ],
+   "figures": [
+    {
+     "role": "guerrilla of the Gono Bahini, Tangail, November 1971",
+     "people": "Bengali farmer's son",
+     "sex": "m",
+     "age": 19,
+     "build": "wiry",
+     "skin": "#68442f",
+     "face": "thin, high cheekbones, steady look, cracked lips",
+     "hair": "black, wavy, unkempt, over the ears",
+     "beard": "first soft beard on chin and lip",
+     "head": "Gamcha in red and white check #b03a30 tied round the forehead, two ends falling on the neck",
+     "upper": [
+      "Sleeveless white cotton vest #d9d2c0, yellowed, a tear at the seam, mud splashes",
+      "Khaki cotton bandolier #a39365 with ten clips from the left shoulder to the right hip, second one round the waist"
+     ],
+     "lower": [
+      "Cotton lungi in bottle green and black check with thin yellow lines #2f5a45, front hem drawn between the legs and tucked in behind, so that it ends above the knee like short trousers"
+     ],
+     "feet": "Barefoot, grey field mud #75664f up to the knees",
+     "gear": [
+      "Two hand grenades No. 36 #3d3f38 hanging by their levers in the waistcloth",
+      "Small jute bag #a78b5a with puffed rice and molasses on the back, string over the shoulder"
+     ],
+     "weapon": "Lee-Enfield No. 1 Mk III* from Ishapore, 113 cm, dark reddish stock #5e3824 with a copper wire binding, webbing sling #8f8560, no bayonet",
+     "other": [
+      "Thin black cord with amulet at the neck",
+      "Paper flag folded in the bandolier: green #0b5a3c, red disc #d0232e, golden map"
+     ],
+     "fights": "Fires lying or from behind a field bank, throws a grenade, vanishes into the water",
+     "moves": "rifle",
+     "condition": "Weeks without a roof: scratches from reeds, wet cloth, clean oiled rifle"
+    }
+   ]
+  },
+  "MG": {
+   "name": "East Bengal Machine Gun",
+   "year": 1971,
+   "line": "April 1971, Daruin: one man stayed in his trench with a light machine gun so that his whole company could get away. Bangladesh never forgot him.",
+   "basis": "texts",
+   "known": "The stand of Sepoy Mostafa Kamal of 4th East Bengal Regiment, 18 April 1971, is well recorded; he received the highest award, Bir Sreshtho. Shown is an unnamed gun team of the same regiment, no portrait. In April 1971 the men still wore Pakistani khaki with badges torn off. The Bren is certain for these battalions and seen in the reference picture. Guessed: helmet type and the second man.",
+   "sources": [
+    "Banglapedia, 'Kamal, Birsrestha Mohammad Mostafa'",
+    "Bren gun, .303 Mk II, small arms manuals",
+    "Liberation War Museum Dhaka, photographs of April to June 1971"
+   ],
+   "with": "Edge of a narrow firing trench: wet grey-brown earth #6e5f4a, split-bamboo wattle on the inside, sandbags of jute #a08a5e, green mango leaves and a heap of empty brass cartridges #b08d4a",
+   "figures": [
+    {
+     "role": "gunner behind the Bren",
+     "people": "Bengali soldier of 4th East Bengal Regiment",
+     "sex": "m",
+     "age": 24,
+     "build": "strong",
+     "skin": "#70492f",
+     "face": "broad, wet with rain, jaw pressed to the butt, eyes wide",
+     "hair": "black, cropped by the army",
+     "beard": "short moustache",
+     "head": "American M1 steel helmet #4f5038 with string net, chin strap hanging loose, rain running from the rim",
+     "upper": [
+      "Khaki drill shirt #9f8a5f, dark with rain, sleeves rolled above the elbow, two pleated pockets, shoulder straps where the tiger-head badges have been torn off (paler patches)",
+      "Green webbing braces and belt of 1937 pattern #6f6d4c with two large pouches on the chest"
+     ],
+     "lower": [
+      "Khaki drill trousers #97835a, mud-caked to the thigh"
+     ],
+     "feet": "Black ankle boots #26231f, web anklets",
+     "gear": [
+      "Water bottle in a web cradle",
+      "Field dressing under the helmet net"
+     ],
+     "weapon": "Bren .303 Mk II, 116 cm: blued steel #33333a, curved thirty-round magazine on top, folding bipod on the sandbags, conical flash hider, dark walnut butt #5a3a24, carrying handle turned to the side",
+     "other": [
+      "Thin silver ring with a red stone"
+     ],
+     "fights": "Short aimed bursts, changes the magazine by feel, swings the gun to the other end of the trench",
+     "moves": "mgun",
+     "condition": "Three days without sleep, soaked, clay in every fold, powder grey round the eyes"
+    },
+    {
+     "role": "second man with the magazines",
+     "people": "Bengali villager who joined that week",
+     "sex": "m",
+     "age": 21,
+     "build": "lean",
+     "skin": "#5c3b29",
+     "face": "young, frightened and determined",
+     "hair": "black, wet, in the eyes",
+     "beard": "none",
+     "head": "Bare head, blue-and-white check gamcha #4a6894 over the hair, knotted under the chin against the rain",
+     "upper": [
+      "Short-sleeved white shirt #cfc8b4, half open, torn pocket, brown stains"
+     ],
+     "lower": [
+      "Lungi in maroon and grey check #6b2f33, tied up to the knee"
+     ],
+     "feet": "Barefoot, mud to the knees #6e5f4a",
+     "gear": [
+      "Steel magazine box #4d5238 with webbing strap",
+      "Cloth bag of loose .303 rounds"
+     ],
+     "weapon": "Holds two curved Bren magazines #2f2f2e ready; a Lee-Enfield rifle leans beside him",
+     "other": [
+      "Spade with short handle stuck in the earth"
+     ],
+     "fights": "Hands up magazines, loads the empty ones, watches the left side",
+     "moves": "mgun",
+     "condition": "Soaked and shivering, hands cut by the magazine springs"
+    }
+   ]
+  },
+  "SO": {
+   "name": "Naval Commando",
+   "year": 1971,
+   "line": "Trained at Plassey, where Bengal once lost its freedom. On 15 August 1971 a song on the radio sent them swimming, a mine on every chest.",
+   "basis": "texts",
+   "known": "Operation Jackpot, night of 15 August 1971, ports of Chittagong, Mongla, Chandpur and Narayanganj. Kit from the veterans: swimming trunks, fins, knife, limpet mine, a compass for some; one memoir tells how the mine was untied from a gamcha on the chest. Training camp on the Bhagirathi at Plassey. Guessed: exact mine model, oil on the skin. The reference picture shows a modern navy boat team and must not be copied.",
+   "sources": [
+    "Daily Star, 'Naval Commandos in the Liberation War'",
+    "bdnews24, 'Operation Jackpot: a glorious chapter' (kit list)",
+    "Capt. M. N. R. Samant and S. Unnithan, Operation X, 2019",
+    "Dhaka Tribune, 'Operation Jackpot retold'"
+   ],
+   "figures": [
+    {
+     "role": "swimmer of the Chittagong group on the bank of the Karnaphuli",
+     "people": "Bengali, former river boatman",
+     "sex": "m",
+     "age": 23,
+     "build": "strong",
+     "skin": "#634230",
+     "face": "calm, water drops, eyes on the lights of the port",
+     "hair": "black, wet, combed back by the water",
+     "beard": "none, shaved that evening",
+     "head": "Bare wet head, thin strip of black cloth #1f1f21 round the forehead",
+     "upper": [
+      "Bare chest and broad swimmer's shoulders, skin rubbed with mustard oil and soot, dull streaks #3f2c22",
+      "Red-and-white check gamcha #a5352c crossed over back and chest and knotted once in front, holding the mine"
+     ],
+     "lower": [
+      "Short black cotton swimming trunks #1f2023 with white drawstring"
+     ],
+     "feet": "Black rubber swim fins #232427 hooked over the left forearm; barefoot in grey mud #6f6250",
+     "gear": [
+      "Limpet mine on the breast: flat steel bowl 25 cm across, 11 cm high, dark green #2f3a30, six horseshoe magnets round the rim, brass time fuse with safety pin, about 5 kg",
+      "Belt of white webbing #cfc9b5 with a knife sheath at the right hip"
+     ],
+     "weapon": "Diver's knife, blade 17 cm #9a9c9d, cork grip #b08a5a, held low in the right hand",
+     "other": [
+      "Small luminous compass on the left wrist",
+      "Hollow papaya stem as breathing tube pushed into the belt"
+     ],
+     "fights": "Slips forward, silent, stabs upwards, dives; scrapes barnacles off the hull with the knife and sets the mine",
+     "moves": "knife",
+     "condition": "Wet and shining, mud to the shins, water hyacinth leaf #4f7a3c on the shoulder"
+    }
+   ]
+  },
+  "HE": {
+   "name": "Alouette of Kilo Flight",
+   "year": 1971,
+   "line": "The Bangladesh Air Force began with an Otter, a Dakota and this helicopter. On 3 December 1971 it set the fuel tanks near Narayanganj on fire.",
+   "basis": "documented",
+   "known": "The photograph Kilo-Flight-5.png shows it exactly: doors off, twin Brownings in the left door, white seven-tube pod behind the cabin. An Indian pilot of the flight (C. M. Singla) tells that the Indian roundels were removed overnight, a red disc with the map of Bangladesh painted on the fin and EBR used as call sign. WARNING: the reference picture shows the Otter. Guessed: size of the letters, golden map as on the flag (Singla remembered green).",
+   "sources": [
+    "File:Kilo-Flight-5.png, Bangladesh Air Force",
+    "C. M. Singla, 'Kilo Flight and the Birth of the Bangladesh Air Force', coloursofglory.org",
+    "Wikipedia, 'Operation Kilo Flight'"
+   ],
+   "picture": {
+    "file": "File:Kilo-Flight-5.png",
+    "licence": "CC BY-SA 4.0",
+    "author": "Bangladesh Air Force",
+    "why": "the real armed Alouette of 1971 with gunner, twin machine guns and rocket pod; the present picture shows the Otter"
+   },
+   "machine": {
+    "type": "Alouette III (HAL Chetak) armed by the Indian Air Force",
+    "size_m": [
+     10.03,
+     2.6,
+     3.0
+    ],
+    "shape": [
+     "Round nose almost all of glass in thin dark frames, front doors taken off",
+     "Wide cabin, left sliding door removed: behind it a box mount with two .303 Browning guns side by side and flat armour plates, gunner sitting on the floor",
+     "Three-bladed main rotor 11.02 m on a bare mast with visible rods and hinges",
+     "Open turbine behind the mast: two round air intakes, short exhaust pipe, tanks and pipes in plain view",
+     "Tubular cross beam behind the cabin, on each end a seven-tube rocket pod 1.4 m long, slightly nose-down",
+     "Three wheels: single nose wheel, two main wheels on splayed tube legs, step rails under the doors",
+     "Conical tail boom, tailplane with two upright end plates, three-bladed tail rotor at the right with a curved guard tube"
+    ],
+    "colours": [
+     "whole machine dull dark green #434a35, patched where Indian markings were painted over #3b412f",
+     "rocket pods white #d9d7cc, front rims sooted",
+     "rotor blades black-grey #2f3031 with yellow tips",
+     "engine bare metal #8f8f8b, burnt brown at the exhaust",
+     "cabin floor steel plate 25 mm, bare #6d6d6a"
+    ],
+    "marks": [
+     "Red disc #c4262c, 45 cm, with the golden map of Bangladesh on both end plates of the tail, on a green field #0b5a3c",
+     "EBR in white letters 30 cm high on the tail boom",
+     "Bullet-hole patches ringed with white chalk on the boom"
+    ],
+    "weapons": [
+     "fourteen rockets in two pods of seven",
+     "twin .303 Browning machine guns in the left door",
+     "one Sten gun tied to the pilot's seat"
+    ],
+    "condition": "Flown hard from grass strips: oil film on the engine deck, dust, soot from the rockets on the cabin side",
+    "crew": "Two Bengali pilots in grey-green overalls with white helmets, gunner in white vest and khaki trousers at the door",
+    "base": "Alouette III"
+   }
+  },
+  "DD": {
+   "name": "BNS Umar Farooq",
+   "year": 1978,
+   "line": "HMS Llandaff sailed east in 1976 and became the first big warship of Bangladesh. She guarded the bay for almost forty years.",
+   "basis": "documented",
+   "known": "Salisbury class (Type 61), built 1958 as HMS Llandaff F61, handed over 10 December 1976 as BNS Umar Farooq F16. The reference picture shows her sister HMS Lincoln in 1972, same form apart from small details aft. Guessed: how light the grey of the first years was.",
+   "sources": [
+    "Jane's Fighting Ships 1978-79 (Bangladesh)",
+    "L. Marriott, Royal Navy Frigates since 1945",
+    "Photograph of HMS Lincoln, 1972 (Commons)"
+   ],
+   "machine": {
+    "type": "Salisbury-class (Type 61) diesel frigate, former HMS Llandaff",
+    "size_m": [
+     103.6,
+     12.2,
+     4.7
+    ],
+    "shape": [
+     "High flared bow with bulwark, two anchors, forecastle sloping down behind the gun",
+     "One closed twin 4.5-inch turret with rounded face",
+     "Stepped bridge block with large windows, on it the round gun director with two radar dishes",
+     "Foremast: plated tapering tower that is also a diesel exhaust, small rotating radar and dish aerial, thin pole above",
+     "Low midships deckhouse with two white boats in davits and life-raft drums",
+     "Mainmast: second plated exhaust tower with the huge double bedstead radar Type 965 (two grids of 7.9 m one above the other)",
+     "Lower aerial on a short lattice post, after deckhouse with two single 40 mm Bofors",
+     "Well with the three-barrelled Squid mortar, low open quarterdeck, square stern with depth marks"
+    ],
+    "colours": [
+     "hull and upperworks light grey #a4abad",
+     "decks dark green-grey #4b5450",
+     "boot line black #232425, below water dull red #743028",
+     "mast tops sooty black #2d2d2d",
+     "boats white with grey covers"
+    ],
+    "marks": [
+     "F 16 in black with white shade on both sides and on the stern",
+     "উমর ফারুক in raised brass Bengali letters at the quarter",
+     "Ensign of the Bangladesh Navy: white, in the upper corner the green flag with red disc",
+     "National flag at the bow in harbour"
+    ],
+    "weapons": [
+     "twin 4.5-inch Mk 6",
+     "two single 40 mm Bofors",
+     "Squid anti-submarine mortar"
+    ],
+    "condition": "Twenty years old and proud: fresh paint over old dents, rust below the anchors, exhaust soot on the after mast",
+    "crew": "Sailors in white shorts and round white caps lining the rail, an officer in white on the bridge wing",
+    "base": "Salisbury-class frigate (HMS Lincoln, HMS Llandaff)"
+   }
+  },
+  "CR": {
+   "name": "Sundarban",
+   "year": 1976,
+   "line": "What if the forest of tigers had put to sea? Mangrove roots climb her bow, and a rickshaw painter of Dhaka gave her the tiger.",
+   "basis": "what-if",
+   "known": "Real type: light fleet carrier HMS Hermes of the Centaur class as in the reference picture (1960s, angled deck, great drum radar). Imagined: sold to Bangladesh like the frigates of 1976 to 1982. Sea Hawks really flew from Hermes; Alouette III and Wessex were real helicopters of the Bangladesh Air Force. The rickshaw painting of Dhaka is a real art of the 1950s and later.",
+   "sources": [
+    "D. Hobbs, British Aircraft Carriers",
+    "Photograph of HMS Hermes, 1960s (Commons)",
+    "F. Lasnier, Rickshaw Art in Bangladesh, 2002; J. Kirkpatrick, Transports of Delight, 2003",
+    "UNESCO list 2023, 'Rickshaws and rickshaw painting in Dhaka'"
+   ],
+   "machine": {
+    "type": "light fleet carrier, Centaur class",
+    "size_m": [
+     226.9,
+     27.4,
+     8.5
+    ],
+    "shape": [
+     "Bow with flat square flight deck end, two steam catapult tracks, whip aerials folded out at the sides",
+     "Straight high hull side with openings, gun platforms and boats in recesses; flight deck 48 m wide at the angled part",
+     "Angled landing deck pointing 6 degrees to the left, side lift at its front edge, mirror landing sight on a platform",
+     "Island at the right edge: long narrow block with bridge windows, in front on top the giant drum-shaped radar Type 984",
+     "Thick plated mast with aerials and a wide funnel in one block behind it",
+     "Mobile crane and tractors behind the island, second lift near the stern on the centre line",
+     "Four arresting wires, round-down at the stern, open quarterdeck with ensign staff below",
+     "On deck: eight folded and unfolded Sea Hawk jets, two Alouette III, one Wessex"
+    ],
+    "colours": [
+     "hull light grey #9fa7a6",
+     "from the waterline up 5 m at bow and stern a camouflage of mangrove roots in dark green #37473a and mud brown #6b5a45",
+     "flight deck dark grey #45494b with white and yellow lines",
+     "boot line black #1f2122, below water red #74302a",
+     "island light grey, funnel top black"
+    ],
+    "marks": [
+     "Rickshaw painting on the island side, 6 x 4 m: walking Bengal tiger #d07a26 between palm leaves #2f7a48 and pink water lilies #d96a86, blue river, black outline",
+     "Deck letters SB aft and number 71 at the bow in white",
+     "সুন্দরবন in white letters at the stern",
+     "White ensign of the Bangladesh Navy with the national flag in the corner",
+     "Aircraft with green roundels and red centre"
+    ],
+    "weapons": [
+     "five twin 40 mm Bofors on side platforms",
+     "eight Sea Hawk fighter-bombers with rockets"
+    ],
+    "condition": "Used ship in new pride: tyre marks on the landing deck, streaks of rust under the side openings",
+    "crew": "Deck teams in coloured jerseys (green, yellow, red), tiny white-clad sailors along the bow",
+    "base": "HMS Hermes (Centaur class, 1959-70 form)"
+   }
+  },
+  "FI": {
+   "name": "MiG-21 of Dhaka",
+   "year": 1975,
+   "line": "Moscow's gift to a country two years old: a few MiG-21s in bare silver metal, green nose, and the red sun on the tail.",
+   "basis": "documented",
+   "known": "MiG-21MF of No. 5 Squadron, delivered 1973, Tejgaon airfield. Bare metal, green nose cone, black numbers and green-red markings are taken from photographs of 7006 in service, which kept this look for decades. Guessed: that the number 006 already stood on the nose in 1975. The reference picture is a camouflaged Croatian aircraft of a later version.",
+   "sources": [
+    "File:7006 over Sajek Bangladesh Air Force Mig-21 MF Fishbed (Commons)",
+    "airhistory.net, photograph of 7007 at Tejgaon",
+    "Y. Gordon, MiG-21 (Famous Russian Aircraft)"
+   ],
+   "picture": {
+    "file": "File:7006 over Sajek Bangladesh Air Force Mig-21 MF Fishbed. (31321752044).jpg",
+    "licence": "CC BY-SA 2.0",
+    "author": "Shadman Samee",
+    "why": "a real Bangladeshi MiG-21MF with the right paint and markings instead of a Croatian one"
+   },
+   "machine": {
+    "type": "MiG-21MF fighter",
+    "size_m": [
+     15.76,
+     7.15,
+     4.13
+    ],
+    "shape": [
+     "Round nose intake with pointed cone, long pitot boom above it slightly to the right, red tip",
+     "Thin tube fuselage, canopy with small curved windscreen opening to the right, periscope on top",
+     "Straight thick spine from canopy to fin",
+     "Small cropped delta wings set in the middle, two pylons under each, small fences near the tips",
+     "Twin-barrel 23 mm gun in a shallow fairing under the belly, two air brakes",
+     "Drop tank 490 l on the centre line, pointed at both ends",
+     "Broad swept fin with green tip and rod-shaped brake-parachute housing at its foot, swept all-moving tailplanes with weights at the tips, one ventral fin",
+     "Tall nose leg with one wheel, two large main wheels, afterburner nozzle"
+    ],
+    "colours": [
+     "bare aluminium #b4b6b5 with panels of different sheen, straw and brown heat tones #9a8468 on the rear",
+     "nose cone and fin tip dark green #1f5a40",
+     "exhaust ring burnt #5a4b40",
+     "drop tank silver with red nose tip #b32a26",
+     "cockpit frame grey #7d8588"
+    ],
+    "marks": [
+     "006 in black outlined numbers 45 cm high on both sides of the nose",
+     "On the fin upright flag 60 x 40 cm, green #0b5a3c with red disc #d0232e, small black 7006 below it",
+     "Roundels green with red centre on the rear fuselage and on the wings",
+     "Small red warning triangles and arrows"
+    ],
+    "weapons": [
+     "GSh-23L gun",
+     "two K-13 heat-seeking missiles inside, two UB-16 rocket pods outside, dark olive #4d5340"
+    ],
+    "condition": "New and polished, soot at the gun and round the nozzle",
+    "crew": "Pilot in green pressure suit and white helmet with dark visor",
+    "base": "MiG-21MF"
+   }
+  },
+  "BM": {
+   "name": "Dakota of Kilo Flight",
+   "year": 1971,
+   "line": "A maharaja's Dakota turned bomber: ten bombs through a hole in the floor, five more pushed out of the door by hand at the ring of a bell.",
+   "basis": "texts",
+   "known": "Gift of the Maharaja of Jodhpur, fitted by Indian mechanics for ten 500 lb bombs through the cut floor and five 1000 lb bombs on a rack at the rear door, released by a bell signal; crew three Bengali airline captains. The night raid on Dhaka was called off because the big slow machine was too easy to see, and it flew supplies. Guessed: paint, a dark coat brushed over the silver civil livery. The reference picture is a Swedish DC-3 of 1989.",
+   "sources": [
+    "Wikipedia, 'Operation Kilo Flight'",
+    "Deccan Herald 2021, 'Fifty years ago remote Dimapur airstrip gave wings ...'",
+    "C. M. Singla, coloursofglory.org",
+    "Douglas C-47 manuals"
+   ],
+   "machine": {
+    "type": "Douglas DC-3 Dakota as improvised night bomber",
+    "size_m": [
+     19.4,
+     29.1,
+     5.2
+    ],
+    "shape": [
+     "Blunt rounded nose, two-piece windscreen, small glass dome behind the cockpit",
+     "Two fourteen-cylinder radial engines in round cowlings far ahead of the wing, three-bladed propellers, long exhaust pipe under each",
+     "Broad low wing, straight in the middle, outer panels swept back at the front and slightly raised",
+     "Round fuselage with seven square windows a side",
+     "Left rear cargo door taken off: roller rack with five fat bombs, a brass bell and a man in the opening",
+     "Slot with two hinged planks cut into the belly between the wheels, noses of the 500 lb bombs visible",
+     "Main wheels half visible when folded, small tail wheel",
+     "High rounded fin, wide tailplane"
+    ],
+    "colours": [
+     "upper sides matt dark green #3f4a35 laid on with broad brushes, brush marks visible",
+     "underside sooty black #26272a",
+     "old silver #b5b7b6 showing at wing roots, cowlings, door frames and round the windows",
+     "ghost of a thin crimson stripe #8a2f2f along the windows",
+     "propeller blades black with yellow tips",
+     "bombs olive #4c5238 with yellow ring"
+    ],
+    "marks": [
+     "Fin: green field #0b5a3c with red disc #c4262c and golden map #d0a63c, 1.2 x 0.8 m",
+     "EBR in white letters 60 cm high on the rear fuselage",
+     "No other marks; old civil letters painted out in a darker green under the wing"
+    ],
+    "weapons": [
+     "ten 500 lb bombs in the belly rig",
+     "five 1000 lb bombs at the rear door"
+    ],
+    "condition": "Night machine: oil streaks behind the engines, exhaust soot along the wing, paint worn to silver at the door",
+    "crew": "Two pilots in white shirts, a bomb man in vest and leather flying helmet tied to the door frame with a rope",
+    "base": "Douglas C-47 / DC-3"
+   }
+  }
+ }
+}
