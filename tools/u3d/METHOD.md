@@ -190,7 +190,7 @@ bevelled edges, because no real edge is sharp. Ropes and flags hang by the same 
 ## What has to happen when a unit goes into the game
 
 1. These are master models (1.3 to 2.4 million points). For the game they are reduced in steps and their detail is baked into
-   normal, colour and gloss maps.
+   normal, colour and gloss maps. Aim for 1 to 5 MB per unit, like the game's own; `docs/HANDOFF.md` says why and how the units reach the players.
 2. The finger bones collapse into the hand, the eye bones into the head.
 3. Hair becomes strips with alpha.
 4. The figure keeps its own skeleton. The game's clips are carried over as turns of the joints, hands and feet are brought back to

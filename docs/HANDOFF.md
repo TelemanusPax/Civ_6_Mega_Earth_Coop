@@ -7,6 +7,7 @@ Written on 25 December 2026, when the work moved to a second PC. Update it when 
 * [The units: what was decided](#the-units-what-was-decided)
 * [The units: where we are](#the-units-where-we-are)
 * [After the yes](#after-the-yes)
+* [How the units reach the players](#how-the-units-reach-the-players)
 * [The game part](#the-game-part)
 * [What is not on GitHub](#what-is-not-on-github)
 * [Not checked](#not-checked)
@@ -131,10 +132,25 @@ Faces, skin and clothes were praised ("look great"). Do not change that look wit
 4. The other 32 civilizations, each after its sheet. Replace the three references that the user marked.
 5. Gallery: model beside the picture. `tools/build_unit_showcase.py` builds the page; it still expects stills and films from the old `shoot.py`, so it has to learn the names of `real/`.
 6. Later, when the user asks: the game's animations (turns of the joints carried over, hands and feet brought back to weapon and ground, the twist of the legs spread over hip and
-   thigh), fewer points with baked detail, then into the game.
+   thigh), fewer points with baked detail, then into the game. See [How the units reach the players](#how-the-units-reach-the-players) first.
 
 Afterwards, also decided but not started: three abilities, one leader ability, one district or improvement and one AI agenda for each civilization. Ideas are at the end of
 [roster-and-map.md](roster-and-map.md), the place for them is [mods/MegaEarthCivs/Uniques](../mods/MegaEarthCivs/Uniques/README.md).
+
+## How the units reach the players
+
+The user asked how the models can reach the friend when their Blender files are too big for GitHub (25 December). The plan below went into these notes with the user's OK. **Nothing of it is built yet.**
+
+* **The friend only needs `MegaEarthCoop.exe`.** It is 0.1 MB and contains no mods: at every start it asks GitHub for the ZIP of the main branch and unpacks `mods/`. Units arrive the same way.
+* **Blender files never go to players.** A soldier is 107 to 187 MB there. The game gets a version with few triangles and the fine detail baked into textures.
+* **Size to aim for: that of the game's own units, 1 to 5 MB each.** Measured in the installed game: musketman (body) 1.3 MB of textures and 1,800 triangles, conquistador (body) 4.4 MB and 2,000,
+  tank 1.3 MB and 6,700, battleship 5.1 MB and 6,000. All 1,187 models of the game together take about 550 MB, because they share a lot. Ours may have more triangles, they cost little space; textures are what counts.
+* **738 units at that size are about 1 to 3 GB** (an estimate). Today's ZIP is about 100 MB, and the launcher downloads all of it again whenever anything on main has changed, even a text file.
+  So before the units go in:
+  1. Share faces, hands, weapons, horses and fabrics between units instead of baking them again for each.
+  2. Split the units into one pack per civilization, outside the main ZIP. Files attached to a GitHub release suit this: they may be up to 2 GB each, while a file in the repository may have 100 MB.
+  3. Teach the launcher (`launcher/Pack.cs`) to download only packs that are new or changed. Both players still need exactly the same files, so the version check has to cover the packs.
+* Start with one civilization and look at download, loading time and video memory before making the packs of the others.
 
 ## The game part
 
