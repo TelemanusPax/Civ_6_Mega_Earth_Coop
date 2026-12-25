@@ -141,6 +141,9 @@ test/       a test-only mod (5x speed, AI plays everything) and test scenarios
 docs/       background
 ```
 
+[docs/HANDOFF.md](docs/HANDOFF.md) says what is being worked on, what was decided, and how to set up a PC for it. At the moment that is a 3D model of its own for every
+military unit of every civilization (`tools/units`, `tools/u3d`). Use `git clone`: GitHub's ZIP leaves these two folders out, because the launcher downloads it at every start.
+
 | | |
 |---|---|
 | `dotnet build launcher -c Release -o build/launcher` | builds the launcher |
