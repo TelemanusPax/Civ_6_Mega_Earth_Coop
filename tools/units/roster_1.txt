@@ -1,0 +1,405 @@
+# KEY;name;kind;search / other search;what to build      kind: r real, h heirs of the civilization, w what if, g already in the game
+# special units: *KEY;name;kind;search;what to build;years;why;buff idea
+#BRITAIN
+SC;Lovat Scout;r;Lovat Scouts;Highland stalker in tweed and bonnet with a spyglass
+MM;New Model Army Musketeer;r;English Civil War musketeer reenactment;Red coat, montero cap or felt hat, matchlock
+PS;Ironside Pikeman;r;English Civil War pikeman armour;Pot helmet, breastplate with tassets, long pike
+BO;Roaring Meg;r;Roaring Meg cannon Goodrich;Squat iron mortar on a timber bed
+CA;Tudor Pinnace;r;Golden Hinde replica ship;High stern, painted stripes, square sails
+*FR;Ship of the Line;r;HMS Victory painting Trafalgar / HMS Victory ship;Three gun decks, black and ochre hull;1650-1815;The wooden walls that made Britain ruler of the seas. HMS Victory hangs in your own gallery picks;Stronger broadside when next to another ship
+PR;Sea Dog;g;@UNIT_ENGLISH_SEADOG;Already in the game
+M1;Trained Band;r;Trained Bands London militia;Townsmen with buff coats, hats and old muskets
+*LI;Redcoat;g;@UNIT_ENGLISH_REDCOAT;Already in the game;1750-1881;The soldier everybody pictures when they hear British Empire;Stronger on continents away from home
+CV;Light Dragoon;r;British light dragoon uniform 1812 / Light Dragoons painting;Blue jacket, crested helmet or shako, curved sabre
+CU;Scots Greys;r;Scots Greys Waterloo painting;Bearskin cap, red coat, grey horse
+FC;Royal Horse Artillery;r;Royal Horse Artillery Waterloo;Tarleton helmet, 9-pounder on a grey carriage
+RA;95th Rifles;r;95th Rifles reenactment;Dark green jacket, black belts, Baker rifle
+IR;HMS Warrior;r;HMS Warrior 1860;Long black iron hull with masts and two funnels
+M2;Fencibles;r;Volunteer Corps 1803 British uniform / Fencibles regiment;Local volunteers in simple red or blue coats
+IN;Tommy;r;British infantry 1916 Lewis gun Somme / British soldiers 1917;Brodie helmet, khaki wool, Lee-Enfield
+AT;PIAT Team;r;PIAT anti-tank weapon soldier;Battledress, netted helmet, PIAT launcher
+TK;Churchill Tank;r;Churchill tank;Long tracks around the hull, small turret
+AR;25-pounder;r;25-pounder gun crew;Gun with shield on its round platform
+BB;HMS Dreadnought;r;HMS Dreadnought 1906;Five twin turrets, tripod mast
+SU;T-class Submarine;r;HMS T-class submarine British;Raised bow with outside torpedo tubes
+BI;Sopwith Camel;r;Sopwith Camel;Humped nose, brown-green with roundels
+M3;Home Guard;r;Home Guard 1940 parade;Older men in khaki with armbands and rifles
+MG;Vickers Gun Crew;r;Vickers machine gun crew;Water-cooled gun on a tripod
+SO;Special Air Service;r;SAS jeep North Africa 1943;Desert dress, beards, jeep with twin guns
+HE;Westland Wessex;r;Westland Wessex helicopter;Nose hump, RAF or Navy markings
+DD;Tribal-class Destroyer;r;HMS Cossack destroyer;Twin guns fore and aft, raked funnels
+CR;HMS Ark Royal;r;HMS Ark Royal aircraft carrier 1939;Tall hull with rounded flight deck
+FI;Spitfire;r;Supermarine Spitfire flying;Elliptical wings, brown-green camouflage
+BM;Avro Lancaster;r;Avro Lancaster bomber;Four engines, twin tail, black belly
+#FRANCE
+SC;Coureur des Bois;r;Coureur des bois;Fur trader with wool cap, blanket coat and canoe paddle
+MM;Musketeer of the Guard;r;Mousquetaire de la garde uniform / Musketeers of the Guard;Blue tabard with white cross, plumed hat
+PS;Picardy Pikeman;r;piquier Louis XIII / French pikeman 17th century;Steel cuirass, wide hat, white sash
+BO;Keller Siege Gun;r;Canon Louis XIV Invalides bronze;Ornate bronze gun with fleur-de-lis
+CA;La Dauphine;r;La Dauphine Verrazzano ship / Grande Hermine Cartier ship;Small caravel with blue and gold trim
+FR;Hermione;r;Hermione frigate 2014;Blue and yellow hull, tall rig
+PR;Corsair of Saint-Malo;r;Surcouf corsaire Kent;Low fast ship boarding a larger one
+M1;Milice Bourgeoise;r;milice bourgeoise garde / garde bourgeoise 17e;Town guard with sashes and halberds
+*LI;Imperial Guard;g;@UNIT_FRENCH_GARDE_IMPERIALE;Already in the game;1804-1815;Napoleon's Old Guard, the most famous infantry of its time;Stronger near the capital and on foreign land
+CV;Chasseur à Cheval;r;Chasseur à cheval de la Garde Géricault;Green coat, fur-trimmed pelisse, busby
+CU;Cuirassier;r;French cuirassier 1812 / Cuirassier Napoleon uniform;Steel breastplate, horse-hair helmet
+*FC;Grande Batterie;r;artillerie à pied garde impériale / Gribeauval cannon;Bearskinned gunners, long 12-pounder on a green carriage;1805-1815;Napoleon began as a gunner and won by massing cannon;Stronger beside other artillery
+RA;Voltigeur;r;Voltigeur infanterie légère uniform;Blue coat, yellow collar, tall yellow-green plume
+IR;La Gloire;r;La Gloire ironclad;First ocean-going ironclad, sails and one funnel
+M2;National Guard;r;Garde nationale 1789 uniform;Blue coat, white breeches, tricolour cockade
+IN;Poilu;r;Poilu 1916 soldat horizon bleu / Poilu soldier Verdun;Horizon-blue greatcoat, Adrian helmet
+AT;Canon de 25 Crew;r;25 mm Hotchkiss anti-tank gun;Low gun with split trail
+TK;Char B1;r;Char B1 tank;Tall hull with gun in front and small turret
+AR;French 75;r;Canon de 75 modèle 1897;Slim gun with shield and spoked wheels
+BB;Richelieu;r;Richelieu battleship 1943;Two four-gun turrets, both in front
+SU;Surcouf;r;Surcouf submarine 1930s;Giant submarine with a twin gun turret
+BI;SPAD XIII;r;SPAD S.XIII;Stork of the Cigognes on the side
+M3;Maquis;r;Maquis French resistance fighters 1944;Berets, civilian jackets, Sten guns
+MG;Hotchkiss Gun Crew;r;Hotchkiss M1914 machine gun crew;Air-cooled gun with cooling rings
+SO;Colonial Paratrooper;r;French paratroopers Dien Bien Phu / parachutistes coloniaux Indochine;Lizard camouflage, red or camouflage beret
+HE;Alouette III;r;Alouette III helicopter French;Bubble cabin, open tail
+DD;Le Fantasque;r;Le Fantasque destroyer;Slim and extremely fast
+CR;Clemenceau;r;Clemenceau aircraft carrier R98;Angled deck, island on starboard
+FI;Dewoitine D.520;r;Dewoitine D.520;Slim nose, blue-grey-brown camouflage
+BM;LeO 451;r;Lioré et Olivier LeO 45;Twin engine, glass nose, twin tail
+#SPAIN
+SC;Adalid;r;Rodelero Spanish conquest scout / Almogavar;Light frontier guide with javelins and leather jerkin
+*MM;Conquistador;g;@UNIT_SPANISH_CONQUISTADOR;Already in the game;1492-1600;Pizarro is your leader, and these are his men;Stronger next to a missionary, may convert captured cities
+*PS;Tercio;r;Tercio Rocroi Ferrer-Dalmau / Tercios españoles pikemen;Morion helmets, half armour, pikes around arquebusiers;1534-1704;The formation that ruled the battlefields of Europe for a century;Stronger when it does not move
+BO;Lombarda;r;Bombarda Alcázar Segovia / lombarda cañón siglo XV;Hooped iron barrel on a wooden sled
+CA;Santa María;r;Santa María replica ship;Carrack with red crosses on the sails
+FR;Santísima Trinidad;r;Santísima Trinidad ship 1805;Four gun decks, red and black stripes
+PR;Guarda Costa;r;xebec Barceló jabeque español / jabeque;Three lateen sails, narrow fast hull
+M1;Hermandad;r;Santa Hermandad cuadrillero;Green sleeves, crossbow or lance, country police
+LI;Walloon Guard;r;Guardias Walonas uniform;Dark blue coat with red facings, bearskin
+CV;Yellow Dragoon;r;Dragones de Almansa uniform / Dragones amarillos Spain;Yellow coat, bicorne with red cockade
+CU;Coracero;r;Coraceros españoles uniform 1810;Captured French cuirass over red coat
+FC;Royal Artillery;r;Real Cuerpo de Artillería Dos de Mayo Daoiz Velarde;Blue coats, brass gun
+RA;Guerrillero;r;Guerrillero Empecinado Goya / guerrilla Guerra de la Independencia;Headscarf, sash, blunderbuss
+IR;Numancia;r;Numancia ironclad Spanish;Broadside ironclad with full rig
+M2;Migueletes;r;Miquelets Catalonia 19th century / Miqueletes;Red cap, espadrilles, cape
+IN;Civil War Infantry;r;Spanish Civil War soldiers 1937;Side cap with tassel, blanket roll, Mauser
+AT;Pak 36 Crew;r;3.7 cm Pak 36 Spanish Civil War;Small gun on rubber wheels
+TK;Verdeja;r;Verdeja tank;Low Spanish light tank
+AR;Schneider 155;r;Schneider 155 mm 1917 howitzer Spain;Short howitzer with shield
+BB;España;r;España battleship 1913;Smallest dreadnought ever, four turrets
+SU;Peral Submarine;r;Submarino Peral;Grey cigar shape, first electric submarine
+BI;Fiat CR.32 Chirri;r;Fiat CR.32 Spain;Sand and green mottle, black cross on white
+M3;Miliciano;r;milicianos 1936 Barcelona;Blue overalls, neckerchief
+MG;Alfa 44 Crew;r;Alfa M44 machine gun;Heavy gun on tripod
+SO;Spanish Legion;r;Legión Española legionarios;Open green shirt, tasselled cap
+HE;Bell UH-1 of the FAMET;r;Spanish Army UH-1 helicopter;Olive with red-yellow roundels
+DD;Churruca;r;Churruca-class destroyer;Two funnels, single guns
+CR;Dédalo;r;Dédalo aircraft carrier Spanish;Light carrier with four small funnels
+FI;Hispano Buchón;r;Hispano Aviación HA-1112 Buchón;Messerschmitt with a deep chin
+BM;CASA 2.111;r;CASA 2.111;Heinkel shape built in Spain
+#PRUSSIA
+SC;Feldjäger;r;Feldjäger Preußen 1740 / Preussische Jäger 18. Jahrhundert;Green coat, hunting horn, rifle
+*MM;Potsdam Giant;r;Potsdam Giants Lange Kerls;Very tall grenadier, tall mitre cap, blue coat;1713-1740;The army of oversized grenadiers Frederick inherited from his father;Stronger beside another infantry unit
+PS;Brandenburg Pikeman;r;Pikenier Dreißigjähriger Krieg / Pikenier 17. Jahrhundert;Black armour, blue sash, pike
+BO;Faule Grete;r;Faule Grete;Huge short stone-throwing gun
+CA;Red Lion of Brandenburg;r;Friedrich Wilhelm zu Pferde ship Verschuier / Brandenburg navy 17th century;Red eagle flag on a small Dutch-built ship
+FR;Berlin;r;Kurbrandenburgische Flotte Verschuier;Frigate of the Great Elector's navy
+PR;Brandenburg Raider;r;Brandenburger Marine Schiff 1680 / Brandenburgisch-Afrikanische Compagnie;Light cruiser hunting Spanish silver
+M1;Landwehr of the Mark;r;Landsknechte 17. Jahrhundert Bürgerwehr / Bürgerwehr 17. Jahrhundert;Farmers with half-pikes and hunting guns
+LI;Prussian Line Infantry;r;Preußische Infanterie Hohenfriedberg Röchling;Blue coat, white breeches, small tricorne
+*CV;Death's Head Hussar;r;Totenkopfhusaren / Prussian Hussar Regiment No. 5 Totenkopf;Black uniform, fur cap with silver skull;1741-1918;Founded by Frederick the Great, famous for the skull on the cap;Healthy enemies lose strength when it attacks
+CU;Garde du Corps;r;Garde du Corps Preußen uniform;White coat, steel cuirass, eagle helmet
+FC;Krupp Field Gun;r;Krupp Feldkanone C64;Steel breech-loader, blue-grey carriage
+RA;Garde-Jäger;r;Garde-Jäger-Bataillon Preußen;Dark green coat, shako, rifle
+IR;König Wilhelm;r;SMS König Wilhelm;Black broadside ironclad
+M2;Landwehr 1813;r;Landwehr 1813 Preußen;Blue Litewka coat, cap with iron cross
+IN;Stormtrooper;r;Stoßtrupp 1918 Stahlhelm / German stormtroopers 1918;Steel helmet, grenade bags, puttees
+AT;Tankgewehr Team;r;Mauser Tankgewehr 1918;Giant bolt rifle on bipod
+TK;A7V;r;A7V tank;Steel box with guns on every side
+AR;Big Bertha;r;Dicke Bertha 42 cm Mörser;Enormous short howitzer
+BB;SMS König;r;SMS König battleship;Five turrets on the centre line
+SU;U-Boat;g;@UNIT_GERMAN_UBOAT;Already in the game
+BI;Fokker Triplane;r;Fokker Dr.I;Three red wings
+M3;Landsturm;r;Landsturm 1914;Older men with oilcloth caps
+MG;MG 08 Crew;r;MG 08 machine gun crew 1916;Sledge-mounted water-cooled gun
+SO;Fallschirmjäger;h;Bundeswehr Fallschirmjäger 1960s / Fallschirmjäger Bundeswehr;Post-war German paratrooper, maroon beret
+HE;Bo 105;h;MBB Bo 105 Bundeswehr;Small egg cabin with missiles
+DD;Hamburg-class;h;Hamburg-class destroyer Bundesmarine;Post-war German destroyer
+CR;Graf Zeppelin;r;Flugzeugträger Graf Zeppelin;Never finished, big armoured hull
+FI;Messerschmitt Bf 109;r;Messerschmitt Bf 109 flying;Square wing tips, yellow nose
+BM;Gotha Heavy Bomber;r;Gotha G.V bomber / Zeppelin-Staaken R.VI;Giant biplane bomber with pusher engines
+#AUSTRIA_HUNGARY
+SC;Seressaner;r;Serežani Seressaner / Seressaner;Red cloak, scarf, pistols in the belt
+MM;Imperial Musketeer;r;Kaiserliche Musketier 17. Jahrhundert / Austrian infantry 1683;Pearl-grey coat, wide hat, matchlock
+PS;Hungarian Hajduk;r;Hajduk 17th century Hungary / Hajdú soldier;Braided coat, fur cap, axe and sabre
+BO;Pumhart von Steyr;r;Pumhart von Steyr;Biggest forged gun of its time
+CA;Danube Nasad;r;Nassad Danube ship / Šajka river boat Danube;Oared river warship with a bow gun
+FR;SMS Novara;r;SMS Novara frigate;Sailed around the world, black and white hull
+PR;Uskok Raider;r;Uskoks Senj boat / Uskoci;Small oared boat with red-capped pirates
+M1;Tyrolean Schütze;r;Tiroler Schützen historical / Tiroler Landesschützen 1809;Hat with feathers, green braces, hunting rifle
+LI;White Coat Infantry;r;Austrian infantry 1859 white uniform / k.k. Infanterie 1800;White coat, blue breeches, black shako
+*CV;Hussar;g;@UNIT_HUNGARY_HUSZAR;Already in the game;1526-1918;Hungary invented the hussar and all of Europe copied it;Stronger for every alliance
+CU;Austrian Cuirassier;r;Austrian cuirassier Kürassier Österreich 1800;White coat, black cuirass, crested helmet
+FC;Liechtenstein Gun;r;Liechtenstein artillery cannon 1753 / Österreichische Artillerie 1809;Yellow and black carriage, brown coats
+*RA;Trenck's Pandur;r;Pandur Trenck / Panduren Trenck;Red cloak, Turkish trousers, shaved head with a plait, long gun;1741-1756;The wildest soldiers of Maria Theresa, feared all over Germany;Plunders more and moves fast in forest
+IR;Erzherzog Ferdinand Max;r;SMS Erzherzog Ferdinand Max;The ram that won at Lissa
+M2;Grenzer;r;Grenzer Military Frontier infantry;Brown coat, blue trousers, frontier farmer-soldier
+IN;Kaiserjäger;r;Kaiserjäger 1915 / Austro-Hungarian soldiers 1916;Pike-grey uniform, soft cap with edelweiss
+AT;Infanteriekanone 37;r;3,7 cm Infanteriegeschütz M.15;Small mountain gun used against tanks
+TK;Burstyn Tank;r;Burstyn Motorgeschütz;Designed in 1911, never built, with folding arms
+AR;Skoda 30.5;r;Skoda 30.5 cm Mörser M.11;Fat siege mortar on a steel bed
+BB;Viribus Unitis;r;SMS Viribus Unitis;First ships with triple turrets
+SU;U-5 of Trapp;r;SM U-5 Austro-Hungarian submarine;Small teardrop submarine
+BI;Aviatik D.I;r;Aviatik (Berg) D.I;Hexagon camouflage, tall radiator
+M3;Standschütze;r;Standschützen 1915;Boys and old men defending the Alps
+MG;Schwarzlose Crew;r;Schwarzlose machine gun crew;Short barrel with flash cone
+SO;Jagdkommando;h;Jagdkommando Austria;Austria's special forces, olive beret
+HE;Agusta-Bell 204;h;Agusta-Bell 204 Austria;Olive with red-white-red triangles
+DD;Tátra-class;r;Tátra-class destroyer;Slim four-funnel destroyer
+CR;Budapest;w;HMS Argus 1918 aircraft carrier;What if: a flat-topped carrier from Pola
+FI;Fiat CR.42 of Hungary;h;Fiat CR.42 Hungarian;Hungarian markings, last of the biplanes
+BM;Caproni Ca.135;h;Caproni Ca.135 Hungarian;Twin engine with Hungarian crosses
+#RUSSIA
+SC;Plastun;r;Plastun Cossack scout / Пластун;Ragged Caucasian coat, long gun, crawls through reeds
+MM;Strelets;r;Streltsy musketeer / Стрелец;Long red kaftan, fur-edged cap, musket and axe
+PS;Berdysh Guard;r;Ryabushkin Streltsy patrol / Стрельцы бердыш;Axe on a tall pole, coloured kaftan
+BO;Tsar Cannon;r;Tsar Cannon;Giant decorated bronze gun
+CA;Pomor Koch;r;Koch boat Pomor;Round ice-proof hull, single sail
+FR;Shtandart;r;Shtandart frigate;Peter the Great's first ship, green and white
+PR;Cossack Chaika;r;Chaika Cossack boat;Long rowed boat with reeds along the sides
+M1;Opolchenie of Minin;r;Minin Pozharsky ополчение / Minin appeal Makovsky;Townsmen with spears, icons and axes
+LI;Preobrazhensky Guard;r;Preobrazhensky Regiment uniform 1812;Dark green coat, tall shako or mitre
+*CV;Cossack;g;@UNIT_RUSSIAN_COSSACK;Already in the game;1550-1920;The free riders who carried Russia to the Pacific;Can move after attacking
+CU;Chevalier Guard;r;Chevalier Guard Regiment Russia uniform;White coat, black cuirass, double eagle helmet
+FC;Unicorn Gun;r;Licorne cannon единорог пушка;Bronze gun with a unicorn on the barrel
+RA;Jäger of Bagration;r;Егерь 1812 русский / Russian jaeger 1812;Green coat, black belts, no plume
+IR;Petr Veliky;r;Pyotr Veliky 1872 ironclad;Low turret ship without sails
+M2;Opolchenie of 1812;r;Ополчение 1812 года;Grey kaftan, brass cross on the cap, axe
+IN;Red Army Rifleman;r;Red Army infantry 1943 Stalingrad;Padded coat, helmet or fur hat, PPSh
+AT;PTRS Team;r;PTRD-41 anti-tank rifle crew;Two men with a very long rifle
+*TK;T-34;r;T-34-85 tank / T-34 tank;Sloped armour, wide tracks, white numbers;1940-1958;The most produced tank of the war and the symbol of victory on the Eastern Front;Cheaper to build, faster in snow
+AR;ML-20 Howitzer;r;ML-20 152 mm howitzer;Long barrel with muzzle brake
+BB;Gangut;r;Gangut-class battleship;Four triple turrets on a low flat deck
+SU;Shchuka;r;Shchuka-class submarine;Blunt nose, two small guns
+BI;Polikarpov I-15;r;Polikarpov I-15 biplane;Gull upper wing, red stars
+M3;Partisan;r;Soviet partisans 1942;Sheepskin coats, mixed weapons
+MG;Maxim Crew;r;Maxim M1910 machine gun Soviet crew;Wheeled gun with a shield
+SO;Spetsnaz;r;Спецназ Афганистан 1986 / Spetsnaz Afghanistan;Striped shirt, loose camouflage, AKS
+HE;Mi-4;r;Mil Mi-4;Clamshell doors under the tail, red star
+DD;Skoryy-class;r;Skoryy-class destroyer;Post-war destroyer with twin turrets
+CR;Kiev;r;Kiev aircraft carrier Soviet;Missiles in front, angled deck
+FI;Yak-3;r;Yakovlev Yak-3;Small nimble fighter, red nose
+BM;Ilyushin Il-4;r;Ilyushin Il-4 / Tupolev Tu-4;Twin engine, green with red stars
+#OTTOMANS
+SC;Akıncı;r;Akinci Ottoman raider miniature / Akıncı;Light raider with wing-like feathers
+*MM;Janissary;g;@UNIT_SULEIMAN_JANISSARY;Already in the game;1363-1826;The Sultan's own household troops, known everywhere;Strong and cheap, but the city that trains it loses a citizen
+PS;Solak Guard;r;Solak Ottoman guard Vanmour / Peik Ottoman guard;Tall plumed cap, halberd or bow
+*BO;Great Bombard;r;Dardanelles Gun;Two screwed bronze halves, stone balls;1453-1807;Broke the walls of Constantinople, and still fired at the Royal Navy in 1807;Much stronger against walls
+CA;Galleon of Piri Reis;r;Göke Ottoman ship Kemal Reis / Ottoman galleon 17th century;Lateen and square sails, red crescent flags
+FR;Mahmudiye;r;Mahmudiye ship of the line;128 guns, the largest warship of its day
+PR;Barbary Corsair;g;@UNIT_OTTOMAN_BARBARY_CORSAIR;Already in the game
+M1;Azap;r;Azap Ottoman soldier / Azab infantry Ottoman;Young volunteer, red cap, bow or spear
+LI;Nizam-ı Cedid;r;Nizam-ı Cedid army soldiers;Red jacket, blue trousers, tall felt cap. Selim III founded them
+CV;Hamidiye Rider;r;Hamidiye cavalry;Kurdish and Circassian riders, long coats
+CU;Sipahi;r;Sipahi cavalry Ottoman armour;Mail, turban helmet, painted shield
+FC;Topçu;r;Ottoman artillery 1877 Krupp / Ottoman artillery 19th century;Fez, dark blue coat, Krupp gun
+RA;Bashi-Bazouk;r;Bashi-bazouk Gérôme;Wrapped turban, many knives, long gun
+IR;Mesudiye;r;Mesudiye ironclad;Black casemate ship
+M2;Redif;r;Redif Ottoman reserve soldiers;Reservist with fez and greatcoat
+IN;Mehmetçik;r;Ottoman soldiers Gallipoli 1915;Kabalak cloth helmet, khaki, Mauser
+AT;Boys Rifle Team;h;Boys anti-tank rifle;Turkish army in the 1940s
+TK;Renault FT of Turkey;h;Renault FT tank;Small two-man tank, crescent marking
+AR;Dardanelles Howitzer;r;Ottoman heavy artillery Gallipoli howitzer 1915;Heavy howitzer with sweating crew
+BB;Yavuz;r;Yavuz Sultan Selim battlecruiser;Five turrets, Turkish flag
+SU;Abdül Hamid;r;Ottoman submarine Abdül Hamid;First submarine to fire a torpedo under water
+BI;Albatros of the Ottoman Air Corps;r;Ottoman aviation squadrons Albatros 1917;Black square markings with white edge
+M3;Kuva-yi Milliye;r;Kuva-yi Milliye;Independence fighters with cartridge belts
+MG;Maxim of the Desert;r;Ottoman machine gun corps 1916 Maxim;Gun crew kneeling in desert uniform
+SO;Bordo Bereliler;h;Maroon Berets Turkey special forces;Maroon beret, camouflage
+HE;UH-1 of Turkey;h;Turkish UH-1 helicopter;Olive with crescent and star
+DD;Muavenet-i Milliye;r;Muavenet-i Milliye;Sank a battleship at the Dardanelles
+CR;Barbaros Carrier;w;USS Independence CVL-22;What if: a light carrier with Turkish flags
+FI;P-47 of Turkey;h;P-47 Thunderbolt Turkish Air Force / P-47 Thunderbolt;Fat radial nose, red square markings
+BM;Heinkel He 111 of Turkey;h;Heinkel He 111 Turkish / Heinkel He 111;Glass nose, Turkish markings
+#SOKOTO
+SC;Fulani Herdsman;r;Fulani herder hat;Wide conical leather hat, staff across the shoulders
+MM;Hausa Gunner;r;Hausa warrior gun Nigeria 19th century / Hausa soldier 1900;Indigo turban and robe, long flintlock
+*PS;Flag Bearer Spearman;r;Sokoto warriors spear 1903 / Hausa warriors spears;White robe and turban, spears, leather shield, a jihad flag;1804-1903;Usman dan Fodio handed out flags to those who fought for him. The caliphate was built on them;Stronger near a holy site or the capital
+BO;Zaria Wall Gun;w;Old cannon Nigeria palace / cannon Kano emir palace;What if: imported iron gun on a mud rampart
+CA;Niger Kowa Boat;r;Niger River canoe kwale 19th century / Kakanda boat Niger;Large sewn canoe with a mat roof
+FR;Niger River Flotilla;w;Niger expedition 1841 steamer Albert;What if: armed ship on the great river
+PR;Kede War Canoe;r;war canoe Niger 19th century;Long canoe of the Nupe river people
+M1;Yan Baka Bowman;r;Hausa archer bow;Farmers and hunters with bows
+LI;Rifles of the Caliph;w;Hausa infantry 1890s / Hausa constabulary;What if: robes, red fez and rifles
+CV;Fulani Horseman;g;@UNIT_MALI_MANDEKALU_CAVALRY;Already in the game: the Mandekalu rider of Mali, with a Fulani name
+*CU;Lifida Knight;r;Quilted armour cavalry Sudan Bornu / Lifidi quilted armour horse;Horse and rider in thick patterned quilts, plumed helmet;1500-1903;The armoured knights of the Hausa plains, one of the great sights of Africa;Takes less damage from arrows and bullets
+FC;Captured Seven-Pounder;w;RML 7-pounder mountain gun;What if: small brass gun on a light carriage
+RA;Dogarai;r;Dogarai palace guard Kano;Red and green robe, red turban
+IR;Empire;w;HMS Niger river gunboat Nigeria / gunboat Niger river 1897;What if: armoured river gunboat
+M2;Hisba Watch;w;Kano city gate 19th century guards / Hausa men 1900;Town watch with swords and staves
+IN;Nigeria Regiment;h;Nigeria Regiment West African Frontier Force;Khaki shorts, kilmarnock cap, rifle
+AT;81st Division Gunner;h;81st West Africa Division Burma;Jungle green, slouch hat
+TK;Scorpion of Nigeria;h;FV101 Scorpion Nigerian / FV101 Scorpion;Small light tank
+AR;Light Battery RWAFF;h;West African artillery 1943 Royal West African Frontier Force;Gun carried on heads through jungle
+BB;Kaduna;w;HMS Erin battleship;What if: battleship in Nigerian colours
+SU;Mami Wata;w;U-class submarine Royal Navy;What if: small coastal submarine
+BI;Harvard of Kaduna;w;Gloster Gladiator;What if: biplane in green and white
+M3;Vigilante;h;Nigeria hunters vigilante / Yan sakai;Hunters with shotguns and charms
+MG;Bren of the Frontier Force;h;West African soldiers Burma Bren;Machine gunners in slouch hats
+SO;Nigerian Commando;h;Nigerian Army soldiers 1960s Congo ONUC;Blue UN beret or green beret
+HE;Alouette of Nigeria;h;Nigerian Air Force helicopter;Green-white-green roundel
+DD;NNS Nigeria;h;NNS Obuma Nigeria frigate / HNLMS frigate NNS Nigeria;Nigeria's first frigate, 1965
+CR;Sokoto;w;HMS Unicorn aircraft maintenance carrier;What if
+FI;MiG-17 of Nigeria;h;MiG-17 Nigerian Air Force / MiG-17;Flown in the civil war, green-white roundel
+BM;Il-28 of Nigeria;h;Il-28 bomber;Twin-jet bomber of the civil war
+#ASHANTI
+SC;Akwansrafo Path Guard;r;Ashanti hunter Ghana hunters smock / Asante hunter;Forest guard with charms and a cutlass
+*MM;Asafo Musketeer;r;Ashanti soldier musket 19th century / Asante warrior war dress;Long Dane gun, batakari shirt covered in amulets, ram-horn cap;1700-1900;Osei Bonsu beat the British with them in 1824. Rows fired, stepped back and reloaded in the forest;Stronger in rainforest and woods
+PS;Afena Swordbearer;r;Asante sword bearer afena;Gold-hilted curved sword, eagle feather cap
+BO;Kumasi Brass Cannon;w;Cape Coast Castle cannon;What if: captured fort cannon
+CA;Fante Surf Canoe;r;Gold Coast surf boat canoe;Painted sea canoe, many paddlers
+FR;Elmina Trader;w;Elmina castle ship 17th century painting;What if: European ship bought with gold
+PR;War Canoe of the Volta;r;war canoe Gold Coast 19th century;Long canoe with musketmen
+M1;Town Asafo Company;r;Asafo flag Fante company;Townsmen under a bright appliqué flag
+LI;Hausa Force;r;Ashanti war 1874 soldiers illustration;Red fez, blue tunic, zouave trousers
+CV;Dagomba Horseman;r;Dagomba warrior horse Ghana;Northern ally in striped smock
+CU;Mamprusi Knight;r;Dagbon chief horse festival Damba;Padded smock, turban, decorated horse
+FC;Gold Coast Mountain Gun;w;RML 7 pounder Ashanti war;Small gun carried by porters
+*RA;Kwadwom Forest Scout;r;Ashanti Captain war dress Bowdich / Bowdich Ashanti captain;Huge ram-horn and feather headdress, amulets, bow and knives;1700-1874;Bowdich drew these war captains in 1817. Scouts and captains made the forest belong to the Asante;Hidden in forest until next to an enemy
+IR;Golden Stool;w;HMS Rattlesnake 1861 corvette Ashanti;What if: steam corvette with gold trim
+M2;Yaa Asantewaa's Fighters;r;Yaa Asantewaa;Women and men of the 1900 rising, stockades and guns
+IN;Gold Coast Regiment;h;Gold Coast Regiment East Africa 1917;Khaki, kilmarnock cap, bare feet or sandals
+AT;Gold Coast PIAT Team;h;82nd West Africa Division Burma soldiers;Jungle green, slouch hat
+TK;Saladin of Ghana;h;Alvis Saladin armoured car;Six-wheeled armoured car
+AR;Gold Coast Battery;h;Gold Coast artillery 1940s;3.7 inch howitzer
+BB;Osei Tutu;w;HMS Agincourt 1913 battleship;Ordered by smaller powers, seven turrets
+SU;Tano;w;S-class submarine Royal Navy 1930s;What if
+BI;Gold Coast Moth;w;de Havilland Tiger Moth;What if: trainer biplane with a black star
+M3;Workers' Brigade;h;Ghana Builders Brigade / Ghana Young Pioneers;Nkrumah era workers in uniform
+MG;Vickers of the Gold Coast;h;Royal West African Frontier Force machine gun;Gunners in khaki shorts
+SO;Ghana Commando;h;Ghana Army soldiers 1960 Congo;First UN troops in the Congo
+HE;Wessex of Ghana;h;Westland Wessex Ghana Air Force / Westland Whirlwind;Red-yellow-green roundel
+DD;GNS Kromantse;h;Kromantse-class corvette Ghana;Small corvette of 1964
+CR;Sika Dwa;w;HMS Theseus aircraft carrier;What if
+FI;MB-326 of Ghana;h;Aermacchi MB-326 Ghana / Aermacchi MB-326;Light jet, black star
+BM;Il-18 Raider;w;Vickers Valentia bomber;What if
+#ETHIOPIA
+SC;Shifta;r;Shifta Ethiopia warrior / Ethiopian warrior 19th century;White shamma, sandals, long hair, rifle
+MM;Tewodros's Musketeer;r;Abyssinian soldier 1868;White cloth, matchlock, curved shotel sword
+PS;Gondar Spearman;r;Abyssinian warrior shield spear;Round hide shield with silver, two spears, lion mane
+BO;Sebastopol;r;Sebastopol mortar Tewodros Ethiopia;Seventy-ton mortar Tewodros had cast at Gafat
+CA;Tankwa;r;Tankwa papyrus boat Lake Tana;Papyrus reed boat of Lake Tana
+FR;Massawa Frigate;w;Massawa harbour 19th century ship;What if: Red Sea warship
+PR;Red Sea Sambuk;r;Sambuk dhow Red Sea;Lateen raider
+M1;Chewa Levy;r;Ethiopian peasants army 19th century;Farmer-soldiers with spears
+LI;Adwa Rifleman;r;Battle of Adwa painting;White clothes, green-yellow-red flag, captured rifles
+*CV;Oromo Horseman;g;@UNIT_ETHIOPIAN_OROMO_CAVALRY;Already in the game as an older unit, moved to this age;1600-1936;The cavalry charge that decided Adwa, where Africa beat a European army;Fast on hills
+CU;Yejju Heavy Horse;r;Ethiopian cavalry chief 1890s;Silver-decorated cape and shield, horse with tassels
+FC;Hotchkiss at Adwa;r;Ethiopian artillery Adwa Hotchkiss / Hotchkiss mountain gun;Small quick gun on a hill
+RA;Bäjirond Sharpshooter;r;Ethiopian sharpshooter 1935 / Ethiopian soldiers 1935;White shamma, bandolier, rifle
+IR;Negus;w;SMS Kaiser 1874 ironclad;What if
+M2;Kitet Levy;r;Ethiopian warriors 1935 mobilization;Called up by drum, everybody with a weapon
+*IN;Kebur Zabagna;r;Kebur Zabagna Ethiopian Imperial Guard;Khaki uniform, helmet or lion-mane cap, bare feet;1917-1974;Haile Selassie's Imperial Guard fought at Maychew and later in Korea;Stronger near the capital and in alliances
+AT;Oerlikon Team;r;Ethiopia Oerlikon 1935;Cannon that shot at planes and tanks
+TK;Fiat 3000 of the Negus;r;Fiat 3000 tank;Light tank bought in 1930
+AR;Kagnew Battery;r;Kagnew Battalion Korea;Ethiopian gunners in Korea
+BB;Menelik;w;HMS Neptune 1909 battleship;What if
+SU;Lalibela;w;R-class submarine Italy / Italian submarine Red Sea 1940 Massawa;What if
+BI;Potez 25 of Ethiopia;r;Potez 25;Green-yellow-red, flown by the emperor's few pilots
+M3;Arbegnoch;r;Arbegnoch Ethiopian patriots;Long hair, white cloth, captured guns
+MG;Hotchkiss of the Guard;r;Ethiopian machine gun 1935;Guardsmen behind an air-cooled gun
+SO;Kagnew Veteran;r;Kagnew Battalion Ethiopian soldiers Korean War;American gear, lion badge
+HE;Alouette of the Emperor;r;Ethiopian Air Force helicopter / Alouette II;Green-yellow-red roundel
+DD;HMIES Ethiopia;r;Ethiopia A01 ship HMIES / USS Orca AVP-49;Flagship of the emperor's navy
+CR;Axum;w;USS Block Island escort carrier;What if
+FI;Saab B17 of Ethiopia;r;Saab 17;Swedish plane bought in 1947
+BM;Canberra of Ethiopia;r;English Electric Canberra;Twin-jet bomber bought in 1968
+#ZANZIBAR
+SC;Tippu Tip's Caravan Guide;r;Zanzibar caravan porter askari 19th century / Tippu Tip;Long white kanzu, walking gun, bundle
+*MM;Baluchi Guard;r;Baluchi soldier Zanzibar / Baluchi matchlock;Long hair, red turban, matchlock, round shield, sword;1698-1896;The sultans of Oman and Zanzibar trusted their forts to men from Baluchistan;Stronger in a city or fort
+PS;Omani Swordsman;r;Omani sword dance kattara;Straight kattara sword, small round shield
+BO;Fort Jesus Gun;r;Fort Jesus cannon Mombasa;Old ship gun on a coral wall
+CA;Mtepe;r;Mtepe boat;Sewn-plank ship with a square mat sail
+FR;Shah Alum;r;Sultan's frigate Zanzibar Said bin Sultan ship / Sultanah ship Oman 1840;Said's Bombay-built frigate with red flag
+*PR;War Baghlah;r;Baghlah dhow;Carved high stern, two lateen sails, cannon ports;1650-1880;Drove the Portuguese out of East Africa and built Said's empire of the sea;More gold from plundered trade routes
+M1;Swahili Town Guard;r;Swahili men 19th century spear;White cloth, spear and dagger
+LI;Mathews's Regular;r;Zanzibar army Lloyd Mathews soldiers;White uniform, red fez, Snider rifle
+CV;Omani Camel Rider;r;Omani camel rider;Indigo turban, rifle across the saddle
+CU;Muscat Horseman;w;Arab horseman lance 19th century painting;What if: mail and lance on an Arabian horse
+FC;Palace Battery;r;Zanzibar sultan palace guns 1896;Guns in front of the palace
+RA;Ruga-Ruga;r;Ruga-Ruga;Feathers, red cloth, muskets, frightening looks
+IR;HHS Glasgow;r;HHS Glasgow Zanzibar;The Sultan's steam warship
+M2;Askari;r;Zanzibar askari 1890s;Khaki or white, red fez
+IN;Zanzibar Rifles;h;King's African Rifles soldiers 1916;Khaki shorts, puttees, fez
+AT;KAR PIAT Team;h;King's African Rifles Burma 1944;Slouch hat, jungle green
+TK;Type 62 of Tanzania;h;Type 62 light tank;Light Chinese tank
+AR;25-pounder of Oman;h;Oman artillery 25-pounder;Desert gunners
+BB;Sultan Barghash;w;HMS Canada 1913 battleship;What if
+SU;Papa;w;V-class submarine British;What if
+BI;Zanzibar Moth;w;Fairey IIIF;What if: seaplane in red
+M3;Revolution Fighter;h;Zanzibar Revolution 1964;Field Marshal Okello's men with bush knives
+MG;KAR Vickers Crew;h;King's African Rifles machine gun;Gunners in fez
+SO;Sultan's Firqa;h;Dhofar Rebellion Firqat;Headscarf, bare feet, FN rifle
+HE;Oman Jet Ranger;h;Royal Air Force of Oman helicopter / Bell 205 Oman;Sand colour
+DD;Al Said;h;Al Mabrukah Oman ship / Royal Navy of Oman ship;Grey patrol ship with red flag
+CR;Unguja;w;HMS Hermes 1924 aircraft carrier;What if
+FI;Provost of Oman;h;BAC Strikemaster Oman;Light attack jet of the Sultan's Air Force
+BM;Shackleton of the Coast;w;Avro Shackleton;What if
+#LUNDA
+SC;Pombeiro;r;Pombeiro Angola 19th century / Angola caravan 19th century;Barefoot trader who crossed Africa on foot
+MM;Lazarina Gunner;r;Chokwe hunter gun 19th century / Angola warrior gun 1880;Long Portuguese flintlock, powder horn
+*PS;Mwata Yamvo's Swordsman;r;Lunda sword mukwale / Kazembe warrior;Broad double-edged sword, wooden shield, beaded crown;1650-1900;The broad sword was the badge of the Lunda kings and their governors;Gold from every enemy it beats
+BO;Ambriz Trade Cannon;w;cannon Luanda fortress São Miguel;What if: Portuguese gun hauled inland
+CA;Kasai Dugout;r;Kasai river canoe 19th century / Congo dugout canoe 1890;Long dugout with standing paddlers
+FR;Luanda Trader;w;Luanda harbour 18th century ship;What if
+PR;Congo War Canoe;r;Congo war canoe Stanley battle;Hundred-man canoe with ivory balls on paddles
+M1;Village Levy;r;Lunda people 19th century illustration Büchner / Lunda people;Bows, spears, raffia cloth
+LI;Garenganze Rifles;r;Msiri warriors Garenganze / Msiri;Trade cloth and percussion guns
+CV;Ox Rider;r;ox rider Angola bull riding / riding ox Africa 19th century;Warriors rode oxen where horses died
+CU;Royal Litter Guard;w;African warrior chief shield Congo Free State painting;What if: heavily shielded riders
+FC;Trade Gun Battery;w;mountain gun Portuguese Angola 1890;What if
+*RA;Chokwe Hunter;r;Chokwe hunter Chibinda Ilunga;Great curled headdress, rifle and staff, medicine horns;1840-1900;Chibinda Ilunga, the hunter prince, is the hero of the founding story of the Lunda;Fast in jungle and finds food
+IR;Lualaba Steamer;w;Congo river steamer 1890;What if: armoured river steamer
+M2;Chiwaya Band;r;Congo warriors 1890s photograph;Hunters with muskets
+IN;Force Publique;h;Force Publique soldiers 1916;Red fez, blue or khaki uniform
+AT;Force Publique 47 mm Crew;h;Force Publique Ethiopia 1941;Tropical helmet, light gun
+TK;Greyhound of Katanga;h;M8 Greyhound Congo / M8 Greyhound;Six-wheeled armoured car
+AR;Force Publique Battery;h;Force Publique artillery Tabora 1916;Saint-Chamond gun with African crew
+BB;Ilunga;w;Minas Geraes class battleship São Paulo;What if
+SU;Kalunga;w;Foca submarine Portuguese / Espadarte submarine Portugal;What if
+BI;Short Seaplane of Tanganyika;h;Short 827 Lake Tanganyika / Short Admiralty Type 827;Belgian seaplane that fought on the lake
+M3;Baluba Youth;h;Baluba warriors Katanga 1960;Bicycle chains, bows, painted faces
+MG;Force Publique Gunners;h;Force Publique machine gun;Fez and Colt machine gun
+SO;Katangese Gendarme;h;Katangese Gendarmerie;Camouflage and scarves. Many of their leaders were Lunda
+HE;H-21 Banana;h;Piasecki H-21 Congo / Piasecki H-21;Bent two-rotor helicopter
+DD;Ruwa;w;NRP Lima destroyer Vouga-class / Douro-class destroyer;What if
+CR;Kasai;w;Principe class HMS Pretoria Castle carrier;What if
+FI;Fouga of Katanga;h;Fouga Magister;The lone jet of Katanga's air force
+BM;Katanga Dove;w;Lockheed PV-2 Harpoon Portuguese Air Force;Portuguese-built bomber over Angola
+#ZULU
+SC;Udibi Runner;r;Zulu boy udibi mat carrier / Zulu youth 19th century;Boy runner with mat and gourd
+MM;John Dunn's Gunman;r;John Dunn Zulu hunters;Zulu hunters with muskets and European jackets
+*PS;Impi;g;@UNIT_ZULU_IMPI;Already in the game;1816-1879;Shaka's regiments, short spear and big shield, horns of the bull;Forms corps earlier, learns faster
+BO;Port Natal Gun;w;Dingane Port Natal cannon Fort / Durban old fort cannon;What if: captured settler cannon
+CA;Tsonga Trade Boat;w;Delagoa Bay ship 18th century;What if
+FR;Natal Frigate;w;HMS Southampton 1820 Port Natal;What if
+PR;Skeleton Coast Raider;w;Salisbury brig Port Natal Farewell;What if
+M1;Homestead Guard;r;Zulu kraal men 19th century Angas;Older married men with head rings and sticks
+*LI;iNgobamakhosi Regiment;r;Battle of Isandlwana painting Fripp / Zulu warriors 1879 photograph;Black shield, leopard fur, captured Martini-Henry rifles;1873-1884;The young regiment that charged at Isandlwana and broke a British army;Stronger when outnumbered
+CV;Usuthu Horseman;r;Zulu horsemen 1880s / Natal Native Horse;Mounted men with rifles and hats
+CU;Zulu Royal Horse;w;Natal Carbineers 1879;What if
+FC;Isandlwana Seven-Pounder;r;7-pounder Isandlwana N Battery;Guns captured at Isandlwana
+RA;Isigijimi Skirmisher;r;Zulu warrior with rifle 1879;Skirmisher with rifle and few ornaments
+IR;Cetshwayo;w;HMS Shah 1873;What if
+M2;Bambatha Rebel;r;Bambatha rebellion 1906;White cow-tail badges against bullets
+IN;Native Military Corps;h;Native Military Corps South Africa 1941;Khaki, sun helmet, assegai or rifle
+AT;2-pounder Portee;h;South African 2-pounder portee desert;Gun carried on a truck
+TK;Marmon-Herrington;h;Marmon-Herrington armoured car;South African armoured car
+AR;G-2 Gun;h;South African artillery 5.5 inch gun G2 / BL 5.5 inch gun;Medium gun, South African Army
+BB;Shaka;w;HMS Nelson battleship;What if
+SU;Assegaai;h;SAS Maria van Riebeeck submarine Daphne / Daphné-class submarine;South African submarine, renamed Assegaai
+BI;Hawker Hartbees;h;Hawker Hartebeest SAAF;Orange-white-blue roundel
+M3;Inkatha Stick Fighter;h;Zulu traditional weapons march / Zulu stick fighting;Shields, sticks and jackets
+MG;SA Vickers Crew;h;South African infantry Vickers machine gun 1942;Desert gunners
+SO;Recce;h;South African Special Forces Recce / South African paratroopers 1970s;Bush hat, brown uniform
+HE;Alouette III of the SAAF;h;Alouette III South African Air Force;Castle roundel, side gun
+DD;SAS Jan van Riebeeck;h;SAS Jan van Riebeeck destroyer / W-class destroyer SAS Simon van der Stel;Grey, springbok badge
+CR;Isandlwana;w;HMS Glory R62 carrier;What if
+FI;Spitfire of the SAAF;h;SAAF Spitfire;Orange centre in the roundel
+BM;Ventura of the SAAF;h;Lockheed Ventura SAAF;Fat twin-engine bomber

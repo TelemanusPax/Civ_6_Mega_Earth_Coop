@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mega Earth unit gallery</title>
+<meta name="claude:search" content="The military units of 33 civilizations in a strategy game, from the Renaissance to the modern age: for each unit the historical picture and the finished 3D model side by side, with a film of its animations. Two special units per civilization hang in gilt frames. Every model can be approved or commented on. Dark museum walls in each civilization's color. Also known as an armory, a model viewer or a lookbook.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,700&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--ink:#fbf6ea;--gold:#e9c46a;--main:#5a1119}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px}
+body{margin:0;background:#1d0b0e;color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip;padding-bottom:96px}
+h1,h2,h3.big{font-family:"Bodoni Moda",Didot,"Bodoni MT",Georgia,serif;font-weight:500;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5.4vw,60px)}
+h2{font-size:clamp(34px,4.4vw,54px)}
+h3.big{font-size:clamp(26px,2.6vw,36px)}
+h3.era{font:500 26px/1.1 "Bodoni Moda",Didot,Georgia,serif;margin:44px 0 16px}
+p{margin:0;max-width:62ch}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:var(--gold)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.pad{padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.salon{height:clamp(240px,46vw,620px);background:#5a1119 url(art/salon.jpg) center/cover}
+.intro{padding-block:28px 34px;display:grid;gap:14px}
+.intro p{font-size:17px}
+.jump{position:sticky;top:0;z-index:5;background:#1d0b0e;display:flex;gap:6px;overflow-x:auto;padding-block:8px;scrollbar-width:none}
+.jump a{flex:none;color:var(--ink);text-decoration:none;padding:9px 13px;border-radius:22px;display:flex;gap:8px;align-items:center;font-size:15px;min-height:44px}
+.jump a:hover{background:#3b1a1f}
+.jump b{font-size:14px;color:var(--gold)}
+.civ{background:radial-gradient(120% 900px at 26% 200px,color-mix(in oklab,var(--main) 62%,#1c1719),color-mix(in oklab,var(--main) 26%,#0d0a0b) 78%);padding-block:clamp(34px,5vw,72px)}
+.in{max-width:1320px;margin:auto}
+.head{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:end;justify-content:space-between}
+.pill{min-height:44px;padding:8px 18px;border-radius:24px;border:1px solid #fff7;background:#0005;font-weight:600}
+.pill:hover{background:#0009}
+.two{display:grid;gap:clamp(40px,5vw,76px);margin-top:36px}
+.star.u{display:grid;grid-template-columns:repeat(2,minmax(0,1fr)) minmax(280px,.9fr);gap:20px clamp(20px,3vw,44px);align-items:center}
+.txt{display:grid;gap:14px}
+.wall{display:grid;justify-items:center;align-content:center;gap:16px;margin:0}
+.hang{position:relative;aspect-ratio:1112/1312;width:min(100%,370px);border:0;padding:0;background:none;filter:drop-shadow(8px 18px 18px #000a)}
+.hang.wide{aspect-ratio:1312/1112;width:min(100%,470px)}
+.hang img,.hang video{position:absolute}
+.hang .pic{left:13.6%;top:11.5%;width:72.8%;height:77%;object-fit:cover;object-position:50% 25%;background:#2a2320}
+.hang.wide .pic{left:11.5%;top:13.6%;width:77%;height:72.8%;object-position:50% 40%}
+.hang .fr{left:-5.8%;top:-4.9%;width:111.6%;max-width:none;height:109.8%;pointer-events:none}
+.hang.wide .fr{left:-4.9%;top:-5.8%;width:109.8%;height:111.6%}
+figcaption{font-size:15px;font-weight:600;color:#ffe3a1}
+.what{color:#ffe3a1;font-weight:600}
+.star dl{margin:0;display:grid;gap:8px}
+.star dl div{display:grid;grid-template-columns:108px minmax(0,1fr);gap:12px}
+.star dt{font-weight:700}
+.star dd{margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,370px),1fr));gap:36px 28px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pair figcaption{margin-top:4px;font-size:14px}
+figure{margin:0}
+.u{display:flex;flex-direction:column;gap:8px}
+.mat{display:block;width:100%;aspect-ratio:1;border:0;padding:8px;background:#0006;border-radius:4px;box-shadow:0 0 0 1px #fff3;position:relative}
+.mat:hover{box-shadow:0 0 0 2px #fffb}
+.mat img{position:absolute;inset:8px;width:calc(100% - 16px);height:calc(100% - 16px);object-fit:contain}
+.none{display:grid;place-items:center;text-align:center;font-size:15px;border:2px dashed #fff5;box-shadow:none;background:none;padding:14px}
+.play{position:absolute;right:12px;bottom:12px;width:44px;height:44px;border-radius:50%;background:#000b;border:1px solid #fff9;display:grid;place-items:center}
+.hang .play{right:17%;bottom:15%}
+.play:before{content:"";border:9px solid transparent;border-left:14px solid var(--ink);margin-left:12px}
+.mat:hover .play,.hang:hover .play{background:var(--gold)}
+.mat:hover .play:before,.hang:hover .play:before{border-left-color:#1d0b0e}
+.old{border-left:0;font-size:15px;color:#ffd9b0}
+.u.good .mat{box-shadow:0 0 0 3px #7fd08a}
+.u.fix .mat{box-shadow:0 0 0 3px #ffb067}
+.u h4{margin:0;font-size:17px;line-height:1.25}
+.u h4 small{display:block;font-size:14px;font-weight:600;color:#ffe3a1}
+.u p,.cr{font-size:15px;line-height:1.4}
+.tag{display:inline-block;font-size:14px;font-weight:600;line-height:1.35}
+.tag:before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px;background:var(--t)}
+.cr{font-size:14px;overflow-wrap:anywhere}
+.cr a{color:inherit}
+.say{margin-top:auto;display:flex;flex-wrap:wrap;gap:8px}
+.star .say{margin-top:0}
+.say button{flex:1 1 90px;min-height:44px;padding:6px 12px;border-radius:24px;border:1px solid #fff7;background:#0005;font-weight:600;white-space:nowrap}
+.star .say button{flex:0 1 150px}
+.say button:hover{background:#0009}
+.say [data-v=good][aria-pressed=true]{background:#7fd08a;border-color:#7fd08a;color:#0c2410}
+.say [data-v=fix][aria-pressed=true]{background:#ffb067;border-color:#ffb067;color:#2c1500}
+textarea{display:block;width:100%;min-height:72px;padding:9px 13px;border-radius:8px;border:1px solid #fff6;background:#0007;font-size:16px;resize:vertical;flex-basis:100%}
+textarea::placeholder{color:#fffb}
+.note{display:block;margin-top:44px;font-weight:600;max-width:760px}
+.note textarea{margin-top:8px;font-weight:400}
+.bar{position:fixed;inset:auto 0 0;z-index:6;background:#1d0b0e;border-top:1px solid #fff3;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;padding-block:10px;padding-bottom:max(10px,env(safe-area-inset-bottom))}
+.bar b{margin-right:auto}
+.bar label{display:flex;gap:8px;align-items:center}
+.bar select{min-height:44px;padding:6px 10px;border-radius:8px;border:1px solid #fff7;background:#1d0b0e}
+#say{font-size:15px;flex-basis:100%;margin:0;max-width:none}#say:empty{display:none}
+[hidden]{display:none!important}
+dialog{border:0;padding:0;margin:auto;background:#120709;color:var(--ink);width:min(1240px,96vw);max-width:none;max-height:94vh;border-radius:8px}
+dialog::backdrop{background:#000c}
+.big-in{display:grid;gap:14px;padding:16px}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:center}
+.duo img,.duo video{display:block;margin:auto;width:100%;max-height:66vh;object-fit:contain}
+.duo figcaption{margin-top:8px;text-align:center}
+.parts{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.parts .pill{justify-self:auto}
+.parts [aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#1d0b0e}
+.big-in .pill{justify-self:start}
+@media(max-width:1000px){.star.u{grid-template-columns:repeat(2,minmax(0,1fr))}.star .txt{grid-column:1/-1}}
+@media(max-width:560px){.say button{flex-basis:100%}.bar label span{display:none}.bar b{flex-basis:100%}.bar label{flex:1 1 0}.bar select{width:100%}.mat{padding:4px}.mat img{inset:4px;width:calc(100% - 8px);height:calc(100% - 8px)}.star dl div{grid-template-columns:minmax(0,1fr);gap:0}.star.u{gap:18px 14px}.duo{gap:8px}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<div class="salon" role="img" aria-label="A gallery wall hung with framed pictures of soldiers, guns and ships from the roster"></div>
+<header class="intro pad">
+<h1>The armies of 33 civilizations</h1>
+<p>Every unit gets its own rigged 3D model. On the left is the historical picture, on the right my model, straight out of Blender. Each model carries the game's own skeleton and moves with the game's own animations.</p>
+<p>Press a model to see it turn, run, attack and fall. Press <b>Good</b> when it can go into the game, or <b>Needs work</b> and tell me what is off. Everything saves by itself.</p>
+<p id="facts"></p>
+<p><span class="tag" style="--t:#8ec7ff">Later heir</span> is a real unit of a later country on the same land. <span class="tag" style="--t:#d9a7ff">What if</span> is my idea for something that civilization never had. <span class="tag" style="--t:#ffb067">Stand-in</span> means the picture shows something close, not the unit itself.</p>
+</header>
+<nav class="jump pad" id="jump" aria-label="Civilizations"></nav>
+<main id="walls"></main>
+<div class="bar pad">
+<b id="count">Loading your feedback</b>
+<label><span>Show</span><select id="show" aria-label="Which units to show"><option value="">All units</option><option value="star">Only the special units</option><option value="weak">Without a true picture</option><option value="ready">Finished models</option><option value="open">Not judged yet</option><option value="fix">Needs work</option></select></label>
+<button id="copy" class="pill">Copy my feedback</button>
+<p id="say" role="status"></p>
+</div>
+<dialog id="big" aria-label="Large picture"><div class="big-in"></div></dialog>
+<script src="units.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const S={},pix={},asked={},ERAS=['','Renaissance','Industrial','Modern'];
+let db=null;
+for(const c of CIVS)S[c.key]={units:{},models:{},note:''};
+const id=c=>c.key.toLowerCase().replace(/_/g,'-');
+const weak=u=>!u.src||u.stand;
+const tags=u=>(u.kind==='h'?'<span class="tag" style="--t:#8ec7ff">Later heir</span> ':u.kind==='w'?'<span class="tag" style="--t:#d9a7ff">What if</span> ':u.kind==='g'?'<span class="tag" style="--t:#7fd08a">Already in the game</span> ':'')+(u.stand?`<span class="tag" style="--t:#ffb067">Stand-in: ${esc(u.stand)}</span>`:'')+(u.pack?` <span class="tag" style="--t:#ffb067">${esc(u.pack)}</span>`:'');
+const credit=u=>!u.src?'':u.kind==='g'?'<p class="cr">Photographed in your game, without the R.E.D. mod</p>':`<p class="cr"><a href="${esc(u.page)}" target="_blank" rel="noopener">${esc(u.by||'Unknown author')}</a>${u.date?', '+esc(u.date):''}. ${esc(u.lic)}</p>`;
+const judge=(c,u)=>u.model?`<p class="old" hidden></p><div class="say"><button data-v="good" aria-pressed="false" aria-label="${esc(u.name)}: good">Good</button><button data-v="fix" aria-pressed="false" aria-label="${esc(u.name)}: needs work">Needs work</button><textarea hidden maxlength="600" aria-label="What is off with ${esc(u.name)}" placeholder="What is off, or what should it look like?"></textarea></div>`:'<p class="old" hidden></p>';
+const attr=(c,u)=>`data-s="${u.slot}" data-weak="${weak(u)?1:''}" data-ready="${u.model?1:''}"`;
+const wide=(w,h)=>w>h?' wide':'';
+const gilt=w=>`<img class="fr" src="art/${w?'frame-wide':'frame'}.webp" alt="" loading="lazy">`;
+const art=u=>u.kind==='g'?'In the game':u.stand?'Something similar':'The picture';
+const star=(c,u)=>`<article class="star u" ${attr(c,u)}>
+<figure class="wall">${u.src?`<button class="hang${wide(u.w,u.h)}" data-big="art" aria-label="${esc(u.name)}, picture and model, large"><img class="pic" alt="Historical picture: ${esc(u.name)}" data-p="${u.slot}">${gilt(wide(u.w,u.h))}</button><figcaption>${art(u)}</figcaption>`:'<div class="mat none">No picture of it exists</div>'}</figure>
+<figure class="wall">${u.model?`<button class="hang${wide(u.mw,u.mh)}" data-big="film" aria-label="${esc(u.name)}, play the animations"><img class="pic" alt="Blender model: ${esc(u.name)}" data-m="${u.slot}">${gilt(wide(u.mw,u.mh))}<span class="play"></span></button><figcaption>The model</figcaption>`:'<div class="mat none">Model in the making</div>'}</figure>
+<div class="txt"><div><h3 class="big">${esc(u.name)}</h3><p class="what">${u.kind==='g'?'':'Replaces the '}${esc(u.std)}, ${esc(ERAS[u.era])} era, ${esc(u.years)}</p>${tags(u)}</div>
+<dl><div><dt>Why</dt><dd>${esc(u.why)}</dd></div><div><dt>Buff idea</dt><dd>${esc(u.buff)}</dd></div><div><dt>Model</dt><dd>${esc(u.build)}</dd></div></dl>${credit(u)}${judge(c,u)}</div></article>`;
+const card=(c,u)=>`<article class="u" ${attr(c,u)}><div class="pair">
+<figure>${u.src?`<button class="mat" data-big="art" aria-label="${esc(u.name)}, picture and model, large"><img alt="Historical picture: ${esc(u.name)}" data-p="${u.slot}"></button>`:'<div class="mat none">No picture of it exists</div>'}<figcaption>${u.src?art(u):'From texts only'}</figcaption></figure>
+<figure>${u.model?`<button class="mat" data-big="film" aria-label="${esc(u.name)}, play the animations"><img alt="Blender model: ${esc(u.name)}" data-m="${u.slot}"><span class="play"></span></button>`:'<div class="mat none">Model in the making</div>'}<figcaption>The model</figcaption></figure></div>
+<h4>${esc(u.name)}<small>${esc(u.std)}</small></h4>${tags(u)}${u.build?`<p>${esc(u.build)}</p>`:""}${credit(u)}${judge(c,u)}</article>`;
+$('jump').innerHTML=CIVS.map(c=>`<a href="#${id(c)}" data-k="${c.key}">${esc(c.name)} <b></b></a>`).join('');
+$('facts').innerHTML=FACTS;
+$('walls').innerHTML=CIVS.map(c=>`<section class="civ pad" id="${id(c)}" data-k="${c.key}" style="--main:${c.main}"><div class="in"><div class="head"><div><h2>${esc(c.name)}</h2><p>${esc(c.leader)}</p></div><button class="pill" data-all>All the rest is good</button></div>
+<div class="two">${c.units.filter(u=>u.star).map(u=>star(c,u)).join('')}</div>
+${ERAS.map((e,i)=>!i?'':`<div class="age"><h3 class="era">${e}</h3><div class="grid">${c.units.filter(u=>!u.star&&u.era===i).map(u=>card(c,u)).join('')}</div></div>`).join('')}
+<label class="note">Anything else about this army?<textarea data-note maxlength="1000" placeholder="For example: swap a special unit for another one"></textarea></label></div></section>`).join('');
+
+// pictures and stills of a civilization come in two files, when its wall gets near; each film is a file of its own
+const mods={};
+const put=(k,p,to,at)=>{to[k]=p;for(const im of document.querySelectorAll(`.civ[data-k="${k}"] [data-${at}]`))im.src=p[im.dataset[at]]||''};
+window.PIX=(k,p)=>put(k,p,pix,'p');
+window.MOD=(k,p)=>put(k,p,mods,'m');
+const fetchOne=f=>{if(asked[f])return;asked[f]=1;const s=document.createElement('script');s.src=f;s.onerror=()=>{asked[f]=0;s.remove();say('Some pictures did not load. Scroll away and back to try again.')};document.head.append(s)};
+const load=k=>{const n=k.toLowerCase()+'.js';fetchOne('pix/'+n);if(CIVS.find(c=>c.key===k).units.some(u=>u.model))fetchOne('mod/'+n)};
+const movie=(c,u)=>`mov/${c.key}_${u.slot}.mp4`;
+const near=new IntersectionObserver(l=>{for(const x of l)if(x.isIntersecting)load(x.target.dataset.k)},{rootMargin:'1200px 0px'});
+document.querySelectorAll('.civ').forEach(e=>near.observe(e));
+// the special units move by themselves while they are in sight
+const alive=new IntersectionObserver(l=>{for(const x of l){const a=x.target;let v=a.querySelector('.hang video');
+  if(!x.isIntersecting){v?.pause();continue}
+  if(!v){const c=civ(a),u=c.units.find(u=>u.slot===a.dataset.s);v=Object.assign(document.createElement('video'),{muted:true,loop:true,playsInline:true,className:'pic',src:movie(c,u)});
+    v.addEventListener('playing',()=>{a.querySelector('.play').hidden=true},{once:true});v.addEventListener('error',()=>v.remove());a.querySelector('[data-big=film] .pic').after(v)}
+  v.play().catch(()=>{})}},{threshold:.35});
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches)document.querySelectorAll('.star[data-ready="1"]').forEach(e=>alive.observe(e));
+
+const say=t=>$('say').textContent=t;
+function paint(c){
+  const e=$(id(c)),s=S[c.key];let n=0;
+  for(const a of e.querySelectorAll('.u')){const f=s.models[a.dataset.s]||{},old=s.units[a.dataset.s]||{},t=a.querySelector('textarea'),o=a.querySelector('.old');
+    if(o){o.hidden=!old.t;o.textContent=old.t?'You wrote about the picture: '+old.t:''}
+    if(!t)continue;
+    if(f.v)n++;
+    a.classList.toggle('good',f.v==='good');a.classList.toggle('fix',f.v==='fix');
+    for(const b of a.querySelectorAll('[data-v]'))b.setAttribute('aria-pressed',String(b.dataset.v===f.v));
+    t.hidden=f.v!=='fix';if(document.activeElement!==t)t.value=f.t||''}
+  const t=e.querySelector('[data-note]'),r=c.units.filter(u=>u.model).length;if(document.activeElement!==t)t.value=s.note;
+  document.querySelector(`#jump [data-k="${c.key}"] b`).textContent=n?`${n}/${r}`:'';
+  e.querySelector('[data-all]').hidden=n===r;
+}
+function count(){let g=0,f=0,n=0,r=0;for(const c of CIVS){n+=c.units.length;for(const u of c.units){const v=(S[c.key].models[u.slot]||{}).v;r+=!!u.model;g+=v==='good';f+=v==='fix'}}$('count').textContent=`${r<n?`${r} of ${n} models. `:''}${g} good, ${f} need work, ${r-g-f} open`}
+function filter(){
+  const m=$('show').value;
+  for(const c of CIVS){const e=$(id(c));let any=0;
+    for(const a of e.querySelectorAll('.u')){const v=(S[c.key].models[a.dataset.s]||{}).v,ok=!m||(m==='star'?a.matches('.star'):m==='weak'?!!a.dataset.weak:m==='ready'?!!a.dataset.ready:m==='open'?!v&&!!a.dataset.ready:v===m);a.hidden=!ok;any+=ok}
+    for(const g of e.querySelectorAll('.age,.two'))g.hidden=!g.querySelector('.u:not([hidden])');
+    e.hidden=!any}
+}
+const busy={},again={},typed={};
+async function save(k){
+  if(!db)return say('Your feedback is kept on this page only. Use “Copy my feedback” and paste it into the chat.');
+  if(busy[k]){again[k]=1;return}
+  busy[k]=1;
+  try{do{again[k]=0;await db.doc('feedback/'+k).set(JSON.parse(JSON.stringify(S[k])))}while(again[k]);say('')}
+  catch(e){say('That could not be saved. Try again, or use “Copy my feedback”.')}
+  busy[k]=0;
+}
+const civ=t=>CIVS.find(c=>c.key===t.closest('.civ').dataset.k);
+$('walls').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  const c=civ(b),s=S[c.key];
+  if('all' in b.dataset){for(const u of c.units)if(u.model&&!(s.models[u.slot]||{}).v)s.models[u.slot]={v:'good',t:''};paint(c);count();save(c.key);
+    const left=c.units.filter(u=>!u.model).length;if(left)say(`${left} models of ${c.name} are still in the making, so they stay open.`);return}
+  const a=b.closest('.u'),k=a.dataset.s;
+  if(b.dataset.big)return large(c,c.units.find(u=>u.slot===k));
+  if(b.dataset.v){const had=s.models[k]||{};s.models[k]={v:had.v===b.dataset.v?'':b.dataset.v,t:had.t||''};paint(c);count();save(c.key);if(s.models[k].v==='fix')a.querySelector('textarea').focus({preventScroll:true})}
+});
+// picture and film large, side by side
+const PARTS={turn:'Turn around',run:'Run',attack:'Attack',death:'Fall'};
+function large(c,u){
+  const p=(pix[c.key]||{})[u.slot],m=(mods[c.key]||{})[u.slot],film=u.film||[],move=x=>x==='run'&&/^(CA|FR|PR|IR|BB|SU|DD|CR|TK|BI|FI|BM|HE)$/.test(u.slot)?'Move':PARTS[x];
+  $('big').firstElementChild.innerHTML=`<div class="duo">${p?`<figure><img src="${p}" alt="Historical picture: ${esc(u.name)}"><figcaption>${art(u)}</figcaption></figure>`:''}${u.model?`<figure><video src="${movie(c,u)}" poster="${m||''}" muted loop playsinline controls></video><figcaption>The model in Blender</figcaption></figure>`:''}</div>
+${u.model?`<div class="parts" role="group" aria-label="Animations"><button class="pill" data-a="0" aria-pressed="true">Everything</button>${film.map((f,i)=>`<button class="pill" data-a="${i+1}" aria-pressed="false">${move(f[0])||esc(f[0])}</button>`).join('')}</div>`:''}
+<div><h3 class="big">${esc(u.name)}</h3><p class="what">${esc(u.std)}</p><p>${esc(u.build)}</p>${u.model&&u.tri?`<p class="cr">${u.tri.toLocaleString('en')} triangles</p>`:''}${credit(u)}</div><button class="pill" data-close autofocus>Close</button>`;
+  $('big').showModal();
+  const v=$('big').querySelector('video');if(!v)return;
+  let part=null;
+  v.addEventListener('timeupdate',()=>{if(part&&(v.currentTime>=part[1]+part[2]-.08||v.currentTime<part[1]-.2))v.currentTime=part[1]+.02});
+  $('big').querySelector('.parts').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;part=film[b.dataset.a-1]||null;for(const x of e.currentTarget.children)x.setAttribute('aria-pressed',String(x===b));v.currentTime=part?part[1]+.02:0;v.play().catch(()=>{})});
+  v.play().catch(()=>{});
+}
+$('big').addEventListener('close',()=>{$('big').querySelector('video')?.pause();$('big').firstElementChild.textContent=''});
+$('big').addEventListener('click',e=>{if(e.target===$('big')||e.target.closest('[data-close]'))$('big').close()});
+$('walls').addEventListener('input',e=>{const t=e.target,c=civ(t),s=S[c.key];
+  if('note' in t.dataset)s.note=t.value;else{const k=t.closest('.u').dataset.s;s.models[k]={v:'fix',t:t.value}}
+  clearTimeout(typed[c.key]);typed[c.key]=setTimeout(()=>save(c.key),700)});
+$('show').addEventListener('change',()=>{filter();$('jump').scrollIntoView()});
+$('copy').addEventListener('click',async()=>{
+  const l=[];
+  for(const c of CIVS){const s=S[c.key],of=v=>c.units.filter(u=>(s.models[u.slot]||{}).v===v),g=of('good').length,f=of('fix');
+    if(!g&&!f.length&&!s.note.trim())continue;
+    l.push(`${c.name}: ${g} good${f.length?', '+f.length+' need work':''}${c.units.length-g-f.length?', '+(c.units.length-g-f.length)+' open':''}${s.note.trim()?'\n  Note: '+s.note.trim():''}`);
+    for(const u of f)l.push(`  ${u.name} (${u.std}): ${(s.models[u.slot].t||'needs work').trim()}`)}
+  try{await navigator.clipboard.writeText(l.join('\n')||'No feedback yet');say('Copied. Paste it into the chat.')}catch(e){say('This browser did not allow copying.')}
+});
+CIVS.forEach(paint);
+const late=setTimeout(()=>{count();say('Saved feedback is taking long to load. You can already look around.')},10000);
+(async()=>{
+  try{db=await window.claude?.use?.('db')||null}catch(e){db=null}
+  if(!db){clearTimeout(late);count();return}
+  db.collection('feedback').onSnapshot(q=>{
+    clearTimeout(late);
+    for(const d of q.docs){const c=CIVS.find(c=>c.key===d.id),v=d.data();if(!c||busy[c.key]||$(id(c)).contains(document.activeElement)&&document.activeElement.matches('textarea'))continue;
+      const tidy=o=>Object.fromEntries(Object.entries(o||{}).map(([k,f])=>[k,{v:String(f.v||''),t:String(f.t||'')}]));
+      S[c.key]={units:tidy(v.units),models:tidy(v.models),note:String(v.note||'')};paint(c)}
+    count();
+  },()=>{clearTimeout(late);count();say('Saved feedback could not be loaded. New feedback may not be kept; “Copy my feedback” always works.')});
+})();
+}
+</script>
+</body>
+</html>

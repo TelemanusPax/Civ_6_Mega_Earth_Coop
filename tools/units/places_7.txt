@@ -1,0 +1,22 @@
+# replacements for files without a free licence, and the last gaps
+PRUSSIA BB = w:de:SMS König (1913) | w:de:SMS König | w:fr:SMS König | w:en:König-class battleship | w:en:SMS Grosser Kurfürst (1913) | w:de:König-Klasse (1913)
+SPAIN BB = w:es:España (1913) | w:es:Clase España | w:es:Alfonso XIII (1915) | w:en:España-class battleship | w:en:Spanish battleship Alfonso XIII | w:fr:Classe España | w:en:Spanish battleship Jaime I | w:es:Jaime I (1921)
+COMANCHE FR,PR = w:en:Texas Navy | w:en:Texan brig Wharton | w:en:Texan schooner Invincible | w:en:Texan schooner Brutus | w:en:Texan sloop-of-war Austin | w:es:Armada de Texas | w:en:Schooner | w:en:Brig | w:en:Pride of Baltimore
+MEXICO FR = w:en:Mexican brig Guerrero | w:es:Guerrero (bergantín) | w:en:Brig | w:en:Battle of Mariel | w:en:HMS Beagle
+ZANZIBAR LI = w:en:Lloyd Mathews | w:de:Lloyd William Mathews
+PERU M3 = w:es:Ronderos | w:es:Ronda campesina | w:en:Rondas campesinas | w:qu:Runtu
+MAPUCHE MM = w:en:Boroano | w:es:Boroanos | w:es:Boroano | w:en:Destruction of the Seven Cities
+VIETNAM CV = w:en:Can Vuong | w:en:Lê Văn Duyệt | w:fr:Mandarin | w:en:Battle of Ngọc Hồi-Đống Đa
+VIETNAM CA = w:vi:Ghe | w:en:Junk Force | w:en:Hội An | w:en:Junk (ship)
+SOKOTO FR = w:en:Lander brothers | w:en:Richard Lemon Lander | w:en:Macgregor Laird
+SOKOTO BO = w:en:Kano wall | w:en:Ancient Kano City Walls | w:en:Battle of Kano (1903) | w:en:Battle of Kano
+LUNDA PR = w:en:Congo Free State | w:en:Bangala people | w:en:Wagenya
+ZULU PR = w:en:Jeune École | w:en:Slave ship | w:en:Robert Surcouf | w:en:Privateer
+MUGHAL SC = w:en:Runner (soldier) | w:en:Peon | w:en:Dak bungalow | w:en:Hircarrah
+BENGAL SC = w:en:Mail runner | w:en:Dak runner | w:bn:রানার | w:bn:ডাকহরকরা
+BENGAL CA = w:en:Brigantine | w:en:Chittagong | w:en:Shipbuilding in Bangladesh | w:en:Port of Chittagong
+PERSIA SC = w:en:Shatir | w:fa:شاطر | w:en:Peyk | w:en:Royal messenger
+ZANZIBAR M3 = w:en:John Okello | w:sw:John Okello | w:sw:Mapinduzi ya Zanzibar
+ASHANTI SC = w:en:Bono people | w:en:Ashanti people | w:fr:Ashantis
+ASHANTI M3 = w:en:Ghana Young Pioneers | w:en:Ghana Workers' Brigade
+JAVA SC = w:en:Pencak silat | w:id:Pencak silat | w:en:Abdi dalem | w:id:Abdi Dalem

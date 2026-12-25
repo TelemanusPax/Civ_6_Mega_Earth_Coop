@@ -2,3 +2,11 @@
 *.Civ6Map binary
 *.exe binary
 *.png binary
+*.jpg binary
+*.dll binary
+*.npz binary
+*.xz binary
+# The launcher downloads this repository as a ZIP at every start. What only the model builders need stays out of the ZIP; git clone brings everything.
+/tools/u3d export-ignore
+/tools/units export-ignore
+/docs/units export-ignore

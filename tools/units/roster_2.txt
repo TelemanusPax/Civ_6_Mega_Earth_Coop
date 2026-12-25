@@ -1,0 +1,341 @@
+#PERSIA
+SC;Shatir;r;Shatir Persian runner footman / Qajar shatir;Royal runner in short coat, bells and feathered cap
+MM;Tofangchi;r;Safavid musketeer tofangchi / Persian musketeer 17th century;Red kaftan, turban with a baton, long matchlock
+PS;Safavid Spearman;r;Safavid warrior armour spear / Persian warrior shield;Round steel shield, spear, spiked helmet
+BO;Tupkhana Siege Gun;r;Persian cannon Tehran Pearl cannon / Tup-e Morvarid;Long bronze gun with calligraphy
+CA;Gulf Ghanjah;r;Ghanjah dhow / Persian Gulf dhow 19th century;Curved prow with trefoil head
+FR;Nader's Frigate;w;Bombay grab ship 18th century;What if: Nader Shah bought warships for the Gulf
+PR;Bushehr Raider;r;Persian Gulf pirates dhow 19th century / battela boat;Low, fast, two lateen sails
+M1;Eelat Levy;r;Bakhtiari tribesmen 19th century;Black felt hat, wide trousers, long gun
+LI;Sarbaz;r;Sarbaz Persian soldier Qajar infantry;Blue or red jacket, tall lambskin hat, musket
+CV;Persian Cossack;r;Persian Cossack Brigade;Caucasian coat with cartridge loops, fur hat
+*CU;Qizilbash;r;Qizilbash warrior miniature / Qizilbash;Red baton cap wrapped in a turban, mail, bow and lance;1501-1736;The Red Heads who put the Safavids on the throne, the proudest cavalry Persia had;Stronger while at full health
+*FC;Zamburak;r;Zamburak camel gun / Zamburak;Swivel gun on a kneeling camel, gunner in red coat;1722-1890;A cannon on a camel. Nader Shah won India with them, and Naser al-Din kept them for parades;Moves faster than other guns and can move after setting up
+RA;Jazayerchi;r;Jazayerchi Nader Shah;Tall four-peaked cap, heavy long musket
+IR;Persepolis;r;Persepolis 1885 ship Persia navy;Naser al-Din's own German-built gunboat
+M2;Tofangdar;r;Constitutional revolution Iran fighters Sattar Khan;Fighters with crossed cartridge belts
+IN;Imperial Army Rifleman;r;Iranian soldiers 1941 Reza Shah army;Khaki, French-style helmet, Mauser
+AT;Bofors Crew of Iran;w;Bofors 37 mm anti-tank gun;Low gun with sloping shield
+TK;TNH of Tehran;r;TNHP tank Iran Panzer 38(t) TNH / Panzer 38(t);Czech tank bought in 1937
+AR;Skoda Mountain Battery;r;Skoda 75 mm Model 1928 mountain gun;Split up on mules
+BB;Shahanshah;w;Kilkis battleship Greek;What if
+SU;Nahang;w;USS Trout SS-566 Iran / Tang-class submarine;Submarine Iran really ordered in the 1970s
+BI;Hawker Fury of Iran;r;Hawker Fury Persian / Hawker Fury biplane;Sleek biplane with green-white-red roundel
+M3;Tangestani;r;Tangestan fighters Rais Ali Delvari;Coastal fighters who fought the landing at Bushehr
+MG;ZB-53 Crew;r;ZB-53 machine gun;Czech gun on tripod
+SO;65th Airborne Brigade;r;Iranian special forces 1970s Nohed / Imperial Iranian army paratroopers;Green beret, camouflage
+HE;AH-1J of Iran;r;AH-1J SeaCobra Iran;Slim attack helicopter, desert paint
+DD;Artemiz;r;Iranian destroyer Damavand Artemiz;Old British destroyer bought in 1967
+CR;Kurosh;w;HMS Colossus R15 carrier;What if
+FI;Hurricane of Iran;r;Hawker Hurricane Iran two-seat / Hawker Hurricane;Desert camouflage
+BM;Hawker Audax of Iran;r;Hawker Audax Persian / Hawker Audax;Light bomber built in Tehran
+#DURRANI
+SC;Kuchi Guide;r;Kuchi nomads Afghanistan 19th century;Embroidered coat, camel, long knife
+MM;Ghilzai Matchlock;r;Afghan warriors matchlock Rattray;Loose white clothes, turban, matchlock
+PS;Khyber Knifeman;r;Khyber knife Pashtun warrior / Afghan foot soldiers Rattray;Khyber knife and small shield
+BO;Zamzama;r;Zamzama gun;Huge brass gun cast in 1757 for Ahmad Shah Durrani
+CA;Indus Zohrak;w;Indus river boat 19th century;What if: Indus river boat with high stern
+FR;Karachi Grab;w;Grab ship Indian navy 18th century;What if
+PR;Indus Raider;w;Indus boat Sindh dundi;What if
+M1;Lashkar;r;Afridi tribesmen 1878 / Pashtun lashkar;Tribal levy with mixed weapons
+LI;Amir's Highland Guard;r;Afghan soldiers 1879 Sher Ali Khan infantry;Afghan regulars, some in copied kilts
+*CV;Ghulam Horseman;r;Afghan cavalry Durrani horsemen Atkinson / Durrani cavalry;Quilted coat, helmet and lance, small fast horse;1747-1842;Ahmad Shah's riders won at Panipat in 1761 and took Delhi;Stronger after moving far
+CU;Durrani Chieftain;r;Rattray Dourraunnee chieftains armour;Mail, spiked helmet, arm guards, shield
+FC;Kabul Mountain Gun;r;Afghan artillery 1879 Kabul guns;Guns cast in Kabul on British lines
+*RA;Jezailchi;r;Jezail Afghan sniper / Jezailchi;Very long curved-stock gun with a forked rest, on a rock;1700-1900;Outranged British muskets and shot a whole army on the retreat from Kabul in 1842;Shoots one tile farther from hills
+IR;Amu Darya Steamer;w;Aral flotilla steamer 1850;What if
+M2;Ghazi;r;Ghazi Afghan warriors Maiwand / Battle of Maiwand painting;White clothes, green flag, sword
+IN;Royal Afghan Infantry;r;Afghan army 1919 soldiers / Afghan soldiers 1930s;German-style uniform, karakul cap
+AT;Royal Afghan AT Rifle;w;Boys rifle Northwest Frontier;What if
+TK;T-34 of Afghanistan;h;T-34 Afghanistan;Soviet tank bought in the 1950s
+AR;Kabul Howitzer;r;Afghan artillery 1930s parade Kabul;Krupp guns on parade
+BB;Ahmad Shah;w;HMS Hindustan battleship 1903;What if
+SU;Helmand;w;Holland-class submarine;What if
+BI;Hawker Hind of Kabul;r;Hawker Hind Afghan;Really flown by Afghanistan, silver with Arabic numerals
+M3;Mangal Rebel;r;Afghan tribesmen 1929 Khost;Men with cross belts and rifles
+MG;Maxim of the Guard;r;Afghan machine gun Maxim 1919;Machine gun in the mountains
+SO;Afghan Commando;h;Afghan commandos 1970s / Afghan National Army Commando;Paratrooper with maroon beret
+HE;Mi-4 of Afghanistan;h;Afghan Air Force Mi-4 / Mi-8 Afghan Air Force;Olive with the Afghan roundel
+DD;Kandahar;w;HMS Kandahar destroyer;What if, though a British destroyer really had this name
+CR;Hindu Kush;w;HMS Vindictive 1918 carrier;What if
+FI;MiG-15 of Afghanistan;h;MiG-15 Afghan / MiG-15;Swept wing jet of the 1950s
+BM;Il-28 of Afghanistan;h;Ilyushin Il-28 Afghan / Ilyushin Il-28;Twin-jet bomber
+#MUGHAL
+SC;Harkara;r;Harkara Mughal messenger Company painting;Runner with staff, bell and letter bag
+MM;Banduqchi;r;Mughal matchlock man toradar miniature / Akbar matchlock;Side-tied coat, turban, decorated toradar gun
+PS;Shamsherbaz;r;Mughal soldier sword shield miniature;Curved sword, round shield with bosses
+*BO;Great Mughal Gun;r;Mughal siege cannon oxen Akbar Ranthambore / Jaivana cannon;Giant bronze gun dragged by hundreds of oxen;1526-1757;Babur's guns founded the empire at Panipat, and Akbar's broke every fortress in India;Much stronger against walls, but slow
+CA;Ganj-i-Sawai;r;Ganj-i-Sawai / Mughal ship 17th century;Huge pilgrim ship to Mecca
+FR;Surat Man-of-War;w;Indiaman Surat ship 18th century;What if
+PR;Ghurab;r;Mughal river fleet boats miniature / Mughal war boat;River warship with animal-headed prow
+M1;Bumi Zamindar Levy;r;Zamindar matchlockmen India 18th century / Barqandaz;Village men with matchlocks and staffs
+LI;Najib;r;Najib infantry Oudh / Nawab of Awadh troops 18th century;Blue coat, own musket and sword, 18th century Delhi troops
+CV;Ahadi;r;Mughal cavalry miniature Padshahnama / Mughal horseman;Gentleman trooper with bow and quilted coat
+*CU;Imperial War Elephant;g;@UNIT_INDIAN_VARU;Already in the game as the Varu. Only the name and the numbers change;1526-1760;The emperor rode one into battle so that every soldier could see him. The Royal Armouries still hold the armour;Strong and tough, frightens cavalry
+FC;Gajnal;r;Gajnal elephant gun / elephant artillery India 19th century;Swivel guns on an elephant
+RA;Mewati Skirmisher;r;Indian matchlock hunter Company School painting;Light man with matchlock and dagger
+IR;Shah Jahan;w;HMS Magdala turret ship;Ironclad really built to guard Bombay
+M2;Mutineer of Delhi;r;1857 Indian rebellion sepoys painting / Siege of Delhi 1857;Red coats without hats, white dhotis
+IN;Punjabi Rifleman;h;Indian infantry 1941 Western Desert;Khaki drill, turban, Lee-Enfield
+AT;2-pounder of the Indian Army;h;Indian Army 2-pounder anti-tank gun / Ordnance QF 2-pounder;Three-legged low gun
+TK;Vijayanta;h;Vijayanta tank;First Indian-built tank
+AR;Indian Mountain Gun;h;Indian mountain artillery 1944 Burma;Mules and short howitzer
+BB;Akbar;w;HMS Malaya battleship;What if
+SU;Kalvari;h;INS Kalvari Foxtrot submarine / Foxtrot-class submarine;First Indian submarine
+BI;Wapiti of No. 1 Squadron;h;Westland Wapiti Indian Air Force;First aircraft of the Indian Air Force
+M3;Khaksar;h;Khaksar movement;Khaki shirts with polished spades
+MG;Vickers of the Sikh Regiment;h;Indian soldiers Vickers machine gun Italy 1943;Turbaned crew
+SO;Para Commando;h;Indian Army Para Special Forces / Para Commandos India;Maroon beret
+HE;Chetak;h;HAL Chetak;Indian-built Alouette III
+DD;INS Delhi;h;INS Delhi 1948 cruiser / INS Rajput destroyer 1949;Indian Navy after 1948
+CR;INS Vikrant;h;INS Vikrant R11;First carrier of an Asian navy after the war
+FI;HAL Gnat;h;Folland Gnat Indian Air Force;Tiny jet, the Sabre slayer
+BM;Liberator of Kanpur;h;B-24 Liberator Indian Air Force;Scrapped bombers rebuilt by India
+#MARATHAS
+SC;Naik Scout;r;Ramoshi Maratha / Bhil archer India 19th century;Hill scout of the forts, blanket and sling
+*MM;Mavala;r;Mavala Maratha warrior / Maratha soldier 17th century;Tight turban, short coat, sword, shield, made for climbing cliffs;1645-1680;Hill farmers who stormed forts at night with Shivaji and won him a kingdom;Crosses hills without slowing down
+PS;Dhalait;r;Maratha pata gauntlet sword;Gauntlet sword and shield
+BO;Gajapur Fort Gun;r;Maratha cannon fort Raigad Janjira cannon;Iron gun on a cliff fort
+CA;Gallivat;r;Gallivat Maratha boat / Maratha navy gallivat;Oared, lateen-rigged, swivel guns
+FR;Maratha Pal;r;Maratha navy Angre ships attack / Maratha Pal ship;Three-masted warship of Kanhoji Angre
+PR;Grab of Angre;r;Angria Grab ships;Bow without bowsprit, two forward guns
+M1;Gadkari;r;Maratha hill fort 19th century guards / Maratha peon;Hereditary fort garrison
+LI;De Boigne's Battalion;r;Mahadji Scindia battalion De Boigne sepoys / Maratha infantry Assaye;Red jacket, blue turban, European drill
+*CV;Bargir;r;Maratha light horseman lance / Maratha horseman;Light rider with a long bamboo lance, no armour;1660-1818;Shivaji's raiders were gone before the Mughals had saddled up;Pillages at no movement cost
+CU;Huzurat Household Cavalry;r;Maratha armour cavalry helmet / Peshwa Bajirao statue;Mail, spiked helmet, orange flag
+FC;Scindia's Artillery;r;Battle of Assaye guns / Maratha artillery Gwalior guns;Agra-cast guns that shocked Wellington
+RA;Hetkari;r;Hetkari matchlockman / Indian matchlockman 19th century;Konkan marksman with a crooked stock
+IR;Gurab Shivaji;w;HMS Abyssinia 1870 turret ship;What if
+M2;Rani's Soldier;r;Rani of Jhansi 1857 soldiers;Fighters of 1857
+IN;Maratha Light Infantry;h;Maratha Light Infantry WW2 Italy / Mahratta Light Infantry;Slouch hat or helmet, green hackle
+AT;PIAT of the Marathas;h;Indian infantry PIAT Italy 1944;Hills of Italy
+TK;Stuart of the Indian Cavalry;h;Stuart tank Indian 7th Light Cavalry Burma;Turbaned crew in a light tank
+AR;Jungle 25-pounder;h;25-pounder Indian Field Regiment Burma;Narrow axle version
+BB;Shivaji;w;HMS Royal Sovereign 1915 battleship;What if
+SU;Angre;w;Foxtrot-class submarine India / INS Karanj submarine;Foxtrot in Indian colours
+BI;Hart of Ambala;h;Hawker Hart India;Silver biplane over the hills
+M3;Prati Sarkar;h;Satara Quit India movement 1942 / Quit India protest;White caps and shoulder poles
+MG;Bren of the Marathas;h;Indian soldiers Bren gun 1944;Two men in a hill position
+SO;2 Para Maratha;h;Indian paratroopers Tangail 1971 / Indian parachute regiment 1950s;Former Maratha battalion turned paratroopers
+HE;Mi-4 of the Indian Air Force;h;Mil Mi-4 Indian Air Force;Heli-bridge of 1971
+DD;INS Rana;h;INS Rana destroyer 1949 / R-class destroyer Royal Navy;Three old British destroyers
+CR;INS Viraat;h;INS Viraat;Ski-jump carrier with Sea Harriers
+FI;HAL Marut;h;HAL HF-24 Marut;First Indian jet fighter
+BM;Canberra of the IAF;h;Canberra Indian Air Force;Twin-jet bomber
+#BENGAL
+SC;Dak Runner;r;Dak runner Bengal / dak runner India 19th century;Postman with spear, bells and lantern
+MM;Barqandaz;r;Barkandaz matchlock India / Burkundauze Company painting;White clothes, turban, matchlock and shield
+PS;Paik;r;Paika warrior Odisha / Bengal paik;Dark leather armour, shield, spear, red sash
+BO;Jahan Kosha;r;Jahan Kosha Cannon;Seventeen-foot gun of Murshidabad
+CA;Chittagong Sloop;r;Bengal pinnace budgerow Solvyns / Chittagong ship 18th century;Solvyns drew the boats of Bengal
+FR;Calcutta Teak Frigate;r;Calcutta built ship teak 1800 / Bengal ship Hooghly painting;Teak warship built on the Hooghly
+*PR;Kosha War Boat;r;Bengal kosha boat nawab river / Mughal Bengal war boats Meghna / Nawab boat Murshidabad;Long rowed boat with peacock prow and swivel gun;1576-1765;Bengal is a land of rivers. The Nawara fleet ruled them;Can sail rivers and gets faster near friendly land
+M1;Lathial;r;Lathi khela / Lathial Bengal;Stick fighter in white, bamboo staff and small shield
+LI;Telinga;r;Bengal sepoy 18th century / Bengal Native Infantry sepoy;Red jacket, white shorts, blue turban
+CV;Purbiya Rider;r;Indian irregular horse Bengal Skinner's Horse / Bengal irregular cavalry;Long yellow or white coat, lance
+CU;Nawab's Mail Horse;r;Indian cavalry mail armour 18th century horseman;Mail coat, steel helmet with plumes
+*FC;Plassey Gun Platform;r;Battle of Plassey elephant gun platform / Plassey battle painting;Guns on huge raised platforms, pulled by forty oxen, pushed by an elephant;1757;Siraj ud-Daulah's strangest weapon, described by the British who faced it at Plassey;Shoots one tile farther, but moves slowly
+RA;Shikari;r;Shikari India hunter 19th century;Tiger hunter with long gun
+IR;Hooghly Ironclad;w;HMIS Magdala Bombay;What if
+M2;Fakir Rebel;r;Sannyasi fakir India armed 18th century;Armed holy men with tongs and swords
+IN;49th Bengalee Regiment;r;49th Bengalis regiment;Khaki, turban or cap, puttees
+AT;East Bengal Recoilless Team;h;Bangladesh Liberation War soldiers 1971;Fighters of 1971
+TK;T-54 of Dhaka;h;T-54 Bangladesh / T-54 tank;Tanks given by Egypt in 1974
+AR;Mujib Battery;h;Mujib Battery / 3.7 inch mountain howitzer;First guns of the Bangladesh Army
+BB;Murshidabad;w;HMS Warspite 1913;What if
+SU;Padma;w;German Type II submarine;What if
+BI;Dum Dum Fighter;w;Hawker Audax India;What if
+M3;Mukti Bahini;h;Mukti Bahini;Freedom fighters in lungis with rifles
+MG;East Bengal Machine Gun;h;Mukti Bahini machine gun 1971;Light machine gun in a trench
+SO;Naval Commando;h;Bangladesh naval commandos Operation Jackpot / Bangladesh Army para commando;Swimmers with mines, 1971
+HE;Alouette of Kilo Flight;h;Kilo Flight Alouette III Bangladesh;Helicopter armed with rockets
+DD;BNS Umar Farooq;h;BNS Umar Farooq frigate / Salisbury-class frigate;Former British frigate
+CR;Sundarban;w;HMS Attacker escort carrier;What if
+FI;MiG-21 of Dhaka;h;MiG-21 Bangladesh Air Force / MiG-21;Red-green roundel
+BM;Dakota of Kilo Flight;h;Kilo Flight DC-3 Dakota Bangladesh / Douglas DC-3;Transport turned into a bomber
+#KAZAKHS
+SC;Eagle Hunter;r;Kazakh eagle hunter 19th century;Fur hat, embroidered coat, golden eagle on the glove
+MM;Myltyk Gunner;r;Kazakh warrior matchlock / Central Asia matchlock rifle fork Vereshchagin;Pointed felt hat, matchlock on a forked rest
+PS;Naiza Spearman;r;Kazakh batyr armour spear;Long spear with horsehair tuft
+BO;Bukhara Siege Gun;r;Central Asian cannon Bukhara Khiva;Bronze gun from the khanates
+CA;Caspian Kusovaya;w;Caspian sea ship 18th century;What if
+FR;Aral Frigate;w;Aral Flotilla schooner Butakov Shevchenko;What if
+PR;Syr Darya Kayik;r;Aral Sea Kazakh boat Shevchenko / Syr Darya boat;River boat with raised prow
+M1;Aul Guard;r;Kazakh nomads 19th century aul;Herdsmen with clubs and lassos
+LI;Alash Foot;r;Alash Orda militia 1918 / Kazakh soldiers 19th century;Soldiers of the Alash autonomy
+*CV;Steppe Horse Archer;g;@UNIT_MONGOLIAN_KESHIG;Already in the game as the Keshig, with a Kazakh name;1465-1850;Ablai Khan's riders held off both Russia and China;Attacks from a distance and rides on
+*CU;Batyr;r;Batyr Kazakh warrior statue Kabanbay / Kazakh batyr armour;Mirror armour, pointed helmet, war flag and mace;1600-1780;The batyrs were hero-knights who opened battles with duels. Every Kazakh child knows Kabanbay and Bogenbay;Stronger in single fights, inspires units beside it
+FC;Camel Gun;r;Dzungar camel gun / camel artillery Central Asia;Small gun on a two-humped camel
+RA;Mergen;r;Kazakh hunter rifle 19th century;Marksman with fork-rest rifle
+IR;Caspian Khan;w;Caspian flotilla gunboat 19th century;What if
+M2;Rebel of 1916;r;Central Asian revolt of 1916 / Amangeldy Imanov;Sarbaz with banners, forged swords
+IN;Panfilov Guardsman;h;Panfilov division 1941 / 316th Rifle Division;Winter coat, helmet, Moscow 1941
+AT;PTRD Team of Dubosekovo;h;PTRD anti-tank rifle Moscow 1941;Anti-tank rifle in the snow
+TK;Amangeldy Tank;h;KV-1 tank 1941;Heavy tank with a painted slogan
+AR;Alma-Ata Gun Crew;h;ZiS-3 divisional gun crew;Long light gun
+BB;Ablai Khan;w;Marat battleship Baltic fleet;What if
+SU;Kazakhstan Komsomol;w;Malyutka M-class submarine Soviet;Small coastal submarine
+BI;U-2 of the Steppe;h;Polikarpov Po-2;Wood and fabric biplane
+M3;Turksib Worker;h;Kazakh collective farm guards 1930s / Kazakh cavalry 1930s;Workers with rifles
+MG;Maxim of the 8th Guards;h;Maxim gun Soviet winter 1941 crew;White snow capes
+SO;Kazakh Paratrooper;h;Kazakhstan special forces / Soviet VDV paratroopers 1960s;Blue beret, striped shirt
+HE;Mi-8 of the Steppe;h;Mil Mi-8 Kazakhstan / Mi-8;Sky blue roundel with the sun
+DD;Gurev;w;Gnevny-class destroyer;What if
+CR;Baikonur;w;Moskva helicopter carrier;Soviet helicopter carrier shape
+FI;La-5 of Begeldinov;h;Lavochkin La-5;Radial fighter with red stars
+BM;Il-2 of Begeldinov;h;Ilyushin Il-2;Talgat Begeldinov was twice hero of the Soviet Union
+#QING
+SC;Tang Bing Courier;r;Qing soldier 1793 William Alexander;William Alexander drew the soldiers of 1793 from life
+MM;Green Standard Musketeer;r;Qing matchlock soldier Alexander / Chinese matchlockman 1793;Blue jacket with a round badge, straw hat, matchlock
+PS;Tiger Man;r;Chinese tiger soldier shield William Alexander / Tiger man Qing;Yellow tiger-striped suit with ears, painted shield, sabre
+BO;Shenwei Cannon;r;Hongyipao cannon Qing / Shenwei general cannon;Bronze gun with dragon mounts
+CA;Red-headed Junk;r;Chinese junk 18th century painting;Red bow with painted eyes, matting sails
+FR;War Junk;r;Chinese war junk 1840;High stern, guns on deck, tiger-head shields
+PR;Red Flag Pirate Junk;r;Zheng Yi Sao pirate junk / Chinese pirate junk;Ching Shih's fleet had hundreds
+M1;Tuanlian;r;Tuanlian militia China / Chinese militia 19th century Taiping;Village militia with spears and bamboo shields
+LI;Brave of the Xiang Army;r;Taiping Rebellion Qing troops painting / Qing soldiers brave 勇;Jacket with the sign for brave, turban, musket or spear
+*CV;Eight Banners Cavalry;r;Qing bannerman cavalry Castiglione / Ayusi assailing the rebels Castiglione;Studded silk armour in the banner's colour, plumed helmet, bow;1615-1860;The conquerors of China. Castiglione painted them for Qianlong himself;Stronger for every other banner unit nearby
+CU;Imperial Guard Bannerman;r;Qing imperial bodyguard portrait Zhanyinbao / Qianlong in ceremonial armour;Full brigandine armour, bow case, sword
+FC;Mountain Splitting Gun;r;Qing artillery Ili Mongolia engraving camel guns / Qing camel cannon;Light guns on camels in the Dzungar wars
+RA;Solon Hunter;r;Solon bannerman Qing archer portrait;Deer-head cap, bow, best scouts of the empire
+IR;Dingyuan;r;Dingyuan ironclad;German-built turret ship, black hull, yellow funnels
+M2;Boxer;r;Boxer Rebellion soldier Yihetuan;Red sash and headcloth, big sword
+*IN;Big Sword Soldier;h;Dadao 29th Army sword China 1933 / Chinese dadao soldiers 1937;Grey uniform, German helmet or cap, broad sword on the back;1933-1945;The night attack with swords at the Great Wall became a famous song;Stronger when attacking and when wounded
+AT;Pak 36 Crew of the 88th Division;h;Chinese 88th Division Pak 36 Shanghai 1937;German gear, small gun
+TK;Vickers of Shanghai;h;Vickers 6-ton tank Chinese 1937;Light tank with a sun emblem
+AR;Bofors Mountain Gun;h;Chinese army artillery 1937 Bofors 75 mm;Mountain gun
+BB;Zhenyuan's Heir;w;SMS Nassau battleship;What if
+SU;Yangtze Submarine;h;Type 033 submarine China / Romeo-class submarine;Chinese-built from 1962
+BI;Curtiss Hawk III;h;Curtiss Hawk III Chinese;Biplane that shot down the first Japanese bombers in 1937
+M3;Eighth Route Militia;h;Chinese guerrilla militia 1943 Shafei / Eighth Route Army;Grey clothes, headscarf, landmines
+MG;Type 24 Maxim Crew;h;Type 24 Maxim Chinese 1937;German helmets, water-cooled gun
+SO;X Force Raider;h;Chinese paratroopers 1945 / Chinese Army in India;American gear, Thompson gun
+HE;Harbin Z-5;h;Harbin Z-5;Chinese-built Mi-4
+DD;Anshan;h;Anshan-class destroyer;First destroyers of the new navy
+CR;Kangxi;w;Majestic-class HMAS Melbourne carrier;The Melbourne was scrapped and studied in China
+FI;Hawk 75 of the Republic;h;Curtiss Hawk 75 Chinese Air Force / Curtiss P-40 Flying Tigers;Shark mouth and white sun
+BM;Tupolev SB of China;h;Tupolev SB Chinese Air Force / Tupolev SB;Fast twin-engine bomber
+#JAPAN
+SC;Onmitsu;r;Ninja Hokusai manga;Dark clothes, rope and grapple, as Hokusai drew them
+MM;Teppo Ashigaru;r;Ashigaru teppo woodblock Kuniyoshi / Ashigaru matchlock reenactment;Cone hat, simple breastplate, matchlock
+PS;Yari Ashigaru;r;Yari ashigaru nagae yari;Very long spear, cone hat, back flag
+BO;Kunikuzushi;r;Japanese cannon Sakai Edo period / Kunikuzushi cannon;Osaka siege gun, 1614
+CA;Red Seal Ship;r;Red seal ship;Mix of Chinese junk and European galleon
+FR;Atakebune;r;Atakebune / Ataka maru;Floating castle with a tower
+PR;Wokou Raider;r;Wokou pirates scroll / Murakami pirates kobaya;Bare legs, swords, small boat
+M1;Ikki Farmer;r;Ikki peasant uprising Japan print / Jizamurai;Straw hat, bamboo spear, straw mat banner
+LI;Shogunate Denshutai;r;Denshutai / Bakufu infantry French military mission 1867;French blue uniform with Japanese swords
+CV;Meiji Cavalry;r;Japanese cavalry 1904 Russo-Japanese War print;Blue braided jacket, red trousers
+CU;Takeda Red Horse;r;Takeda cavalry red armour Nagashino screen / Samurai on horseback;Red lacquered armour, banners
+FC;Armstrong Gun of Boshin;r;Boshin War artillery Armstrong gun;Gunners in black with fur wigs
+*RA;Shinsengumi;r;Shinsengumi;Light blue coat with white zigzag, two swords, headband;1863-1869;The wolves of Kyoto, the best loved swordsmen in Japan;Stronger inside your own borders, sees hidden units
+IR;Kōtetsu;r;Japanese ironclad Kōtetsu;Ram bow, sold by the Confederates
+M2;Shizoku of Satsuma;r;Satsuma rebellion samurai print Yoshitoshi;Last samurai, robes and rifles
+IN;Rikugun Rifleman;r;Japanese infantry 1937 Type 38 rifle / Imperial Japanese Army soldiers 1938;Khaki, cloth cap with star, long rifle
+AT;Type 1 AT Crew;r;Type 1 47 mm anti-tank gun;Low gun with small shield
+TK;Chi-Ha;r;Type 97 Chi-Ha tank;Round antenna rail, yellow-brown camouflage
+AR;Type 96 Howitzer;r;Type 96 15 cm howitzer;Heavy howitzer
+*BB;Yamato;r;Japanese battleship Yamato;Pagoda tower and nine giant guns;1941-1945;Biggest battleship ever built and carrying the oldest name of Japan;Strongest guns at sea, expensive
+SU;I-400;r;I-400-class submarine;Submarine carrying three aircraft
+BI;Nakajima Ki-10;r;Kawasaki Ki-10 biplane;Red suns on grey
+M3;Bōkūdan;r;Japanese civil defense 1943 bucket women / Volunteer Fighting Corps bamboo spear;Civilians with hoods and bamboo spears
+MG;Type 92 Crew;r;Type 92 heavy machine gun crew;Carried by its feet
+SO;Teishin Raider;r;Teishin Shudan Japanese paratroopers;Jump smock and helmet
+HE;Kawasaki KV-107;h;Kawasaki KV-107 JGSDF / Kawasaki KV-107;Two rotors, Self-Defence Forces green
+DD;Yukikaze;r;Japanese destroyer Yukikaze Kagerō;The lucky ship that survived every battle
+CR;Akagi;r;Japanese aircraft carrier Akagi;Island on the port side, stacked decks
+FI;Zero;r;Mitsubishi A6M Zero flying;Slim, light, red suns
+BM;Mitsubishi G4M;r;Mitsubishi G4M;Cigar shape
+#VIETNAM
+SC;Montagnard Tracker;r;Montagnard hunter crossbow Vietnam 19th century;Loincloth, crossbow, basket
+MM;Hỏa Mai Musketeer;r;Vietnamese soldier 18th century musket Cochinchina / Nguyen lord soldier 1793 Alexander;Lacquered hat, blue or red coat, matchlock
+PS;Giáo Spearman;r;Vietnamese soldiers 19th century spear Nguyen;Conical leather hat, long spear
+BO;Nine Holy Cannons;r;Nine Holy Cannons Huế;Bronze guns cast for Gia Long himself
+CA;Ghe Bầu;r;Ghe bầu Vietnamese boat / Vietnamese junk boat;Woven bamboo hull, eyes on the bow
+FR;Phụng Phi;r;Nguyễn dynasty navy warship 1800 Le Phénix / Vietnamese warship 19th century;Gia Long's European-style ships
+PR;Tây Sơn Pirate Junk;r;Tonkin junk 19th century;Pirates hired by the Tây Sơn
+M1;Hương Binh;r;Vietnam village guards 19th century lính lệ;Village guards with conical hats
+LI;Lính Tập;r;Tirailleurs tonkinois / Lính tập;Red sash, small lacquered hat, blue jacket
+CV;Kỵ Binh;r;Vietnamese cavalry Nguyen dynasty horse;Small horses, plumed hats
+*CU;Royal War Elephant;g;@UNIT_VIETNAMESE_VOI_CHIEN;Already in the game;40-1885;The Trưng sisters rode them, and the Nguyễn army kept two hundred;Can shoot and move on, strong in jungle
+FC;Thần Công;r;Vietnamese cannon Nguyen dynasty Hue;Decorated bronze gun
+RA;Black Flag;r;Black Flag Army;Black flags, wide hats, Winchester rifles
+IR;Gia Định;w;French ironclad Bayard 1880;What if
+M2;Cần Vương Fighter;r;Cần Vương / De Tham fighters Hoàng Hoa Thám;Guerrillas of the king
+IN;Bộ Đội;h;Viet Minh soldiers Dien Bien Phu 1954;Woven helmet with net, green uniform
+AT;Bazooka of the Viet Minh;h;Viet Minh recoilless SKZ / Viet Minh bazooka;Home-made recoilless gun
+TK;PT-76;h;PT-76 tank Vietnam;Swimming light tank
+AR;Dien Bien Phu Gun;h;Viet Minh artillery Dien Bien Phu 105 mm howitzer;Dragged up mountains by hand
+BB;Trần Hưng Đạo;w;Dunkerque battleship;What if
+SU;Âu Cơ;w;Sang-O submarine / Q-class submarine Soviet;What if
+BI;Potez of Tonkin;w;Potez 25 Indochina;What if
+*M3;Du Kích;h;Viet Cong guerrilla black pajamas / Vietnamese guerrilla woman militia rifle;Black clothes, checkered scarf, straw hat, rubber sandals;1945-1975;The farmer with a rifle beat two great powers;Invisible in jungle, cheap
+MG;DShK Crew;h;DShK Vietnam anti-aircraft crew;Heavy gun on tripod with palm leaves
+SO;Đặc Công;h;Đặc công sapper Vietnam;Sappers covered in mud and wire cutters
+HE;Mi-4 of Vietnam;h;Mi-4 helicopter Vietnam People's Air Force / Mil Mi-6 Vietnam;Red-yellow star
+DD;HQ-1;h;Trần Hưng Đạo HQ-1 frigate Vietnam Navy / Petya-class frigate Vietnam;Vietnamese frigate
+CR;Hoàng Sa;w;French aircraft carrier Arromanches;The French carrier that served off Vietnam
+FI;MiG-17 of the Fresco Aces;h;MiG-17 Vietnam People's Air Force;Swept wing, red-yellow star
+BM;Il-28 of Vietnam;h;Il-28 Vietnam People's Air Force / Ilyushin Il-28;Twin-jet bomber
+#JAVA
+SC;Telik Sandi;r;Javanese man 19th century spy / Javanese courier 19th century;Batik headcloth, small dagger
+MM;Mataram Istinggar;r;Istinggar matchlock Java / Javanese soldier musket Raffles;Bare chest or jacket, batik cloth, matchlock
+PS;Prajurit Pikeman;r;Prajurit Keraton Yogyakarta tombak;Yogyakarta palace regiment with long pikes
+BO;Si Jagur;r;Si Jagur cannon;Batavia gun ending in a fist
+CA;Lancaran;r;Lancaran ship / Javanese ship 16th century De Houtman;Oars and tanja sails
+FR;Jong;g;@UNIT_INDONESIAN_JONG;Already in the game
+PR;Lanun Garay;r;Garay ship pirate / Lanong ship;Fast raider of the Sulu and Java seas
+M1;Desa Guard;r;Javanese village watch 19th century ronda / Javanese peasants 1830;Night watch with bamboo fork
+*LI;Laskar of Diponegoro;r;Diponegoro War troops / Prince Diponegoro Java War painting;White robe and turban, kris, musket or pike;1825-1830;Diponegoro's holy war cost the Dutch more than any other in the Indies;Stronger in own land, heals after a win
+CV;Bulkiyo;r;Diponegoro cavalry horse Java War;Prince's household riders
+CU;Javanese Regent's Horse;r;Javanese nobleman horse tournament senenan;Noble rider with lance and gold saddle
+FC;Lantaka;r;Lantaka;Bronze swivel gun with dragon shapes
+*RA;Prajurit Wirabraja;r;Prajurit Wirabraja;Red uniform, hat shaped like a chili pepper, rifle or pike;1755-today;The Sultan's own Red Chili regiment, still marching in Yogyakarta;Stronger next to the capital, gives culture for wins
+IR;Hamengkubuwono;w;HNLMS De Zeven Provinciën 1909;What if
+M2;Laskar Hizbullah;h;Laskar Hizbullah Indonesia 1945;Peci caps and bamboo spears
+IN;PETA Soldier;h;PETA Pembela Tanah Air;Japanese-trained, cap with sun and crescent
+AT;TNI Bazooka Team;h;TNI Indonesian army 1948 soldiers;Republic fighters
+TK;AMX-13 of Indonesia;h;AMX-13 Indonesia;Small tank with rocking turret
+AR;Ambarawa Gun;h;Battle of Ambarawa / Indonesian artillery 1950s;Captured Japanese gun
+BB;Majapahit;w;KRI Irian cruiser;Indonesia really owned this Soviet cruiser
+SU;Pasopati;h;KRI Pasopati submarine;Whiskey-class boat, now a museum
+BI;Cureng;h;Yokosuka K5Y Cureng Indonesia;Captured trainer that bombed Dutch barracks
+M3;Pemuda;h;Pemuda Surabaya 1945 Bung Tomo;Red-white headband, sharpened bamboo
+MG;TNI Machine Gunner;h;Indonesian National Revolution machine gun;Captured gun in the rice fields
+SO;Kopassus;h;Kopassus RPKAD 1960s;Red beret, blood-splash camouflage
+HE;Mi-4 of AURI;h;Mil Mi-4 Indonesian Air Force;Pentagon roundel
+DD;KRI Gajah Mada;h;KRI Gajah Mada destroyer;Former Dutch destroyer
+CR;Srivijaya;w;HNLMS Karel Doorman R81;Dutch carrier sent to these waters
+FI;Mustang of AURI;h;P-51 Mustang Indonesian Air Force;Shark mouth, red-white square
+BM;Tu-16 of AURI;h;Tu-16 Indonesian Air Force;Indonesia flew these in 1961
+#MAORI
+SC;Tūtei;r;Maori scout 19th century Lindauer Robley;Flax kilt, short club, watching from a tree
+MM;Ngā Puhi Musketeer;r;Hongi Hika musket Maori warriors;Flax cloak, musket, cartridge belts
+PS;Toa;g;@UNIT_MAORI_TOA;Already in the game as an older unit, moved to this age
+BO;Ship's Carronade;r;Ruapekapeka pa cannon;Ship gun in an earth fort, as at Ruapekapeka
+CA;Waka Hourua;r;Double-hulled canoe Polynesian Hodges / Waka hourua;Two hulls, triangular sails
+FR;Trading Schooner;r;Maori schooner 1850 Auckland;Māori tribes really owned schooners
+*PR;Waka Taua;r;Waka taua war canoe Lindauer / Maori war canoe Parkinson;Very long carved canoe with feathers, a hundred paddlers;1500-1865;Carved, sacred and full of warriors. The Waikato river was their highway;Embarks for free and carries a land unit's punch
+M1;Pā Defender;r;Maori pa 19th century painting;Men and women on a palisade
+LI;Kīngitanga Rifleman;r;Rewi Maniapoto Orakau / Battle of Orakau;Shawl or waistcoat, double-barrelled gun, waist mat
+CV;Te Kooti's Rider;r;Te Kooti horsemen Hauhau;Bandoliers and stolen horses
+CU;Pai Mārire Horse;r;Hauhau warriors painting Von Tempsky;Feathered, with flags on tall poles
+FC;Rangiriri Gun;r;Rangiriri battle 1863;Gun behind trenches
+*RA;Toa of Gate Pā;r;Gate Pa battle Robley / Tūpara Maori warrior;Bare-chested with shotgun and hatchet, firing from trenches;1845-1872;They invented trench war and beat British regulars at Gate Pā in 1864;Digs in at once, much stronger when fortified
+IR;Pioneer of Waikato;r;Pioneer gunboat Waikato 1863;River gunboat with cupolas
+M2;Parihaka Ploughman;r;Parihaka people 1881;White feather in the hair, ploughs
+IN;28th Māori Battalion;h;28th Maori Battalion haka Helwan 1941;Shorts, helmet, bayonet, haka
+AT;Māori Battalion 2-pounder;h;New Zealand anti-tank gun 1942 desert;Desert crew
+TK;Bob Semple Tank;h;Bob Semple tank;New Zealand's tractor with corrugated iron
+AR;NZ 25-pounder;h;New Zealand artillery 25-pounder 1942;Desert or jungle crew
+BB;HMS New Zealand;h;HMS New Zealand 1911;Its captain wore a Māori war skirt in battle
+SU;Taniwha;w;HMS Taku T-class submarine;What if
+BI;Vildebeest of the RNZAF;h;Vickers Vildebeest RNZAF;Large single-engine biplane
+M3;Home Guard of Te Arawa;h;New Zealand Home Guard 1942;Home Guard in felt hats
+MG;Pioneer Battalion Gunner;h;New Zealand Pioneer Battalion Maori 1918 / New Zealand machine gun corps;Lemon-squeezer hat
+SO;NZSAS;h;New Zealand SAS Malaya 1956 / Long Range Desert Group New Zealand;Jungle green, soft hat
+HE;UH-1 of the RNZAF;h;RNZAF Iroquois helicopter;Kiwi in the roundel
+DD;HMNZS Otago;h;HMNZS Otago frigate F111;Protested the nuclear tests at Mururoa
+CR;Aotearoa;w;HMS Ocean R68 carrier;What if
+FI;Corsair of the RNZAF;h;Corsair F4U RNZAF;Gull wing, white bars
+BM;Hudson of the RNZAF;h;Lockheed Hudson RNZAF;Twin tail patrol bomber

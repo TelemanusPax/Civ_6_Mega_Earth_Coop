@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Five test soldiers</title>
+<meta name="claude:search" content="Five historical soldiers modelled from scratch in Blender for a strategy game, each beside the old picture he was made from. Every man turns when you drag him, with close-ups of face, hands, waist and feet, and test poses that show his skeleton at work. Under each one you press Good or Needs work and write what is off. Dark red gallery wall with gilt frames. Also known as a model viewer, a turntable or a character showcase.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,700&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--ink:#fbf6ea;--gold:#e9c46a;--red:#5a1119;--deep:#1d0b0e}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--deep);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip;padding-bottom:96px}
+h1,h2,h3{font-family:"Bodoni Moda",Didot,"Bodoni MT",Georgia,serif;font-weight:500;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5.4vw,60px)}
+h2{font-size:clamp(32px,4.2vw,52px)}
+h3{font-size:clamp(22px,2.2vw,28px)}
+p{margin:0;max-width:66ch}
+button,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:var(--gold)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.pad{padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:auto;display:grid;gap:clamp(20px,2.6vw,34px)}
+.line{display:block;width:100%;height:auto;min-height:260px;object-fit:cover;object-position:50% 50%;background:#2a2320}
+.intro{padding-block:26px 34px;background:var(--red)}
+.intro p{font-size:17px}
+.jump{position:sticky;top:0;z-index:5;background:var(--deep);display:flex;gap:6px;overflow-x:auto;padding-block:8px;scrollbar-width:none}
+.jump a{flex:none;color:var(--ink);text-decoration:none;padding:9px 14px;border-radius:22px;min-height:44px;font-size:15px}
+.jump a:hover{background:#3b1a1f}
+section{padding-block:clamp(36px,5vw,76px)}
+.man{background:radial-gradient(120% 900px at 26% 200px,color-mix(in oklab,var(--main) 60%,#1c1719),color-mix(in oklab,var(--main) 24%,#0d0a0b) 78%)}
+.what{color:#ffe3a1;font-weight:600;margin-top:8px}
+.pairs h3{margin-bottom:8px}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(18px,4vw,60px);align-items:center}
+figure{margin:0}
+figcaption{font-size:15px;font-weight:600;color:#ffe3a1;text-align:center;margin-top:12px}
+.hang{position:relative;aspect-ratio:1112/1312;width:min(100%,440px);margin:auto;filter:drop-shadow(8px 18px 18px #000a)}
+.hang.wide{aspect-ratio:1312/1112;width:min(100%,540px)}
+.hang img{position:absolute}
+.hang .pic{left:13.6%;top:11.5%;width:72.8%;height:77%;object-fit:cover;object-position:50% 40%;background:#2a2320}
+.hang.wide .pic{left:11.5%;top:13.6%;width:77%;height:72.8%}
+.hang .whole{object-fit:contain;object-position:50% 50%;background:#d8ccb2;padding:2.5%}
+.hang .fr{left:-5.8%;top:-4.9%;width:111.6%;max-width:none;height:109.8%}
+.hang.wide .fr{left:-4.9%;top:-5.8%;width:109.8%;height:111.6%}
+.spin{position:relative;width:min(100%,560px,max(250px,(100svh - 210px)*2/3));margin:auto;aspect-ratio:2/3;background:#2a2320;border-radius:6px;overflow:hidden;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.spin:active{cursor:grabbing}
+.spin video{display:block;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.spin span{position:absolute;left:0;right:0;bottom:10px;text-align:center;font-size:14px;font-weight:600;text-shadow:0 1px 4px #000;pointer-events:none}
+.pose{display:flex;gap:8px;justify-content:center;margin-top:10px;flex-wrap:wrap}
+.pill{min-height:44px;padding:8px 18px;border-radius:24px;border:1px solid #fff7;background:#0005;font-weight:600}
+.pill:hover{background:#0009}
+.pill[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--deep)}
+.near{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.near button{border:0;padding:0;background:#0006;border-radius:5px;overflow:hidden;display:block;box-shadow:0 0 0 1px #fff3}
+.near button:hover{box-shadow:0 0 0 2px #fffb}
+.near img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.judge{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px 28px;align-items:start}
+.say{display:flex;flex-wrap:wrap;gap:8px}
+.say button{min-width:130px}
+.say [data-v=good][aria-pressed=true]{background:#7fd08a;border-color:#7fd08a;color:#0c2410}
+.say [data-v=fix][aria-pressed=true]{background:#ffb067;border-color:#ffb067;color:#2c1500}
+textarea{display:block;width:100%;min-height:84px;padding:10px 14px;border-radius:8px;border:1px solid #fff6;background:#0007;font-size:16px;resize:vertical;grid-column:1/-1}
+textarea::placeholder{color:#fffb}
+.cr{font-size:14px;overflow-wrap:anywhere}
+.cr a{color:inherit}
+.fixes{background:#2b1014}
+.pairs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2.6vw,36px)}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-bottom:12px}
+.ba img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:4px}
+.ba small{display:block;font-size:14px;font-weight:600;text-align:center;padding-top:4px}
+.rig{background:#171213}
+.tests{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.tests img{display:block;width:100%;border-radius:4px}
+.how{background:var(--red)}
+.cols{columns:2;column-gap:clamp(24px,4vw,60px)}
+.cols p{break-inside:avoid;margin-bottom:16px}
+ul{margin:0;padding-left:1.1em}
+li{margin-bottom:6px}
+.bar{position:fixed;inset:auto 0 0;z-index:6;background:var(--deep);border-top:1px solid #fff3;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;padding-block:10px;padding-bottom:max(10px,env(safe-area-inset-bottom))}
+.bar b{margin-right:auto}
+#say{font-size:15px;flex-basis:100%;max-width:none}#say:empty{display:none}
+[hidden]{display:none!important}
+dialog{border:0;padding:0;margin:auto;background:#120709;color:var(--ink);width:min(980px,96vw);max-width:none;max-height:96vh;border-radius:8px}
+dialog::backdrop{background:#000c}
+dialog img{display:block;width:100%;max-height:84vh;object-fit:contain}
+dialog div{display:flex;gap:12px;justify-content:space-between;align-items:center;padding:12px 16px}
+@media(max-width:820px){.pairs{grid-template-columns:minmax(0,1fr)}.ba img{aspect-ratio:1}.cols{columns:1}}
+@media(max-width:620px){.duo{grid-template-columns:minmax(0,1fr)}.near{grid-template-columns:1fr 1fr}.judge{grid-template-columns:minmax(0,1fr)}.tests{grid-template-columns:repeat(5,44vw);overflow-x:auto;scroll-snap-type:x mandatory}.tests figure{scroll-snap-align:start}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<img class="line" src="img/line.jpg" alt="Five soldiers side by side: an American, a Russian, an Ottoman, a Lakota and a guardsman of the Qing emperor">
+<header class="intro pad"><div class="in">
+<h1>Five test soldiers</h1>
+<p>You wanted five people that look right before the big job starts. Each was built in Blender after one old picture, without a single downloaded model or texture. Drag a man to turn him, press a close-up to see it large, then press <b>Good</b> or <b>Needs work</b> under him. Everything saves by itself.</p>
+</div></header>
+<nav class="jump pad" id="jump" aria-label="Sections"></nav>
+<section class="fixes pad" id="remarks"><div class="in">
+<h2>What you criticized</h2>
+<div class="pairs" id="pairs"></div>
+</div></section>
+<main id="men"></main>
+<section class="rig pad" id="rig"><div class="in">
+<h2>The skeleton at work</h2>
+<p>Every man has the same skeleton. It uses the bone names of the game's own soldiers, but the joints sit where a real body has them. Fingers, eyes and the weapon have bones of their own. The pictures show single joints bent far, to see whether skin and cloth follow. The game's animations come in the next step, as you asked.</p>
+<div class="tests" id="tests"></div>
+</div></section>
+<section class="how pad" id="how"><div class="in">
+<h2>How they are made</h2>
+<div class="cols" id="text"></div>
+<h3>Where the techniques come from</h3>
+<ul class="cr" id="links"></ul>
+</div></section>
+<section class="pad" id="verdict"><div class="in judge" data-k="ALL">
+<div><h2>All 738 units at this level?</h2><p>With your yes I start on the other units. With a no, tell me what is still missing.</p></div>
+<div class="say"><button class="pill" data-v="good" aria-pressed="false">Yes, start</button><button class="pill" data-v="fix" aria-pressed="false">Not yet</button></div>
+<textarea id="t-ALL" maxlength="2000" aria-label="Anything about all five" placeholder="Anything that applies to all of them"></textarea>
+</div></section>
+<div class="bar pad"><b id="count">Loading your feedback</b><button id="copy" class="pill">Copy my feedback</button><p id="say" role="status"></p></div>
+<dialog id="big" aria-label="Large picture"><img alt=""><div><span></span><button class="pill" data-close autofocus>Close</button></div></dialog>
+<script src="men.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const S={},KEYS=[...MEN.map(m=>m.key),'ALL'];
+for(const k of KEYS)S[k]={v:'',t:''};
+let db=null;
+$('jump').innerHTML=[['remarks','What you criticized'],...MEN.map(m=>[m.id,m.name]),['rig','Skeleton'],['how','How they are made'],['verdict','Your decision']].map(([i,t])=>`<a href="#${i}">${esc(t)}</a>`).join('');
+$('pairs').innerHTML=PAIRS.map(p=>`<div><div class="ba"><figure><img src="${p.a}" alt="Before: ${esc(p.title)}" loading="lazy"><small>Before</small></figure><figure><img src="${p.b}" alt="Now: ${esc(p.title)}" loading="lazy"><small>Now</small></figure></div><h3>${esc(p.title)}</h3><p>${esc(p.text)}</p></div>`).join('');
+$('men').innerHTML=MEN.map(m=>`<section class="man pad" id="${m.id}" style="--main:${m.main}"><div class="in">
+<div><h2>${esc(m.name)}</h2><p class="what">${esc(m.what)}</p></div>
+<div class="duo"><figure><div class="hang${m.w>m.h?' wide':''}"><img class="pic${m.w/m.h<.75?' whole':''}" src="${m.ref}" alt="Historical picture: ${esc(m.name)}" loading="lazy"${m.at?` style="object-position:${m.at}"`:''}><img class="fr" src="img/${m.w>m.h?'frame-wide':'frame'}.webp" alt="" loading="lazy"></div><figcaption>The picture he was made from</figcaption></figure>
+<figure><div class="spin" tabindex="0" role="slider" aria-label="Turn ${esc(m.name)}" aria-valuemin="0" aria-valuemax="359" aria-valuenow="0" data-src="${m.films[0][1]}"><video muted loop playsinline preload="none" poster="${m.still}"></video><span>Drag to turn</span></div>
+${m.films.length>1?`<div class="pose" role="group" aria-label="Pose">${m.films.map((f,i)=>`<button class="pill" data-film="${f[1]}" aria-pressed="${!i}">${esc(f[0])}</button>`).join('')}</div>`:''}<figcaption>The model</figcaption></figure></div>
+<p>${esc(m.text)}</p>
+<div class="near">${m.near.map(n=>`<button data-big="${n[1]}" aria-label="${esc(m.name)}, ${esc(n[0])}, large"><img src="${n[1]}" alt="${esc(m.name)}: ${esc(n[0])}" loading="lazy"></button>`).join('')}</div>
+<div class="judge" data-k="${m.key}"><p class="cr">Picture: <a href="${esc(m.page)}" target="_blank" rel="noopener">${esc(m.by)}</a>, ${esc(m.date)}. ${esc(m.lic)}.</p>
+<div class="say"><button class="pill" data-v="good" aria-pressed="false" aria-label="${esc(m.name)}: good">Good</button><button class="pill" data-v="fix" aria-pressed="false" aria-label="${esc(m.name)}: needs work">Needs work</button></div>
+<textarea id="t-${m.key}" maxlength="1200" aria-label="What is off with ${esc(m.name)}" placeholder="What is off, or what should it look like?" hidden></textarea></div>
+</div></section>`).join('');
+$('tests').innerHTML=TESTS.map(t=>`<figure><img src="${t[1]}" alt="${esc(t[0])}" loading="lazy"><figcaption>${esc(t[0])}</figcaption></figure>`).join('');
+$('text').innerHTML=TEXT.map(t=>`<p><b>${esc(t[0])}</b> ${esc(t[1])}</p>`).join('');
+$('links').innerHTML=LINKS.map(l=>`<li><a href="${esc(l[1])}" target="_blank" rel="noopener">${esc(l[0])}</a></li>`).join('');
+
+// a man turns by himself while he is in sight, until somebody drags him: the film has a key picture in every frame, so it can be moved to any place
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const seen=new IntersectionObserver(l=>{for(const x of l){const s=x.target,v=s.querySelector('video');
+  if(!x.isIntersecting){v.pause();continue}
+  if(!v.src)v.src=s.dataset.src;
+  if(!calm&&!s.dataset.held)v.play().catch(()=>{})}},{threshold:.2});
+for(const s of document.querySelectorAll('.spin')){
+  const v=s.querySelector('video');let x0=null,t0=0,want=null;
+  const go=t=>{const d=v.duration;if(!d)return;want=((t%d)+d)%d;if(!v.seeking){v.currentTime=want;want=null}s.setAttribute('aria-valuenow',Math.round((((t%d)+d)%d)/d*360)%360)};
+  const hold=()=>{s.dataset.held=1;v.pause();s.querySelector('span').hidden=true};
+  v.addEventListener('seeked',()=>{if(want!==null){v.currentTime=want;want=null}});
+  s.addEventListener('pointerdown',e=>{if(!v.src)v.src=s.dataset.src;hold();x0=e.clientX;t0=v.currentTime;s.setPointerCapture(e.pointerId)});
+  s.addEventListener('pointermove',e=>{if(x0===null)return;go(t0-(e.clientX-x0)/s.clientWidth*v.duration*.6)});
+  for(const n of ['pointerup','pointercancel'])s.addEventListener(n,()=>{x0=null});
+  s.addEventListener('keydown',e=>{const k={ArrowLeft:-1,ArrowRight:1}[e.key];if(!k)return;e.preventDefault();hold();go(v.currentTime+k*v.duration/36)});
+  seen.observe(s);
+}
+$('men').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.film){const s=b.closest('figure').querySelector('.spin'),v=s.querySelector('video'),t=v.currentTime,on=!v.paused;for(const x of b.parentElement.children)x.setAttribute('aria-pressed',String(x===b));s.dataset.src=b.dataset.film;v.src=b.dataset.film;v.addEventListener('loadeddata',()=>{v.currentTime=t;if(on)v.play().catch(()=>{})},{once:true});v.load();return}
+  if(b.dataset.big){const d=$('big'),i=d.querySelector('img');i.src=b.dataset.big;i.alt=b.querySelector('img').alt;d.querySelector('span').textContent=i.alt;d.showModal()}
+});
+$('big').addEventListener('click',e=>{if(e.target===$('big')||e.target.closest('[data-close]'))$('big').close()});
+
+const say=t=>$('say').textContent=t,busy={},again={},typed={};
+function paint(k){
+  const e=document.querySelector(`.judge[data-k="${k}"]`),s=S[k],t=e.querySelector('textarea');
+  for(const b of e.querySelectorAll('[data-v]'))b.setAttribute('aria-pressed',String(b.dataset.v===s.v));
+  if(k!=='ALL')t.hidden=s.v!=='fix'&&!s.t;
+  if(document.activeElement!==t)t.value=s.t;
+}
+function count(){const n=v=>MEN.filter(m=>S[m.key].v===v).length;$('count').textContent=`${n('good')} good, ${n('fix')} need work, ${MEN.length-n('good')-n('fix')} open`}
+async function save(k){
+  if(!db)return say('Your feedback is kept on this page only. Use “Copy my feedback” and paste it into the chat.');
+  if(busy[k]){again[k]=1;return}
+  busy[k]=1;
+  try{do{again[k]=0;await db.doc('feedback/'+k).set({...S[k]})}while(again[k]);say('')}
+  catch(e){say('That could not be saved. Try again, or use “Copy my feedback”.')}
+  busy[k]=0;
+}
+document.addEventListener('click',e=>{const b=e.target.closest('.judge [data-v]');if(!b)return;const k=b.closest('.judge').dataset.k;S[k].v=S[k].v===b.dataset.v?'':b.dataset.v;paint(k);count();save(k);if(S[k].v==='fix')$('t-'+k).focus({preventScroll:true})});
+document.addEventListener('input',e=>{const j=e.target.closest('.judge');if(!j)return;const k=j.dataset.k;S[k].t=e.target.value;if(k!=='ALL'&&!S[k].v&&S[k].t){S[k].v='fix';paint(k);count()}clearTimeout(typed[k]);typed[k]=setTimeout(()=>save(k),700)});
+$('copy').addEventListener('click',async()=>{
+  const w={good:'good',fix:'needs work','':'open'},l=MEN.map(m=>`${m.name}: ${w[S[m.key].v]}${S[m.key].t.trim()?' – '+S[m.key].t.trim():''}`);
+  l.push(`All units at this level: ${{good:'yes',fix:'not yet','':'open'}[S.ALL.v]}${S.ALL.t.trim()?' – '+S.ALL.t.trim():''}`);
+  try{await navigator.clipboard.writeText(l.join('\n'));say('Copied. Paste it into the chat.')}catch(e){say('This browser did not allow copying.')}
+});
+KEYS.forEach(paint);
+const late=setTimeout(()=>{count();say('Saved feedback is taking long to load. You can already look around.')},10000);
+(async()=>{
+  try{db=await window.claude?.use?.('db')||null}catch(e){db=null}
+  if(!db){clearTimeout(late);count();return}
+  db.collection('feedback').onSnapshot(q=>{clearTimeout(late);say('');
+    for(const d of q.docs){const v=d.data();if(!S[d.id]||busy[d.id]||document.activeElement===$('t-'+d.id))continue;S[d.id]={v:String(v.v||''),t:String(v.t||'')};paint(d.id)}
+    count()},()=>{clearTimeout(late);count();say('Saved feedback could not be loaded. “Copy my feedback” always works.')});
+})();
+}
+</script>
+</body>
+</html>

@@ -8,5 +8,7 @@ __pycache__/
 /.settings-backup.tmp/
 /.settings-original/
 mods/MegaEarthUnits/ArtDefs/
+tools/units/game/
+.claude/settings.local.json
 launcher/bin/
 launcher/obj/

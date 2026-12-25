@@ -1,0 +1,279 @@
+#TLINGIT
+SC;Chilkat Trail Guide;r;Chilkat Tlingit packers Chilkoot 1898 / Tlingit man 19th century;Trade-trail master with pack and snowshoes
+*MM;Raven Warrior;r;Tlingit warrior armor helmet / Tlingit armor;Carved wooden helmet and collar with only the eyes showing, slat armour over moose hide, coins sewn on;1700-1867;K'alyaan wore a raven helmet and swung a blacksmith's hammer at Sitka in 1804. The helmet still exists;Tougher against guns, stronger near coast and forest
+PS;Slat Armour Spearman;r;Tlingit wooden slat armor;Spear, double dagger, rod and slat armour
+BO;Shís'gi Noow Gun;r;Sitka fort 1804 Lisianski cannon / Russian cannon Sitka;Ship gun behind the sapling fort's walls
+CA;Trading Canoe;r;Tlingit canoe 19th century Sitka;Cedar canoe with a high carved bow
+FR;Boston Trader;w;Columbia Rediviva ship;What if: bought trading ship with a raven on the sails
+*PR;Yaakw War Canoe;r;Northwest Coast war canoe Haida Tlingit canoe Curtis / Sidney Laurence canoe Tlingit;Sixty-foot cedar canoe with crest paintings on bow and stern;1700-1890;The Tlingit raided a thousand miles down the coast in canoes like these;Raids coast tiles without losing movement
+M1;Clan House Guard;r;Tlingit chief clan house warriors photograph 1890;Clan members in button blankets
+LI;Kiks.ádi Musketman;r;Battle of Sitka 1804 painting / Tlingit warriors musket;Musket, helmet, dagger tied to the wrist
+CV;Chilkoot Horse Packer;w;Chilkoot trail horses packers 1898;What if
+CU;Interior Raider;w;Tagish Tlingit Yukon people horse 1898;What if
+FC;Captured Russian Gun;w;Russian American Company fort cannon;What if
+RA;Deer Hunter;r;Tlingit hunter rifle seal hunting canoe Yakutat 1890s;Hunter with a rifle and spruce-root hat
+IR;Noow Tlein;w;USS Jamestown Sitka 1879;What if
+M2;Angoon Volunteer;r;Angoon Tlingit 1889;Village men
+IN;Alaska Territorial Guard;h;Alaska Territorial Guard;Parka, rifle and patch, WWII volunteers
+AT;Alaska Scout AT Team;h;Aleutian Islands campaign soldiers bazooka Attu;Snow gear and bazooka
+TK;Attu Light Tank;w;M3 Stuart Attu Aleutian;What if
+AR;Fort Rousseau Gun;h;155 mm gun Alaska 1942 coastal defense;Coast guns at Sitka
+BB;Raven;w;USS Pennsylvania Aleutian 1943;What if
+SU;Kóoshdaa;w;USS S-class submarine Dutch Harbor 1942;What if, the land otter man
+BI;Sitka Float Plane;h;Grumman J2F Duck Alaska;Float plane of the Alaska coast
+M3;Alaska Native Brotherhood;h;Alaska Native Brotherhood convention 1914;Sashes and suits, a real political force
+MG;Browning of the Guard;h;Browning M1917 Aleutian Islands soldiers;Machine gun in the snow
+SO;Castner's Cutthroat;h;Castner's Cutthroats Alaska Scouts;Native Alaskan commandos of WWII
+HE;H-21 of Alaska;h;H-21 helicopter Alaska;Winter helicopter in Arctic red
+DD;Sitka Destroyer;w;USS Abner Read Aleutian destroyer;What if
+CR;Yéil;w;USS Nassau escort carrier Attu;What if
+FI;Aleutian Tiger;h;P-40 Aleutian Tigers;P-40 with a tiger face
+BM;Ventura of Sitka;h;PV-1 Ventura Aleutians / B-24 Liberator Aleutian;Patrol bomber in the fog
+#LAKOTA
+SC;Wolf Scout;r;Plains Indian scout wolf skin Curtis / Bodmer wolf Mandan Miller;Wolf skin over head and back
+MM;Trade Gun Warrior;r;Sioux warrior Bodmer musket / Catlin Sioux warrior;Buffalo robe, northwest trade gun with brass tacks
+PS;Lance Bearer;r;Sioux warrior lance shield Catlin;Feathered lance and painted hide shield
+BO;Fort Laramie Gun;w;Fort Laramie howitzer;What if
+CA;Bull Boat;r;Bull boat Mandan Bodmer;Round hide boat of the Missouri
+FR;Missouri Keelboat;r;Keelboat Lewis and Clark Missouri replica;River boat with sail and swivel gun
+PR;Missouri Raider;w;Bodmer Missouri river boat attack fur traders;What if
+M1;Camp Defender;r;Sioux camp Eastman painting;Men and women around tipis
+LI;Hunkpapa Rifleman;r;Battle of the Little Bighorn Red Horse Kicking Bear;Winchester rifles, paint and feathers
+*CV;Akicita Rider;r;Lakota warriors horseback Curtis / Sioux warriors horseback painting;Painted horse, feather bonnet, Winchester or lance;1770-1890;The warrior societies who won at the Little Bighorn, the greatest victory of the Plains;Needs no horses, faster on plains and grassland
+CU;Red Cloud's Bonnet Rider;r;Sioux chief war bonnet horseback photograph;Long trailing bonnet
+FC;Captured Mountain Howitzer;w;Mountain howitzer US Army Plains 1867;What if
+*RA;Heyoka;r;Crazy Horse Lakota warrior Amos Bad Heart Bull / Lakota warrior painting hail lightning face paint;Hail spots and lightning paint, hair loose, one feather or none, rides or fights the wrong way round;1800-1890;The sacred contrary. He laughs at danger and does everything backwards, and there is nobody like him in any other army;Stronger the more enemies stand next to it
+IR;Far West;w;Far West steamboat Missouri 1876;Real Missouri steamer of 1876
+M2;Ghost Dancer;r;Ghost Dance Sioux shirt painting 1890;Painted ghost shirts said to stop bullets
+IN;Rough Rider of the 34th;h;Native American soldiers World War I Sioux;Doughboy uniform
+AT;Bazooka Team of Standing Rock;h;Native American soldiers World War II bazooka;Helmet and field jacket
+TK;Sherman Crazy Horse;h;M4 Sherman tank;Sherman with war paint
+AR;Long Tom;h;155 mm Long Tom gun;Heavy American gun
+BB;USS South Dakota;h;USS South Dakota BB-57;Really named for the Lakota's land
+SU;Uŋktéhi;w;Gato-class submarine;What if: water monster of legend
+BI;Curtiss Hawk of the Plains;w;Boeing P-12;What if, with an Indian head badge
+M3;Tribal Police;h;Sioux Indian police Pine Ridge / Indian police Standing Rock;Blue coat, badge
+MG;Browning Crew of the 45th;h;Browning M1917 machine gun World War II crew;45th Thunderbird Division
+SO;Lakota Code Talker;h;Sioux code talkers World War II / Native American paratroopers 1944 mohawk;Radio man
+HE;H-13 Sioux;h;Bell H-13 Sioux;Really named after the Sioux: bubble cabin
+DD;USS Sioux;h;USS Fletcher class destroyer;What if, dressed as a Fletcher
+CR;USS Wright of the Plains;w;USS Langley CV-1;What if
+FI;Thunderbird Mustang;h;P-51 Mustang South Dakota Air National Guard / P-51 Mustang;South Dakota's guard with Lobo badge
+BM;Flying Fortress of Rapid City;h;B-17 Flying Fortress;Crews trained at Rapid City
+#COMANCHE
+SC;Trail Scout;r;Comanche scout Catlin;Bare chest, buffalo robe, mirror for signals
+MM;Fusil Warrior;r;Comanche warrior gun 19th century photograph Soule;Trade musket, hide shield
+PS;Lance of the Little Ponies;r;Comanche warriors lancing Catlin;Fourteen-foot lance and round painted shield
+BO;Presidio Gun;w;Spanish cannon presidio San Antonio;What if
+CA;Red River Bull Boat;w;Catlin canoe Red River;What if
+FR;Galveston Trader;w;Galveston schooner 1840;What if
+PR;Brazos Raider;w;Texas Navy schooner;What if
+M1;Rancheria Guard;r;Comanche village Catlin women dressing robes;Camp people with bows
+LI;Dismounted Rifleman;r;Comanche warriors Quanah Parker photograph;Winchester, long braids wrapped in otter
+*CV;Comanche Raider;r;Comanche feats of horsemanship Catlin / Comanche war party Catlin;Hangs on the horse's far side and shoots under its neck;1720-1875;The best light horsemen in the world, said the soldiers who fought them;Heals and earns gold from raids, needs no horses
+*CU;Lord of the Plains;r;Quanah Parker horse / Comanche warrior buffalo horn headdress;Buffalo-horn headdress, long red sash that he stakes to the ground, silver on the bridle;1750-1875;Quanah's own kind: war chiefs who tied themselves to the spot and did not go back;Cannot be pushed back, stronger when alone
+FC;Adobe Walls Howitzer;r;Mountain howitzer Adobe Walls Kit Carson;Small bronze howitzer
+RA;Buffalo Hunter;r;Buffalo hunt Catlin wolf skins;Crawls under a wolf skin with bow or rifle
+IR;Red River Ironclad;w;USS Cairo river ironclad;What if
+M2;Kiowa Ally;r;Kiowa ledger art warriors;Allied warriors, drawn by themselves
+IN;Doughboy of the 36th;h;Choctaw code talkers World War I 36th Division;Native soldiers of Oklahoma and Texas
+AT;Bazooka of the 4th Division;h;4th Infantry Division Utah Beach bazooka;Normandy
+TK;M4 Sherman Comanche;h;M4 Sherman Fort Sill / Sherman tank 1944;Named in white paint
+AR;Fort Sill Howitzer;h;M114 155 mm howitzer Fort Sill / 155 mm howitzer M1;Fort Sill lies in Comanche land
+BB;USS Oklahoma;h;USS Oklahoma BB-37;Named for their state
+SU;Pia Pahi;w;Balao-class submarine;What if
+BI;Fort Sill Jenny;h;Curtiss JN-4 Jenny Fort Sill 1st Aero Squadron;First US air squadron base
+M3;Lawton Home Guard;h;Comanche men 1930s Oklahoma / Quanah Parker family;Hats, boots, rifles
+MG;Browning M2 Crew;h;Browning M2 machine gun crew 1944;Heavy gun
+SO;Comanche Code Talker;h;Comanche code talkers;The seventeen who landed at Utah Beach
+HE;UH-1 Iroquois;h;Bell UH-1 Iroquois Vietnam;US Army helicopters are named after nations
+DD;USS Comanche;h;USCGC Comanche;Coast Guard cutter of that name
+CR;Comanchería;w;USS Bogue escort carrier;What if
+FI;P-47 Thunderbolt;h;P-47 Thunderbolt;Nose art of a Comanche rider
+BM;B-25 Mitchell;h;B-25 Mitchell;Built with many Oklahoma crews
+#UNITED_STATES
+SC;Mountain Man;r;Mountain man trapper Alfred Jacob Miller / fur trapper Remington;Buckskin, fur cap, Hawken rifle
+MM;Colonial Provincial;r;Virginia Regiment French and Indian War George Washington 1772;Blue coat with red facings
+PS;Jamestown Halberdier;r;Jamestown settlers armour halberd reenactment;Morion, breastplate
+BO;Siege Mortar of Yorktown;r;Yorktown siege mortar American Revolution;Short mortar in an earth work
+CA;Colonial Sloop;r;Colonial sloop Providence replica / Sloop Providence;Single mast, huge mainsail
+FR;USS Constitution;r;USS Constitution sailing / USS Constitution Guerriere;Old Ironsides, black and white
+PR;Baltimore Clipper;r;Prince de Neufchatel privateer / Baltimore clipper Chasseur;Raked masts, very fast
+*M1;Minuteman;r;Minuteman statue Concord / Minutemen Lexington 1775 painting;Farmer in waistcoat with musket and powder horn;1774-1783;Ready in a minute. Washington's war began with them;Appears for free when war is declared on you
+LI;Union Infantry;r;Union infantry Gettysburg painting / Union soldiers Civil War Troiani;Dark blue coat, kepi, rifle-musket
+CV;Union Cavalry;r;US Cavalry Civil War Sheridan painting;Yellow-trimmed jacket, sabre, carbine
+CU;Rough Rider;g;@UNIT_AMERICAN_ROUGH_RIDER;Already in the game
+FC;Napoleon Gun of Gettysburg;r;M1857 12-pounder Napoleon Gettysburg;Bronze gun
+RA;Morgan's Rifleman;r;Morgan's riflemen American Revolution;Hunting shirt, round hat, long rifle
+*IR;USS Monitor;r;USS Monitor;Raft with one round turret;1862;The first warship with a turning gun turret. After its duel at Hampton Roads every navy had to start again;Harder to hit, and its guns fire in every direction
+M2;Texas Ranger;r;Texas Rangers 19th century photograph;Wide hats, Colt revolvers
+IN;GI;r;American soldiers 1944 infantry M1 Garand Normandy;Helmet, field jacket, Garand
+AT;Bazooka Team;r;Bazooka M1 soldier 1944;Tube on the shoulder
+TK;M4 Sherman;r;M4 Sherman tank;White star
+AR;M114 Howitzer;r;M114 155 mm howitzer Korea;Heavy howitzer
+BB;USS Iowa;r;USS Iowa BB-61 broadside;Nine guns, clipper bow
+SU;Gato-class;r;Gato-class submarine 1944;Pacific hunter
+BI;Boeing P-26;r;Boeing P-26 Peashooter / Boeing P-12;Blue and yellow
+M3;National Guard;r;National Guard 1930s United States soldiers;Campaign hats, leggings
+MG;Browning Crew;r;Browning M1919 machine gun crew 1944;Air-cooled gun
+SO;Green Beret;r;US Army Special Forces Vietnam Green Berets;Tiger stripes, green beret
+HE;UH-1 Huey;r;UH-1 Huey Vietnam;Open doors, gunners
+DD;Fletcher-class;r;Fletcher-class destroyer;Five single turrets
+CR;USS Enterprise;r;USS Enterprise CV-6;The most decorated ship of the war
+FI;P-51 Mustang;g;@UNIT_AMERICAN_P51;Already in the game
+BM;B-29 Superfortress;r;B-29 Superfortress flying;Silver, glass nose
+#MEXICO
+SC;Arriero;r;Arriero mexicano 19th century / muleteer Mexico Linati;Mule driver with a wide hat and leather apron
+MM;Soldado de Cuera;r;Soldado de cuera;Layered leather coat, shield, lance, musket
+PS;Tlaxcalan Ally;r;Lienzo de Tlaxcala warriors;Feather headdress, cotton armour, sword of obsidian or steel
+BO;El Niño;r;Cañón El Niño Morelos Cuautla / Mexican War of Independence cannon;Gun of the siege of Cuautla
+CA;Galleon Tender of Acapulco;r;Acapulco galleon 17th century;Manila galleon coast ship
+FR;Guerrero;r;Brig Guerrero Mexican Navy 1828 / Mexican navy 1820s ship;First Mexican Navy
+PR;Campeche Corsair;r;Campeche pirates ship / Texas Mexico naval Battle of Campeche 1843;Schooner of the Gulf
+M1;Insurgent of Hidalgo;r;Insurgentes Hidalgo 1810 painting;Banner of Guadalupe, machetes, slings
+LI;Permanente Infantry;r;Mexican infantry 1840s uniform / Mexican army Linati infantry;Blue coat with red facings, shako
+*CV;Trigarante Dragoon;r;Ejército Trigarante entrada Mexico 1821 painting / Trigarante;Green, white and red plume and sash, lance with pennant;1821-1823;Iturbide rode into Mexico City at the head of the Army of the Three Guarantees and became emperor;Raises loyalty, stronger in the first years of a new age
+CU;Tulancingo Cuirassier;r;Coraceros de Tulancingo Mexican cuirassier;Brass or steel cuirass, red trousers, French helmet
+FC;Saint Barbara's Battery;r;Mexican artillery 1847 Chapultepec / Batalla de Puebla 1862 cannon;Bronze gun with green carriage
+RA;Chinaco;r;Chinaco mexicano guerrilla 1862;Embroidered jacket, wide hat, lance or carbine
+IR;Independencia;w;Mexican gunboat 1875 Independencia / Huascar monitor;What if
+*M2;Zapatista;r;Zapatistas 1914 photograph / Soldaderas Adelita;White cotton clothes, huge hat, crossed cartridge belts, Zapata's banner;1910-1920;The picture everybody has of the Mexican Revolution, farmers fighting for their land;Cheap, stronger near farms
+IN;Federal Infantry;r;Mexican federal soldiers 1914;Grey or khaki, kepi, Mauser
+AT;PIAT of the Defence;w;37 mm gun M3;What if
+TK;M3 Stuart of Mexico;h;M3 Stuart Mexican Army / M3 Stuart;Mexican Army from 1942
+AR;Mondragón 75;r;Mondragón 75 mm gun Saint-Chamond;Quick-firing gun designed by a Mexican general
+BB;Anáhuac;r;Marshal Deodoro coastal defence ship Anahuac;Small battleship Mexico bought in 1924
+SU;Caimán;w;S-class US submarine 1930s;What if
+BI;Azcárate;r;Azcárate O-E-1 / Corsario Azcárate biplane;Mexican-built biplane
+M3;Cristero;r;Cristeros;Straw hats, cross on the chest
+MG;Mendoza Crew;r;Mendoza machine gun C-1934 / Mexican machine gun 1914 revolution;Mexican light machine gun
+SO;Mexican Paratrooper;h;Fusileros paracaidistas Mexico;Maroon beret
+HE;Bell 212 of the FAM;h;Fuerza Aérea Mexicana helicopter Bell;Triangle in green, white and red
+DD;ARM Cuauhtémoc;h;ARM Cuitlahuac destroyer Fletcher Mexico;Former Fletcher destroyer
+CR;Tenochtitlan;w;USS Independence light carrier;What if
+FI;P-47 of Escuadrón 201;r;Escuadrón 201 P-47;The Aztec Eagles over Luzon
+BM;AT-11 of the FAM;h;Beechcraft AT-11 Mexico / Douglas A-24 Banshee Mexico;Glass-nosed trainer bomber
+#GRAN_COLOMBIA
+SC;Baquiano;r;Llanero guide 19th century Colombia Paul / baquiano Colombia Comisión Corográfica;Ruana, straw hat, bare feet
+MM;Comunero;r;Comuneros revolution 1781 Colombia;Rebels of 1781
+PS;Lanza of Boyacá;r;Batalla de Boyacá painting infantry / Spanish America militia lancer 1800;Foot soldier with a long palm-wood lance
+BO;Castillo San Felipe Gun;r;Cartagena San Felipe cannon;Fort gun at Cartagena
+CA;Magdalena Champán;r;Champán río Magdalena 19th century;Covered river barge with pole men
+FR;Colombia;r;Batalla naval del Lago de Maracaibo painting;Fleet of Admiral Padilla
+PR;Corsair of Margarita;r;Luis Brión corsair schooner / Venezuelan schooner 1816;Schooner with the yellow, blue and red flag
+M1;Milicia de Pardos;r;Milicias de pardos;Free coloured militia, blue coat, red facings
+LI;Vencedor of Boyacá;r;Batalla de Carabobo painting Tovar infantry;Torn blue coats, straw hats, bare feet
+*CV;Llanero;g;@UNIT_COLOMBIAN_LLANERO;Already in the game;1810-1830;Barefoot cowboys of the plains with lances. They swam rivers to take gunboats;Stronger beside other llaneros
+CU;Húsar de Bolívar;r;Húsares de Bolívar / Guardia de Honor Bolívar lancers;Red jacket, busby
+FC;Mountain Battery of the Andes;r;Bolívar crossing the Andes army painting;Guns taken apart on mules
+*RA;British Legion;r;British Legion Carabobo / Albion battalion Legión Británica;Red or green coats in the tropics, veterans of Waterloo;1817-1824;Thousands of veterans crossed the ocean for Bolívar. They held the hill at Carabobo;Heals faster, extra experience
+IR;Bolívar;r;Gunboat Bogotá 1902 Padilla / Colombian cruiser Almirante Lezo;Colombian gunboat about 1900
+M2;Macheteros;r;Thousand Days War soldiers Colombia;Farmers with machetes
+IN;Batallón Colombia;h;Colombian Battalion Korean War;Winter gear, Korea 1951
+AT;Batallón Colombia Recoilless;h;Colombian soldiers Korea recoilless rifle / M20 recoilless rifle Korea;Long tube on tripod
+TK;Stuart of Venezuela;h;M3 Stuart Ecuador Venezuela / M8 Greyhound Colombia;Light tank
+AR;Krupp of Bogotá;h;Colombian artillery 1930s / 105 mm howitzer Colombia Korea;Field gun
+BB;Libertador;w;Chilean battleship Almirante Latorre;What if
+SU;ARC Pijao;h;ARC Pijao submarine;Colombian submarine
+BI;Curtiss Falcon of Leticia;h;Curtiss Falcon Colombia 1932;Seaplane fighter of the war with Peru
+M3;Chulavita;h;Guerrilleros del Llano 1953 Guadalupe Salcedo;Plains guerrillas of 1953
+MG;Madsen Crew;h;Colombian soldiers machine gun 1932 Leticia / Madsen machine gun;Light machine gun in the jungle
+SO;Lancero;h;Lanceros Colombia school soldiers;Colombia's rangers, named after Bolívar's lancers
+HE;Bell 47 of the FAC;h;Colombian Air Force helicopter 1950s / UH-1 Colombia;First army helicopters
+DD;ARC Caldas;h;ARC Caldas destroyer / Halland-class destroyer;Swedish-built destroyer
+CR;Angostura;w;HMS Vengeance R71 carrier;What if
+FI;Mirage of Venezuela;h;F-86 Sabre Venezuela / F-86 Sabre Colombia;Sabre with the star roundel
+BM;Canberra of Venezuela;h;Canberra Venezuelan Air Force / English Electric Canberra;Twin-jet bomber
+#PERU
+SC;Chasqui;r;Chasqui Guaman Poma;Runner with shell trumpet and sling
+MM;Rebel of Túpac Amaru;r;Túpac Amaru II rebellion painting;Poncho, sling and stolen muskets
+PS;Inca Halberdier;r;Guaman Poma Inca warriors / Inca warrior Quito school painting;Chequered tunic, star mace or halberd
+BO;Real Felipe Gun;r;Real Felipe Fortress cannon Callao;Fort gun of Callao
+CA;Totora Boat;r;Balsa de totora Titicaca;Reed boat with reed sail
+FR;Protector;r;Peruvian Navy 19th century frigate Apurímac / Fragata Apurímac;Steam frigate of the Peruvian Navy
+PR;Corsair of Callao;r;Callao 1820 Esmeralda capture Cochrane;Boarding boats in the harbour
+M1;Montonero of the Sierra;r;Montoneros Peru 19th century / rabona Peru Pancho Fierro;Poncho, hat, lance. Pancho Fierro painted them
+LI;Confederation Infantry;r;Confederación Perú-Boliviana army uniform / Peruvian infantry Pancho Fierro soldier;Coat in the Confederation's colours, shako
+*CV;Hussar of Junín;r;Batalla de Junín painting / Húsares de Junín;Red and blue uniform, sword and lance, no shot was fired;1824-today;They turned a lost battle at Junín into victory. Santa Cruz was Bolívar's chief of staff there;Stronger when a neighbour unit is wounded
+CU;Peruvian Lancer;r;Lanceros de Torata Peru cavalry 1879;Lance with pennant
+FC;White Gun of San Juan;r;Peruvian artillery 1880 Miraflores;Locally cast bronze gun
+*RA;Breña Fighter;r;Campaña de la Breña Cáceres / Batalla de Concepción guerrilleros;Poncho, rejón lance, sling and captured rifle in the high Andes;1881-1884;The Wizard of the Andes, Cáceres, and his mountain people fought on after Lima fell;Ignores hills, stronger near mountains
+IR;Huáscar;r;Huáscar ironclad;The most famous ship of South America, still afloat
+M2;Reserve of Miraflores;r;Batalla de Miraflores reserve / Battle of Chorrillos painting;Clerks and students of Lima in redoubts
+IN;Peruvian Infantry of 1941;r;Peruvian army 1941 soldiers Ecuador;Khaki, French or Czech helmet
+AT;Bofors Team;w;Peru army 1941 anti-tank / 47 mm Böhler gun;What if
+TK;LTP;r;LTP tank Peru Praga;Czech light tank, still used in parades
+AR;Schneider Mountain Gun;r;Peruvian artillery 1941 mountain gun / Schneider 75 mm mountain gun;Carried by mules
+BB;Almirante Grau;r;BAP Almirante Grau cruiser 1907;Peru's flagship, a cruiser
+SU;Ferré;r;Peruvian submarine Ferré 1912 / R-class submarine Peru;First submarines in South America
+BI;Potez of Collique;r;Corsair O2U Peru 1930s / Nieuport 121 Peru;Red-white-red roundel
+M3;Ronda Campesina;h;Rondas campesinas;Village patrol with whips and torches
+MG;ZB of the Sierra;r;ZB vz. 26;Czech light machine gun
+SO;Comando Chavín;h;Peruvian special forces Comandos;Paratroopers who used the first military parachutes in South America
+HE;Mi-8 of the Sierra;h;Peruvian Air Force Mi-8 / Alouette III Peru;High altitude helicopter
+DD;BAP Villar;h;BAP Villar destroyer Fletcher / Daring-class destroyer Peru BAP Palacios;Former Royal Navy or US destroyer
+CR;Pachacútec;w;HMS Hermes carrier 1960;What if
+FI;Caproni of Quiñones;r;North American NA-50 Peru;Flown by the national hero José Quiñones
+BM;Caproni Ca.310 of Peru;r;Caproni Ca.310 Peru / Caproni Ca.135 Peru;Twin engine bomber of 1938
+#BRAZIL
+SC;Bandeirante;r;Bandeirante painting Debret / Bandeirantes Bernardelli;Big hat, high boots, quilted leather, blunderbuss
+MM;Guararapes Musketeer;r;Batalha dos Guararapes Meirelles;Portuguese, African and Tupi soldiers together
+PS;Henrique Dias Company;r;Henrique Dias / Terço de Homens Pretos;Free Black soldiers of the Dutch war
+BO;Guanabara Fort Gun;r;Fortaleza de Santa Cruz da Barra cannon;Harbour guns of Rio
+CA;Jangada;r;Jangada Brazil raft 19th century;Raft with a triangular sail
+FR;Dom Afonso;r;Brazilian frigate Dom Afonso 1848 / Brazilian Navy frigate 19th century painting;Paddle frigate that saved the crew of the Ocean Monarch
+PR;Corsair of the Plata;r;Cisplatine War naval battle painting;Schooner in river fog
+M1;Ordenanças;r;Milícia colonial Brasil Debret soldiers;Debret drew them: colonial militia
+*LI;Voluntário da Pátria;r;Voluntários da Pátria Paraguayan War / Batalha do Avaí painting;Blue coat, kepi, white trousers, red-striped blanket;1865-1870;Pedro II signed up first: 'Volunteer Number One'. Freed slaves and students marched with them;Stronger on foreign land
+CV;Gaúcho Lancer;r;Gaúcho cavalry Paraguayan War / Lanceiros Negros;Poncho, baggy trousers, long lance
+CU;Dragão da Independência;r;Dragões da Independência / Imperial Guard Brazil Debret;White uniform, dragon helmet
+FC;La Hitte of Tuiuti;r;Batalha de Tuiuti artillery Mallet;Guns behind a ditch
+RA;Zuavo Baiano;r;Zuavos baianos;Afro-Brazilian zouaves from Bahia, red trousers
+IR;Barroso;r;Passagem de Humaitá / Brazilian ironclad Barroso Riachuelo;River ironclad of the Paraguayan War
+M2;Canudos Jagunço;r;Canudos war photograph;Leather clothes of the dry backlands
+IN;Pracinha;r;Força Expedicionária Brasileira Italy 1944 / FEB soldiers;Smoking cobra patch, Italy
+AT;FEB Bazooka Team;r;Brazilian Expeditionary Force bazooka;American gear in the Apennines
+TK;M3 Stuart of the FEB;r;Brazilian Army M3 Stuart / M8 Greyhound FEB;Star in a circle
+AR;FEB 105 mm;r;Brazilian artillery Italy 1944;First Brazilian shell of the war
+*BB;Minas Geraes;g;@UNIT_BRAZILIAN_MINAS_GERAES;Already in the game;1910-1953;For two years the strongest battleship on Earth was Brazilian;Stronger, comes earlier
+SU;Humaitá;r;Brazilian submarine Humaytá 1927;Italian-built submarine
+BI;Waco of 1932;r;Waco Brazilian Air Force 1932 / Revolução Constitucionalista aviation;Red Waco biplanes
+M3;Paulista Volunteer;r;Revolução Constitucionalista 1932 soldados;Steel helmet, khaki, trench
+MG;Hotchkiss of the FEB;r;Brazilian soldiers machine gun Italy 1945;Machine gun nest
+SO;Amazon Jungle Warrior;h;Guerra na Selva Brazil soldiers / CIGS Manaus;Jungle hat, machete
+HE;UH-1 of the FAB;h;Brazilian Air Force UH-1;Green-yellow star
+DD;Marcílio Dias;r;Marcílio Dias-class destroyer;Built in Rio
+CR;Minas Gerais;r;Brazilian aircraft carrier Minas Gerais A11;Brazil's carrier from 1960
+FI;P-47 Senta a Pua;r;P-47 Senta a Pua 1º Grupo de Aviação de Caça;Fighting ostrich badge
+BM;B-25 of the FAB;r;B-25 Mitchell Brazilian Air Force;Twin tail, star
+#MAPUCHE
+SC;Werkén;r;Mapuche messenger 19th century / Mapuche man poncho photograph;Messenger with poncho and headband
+MM;Boroano Gunner;w;Mapuche warrior 19th century Gay parliament;What if: taken muskets
+*PS;Lautaro's Pikeman;r;Lautaro Pedro Subercaseaux / Mapuche warriors Arauco War;Long cane pike, leather cuirass and helmet, clubs;1550-1650;Lautaro learned from the Spanish and beat them. Spain never conquered his people;Stronger against civs that are ahead
+BO;Captured Spanish Gun;w;Fort Niebla cannon Valdivia;What if
+CA;Wampo;r;Wampo canoe Mapuche / dalca boat Chiloe;Dugout of the southern lakes
+FR;Valdivia Prize;w;Dutch expedition to Valdivia 1643;What if
+PR;Dalca Raider;w;Dalca Chonos boat;What if: three-plank boat
+M1;Lof Levy;r;Mapuche village ruca 19th century Gay;Family group with clubs
+LI;Ranquel Foot;r;Ranqueles 19th century photograph / Mapuche warriors 1880s;Poncho, long knife, lance
+*CV;Malón Raider;g;@UNIT_MAPUCHE_MALON_RAIDER;Already in the game;1700-1885;Calfucurá, the Napoleon of the Desert, rode with six thousand of these;Stronger near friendly land, cheap pillaging
+CU;Cona Lancer;r;Malón Rugendas painting / Della Valle La vuelta del malón;Five-metre lance, silver spurs, bare chest
+FC;Fort Gun of Carhué;w;Conquest of the Desert artillery fort;What if
+RA;Boleadora Hunter;r;Boleadoras hunting Patagonia Tehuelche 19th century;Three-ball sling from horse
+IR;Salinas Grandes;w;Uruguay gunboat 1874 corbeta;What if
+M2;Rising of 1881;r;Mapuche uprising 1881 Temuco lonko photograph;Longkos with silver and rifles
+IN;Regimiento Tucapel;h;Chilean Army infantry 1920s;Prussian-style Chilean uniform
+AT;Araucanía AT Team;w;Argentine Army 37 mm Bofors 1940s;What if
+TK;Nahuel;h;Nahuel DL 43 tank;Argentine tank named in Mapuche: jaguar
+AR;Krupp of Temuco;h;Chilean artillery Krupp 1910;Mountain gun
+BB;Lautaro;w;Almirante Latorre battleship Chile;Chile's one dreadnought
+SU;Quidora;h;Chilean submarine Guacolda H class / Chilean submarine Fresia;Chile named its submarines after Mapuche heroines
+BI;Vickers of El Bosque;w;Vickers Wibault Chile / Gloster Gamecock;What if
+M3;Ranquil Rebel;h;Mapuche 1930s Temuco photograph peasants;Farmers of the 1934 rising
+MG;Maxim of Cautín;h;Chilean army Maxim machine gun 1910;Prussian-style crew
+SO;Caupolicán Commando;h;Boinas Negras Chile comandos / Chilean special forces;Black beret and curved knife
+HE;Bell 47 of Araucanía;h;Chilean Air Force helicopter / Bell 47;Star roundel
+DD;Destructor Orella;h;Serrano-class destroyer Chile;Slim two-funnel destroyer
+CR;Ngenlafken;w;ARA Independencia carrier 1959;Argentine carrier shape
+FI;Pillán;w;F-47 P-47 Chile Air Force / Hawker Hunter Chile;Fighter with Chile's star
+BM;B-26 of Chile;h;B-26 Invader Chile / Douglas A-26 Invader;Twin engine bomber
